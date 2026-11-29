@@ -1,11 +1,9 @@
 #!/usr/bin/env bash
 # PreToolUse guard: refuse `db:migrate` while Drizzle migration files are uncommitted.
 #
-# Every worktree points at the same local Postgres database (drizzle.config.ts
-# defaults to postgresql://localhost:5432/wrestling_bibliography when no .env is
-# present). Applying a migration whose .sql file lives only in one working tree
-# leaves the database ahead of every branch, with nothing in git that recreates
-# it. Delete that worktree and the SQL is gone while the tables remain.
+# Migrations are applied on Frontera at deploy by the pwr-migrate service, from
+# committed files only. This guard stops anyone applying an uncommitted one by
+# hand, which would put the database ahead of every branch.
 #
 # Reads the PreToolUse payload on stdin. Silence means allow.
 set -uo pipefail

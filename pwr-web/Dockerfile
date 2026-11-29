@@ -1,0 +1,44 @@
+# pwr-web images, built on Frontera by gwp_infra pwr/docker-compose.yml with
+# this folder as the context. Two targets:
+#
+#   web    the Next.js standalone server on 3000
+#   tools  the full dependency tree, for the MCP server over HTTP
+#          (port 8080, the default command) and for migrations
+#          (`node_modules/.bin/drizzle-kit migrate`). Commands call the
+#          binaries directly: run as `node`, corepack would fetch another pnpm.
+#
+# Both need DATABASE_URL at run time.
+FROM node:24.14.0-bookworm-slim AS base
+ENV NEXT_TELEMETRY_DISABLED=1
+RUN corepack enable && corepack prepare pnpm@10.33.2 --activate
+WORKDIR /app
+
+FROM base AS deps
+COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
+RUN pnpm install --frozen-lockfile
+
+FROM base AS tools
+COPY --from=deps /app/node_modules ./node_modules
+COPY . .
+RUN chown -R node:node /app
+USER node
+EXPOSE 8080
+CMD ["node_modules/.bin/tsx", "mcp/http.ts"]
+
+FROM base AS build
+COPY --from=deps /app/node_modules ./node_modules
+COPY . .
+# lib/db/client.ts refuses to load without DATABASE_URL and the build imports
+# it. Each page that queries is force-dynamic, so nothing connects. The value
+# stays in this stage.
+RUN DATABASE_URL=postgresql://build:build@127.0.0.1:5432/build AUTH_SECRET=build-only pnpm build
+
+FROM node:24.14.0-bookworm-slim AS web
+ENV NODE_ENV=production NEXT_TELEMETRY_DISABLED=1 PORT=3000 HOSTNAME=0.0.0.0
+WORKDIR /app
+COPY --from=build --chown=node:node /app/.next/standalone ./
+COPY --from=build --chown=node:node /app/.next/static ./.next/static
+COPY --from=build --chown=node:node /app/public ./public
+USER node
+EXPOSE 3000
+CMD ["node", "server.js"]

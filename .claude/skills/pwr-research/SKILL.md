@@ -53,18 +53,17 @@ allow, and leave the gap visible instead of filling a field with a guess.
 
 ## Where the data is
 
-- Writes go to the Mac's Postgres `wrestling_bibliography`. That is the copy
-  ingest scripts, the MCP server and the dev app at
-  `http://wrestling-researcher.local:5150` use.
-- `https://pwr.xmag.us` (from the house or the tailnet) and `http://pwr:3000`
-  (from containers on Frontera) serve a read copy, refreshed from the Mac by
-  hand. A write there is lost at the next refresh.
+- One database, `pwr-db` on Frontera, holds the dataset. Everything reads
+  and writes it.
+- The app: `https://pwr.xmag.us` from the house or the tailnet,
+  `http://pwr:3000` from containers on Frontera.
 - JSON reads on the app: `GET /api/wrestlers?ring_name=<exact name>`,
   `/api/territories`, `/api/books`. There is no fuzzy-match, faction or title
   route yet.
-- The `pwr-research` MCP server (stdio, Mac only) offers `list_api`,
-  `execute_code` and `query_sql_readonly`. Call `list_api` once per session
-  before writing code against it.
+- The `pwr-research` MCP server: `https://pwr.xmag.us/mcp`, or
+  `http://pwr-mcp:8080/mcp` from containers on Frontera, with a bearer token.
+  It offers `list_api`, `execute_code` and `query_sql_readonly`. Call
+  `list_api` once per session before writing code against it.
 
 ## What exists
 

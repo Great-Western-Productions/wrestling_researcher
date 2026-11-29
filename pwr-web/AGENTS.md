@@ -6,16 +6,13 @@ This version has breaking changes — APIs, conventions, and file structure may 
 
 # Database migrations
 
-**Commit the migration file before you apply it.** A `PreToolUse` hook
-(`scripts/check-migrations-committed.sh`) blocks `db:migrate` while anything under
+**Migrations are applied on Frontera, at deploy, by the `pwr-migrate` service.** It runs
+`drizzle-kit migrate` from the `tools` image against `pwr-db`, the one database, before the app
+starts. A migration reaches it only after it is merged and the commit pinned in gwp_infra
+`pwr/docker-compose.yml` moves. Do not apply one by hand from a checkout: `drizzle.config.ts` has
+no default database, and `pwr-db` is reachable only inside the stack. A `PreToolUse` hook
+(`scripts/check-migrations-committed.sh`) still blocks `db:migrate` while anything under
 `lib/db/migrations/` is uncommitted.
-
-Every worktree shares one local Postgres database. `drizzle.config.ts` falls back to
-`postgresql://localhost:5432/wrestling_bibliography` when no `.env` is present, and Claude
-worktrees are created without one. So `db:migrate` in any worktree moves the schema that all of
-them read. If the `.sql` file is still uncommitted, the database ends up ahead of every branch
-with nothing in git that recreates it, and deleting the worktree loses the SQL while the tables
-survive.
 
 **Never run `pnpm db:generate`.** The meta snapshots in `lib/db/migrations/meta/` stop at
 `0003_snapshot.json`, so drizzle-kit diffs against that and re-emits every table added since. The

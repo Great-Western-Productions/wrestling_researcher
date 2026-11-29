@@ -12,7 +12,7 @@
  *
  * Flags:
  *   --pdf <path>       Path to the PDF (default: ~/Downloads/...)
- *   --base-url <url>   API base (default: http://wrestling-researcher.local:5150)
+ *   --base-url <url>   API base (default: https://pwr.xmag.us)
  *   --first-page <n>   First PDF page to scan (default: 13)
  *   --last-page  <n>   Last PDF page to scan  (default: 146)
  *   --refresh-ocr      Force re-OCR even if cache exists
@@ -52,7 +52,7 @@ const { values } = parseArgs({
 
 const PDF_PATH =
   values.pdf ?? path.join(os.homedir(), "Downloads/WON Who_s Who In Pro Wrestling (1986).pdf");
-const BASE_URL = (values["base-url"] ?? "http://wrestling-researcher.local:5150").replace(
+const BASE_URL = (values["base-url"] ?? "https://pwr.xmag.us").replace(
   /\/$/,
   "",
 );
