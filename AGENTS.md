@@ -23,8 +23,10 @@ the app that browses and curates it.
 | `tests/`, `bibliography/tests/` | Python tests |
 | `launchd/` | the Mac's dev server and ngrok agents |
 
-`pwr-web/AGENTS.md` holds the Next.js rules for work inside `pwr-web/`. Read
-it before touching the app: this Next.js version differs from older ones.
+`pwr-web/AGENTS.md` holds the Next.js rules and the database migration rules
+for work inside `pwr-web/`. Read it before touching the app or the schema:
+this Next.js version differs from older ones, and the migration workflow is
+manual.
 
 ## Databases
 
@@ -61,10 +63,16 @@ Rules:
 The schema is `pwr-web/lib/db/schema/tables.ts` and `relations.ts`; migrations
 are SQL files in `pwr-web/lib/db/migrations/` with Drizzle's journal in `meta/`.
 
-1. Edit the schema, then `pnpm db:generate` in `pwr-web/`.
-2. Read the generated SQL. Drizzle proposes dropping any table or view the
-   database has and `tables.ts` lacks, which is why the views are declared
-   there.
+`pwr-web/AGENTS.md`, "Database migrations", is the workflow. In short:
+
+1. Never run `pnpm db:generate`. The meta snapshots stop at
+   `0003_snapshot.json`, so drizzle-kit re-emits every table added since and
+   the result fails on the shared database.
+2. Edit `tables.ts`, then write the migration `.sql` and its
+   `meta/_journal.json` entry by hand. Give the entry a `when` later than the
+   newest migration already applied; the migrator skips an older one without
+   a word. Check `.claude/worktrees/*` for unmerged migration files before
+   choosing the next number.
 3. Commit the migration, then `pnpm db:migrate`, then push. A repository hook
    (`scripts/check-migrations-committed.sh`) refuses `db:migrate` while
    migration files are uncommitted, because the shared database would move
@@ -72,10 +80,12 @@ are SQL files in `pwr-web/lib/db/migrations/` with Drizzle's journal in `meta/`.
 4. Frontera runs no migrations. A schema change reaches it with the next
    refresh.
 
-The three Substack tables (`substack_publications`, `substack_posts`,
-`substack_post_sources`) exist by migration `0010_substack.sql` and are absent
-from `tables.ts`. Declare them before the next `db:generate` or `db:push`, or
-read the generated SQL for a drop of them. Their ingest code is not on `main`.
+Do not run `drizzle-kit push` against the shared database: it drops any table
+or view the database has and `tables.ts` lacks, which is why the views are
+declared there. The three Substack tables (`substack_publications`,
+`substack_posts`, `substack_post_sources`) exist by migration
+`0010_substack.sql` and are absent from `tables.ts`, so a push would propose
+dropping them. Their ingest code is not on `main`.
 
 ## The app
 
