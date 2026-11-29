@@ -21,10 +21,20 @@ defect in the product, however plausible it reads.
 The data is bibliography-heavy today. The goal is the full spread of history:
 territories, towns, venues, wrestlers, events, cards and matches.
 
-## Target standard
+## Standard
 
-Kaneo WBK-1 records the standard for the canonical dataset, decided
-2026-09-05:
+Josh's rules, 2026-11-29:
+
+- The standard applies to every record in the dataset, whether or not it goes
+  into a release for sale.
+- A record is verified when it is found in one primary source or in two
+  secondary sources. Until then it is unverified.
+- Rows seeded from model knowledge are unverified.
+- When sources disagree, keep both versions, each with its own source. Do not
+  pick one.
+
+Kaneo WBK-1 records the rest of the standard for the canonical dataset,
+decided 2026-09-05:
 
 1. Every record carries a source (newspaper, program, Observer, arena ledger)
    with its date and page, and the scan where one exists.
@@ -106,15 +116,19 @@ stand-in; raise the need on Kaneo WBK-1 instead.
   dates are known only to the month or year.
 - `bibliography/seed_wrestlers.py` and `bibliography/seed_canonical.py` seeded
   rows from model knowledge, with uncertain facts marked `[VERIFY]` in
-  `notes`. Those rows have no source behind them.
+  `notes`. Those rows have no source behind them and are unverified.
+- No table has a verified or unverified field yet, and no source is marked
+  primary or secondary. Until the schema has both, the sources attached to a
+  record are the only evidence of its state; say which kind each source is in
+  its `research_sources.description` or the row's `notes`.
 
 ## Source terms
 
 - **ProFightDB**: reuse with a link back. Every row from it carries the
   specific ProFightDB page in `source_url`.
-- **Cagematch and wrestlingdata.com**: WBK-1 says not to scrape them.
-  Earlier ingests captured Cagematch pages (`cagematch_id` columns, the WWA
-  title scripts); ask Josh before adding more from it.
+- **Cagematch**: a source for the dataset (Josh, 2026-11-29). It is one
+  source: a record that rests on Cagematch alone needs a second before it is
+  verified. Rows carry `cagematch_id`, from which `cagematch_url` is built.
 - **Newspaper archives**: under their licences. Chronicling America is public
   domain.
 - **Al Getz's almanacs**: only by agreement.

@@ -292,6 +292,34 @@ def ensure_database(dbname: str, host: str | None = None) -> None:
     run(cmd)
 
 
+def public_table_count(dbname: str, host: str | None = None) -> int:
+    cmd = ["psql"]
+    if host:
+        cmd += ["-h", host]
+    cmd += ["-d", dbname, "-tAc", "SELECT count(*) FROM pg_tables WHERE schemaname = 'public'"]
+    result = subprocess.run(cmd, check=True, capture_output=True, text=True)
+    return int(result.stdout.strip() or 0)
+
+
+# The generated SQL starts with DROP SCHEMA public CASCADE and rebuilds only
+# what the SQLite file holds. Postgres has long since outgrown that file
+# (titles, reigns, markets, territory eras, Substack, auth, the audit log), so
+# applying it to a populated database destroys them. --apply is refused unless
+# the target holds no tables; writing the SQL file is unaffected.
+def refuse_populated_target(dbname: str, host: str | None = None) -> str | None:
+    if not database_exists(dbname, host):
+        return None
+    count = public_table_count(dbname, host)
+    if count == 0:
+        return None
+    return (
+        f"Refusing --apply: {dbname} already holds {count} tables in public. "
+        "The generated SQL drops the public schema and rebuilds it from the "
+        "SQLite file, which lacks every table added in Postgres since. Apply it "
+        "only to an empty database."
+    )
+
+
 def apply_sql(sql_path: Path, dbname: str, host: str | None = None) -> None:
     cmd = ["psql"]
     if host:
@@ -317,6 +345,10 @@ def main() -> int:
         print(f"  {table}: {count}")
 
     if args.apply:
+        refusal = refuse_populated_target(args.pg_db, args.pg_host)
+        if refusal:
+            print(refusal, file=sys.stderr)
+            return 1
         ensure_database(args.pg_db, args.pg_host)
         apply_sql(args.output_sql, args.pg_db, args.pg_host)
         print(f"Applied to PostgreSQL database: {args.pg_db}")

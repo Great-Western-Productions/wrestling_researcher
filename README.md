@@ -40,9 +40,13 @@ pip install "psycopg[binary]" requests pytest
 cp .env.example .env
 # edit .env — at minimum set GOOGLE_API_TOKEN if you want cover lookups
 
-# 4. Seed the database from the SQLite export
-python3 bibliography/migrate_to_postgres.py --apply
+# 4. Load the database from a pg_dump of an existing copy
+pg_restore --no-owner --no-acl -d wrestling_bibliography <dump>
 ```
+
+`bibliography/migrate_to_postgres.py --apply` seeded Postgres from the SQLite
+file once. The Postgres schema has since grown past that file, and the script
+refuses `--apply` on a database that holds tables.
 
 ## Run the app
 
@@ -99,6 +103,5 @@ source for older ingest/enrichment utilities. Do not delete the SQLite file yet.
 Several legacy ingest/enrichment scripts still read it directly, even though
 the web app and calendar now use Postgres.
 
-When those scripts have been migrated or explicitly retired, remove the
-SQLite files and keep re-seeding Postgres through:
-`python3 bibliography/migrate_to_postgres.py --apply`.
+When those scripts have been migrated or retired, remove the SQLite files.
+Postgres is the source of truth and is not rebuilt from SQLite.

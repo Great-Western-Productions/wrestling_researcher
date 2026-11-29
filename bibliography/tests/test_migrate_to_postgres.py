@@ -96,5 +96,47 @@ class MigrationSqlTests(unittest.TestCase):
             )
 
 
+class ApplyGuardTests(unittest.TestCase):
+    def run_main(self, module, exists, tables):
+        import sys
+        import tempfile
+        from unittest import mock
+
+        with tempfile.TemporaryDirectory() as tmp:
+            sqlite_path = Path(tmp) / "source.db"
+            make_sqlite_db(sqlite_path)
+            argv = [
+                "migrate_to_postgres.py",
+                "--sqlite-db", str(sqlite_path),
+                "--output-sql", str(Path(tmp) / "out.sql"),
+                "--pg-db", "target",
+                "--apply",
+            ]
+            with mock.patch.object(sys, "argv", argv), \
+                    mock.patch.object(module, "database_exists", return_value=exists), \
+                    mock.patch.object(module, "public_table_count", return_value=tables), \
+                    mock.patch.object(module, "ensure_database") as ensure, \
+                    mock.patch.object(module, "apply_sql") as apply:
+                code = module.main()
+            return code, ensure, apply
+
+    def test_apply_refused_when_target_holds_tables(self):
+        code, ensure, apply = self.run_main(load_module(), exists=True, tables=33)
+        self.assertEqual(code, 1)
+        ensure.assert_not_called()
+        apply.assert_not_called()
+
+    def test_apply_runs_on_an_empty_database(self):
+        code, _, apply = self.run_main(load_module(), exists=True, tables=0)
+        self.assertEqual(code, 0)
+        apply.assert_called_once()
+
+    def test_apply_runs_when_the_database_does_not_exist(self):
+        code, ensure, apply = self.run_main(load_module(), exists=False, tables=0)
+        self.assertEqual(code, 0)
+        ensure.assert_called_once()
+        apply.assert_called_once()
+
+
 if __name__ == "__main__":
     unittest.main()

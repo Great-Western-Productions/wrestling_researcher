@@ -46,11 +46,11 @@ Rules:
   in `~/src/gwp_infra`. It replaces the whole database there, schema included,
   and keeps a dump of what it replaced in `~/backups/pwr`. It also brings the
   Mac's `auth_user` rows, so a password set only on Frontera reverts.
-- Never run `bibliography/migrate_to_postgres.py --apply`. It drops the
-  `public` schema and rebuilds it from the SQLite file, which lacks every table
-  added since (titles, reigns, markets, territory eras, Substack, auth, the
-  audit log). The root README still names it as the re-seed path; that text
-  predates those tables.
+- Never run `bibliography/migrate_to_postgres.py --apply` against a database
+  with data in it. Its SQL drops the `public` schema and rebuilds it from the
+  SQLite file, which lacks every table added since (titles, reigns, markets,
+  territory eras, Substack, auth, the audit log). The script refuses `--apply`
+  when the target holds tables.
 - Most scripts in `bibliography/` open the SQLite file (`sqlite3`). Only
   `ingest_wwa_world_title.py`, `ingest_wwa_world_tag_title.py`,
   `migrate_titles_reigns.py` and `migrate_titles_tag_support.py` write to
