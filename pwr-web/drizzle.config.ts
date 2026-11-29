@@ -1,7 +1,9 @@
 import { defineConfig } from "drizzle-kit";
 
-const databaseUrl =
-  process.env.DATABASE_URL ?? "postgresql://localhost:5432/wrestling_bibliography";
+// No default: the only database is pwr-db on Frontera, and migrations run
+// there from the `tools` image at deploy (gwp_infra pwr/docker-compose.yml).
+const databaseUrl = process.env.DATABASE_URL;
+if (!databaseUrl) throw new Error("DATABASE_URL is not set");
 
 export default defineConfig({
   schema: "./lib/db/schema/index.ts",

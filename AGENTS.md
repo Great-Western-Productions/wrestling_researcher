@@ -21,31 +21,28 @@ the app that browses and curates it.
 | `research/` | loose notes that are not yet a pipeline |
 | `scripts/` | repository guards and the titles migration launcher |
 | `tests/`, `bibliography/tests/` | Python tests |
-| `launchd/` | the Mac's dev server and ngrok agents |
 
 `pwr-web/AGENTS.md` holds the Next.js rules and the database migration rules
 for work inside `pwr-web/`. Read it before touching the app or the schema:
 this Next.js version differs from older ones, and the migration workflow is
 manual.
 
-## Databases
+## Where it runs
 
-There are three copies of the data, and they are not equal.
+Everything runs on Frontera, in the Dokploy stack defined by
+`pwr/docker-compose.yml` in `Great-Western-Productions/gwp_infra`:
 
-| Copy | Where | Role |
+| Service | What | Address on the box |
 |---|---|---|
-| Postgres 17 `wrestling_bibliography` | the Mac, `localhost:5432` | The copy writes go to. Ingest scripts, the MCP server and the dev app use it. |
-| Postgres 17 in the `pwr-db` container | Frontera, behind `https://pwr.xmag.us` and `http://pwr:3000` | A read copy for the Showrunner's Desk, Coder agents and browsing away from the Mac |
-| SQLite `bibliography/wrestling_bibliography.db` | the Mac, gitignored | Legacy. Older scripts still read and write it. |
+| `pwr` | the app (image target `web`) | `http://pwr:3000`, and `https://pwr.xmag.us` on the private name |
+| `pwr-mcp` | the MCP server over HTTP (image target `tools`) | `http://pwr-mcp:8080/mcp`, and `https://pwr.xmag.us/mcp` |
+| `pwr-migrate` | applies committed migrations at each deploy, then exits | |
+| `pwr-db` | Postgres 17, database `wrestling_bibliography`, the one copy of the data | stack-private |
 
 Rules:
 
-- Write to the Mac's Postgres. A write made on Frontera is lost at the next
-  refresh.
-- Frontera is refreshed from the Mac by `pwr/move-data.sh --frontera --replace`
-  in `~/src/gwp_infra`. It replaces the whole database there, schema included,
-  and keeps a dump of what it replaced in `~/backups/pwr`. It also brings the
-  Mac's `auth_user` rows, so a password set only on Frontera reverts.
+- `pwr-db` is the only database. Nothing for the Researcher runs on the Mac;
+  the old Mac copy is out of date and unused.
 - Never run `bibliography/migrate_to_postgres.py --apply` against a database
   with data in it. Its SQL drops the `public` schema and rebuilds it from the
   SQLite file, which lacks every table added since (titles, reigns, markets,
@@ -56,7 +53,8 @@ Rules:
   `migrate_titles_reigns.py` and `migrate_titles_tag_support.py` write to
   Postgres. Check which a script opens before running it, and expect a
   SQLite-only script to change nothing the app shows.
-- Every worktree on the Mac shares the one local database.
+- The SQLite file `bibliography/wrestling_bibliography.db` is legacy and
+  not deployed.
 
 ## Schema and migrations
 
@@ -73,14 +71,13 @@ are SQL files in `pwr-web/lib/db/migrations/` with Drizzle's journal in `meta/`.
    newest migration already applied; the migrator skips an older one without
    a word. Check `.claude/worktrees/*` for unmerged migration files before
    choosing the next number.
-3. Commit the migration, then `pnpm db:migrate`, then push. A repository hook
-   (`scripts/check-migrations-committed.sh`) refuses `db:migrate` while
-   migration files are uncommitted, because the shared database would move
-   ahead of every branch.
-4. Frontera runs no migrations. A schema change reaches it with the next
-   refresh.
+3. Commit the migration and open a PR. After the merge, moving the pinned
+   commit in gwp_infra `pwr/docker-compose.yml` and deploying runs
+   `pwr-migrate`, which applies it to `pwr-db`. Do not apply a migration by
+   hand from a checkout. `scripts/check-migrations-committed.sh` still refuses
+   `db:migrate` while migration files are uncommitted.
 
-Do not run `drizzle-kit push` against the shared database: it drops any table
+Do not run `drizzle-kit push` against `pwr-db`: it drops any table
 or view the database has and `tables.ts` lacks, which is why the views are
 declared there. The three Substack tables (`substack_publications`,
 `substack_posts`, `substack_post_sources`) exist by migration
@@ -89,8 +86,8 @@ dropping them. Their ingest code is not on `main`.
 
 ## The app
 
-- Dev server: `pnpm dev` in `pwr-web/` on `127.0.0.1:5150`, kept running on the
-  Mac by `launchd/com.gwp.wrestling-researcher.plist`.
+- Local development runs against a throwaway Postgres (the integration tests
+  start one with Testcontainers); `pwr-db` is reached only on Frontera.
 - Reads need no login. Writes need a session: a server action in
   `lib/actions/` starts with `requireSessionOrThrow()`, and a mutating API
   handler under `app/api/` returns 401 when `getSession()` is null. A new
@@ -102,17 +99,19 @@ dropping them. Their ingest code is not on `main`.
 
 ## The MCP server
 
-`pwr-web/mcp/` is a code-mode server over stdio: `execute_code` runs a script
-against the `pwr` API, `list_api` returns `mcp/types/api.d.ts`, and
+`pwr-web/mcp/` is a code-mode server: `execute_code` runs a script against
+the `pwr` API, `list_api` returns `mcp/types/api.d.ts`, and
 `query_sql_readonly` runs one SELECT. Each `execute_code` call writes a row to
-`mcp_audit_log`. `pwr-web/mcp/README.md` has the run and register commands.
+`mcp_audit_log`. It runs on Frontera as `pwr-mcp` over Streamable HTTP
+(`mcp/http.ts`), with a bearer token on every request to `/mcp`; `mcp/server.ts`
+is the same server over stdio, for tests. `pwr-web/mcp/README.md` has the
+client registration.
 
 To add a method: implement it in `mcp/api/<namespace>.ts`, register it in
 `mcp/api/index.ts`, add its signature to `mcp/types/api.d.ts`, and test it
 under `tests/integration/mcp/` or `tests/unit/mcp/`.
 
-The server is not in the Frontera image. Serving the research skill through it
-is Kaneo WBK-290.
+Serving the research skill through it is Kaneo WBK-290.
 
 ## Tests
 
@@ -125,7 +124,8 @@ python3 -m pytest bibliography/tests/ tests/
 
 ## Deployment
 
-Frontera builds the app from a commit of this repository pinned in
-`pwr/docker-compose.yml` in `Great-Western-Productions/gwp_infra`, with the
-Dockerfile inline there. A merge here changes nothing on Frontera until that
-pin moves. `frontera/TOWER.md` in gwp_infra, row `pwr/`, documents the service.
+Frontera builds both images from a commit of this repository pinned in
+`pwr/docker-compose.yml` in `Great-Western-Productions/gwp_infra`, with
+`pwr-web/Dockerfile` (targets `web` and `tools`). A merge here changes nothing
+on Frontera until that pin moves and the stack deploys. `frontera/TOWER.md` in
+gwp_infra, row `pwr/`, documents the service.

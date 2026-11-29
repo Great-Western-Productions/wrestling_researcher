@@ -1,6 +1,6 @@
 # pwr-research MCP server (Code Mode)
 
-A local MCP server that lets an LLM add data, dedup data, and add/merge
+An MCP server that lets an LLM add data, dedup data, and add/merge
 wrestlers, books, territories, and pending-wrestler records against the
 `pwr-web` Postgres database.
 
@@ -48,48 +48,32 @@ methods are available on `pwr`. Calling this once per session is enough.
 Single-statement escape hatch for ad-hoc SELECT/WITH queries. Rejects
 anything that isn't a single read-only statement.
 
-## Run it
+## Where it runs
 
-```sh
-# from pwr-web/
-pnpm install                # picks up @modelcontextprotocol/sdk, esbuild, tsx
-DATABASE_URL=postgresql://localhost:5432/wrestling_bibliography \
-  pnpm mcp:start            # stdio MCP server, ready to be plugged into a client
-```
+On Frontera, as the `pwr-mcp` service in the Researcher stack (gwp_infra
+`pwr/docker-compose.yml`), from the `tools` target of `pwr-web/Dockerfile`.
+`mcp/http.ts` serves Streamable HTTP, stateless, at `/mcp`:
 
-You can poke at it with the MCP inspector:
+| From | URL |
+|---|---|
+| containers on Frontera (`dokploy-network`, `coder-agents`) | `http://pwr-mcp:8080/mcp` |
+| the house and the tailnet | `https://pwr.xmag.us/mcp` |
 
-```sh
-DATABASE_URL=postgresql://localhost:5432/wrestling_bibliography \
-  pnpm dlx @modelcontextprotocol/inspector pnpm mcp:start
-```
+Every request to `/mcp` needs `Authorization: Bearer <PWR_MCP_TOKEN>`; `/health`
+answers without it. The token lives in Dokploy env for the stack.
+
+`mcp/server.ts` is the same server over stdio, used by the tests.
 
 ## Register with Claude Code
 
-Add to `~/.claude.json` (or a project-local `.mcp.json`):
-
-```json
-{
-  "mcpServers": {
-    "pwr-research": {
-      "command": "pnpm",
-      "args": [
-        "--silent",
-        "--dir",
-        "/Users/jschairb-gwp/src/ProWrestling Researcher/pwr-web",
-        "mcp:start"
-      ],
-      "env": {
-        "DATABASE_URL": "postgresql://localhost:5432/wrestling_bibliography"
-      }
-    }
-  }
-}
+```sh
+claude mcp add --transport http pwr-research https://pwr.xmag.us/mcp \
+  --header "Authorization: Bearer $PWR_MCP_TOKEN"
 ```
 
-Restart Claude Code, then ask the agent something like *"find duplicate
-candidates for Ric Flair and report without merging"* — it should call
-`list_api`, then write a short Code-Mode script.
+Then ask the agent something like *"find duplicate candidates for Ric Flair
+and report without merging"*: it should call `list_api`, then write a short
+Code-Mode script.
 
 ## Safety
 
