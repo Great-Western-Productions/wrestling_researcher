@@ -32,6 +32,8 @@ Josh's rules, 2026-11-29:
 - Rows seeded from model knowledge are unverified.
 - When sources disagree, keep both versions, each with its own source. Do not
   pick one.
+- A video of a match can count as a primary source for what it shows, judged
+  per video.
 
 Kaneo WBK-1 records the rest of the standard for the canonical dataset,
 decided 2026-09-05:
