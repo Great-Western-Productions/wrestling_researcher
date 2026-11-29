@@ -126,9 +126,9 @@ stand-in; raise the need on Kaneo WBK-1 instead.
 
 - **ProFightDB**: reuse with a link back. Every row from it carries the
   specific ProFightDB page in `source_url`.
-- **Cagematch**: a source for the dataset (Josh, 2026-11-29). It is one
-  source: a record that rests on Cagematch alone needs a second before it is
-  verified. Rows carry `cagematch_id`, from which `cagematch_url` is built.
+- **Cagematch**: a source for the dataset (Josh, 2026-11-29), with more
+  sources needed alongside it. Rows carry `cagematch_id`, from which
+  `cagematch_url` is built.
 - **Newspaper archives**: under their licences. Chronicling America is public
   domain.
 - **Al Getz's almanacs**: only by agreement.
