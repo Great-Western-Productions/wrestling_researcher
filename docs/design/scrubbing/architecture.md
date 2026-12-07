@@ -271,10 +271,13 @@ periodical.
 
 ### Video transcripts
 
-Engine: the YouTube transcription service Josh already subscribes to,
-called by the `pwr-lake` worker with the video's YouTube URL, its key in the
-worker's environment. Its timestamped segments are written into the shape
-below, so nothing downstream depends on the service. A kept video no longer
+Engine: youtube-transcript.io, which Josh already subscribes to. The
+`pwr-lake` worker calls `POST https://www.youtube-transcript.io/api/transcripts`
+with `Authorization: Basic <token>` and a body of `{ "ids": [...] }`, up to 50
+YouTube video ids per request, at most 5 requests per 10 seconds (a 429 carries
+`Retry-After`). The token is `YOUTUBE_TRANSCRIPT_IO_TOKEN` in the worker's
+environment. Each video not fetched before uses one transcript from the plan.
+The service's timestamped segments are written into the shape below, so nothing downstream depends on the service. A kept video no longer
 on YouTube gets no transcript until a speech-to-text step is needed. One file
 per video, `purpose = 'transcript'`:
 
@@ -647,8 +650,7 @@ counts, with the source description and class, sorted by unverified count.
 5. OCR: Tesseract on every page, ignoring text already embedded in
    archive.org PDFs. Order: PDFs linked to `periodical_issues` first; which
    periodical first.
-6. Transcripts: the subscribed service's name and API, and whether
-   transcripts wait until the magazine side works.
+6. Transcripts: whether they wait until the magazine side works.
 7. Sweeper model and money: the model (`covers/describe_covers.py` uses
    Claude Haiku 4.5), the daily budget, the credit limit on the worker's
    OpenRouter key, and sign-off before the backlog sweep.

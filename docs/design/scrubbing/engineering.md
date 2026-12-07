@@ -289,12 +289,14 @@ its capture under `scrape/`"). One PR per script, starting with
 Depends on WBK-297 and WBK-300.
 
 - Touches: `lake/steps/video-transcript.ts` (for kept videos still on
-  YouTube: a call to the YouTube transcription service Josh subscribes to,
-  with the video URL; its timestamped segments are mapped into
+  YouTube: `POST https://www.youtube-transcript.io/api/transcripts` with up
+  to 50 video ids per request, throttled to 5 requests per 10 seconds and
+  honoring `Retry-After` on a 429; its timestamped segments are mapped into
   `pw-curated/text/v1/<object-id>/transcript.json` with `text` and
   `cues: [[start, end, t_start_s, t_end_s], ...]`); `lake/transcripts/client.ts`
   (the service client, its key read from the worker's environment and never
-  logged).
+  logged, as `YOUTUBE_TRANSCRIPT_IO_TOKEN`); gwp_infra `pwr/docker-compose.yml`
+  (the variable on `pwr-lake`).
 - Speech-to-text (Whisper or whisper.cpp) is left out until kept videos
   missing from YouTube need it.
 - Tests: unit test of the mapping from a recorded service response fixture to
@@ -421,3 +423,9 @@ Depends on 10c.
     (crowd noise, interview audio) may be poor, and a kept video taken down
     from YouTube gets none. Their share decides whether speech-to-text is
     needed.
+17. **Transcript response shape.** youtube-transcript.io's API page documents
+    the request but not the response: the segment field names, time units,
+    whether the text is YouTube's captions or its own speech-to-text, and what
+    a video with no captions returns. One call on a known video, saved as the
+    test fixture, settles them before 9b is written. If the response carries
+    no timestamps, click-to-seek in story 10 has nothing to seek by.
