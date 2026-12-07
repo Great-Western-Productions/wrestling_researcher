@@ -52,10 +52,7 @@ const { values } = parseArgs({
 
 const PDF_PATH =
   values.pdf ?? path.join(os.homedir(), "Downloads/WON Who_s Who In Pro Wrestling (1986).pdf");
-const BASE_URL = (values["base-url"] ?? "https://pwr.xmag.us").replace(
-  /\/$/,
-  "",
-);
+const BASE_URL = (values["base-url"] ?? "https://pwr.xmag.us").replace(/\/$/, "");
 const FIRST_PAGE = Number.parseInt(values["first-page"] ?? "13", 10);
 const LAST_PAGE = Number.parseInt(values["last-page"] ?? "146", 10);
 const LIMIT = values.limit ? Number.parseInt(values.limit, 10) : Number.POSITIVE_INFINITY;

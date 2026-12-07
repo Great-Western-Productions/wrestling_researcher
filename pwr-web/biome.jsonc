@@ -1,5 +1,5 @@
 {
-  "$schema": "https://biomejs.dev/schemas/2.4.14/schema.json",
+  "$schema": "https://biomejs.dev/schemas/2.6.10/schema.json",
   "vcs": { "enabled": true, "clientKind": "git", "useIgnoreFile": true },
   "files": { "ignoreUnknown": true },
   "formatter": {
@@ -10,7 +10,7 @@
   },
   "linter": {
     "enabled": true,
-    "rules": { "recommended": true }
+    "rules": { "preset": "recommended" }
   },
   "javascript": {
     "formatter": { "quoteStyle": "double", "trailingCommas": "all", "semicolons": "always" }
@@ -22,6 +22,17 @@
       // so the guard clauses the rule asks for would only add noise.
       "includes": ["tests/**"],
       "linter": { "rules": { "style": { "noNonNullAssertion": "off" } } }
+    },
+    {
+      // Biome 2.6 lints the stock SVGs and the hand-written stylesheet in public/,
+      // which 2.4 skipped. Both rules flag existing, working assets.
+      "includes": ["public/**"],
+      "linter": {
+        "rules": {
+          "a11y": { "noSvgWithoutTitle": "off" },
+          "style": { "noDescendingSpecificity": "off" }
+        }
+      }
     }
   ]
 }
