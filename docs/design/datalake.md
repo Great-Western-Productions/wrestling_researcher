@@ -2,7 +2,7 @@
 
 Status: questions answered by Josh on 2026-11-29 (Kaneo WBK-292, under epic
 WBK-291). Nothing here is built.
-The Citations section was added on 2026-12-07 (WBK-373).
+The Scrubbing section was added on 2026-12-07 (WBK-373).
 
 ## Problem
 
@@ -195,26 +195,80 @@ Two ways through:
    Mac, and `move-data.sh` restores only `public`. Promotion has to move rows
    between two databases.
 
-## Citations
+## Scrubbing: claims, verification, provenance
 
-Every dataset row can point to the sources that state it.
+Data enters the historical record one way: Josh highlights the passage in a
+source that states it and marks it verified. Sweeper agents read new material
+and propose claims, so most of the work is confirming highlights the agents
+already made.
+
+### Text to highlight
+
+Each kept file gets a text layer, stored as a `lake.derivatives` row in
+`pw-curated`: OCR text per page for a magazine PDF, a timestamped transcript
+for a video, the extracted Markdown for a captured web page. A highlight is a
+character range in that text, or a time range for something seen on video.
+
+### Tables
+
+`research_sources` gains `class`: `primary` or `secondary`.
 
 ```
 citations
-  id, target_table, target_id   -- the row: a reign, a wrestler, a run
-  source_id                     -- research_sources.id
-  locator                       -- page, timestamp or URL
-  quote                         -- the source's words; null for a video
-  disagrees jsonb               -- null when it agrees; else what it says instead
+  id, source_id, object_id, derivative_id   -- the source and the file read
+  locator jsonb    -- { page, start, end } | { start, end } | { t_start_s, t_end_s }
+  quote            -- the highlighted text; null for a video range
+  says jsonb       -- the statement: { kind: "reign", title, champion, won_on, ... }
+  status           -- unverified | verified | dismissed
+  proposed_by      -- the agent's name; null when Josh made the highlight
+  target_table, target_id   -- the dataset row, set on verify
+  disagrees        -- true when kept as a dissenting version of the row
+  verified_by, verified_at
 ```
 
-`research_sources` gains `class`: primary or secondary.
+A citation is a claim until Josh verifies it. `dismissed` takes a wrong
+proposal out of the queue.
 
-An ingest script that writes a row also writes its citation. When the row
-already exists, it adds a citation to it.
+### The scrubbing page
 
-A row is verified when its agreeing citations include one primary source or
-two secondary sources. A view computes it, and nobody checks rows by hand.
+`/lake/scrub` lists files with unverified claims, by source and by count.
+
+`/lake/scrub/<object-id>` has two panes:
+
+- Left: the source. A magazine page image with its OCR text selectable over
+  it, a transcript beside its video player (clicking a line seeks the video),
+  or a captured web page. Unverified claims show highlighted in one color,
+  verified ones in another.
+- Right: the claims on this file. Selecting text, or clicking a highlight,
+  opens a form: the kind of statement (reign, run, match, name, event), its
+  fields filled from the agent's proposal or typed, and the dataset record it
+  is about, found by search or created.
+
+**Verified** writes the statement to its dataset row, creating the row if
+needed, and links the citation to it. When the row already holds a different
+value, the form shows both, and Josh either updates the row or keeps it and
+records the citation as a disagreeing version, as the `pwr-research` standard
+requires. **Dismiss** removes a proposal. Leaving a claim alone keeps it
+unverified.
+
+### Provenance chain
+
+Every value on a record page links to its citations. Each citation shows the
+quote, the source and its class, who verified it and when, and opens the
+scrubbing page at the highlight. From there the chain runs to the
+`lake.objects` row: the Silo key, the hash, the original URL and the capture
+date. A row with no verified citation shows as unverified; that covers every
+row in the dataset today.
+
+### Sweeper agents
+
+A sweeper is a job that reads text layers not yet swept and writes
+`unverified` citations: the range, the quote and the statement. It never
+writes a dataset row. The quote must occur at that range in the text, or the
+proposal is discarded, so every highlight points at real words. A sweeper is
+an LLM prompt per kind of statement, run by the `pwr-lake` worker after each
+new text layer. The existing ingest scripts become sweepers for the sources
+they parse.
 
 Josh chose option 1 on 2026-11-29: Frontera's database takes every write.
 
@@ -236,8 +290,11 @@ approved.
 6. Review page at `/lake`.
 7. Render profile and prefix; web copies for kept videos.
 8. `videos` and `video_appearances` tables, promotion script, player.
-9. `citations`, `research_sources.class`, the verified view; ingest scripts
-   write citations; each row's `source_url` becomes a citation.
+9. Text layers: OCR for magazine PDFs, transcripts for kept videos.
+10. `citations`, `research_sources.class`, and the scrubbing page, starting
+    with magazine pages.
+11. Provenance on record pages.
+12. The first sweeper, on magazine OCR; the ingest scripts as sweepers after.
 
 ## Decisions, 2026-11-29
 
