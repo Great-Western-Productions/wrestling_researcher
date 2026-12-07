@@ -2,8 +2,9 @@
 
 Status: the raw, indexed, cleaned and official stages were approved by Josh on
 2026-11-29 (Kaneo WBK-292, under epic WBK-291). Sources and feeds, claims,
-facts, the dataset model and reporting were added on 2026-12-07 (WBK-373) and
-wait on his answers to the questions at the end. Nothing here is built.
+facts, the dataset model and reporting were added on 2026-12-07 (WBK-373),
+simplified the same day at Josh's request, and wait on his answers to the
+questions at the end. Nothing here is built.
 
 ## Problem
 
@@ -60,8 +61,8 @@ video's matches. A video whose matches were read is never downloaded.
 | 2. Indexed | `lake.objects` | One row per raw file: hash, size, type, technical facts, source, duplicates | Written by the indexer | Glue crawler |
 | 3. Cleaned | Silo bucket `pw-curated`, plus review rows in the catalog | Classified, described, converted to web formats, cut into matches, transcribed; reviewed by Josh | Rebuilt from raw whenever a step changes | S3 curated zone |
 | 4. Claims | `lake.claims`, `lake.mentions` | What each capture says, one statement per row, tied to a place in the capture | Rebuilt from raw and cleaned whenever an extractor changes | silver tables |
-| 5. Official | `facts`, `fact_support` and the dataset tables in `public` | Claims merged into facts, cross-referenced and verified; the dataset tables hold the preferred values | Only through the merge and projection step, which logs what it wrote | gold tables |
-| Reporting | schema `reporting`, Parquet in `pw-curated/reporting/` | Coverage, lineages, rosters, conflicts | Rebuilt after each merge | Athena, QuickSight |
+| 5. Official | `facts`, `fact_support` and the dataset tables in `public` | Claims merged into facts, each verified or unverified; the dataset tables hold the value most sources give | Only through the merge and projection step, which logs what it wrote | gold tables |
+| Reporting | schema `reporting`, Parquet in `pw-curated/reporting/` | Coverage, lineages, rosters, source scores | Rebuilt after each merge | Athena, QuickSight |
 
 A step reads only from the stage before it, so a mistake at any stage is
 redone from the stage below, and raw is never at risk.
@@ -85,10 +86,10 @@ lake.sources
   kind            -- periodical | newspaper | book | website | database_site
                   -- | youtube_channel | tv_program | program | ledger
                   -- | interview | research_note
-  default_class   -- primary | secondary | tertiary
-  derived_from    -- lake.sources.id, when this source copies another
+  class           -- primary | secondary | none
   terms           -- reuse terms: link_back | by_agreement | public_domain | private_use
-  base_url, notes, created_at
+  base_url, notes, created_at,
+  agreement_pct, agreement_n, verified_pct, scored_at   -- the source score
 lake.feeds
   id, source_id,
   collector       -- youtube_search | youtube_channel | youtube_video | web_crawl
@@ -107,21 +108,31 @@ lake.candidates
   decided_by, decided_at, object_id   -- set once captured
 ```
 
-`default_class` follows the `pwr-research` standard. Primary sources were made
-at the time by people present: results in a newspaper or a magazine's results
-pages, programs, arena ledgers, TV footage. Secondary sources were compiled
-later: books, Cagematch, ProFightDB, Wikipedia. A claim can override its
-source's class, because one magazine issue holds both a results page and a
-retrospective article.
+`class` follows the `pwr-research` standard. Primary sources were made at the
+time by people present: results in a newspaper or a magazine's results pages,
+programs, arena ledgers, TV footage. Secondary sources were compiled later:
+books, Cagematch, ProFightDB, Wikipedia. `none` holds statements nothing
+backs: rows seeded from model knowledge, and edits saved without a source.
+Their claims are stored and shown, and count toward no verification. A claim
+can override its source's class, because one magazine issue holds both a
+results page and a retrospective article.
 
-`derived_from` records copying. A Wikipedia title history built from
-Cagematch derives from Cagematch, so the two agreeing count as one source for
-verification.
+Each source carries a score, shown on its record at `/lake/sources` and
+refreshed after each merge:
+
+- `agreement_pct`: of the facts the source states that another source also
+  covers, the share where the other source gives the same value.
+  `agreement_n` is how many facts were compared, and shows beside the
+  percentage, since 4 comparisons and 400 read differently.
+- `verified_pct`: of the facts the source states, the share that are
+  verified.
+
+The score is for judging a source. It plays no part in verifying a fact.
 
 A candidate is a thing a feed found and has not captured: a search result, a
 page in a sitemap, an RSS item. It replaces the discovery and approval role of
-the Match Index `index` tab. A feed with `auto_capture` off fills a review list
-at `/lake/candidates`; approving a candidate queues its capture.
+the Match Index `index` tab. A feed with `auto_capture` off fills the candidate
+list on `/lake`; approving a candidate queues its capture.
 
 | Collector | Calls | Notes |
 |---|---|---|
@@ -261,18 +272,17 @@ lake.extractors
 lake.extractions
   id, object_id, derivative_id,       -- the text read: transcript, OCR, page
   extractor, extractor_version, model, prompt_sha,
-  started_at, finished_at, status, claim_count
+  started_at, finished_at, status,
+  claim_count, dropped_count          -- dropped: excerpt not found
 lake.claims
-  id, extraction_id, object_id, source_id,
+  id, object_id, source_id,
+  extraction_id   -- null for a claim a person entered
   source_class    -- copied from the source, or overridden
   locator jsonb   -- { page, column } | { t_start_s, t_end_s } | { url, anchor } | { row }
-  excerpt         -- the source's own words, verbatim
-  excerpt_found   -- the excerpt was found in the source text by string match
+  excerpt         -- the source's own words, verbatim; null for a claim seen on video
   claim_type      -- see below
   payload jsonb   -- names as written, dates with precision, places, values
-  confidence,     -- the extractor's own
-  status          -- new | resolved | accepted | rejected
-  reviewed_by, reviewed_at, notes
+  entered_by, created_at, notes
 ```
 
 | `claim_type` | Payload |
@@ -294,12 +304,13 @@ call to an LLM with a prompt per claim type. Existing parsers become
 extractors: the `bibliography/ingest_*.py` scripts, the WON 1986 Who's Who
 reader, and WF-CG8's transcript reader, each reading its input from `pw-raw`.
 
-An LLM extractor returns an excerpt with every claim. `excerpt_found` is set by
-a string match of that excerpt against the source text. A claim whose excerpt
-is not found is held for review and counts toward nothing, which stops a
-model's invention from entering the dataset as a sourced fact. A claim from
-video without words (a match seen on screen) has no excerpt and counts once
-Josh accepts it in review.
+An LLM extractor returns an excerpt with every claim, and the excerpt is
+matched as a string against the source text. A claim whose excerpt is not
+found is dropped and counted in `dropped_count`, which stops a model's
+invention from entering the dataset as a sourced fact. Claims carry no review
+status: a stored claim counts. A claim from video without words (a match seen
+on screen) has no excerpt; Josh enters it on the video's page with its start
+and end times.
 
 ### Resolution
 
@@ -311,15 +322,14 @@ lake.mentions
   id, claim_id, path,       -- where in the payload: "sides[0].people[1]"
   text, entity_type,
   entity_id,                -- null until resolved
-  method                    -- alias_exact | alias_fuzzy | reviewer
-  score, resolved_at, resolved_by
+  resolved_at, resolved_by  -- resolved_by is null when an alias matched
 ```
 
 An exact match against the alias tables (`person_names`, `title_aliases`,
-`promotion_names`) resolves at once. A fuzzy match above a set score is a
-suggestion for review. An unmatched name stays in the review queue at
-`/lake/resolve`, where Josh links it or creates the record. The 920
-`pending_wrestlers` rows move into this queue.
+`promotion_names`) resolves at once. Every other name waits in the list at
+`/lake/names`, with the closest aliases shown as suggestions, where Josh links
+it or creates the record. The 920 `pending_wrestlers` rows move into this
+list.
 
 ## 5. Official
 
@@ -333,55 +343,54 @@ facts
   id, entity_type, entity_id, attribute,
   value jsonb,
   valid_from, valid_from_precision, valid_to, valid_to_precision,
-  rank            -- preferred | normal | deprecated
+  verified        -- computed by the rule below
+  source_count    -- distinct sources with a claim for this value
   created_at, updated_at
 fact_support
-  fact_id, claim_id,
-  stance          -- supports | contradicts
+  fact_id, claim_id
 ```
 
 The merge joins resolved claims into facts: claims with the same record,
 attribute and value support one fact; a claim with a different value starts a
 second fact for the same attribute. Both stay, each with its own claims, as the
-`pwr-research` standard requires. Josh marks one `preferred` in review; a fact
-shown wrong by later research is `deprecated`, with its claims kept.
+`pwr-research` standard requires. No value is marked preferred or deprecated
+by hand. A value later research shows wrong is answered by a claim from the
+source that shows it.
 
-Verification is computed in a view, from the rule of 2026-11-29:
+A fact has two states, from the rule of 2026-11-29:
 
-- verified when at least one supporting claim is from a primary source, or
-  when supporting claims come from two secondary sources that do not derive
-  from each other (`lake.sources.derived_from`, followed to the root);
-- a claim Josh rejected counts toward nothing, whatever its excerpt; any
-  other supporting claim counts when `excerpt_found` is true or Josh accepted
-  it;
-- otherwise unverified.
+- verified: its claims include one from a primary source, or claims from two
+  different secondary sources;
+- unverified: every other fact.
 
-A change to a claim's review status recomputes the verification of every fact
-it supports, so rejecting a claim can turn a verified fact unverified.
+The merge recomputes `verified` and `source_count` for each fact it touches.
 
 A disagreement is two facts for the same record and attribute whose periods
-overlap. View `reporting.conflicts` lists them for review.
+overlap. The record's page shows the value the app uses and lists the other
+beside it, with the sources behind each.
 
 ### Merge and projection
 
 Merge and projection are a step run on purpose, from `/lake` or the command
-line, never on a schedule. The projection writes each `preferred` fact, or the
-single fact when there is one, into its dataset table column, and logs each
-write in `lake.promotions`. The app reads the dataset tables as it does now. A
+line, never on a schedule. For each dataset table column the projection
+writes the fact with the highest `source_count`; on a tie, the verified one;
+on a further tie, the column keeps the value it has. It logs each write in
+`lake.promotions`. The app reads the dataset tables as it does now. A
 record's existence is itself a fact with attribute `exists`, so a promotion or
 a reign with no supporting claim shows as such.
 
 An edit in the app's forms becomes a claim. The form asks for the source being
 read (a book and page, a newspaper and date, a URL) and creates a claim
-against that source, or against Josh's `research_note` source when none is
-given; the merge then runs for that record. An edit with no source is
-secondary at best, so it stays unverified until a second source agrees.
+against that source, or, when none is given, against the source `unsourced`
+(class `none`); the merge then runs for that record. An edit with no source
+shows in the app and stays unverified until a real source backs it.
 
 Rows in the dataset today carry no claims. A backfill creates one claim per
 filled column from a source named for where the row came from
 (`legacy:seed_wrestlers`, `legacy:ingest_wwa_world_title`, `legacy:cagematch`),
-classed by what that source was. Rows seeded from model knowledge are
-`tertiary` and unverified, as the standard already says.
+classed by what that source was. Rows seeded from model knowledge get the
+source `legacy:model_knowledge`, class `none`, and stay unverified, as the
+standard already says.
 
 ### Videos and magazines
 
@@ -496,9 +505,8 @@ merge:
 | `coverage` | per promotion per year: events, matches and reigns known, and the share verified; WBK-1's "complete, partial, unstarted" |
 | `title_lineage` | each title's reigns in order across renames, moves and unifications |
 | `rosters` | per promotion per year: people and roles from `runs` |
-| `conflicts` | facts that disagree, with their sources |
-| `source_yield` | per source: claims extracted, resolved, accepted, rejected |
-| `unresolved` | names waiting in the resolution queue, by count |
+| `source_scores` | per source: claims, facts stated, agreement rate with its count, share verified, claims dropped by the excerpt check |
+| `unresolved` | names waiting at `/lake/names`, by count |
 
 Each night `pwr-lake` exports the dataset tables, `facts`, `fact_support` and
 `lake.claims` as Parquet to `pw-curated/reporting/<date>/`. DuckDB reads them
@@ -514,7 +522,7 @@ pattern.
 | Job queue | table `lake.jobs` in `pwr-db`, claimed with `FOR UPDATE SKIP LOCKED` | the Render pattern |
 | Hooks from MeTube and Crawl4AI | `http://pwr-lake:8090/hooks/...` on `dokploy-network` | no tunnel and no n8n Cloud in the data path |
 | Conversion and cuts | Render on Frontera | Silo |
-| Review pages `/lake`, `/lake/sources`, `/lake/candidates`, `/lake/claims`, `/lake/resolve`, `/lake/conflicts`, and the player | the Researcher app on Frontera, signed in for review, open for viewing | the database, and web copies through short-lived Silo links |
+| Pages `/lake` (videos and candidates), `/lake/sources`, `/lake/names`, and the player | the Researcher app on Frontera, signed in for review, open for viewing | the database, and web copies through short-lived Silo links |
 
 `pwr-lake` is TypeScript in `pwr-web/lake/`, so it shares the Drizzle schema
 with the app. Extractors in Python run as commands inside the same image.
@@ -532,7 +540,7 @@ Mac copy is retired.
 | Silo `pw-datalake/downloads`, `unprocessed`, the WRESTLING_ARCHIVE Drive, the magazine PDFs | copies in `pw-raw`; the originals stay where they are |
 | Match Index `seeds` (58 rows, 12 active) | 58 `youtube_search` feeds, 12 enabled, the notes kept |
 | Match Index `index` (4,682 rows) | `lake.candidates`; `active` TRUE becomes approved, blank becomes pending, and FALSE becomes rejected unless the video has rows in `matches`, which marks it approved and read |
-| Match Index `matches` (761 rows) | `match_result` claims from the `wf-cg8-transcript` extractor, with the timestamps as locators; unverified until reviewed |
+| Match Index `matches` (761 rows) | `match_result` claims from the `wf-cg8-transcript` extractor, with the timestamps as locators; a claim whose excerpt is not in its transcript is dropped |
 | Match Index `crawls` and `pw-datalake/web/` | `lake.objects` from the copy into `pw-raw` |
 | Match Index `assemblies`, `scripts`, `metrics` | stay in the sheet; Friday Night Fury is outside the lake |
 | WF-CG7 (search), WF-CG8 (transcripts), WF-CG9 (download) | `youtube_search` collector, `wf-cg8-transcript` extractor, `youtube_video` collector; each workflow is turned off once its replacement runs |
@@ -541,7 +549,7 @@ Mac copy is retired.
 | `gwp_infra/scripts/ingest-publication`, `yt-utils/tools/magazines_to_silo.py` | the `upload` and `drive_folder` collectors |
 | `bibliography/ingest_*.py` | extractors reading from `pw-raw/scrape/` |
 | `research_sources` (35 rows) | `lake.sources` |
-| `pending_wrestlers` (920 rows) | the resolution queue |
+| `pending_wrestlers` (920 rows) | the `/lake/names` list |
 | WF-CG12 (Render job reports) | unchanged |
 
 ## Order of work
@@ -565,16 +573,16 @@ once Josh answers the questions below.
 8. `videos`, `video_segments` and `video_appearances` tables, promotion,
    player.
 9. `lake.sources`, `feeds`, `runs`, `candidates`, `jobs`, and the
-   `pwr-lake` scheduler; `/lake/sources` and `/lake/candidates`.
+   `pwr-lake` scheduler; `/lake/sources` and the candidate list on `/lake`.
 10. Move the Match Index `seeds` and `index` into feeds and candidates; the
     `youtube_search` and `youtube_video` collectors; WF-CG7 and WF-CG9 off.
 11. The `web_crawl` collector and the on-box Crawl4AI hook. Crawl4AI's
     `config.yml` goes into gwp_infra so a rebuild keeps it.
 12. `lake.extractors`, `extractions`, `claims`, `mentions`; the excerpt check;
-    transcripts and OCR as derivatives; `/lake/claims` and `/lake/resolve`;
-    `pending_wrestlers` moved in.
-13. `facts`, `fact_support`, the verification view, merge and projection; the
-    backfill of today's rows as legacy claims.
+    transcripts and OCR as derivatives; `/lake/names`; `pending_wrestlers`
+    moved in.
+13. `facts`, `fact_support`, verification, merge and projection, source
+    scores; the backfill of today's rows as legacy claims.
 14. A first full slice: the two WWA Indianapolis titles and their 131 reigns,
     cross-referenced between Cagematch and one primary source, through claims
     to facts to `reigns`.
@@ -582,7 +590,7 @@ once Josh answers the questions below.
 16. Promotion inclusion, `bodies`, `promotion_names`, `title_custody`,
     `title_links`, the reign methods.
 17. `venues`, `events`, `tv_programs`, `matches`, `match_sides`,
-    `match_participants`; the 761 transcript claims promoted through review.
+    `match_participants`; the 761 transcript claims merged.
 18. Schema `reporting` and the Parquet export.
 
 ## Decisions, 2026-11-29
@@ -597,6 +605,14 @@ once Josh answers the questions below.
    captured.
 7. Friday Night Fury masters and episode files: not in the lake.
 
+## Decisions, 2026-12-07
+
+1. A fact is verified or unverified, and nothing else. No ranks, no preferred
+   value chosen by hand, no review status on claims.
+2. Each source carries a score: its agreement rate with other sources, with
+   the count compared, and the share of its facts that are verified. The
+   score informs; it verifies nothing.
+
 ## Questions for Josh, 2026-12-07
 
 1. Scope: which years and countries count? The data today runs from the
@@ -604,20 +620,12 @@ once Josh answers the questions below.
    the coverage report measures; collection outside it can still happen.
 2. Inclusion: is the four-test rule for promotions right, and is three events
    the right threshold?
-3. Facts: approve the fact layer with the dataset tables as projections of
-   preferred facts? The other way is citations attached to dataset rows, with
-   no `facts` table; it is less to build and gives up the merge, the
-   disagreement list and computed verification.
-4. Orchestration: move lake collection from n8n Cloud to `pwr-lake` on
+3. Orchestration: move lake collection from n8n Cloud to `pwr-lake` on
    Frontera, with n8n kept for notifications and one-off forms?
-5. The Match Index sheet: retire it as the control surface once its rows are
+4. The Match Index sheet: retire it as the control surface once its rows are
    in `lake.candidates`, or keep it in sync for a while?
-6. Independence: does two secondary sources mean two sources that do not
-   derive from each other?
-7. LLM extraction: which model, and is OpenRouter still the route? This design
-   counts an LLM-made claim toward verification when its excerpt is found in
-   the source, or when Josh accepts it.
-8. Reporting: are the `reporting` views and Parquet exports enough, or is a
+5. LLM extraction: which model, and is OpenRouter still the route?
+6. Reporting: are the `reporting` views and Parquet exports enough, or is a
    dashboard tool (Metabase) wanted on Frontera?
-9. Naming: rename `wrestlers` to `people`, and keep `territories` as the
+7. Naming: rename `wrestlers` to `people`, and keep `territories` as the
    promotion table's name?
