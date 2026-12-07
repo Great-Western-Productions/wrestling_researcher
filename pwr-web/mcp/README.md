@@ -33,6 +33,7 @@ mcp/
 The MCP server exposes three tools — only the first is for real work.
 
 ### `execute_code({ code, dryRun?, timeoutMs? })`
+
 Run TypeScript in the sandbox. The body is wrapped as
 `(async (pwr, console) => { ... })`, so top-level `await` and `return` are
 fine. Returns `{ returnValue, stdout, stderr, rpcCalls, durationMs, rolledBack }`.
@@ -41,10 +42,12 @@ fine. Returns `{ returnValue, stdout, stderr, rpcCalls, durationMs, rolledBack }
 it back at the end — perfect for previewing a merge.
 
 ### `list_api()`
+
 Returns the contents of `mcp/types/api.d.ts`. Read this first to see what
 methods are available on `pwr`. Calling this once per session is enough.
 
 ### `query_sql_readonly({ sql })`
+
 Single-statement escape hatch for ad-hoc SELECT/WITH queries. Rejects
 anything that isn't a single read-only statement.
 
@@ -54,10 +57,10 @@ On Frontera, as the `pwr-mcp` service in the Researcher stack (gwp_infra
 `pwr/docker-compose.yml`), from the `tools` target of `pwr-web/Dockerfile`.
 `mcp/http.ts` serves Streamable HTTP, stateless, at `/mcp`:
 
-| From | URL |
-|---|---|
+| From                                                       | URL                       |
+| ---------------------------------------------------------- | ------------------------- |
 | containers on Frontera (`dokploy-network`, `coder-agents`) | `http://pwr-mcp:8080/mcp` |
-| the house and the tailnet | `https://pwr.xmag.us/mcp` |
+| the house and the tailnet                                  | `https://pwr.xmag.us/mcp` |
 
 Every request to `/mcp` needs `Authorization: Bearer <PWR_MCP_TOKEN>`; `/health`
 answers without it. The token lives in Dokploy env for the stack.
@@ -71,8 +74,8 @@ claude mcp add --transport http pwr-research https://pwr.xmag.us/mcp \
   --header "Authorization: Bearer $PWR_MCP_TOKEN"
 ```
 
-Then ask the agent something like *"find duplicate candidates for Ric Flair
-and report without merging"*: it should call `list_api`, then write a short
+Then ask the agent something like _"find duplicate candidates for Ric Flair
+and report without merging"_: it should call `list_api`, then write a short
 Code-Mode script.
 
 ## Safety

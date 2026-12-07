@@ -5,12 +5,12 @@
 #   tools  the full dependency tree, for the MCP server over HTTP
 #          (port 8080, the default command) and for migrations
 #          (`node_modules/.bin/drizzle-kit migrate`). Commands call the
-#          binaries directly: run as `node`, corepack would fetch another pnpm.
+#          binaries directly. Node 26 ships without corepack, so the base stage installs pnpm with npm.
 #
 # Both need DATABASE_URL at run time.
-FROM node:24.14.0-bookworm-slim AS base
+FROM node:26.14.0-bookworm-slim AS base
 ENV NEXT_TELEMETRY_DISABLED=1
-RUN corepack enable && corepack prepare pnpm@10.33.2 --activate
+RUN npm install -g pnpm@12.26.0 && npm cache clean --force
 WORKDIR /app
 
 FROM base AS deps
@@ -33,7 +33,7 @@ COPY . .
 # stays in this stage.
 RUN DATABASE_URL=postgresql://build:build@127.0.0.1:5432/build AUTH_SECRET=build-only pnpm build
 
-FROM node:24.14.0-bookworm-slim AS web
+FROM node:26.14.0-bookworm-slim AS web
 ENV NODE_ENV=production NEXT_TELEMETRY_DISABLED=1 PORT=3000 HOSTNAME=0.0.0.0
 WORKDIR /app
 COPY --from=build --chown=node:node /app/.next/standalone ./

@@ -1,3 +1,7 @@
-ignoredBuiltDependencies:
-  - sharp
-  - unrs-resolver
+allowBuilds:
+  esbuild: true
+  cpu-features: false
+  protobufjs: false
+  sharp: false
+  ssh2: false
+  unrs-resolver: false
