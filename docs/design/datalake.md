@@ -351,8 +351,13 @@ Verification is computed in a view, from the rule of 2026-11-29:
 - verified when at least one supporting claim is from a primary source, or
   when supporting claims come from two secondary sources that do not derive
   from each other (`lake.sources.derived_from`, followed to the root);
-- a supporting claim counts when `excerpt_found` is true or Josh accepted it;
+- a claim Josh rejected counts toward nothing, whatever its excerpt; any
+  other supporting claim counts when `excerpt_found` is true or Josh accepted
+  it;
 - otherwise unverified.
+
+A change to a claim's review status recomputes the verification of every fact
+it supports, so rejecting a claim can turn a verified fact unverified.
 
 A disagreement is two facts for the same record and attribute whose periods
 overlap. View `reporting.conflicts` lists them for review.
