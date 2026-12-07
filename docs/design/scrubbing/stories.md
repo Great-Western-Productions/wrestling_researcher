@@ -156,11 +156,12 @@ Depends on: stories 3, 5 and 6.
 - [ ] The scrubbing page lists the file's `lake.objects` facts: Silo key,
   SHA-256, original URL and capture date. Proof: Josh, on the page.
 - [ ] Each wrestler and each run on these pages carries a verified or
-  unverified label. Verified means a verified citation from one primary
-  source or from two different secondary sources. Proof: integration test of
-  the rule.
-- [ ] Two citations from the same secondary source count as one. Proof:
-  integration test.
+  unverified label. Verified means Josh verified a citation that agrees with
+  the value, or agreeing citations, verified or not, come from one primary
+  source or from two different secondary sources. Proof: unit tests of the
+  rule.
+- [ ] Two citations from the same secondary source count as one, and
+  disagreeing or dismissed citations count for nothing. Proof: unit tests.
 - [ ] A wrestler with no citations shows as unverified, which holds for every
   wrestler in the dataset today. Proof: Josh, on any wrestler page before
   scrubbing it.
@@ -272,6 +273,5 @@ Depends on: story 9; open question 5.
 
 1. No page in the app or the design lists reigns, so a verified reign's citations have no record page to appear on.
 2. Kinds `match` and `event` have no dataset tables yet (`pwr-research`, "What is missing"), so no story covers them.
-3. The design calls a row with no verified citation unverified; story 7 follows the `pwr-research` rule, which keeps one secondary citation unverified too.
-4. Before story 8's queue, no link leads to a magazine's scrubbing page (no issue page exists, and `/lake` lists videos), so Josh opens it by URL.
-5. A scrape capture (TSV, JSON) has no text layer in the design, so story 12's citations have no text to hold a range.
+3. Before story 8's queue, no link leads to a magazine's scrubbing page (no issue page exists, and `/lake` lists videos), so Josh opens it by URL.
+4. A scrape capture (TSV, JSON) has no text layer in the design, so story 12's citations have no text to hold a range.

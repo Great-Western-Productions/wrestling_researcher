@@ -58,6 +58,7 @@ item 5's.
 | `locator` | jsonb | no | `{ page, start, end }` for a PDF, `{ start, end }` for a transcript or web page, `{ t_start_s, t_end_s }` for something seen on video |
 | `quote` | text | yes | the highlighted text, copied from the text layer at the range; null when `derivative_id` is null |
 | `says` | jsonb | no | the statement (section 3) |
+| `says_key` | text | no | the statement's identity: its kind and subject, normalized (section 3) |
 | `status` | text | no | `unverified`, `verified` or `dismissed`; default `unverified` |
 | `proposed_by` | text | yes | sweeper name and version, `reign@v1`; null when Josh made the highlight |
 | `target_table` | text | yes | `wrestlers`, `reigns` or `wrestler_territory_runs` |
@@ -113,6 +114,7 @@ CREATE TABLE "citations" (
   "locator" jsonb NOT NULL,
   "quote" text,
   "says" jsonb NOT NULL,
+  "says_key" text NOT NULL,
   "status" text DEFAULT 'unverified' NOT NULL,
   "proposed_by" text,
   "target_table" text,
@@ -144,15 +146,16 @@ ALTER TABLE "citations" ADD CONSTRAINT "citations_derivative_fk"
 ALTER TABLE "citations" ADD CONSTRAINT "citations_verified_by_fk"
   FOREIGN KEY ("verified_by") REFERENCES "public"."auth_user"("id") ON DELETE SET NULL;--> statement-breakpoint
 
--- record pages: verified citations for a set of rows
+-- record pages: verified and unverified citations for a set of rows
 CREATE INDEX "idx_citations_target" ON "citations" ("target_table", "target_id")
-  WHERE "status" = 'verified';--> statement-breakpoint
+  WHERE "status" <> 'dismissed';--> statement-breakpoint
 -- scrubbing page and queue: claims on one file
 CREATE INDEX "idx_citations_object" ON "citations" ("object_id", "status");--> statement-breakpoint
 CREATE INDEX "idx_citations_source" ON "citations" ("source_id");--> statement-breakpoint
--- a sweeper proposes one statement kind once per range
+-- a sweeper proposes one statement once per range; one passage can hold
+-- several statements of a kind (two wrestlers placed in one territory)
 CREATE UNIQUE INDEX "citations_proposal_key"
-  ON "citations" ("derivative_id", "locator", ("says"->>'kind'))
+  ON "citations" ("derivative_id", "locator", "says_key")
   WHERE "proposed_by" IS NOT NULL;--> statement-breakpoint
 
 CREATE TABLE "lake"."sweeps" (
@@ -268,9 +271,12 @@ periodical.
 
 ### Video transcripts
 
-Engine: faster-whisper, model `small.en`, int8 on CPU, in the `pwr-lake`
-worker, on the audio of the web copy Render made in item 7. One file per
-video, `purpose = 'transcript'`:
+Engine: the YouTube transcription service Josh already subscribes to,
+called by the `pwr-lake` worker with the video's YouTube URL, its key in the
+worker's environment. Its timestamped segments are written into the shape
+below, so nothing downstream depends on the service. A kept video no longer
+on YouTube gets no transcript until a speech-to-text step is needed. One file
+per video, `purpose = 'transcript'`:
 
 ```
 pw-curated/text/<object-id>/transcript-<YYYYMMDDTHHMMSS>.json
@@ -311,6 +317,25 @@ Dates use the format `reigns` already uses: `1975-03-14`, `1975-03` or
 on which the source places the fact (a magazine saying "the current
 champion"), and agrees with a row when it falls between the row's start and
 end.
+
+### Statement identity
+
+`says_key` is computed by `statementKey(says)` in `lib/citations/says.ts`
+when a citation is written, by a sweeper or by Josh's highlight. It joins the
+kind and the subject fields, each trimmed, case-folded and with runs of
+whitespace collapsed:
+
+| Kind | Subject fields | Example |
+|---|---|---|
+| `reign` | `title`, `champions` sorted, `start_date` (or `as_of`) | `reign\|wwa world heavyweight championship\|dick the bruiser\|1975-03-14` |
+| `run` | `wrestler`, `territory` | `run\|dick murdoch\|championship wrestling from florida` |
+| `name` | `wrestler`, `ring_name` | `name\|dick the bruiser\|the bruiser` |
+| `wrestler` | `wrestler` | `wrestler\|dick the bruiser` |
+
+The key holds the subject only, so a retried sweep that words the other
+fields differently still collides with the first proposal, while two
+statements of one kind in one passage (two wrestlers placed in a territory)
+get two keys and two citations.
 
 ### `reign` targets `reigns`
 
@@ -445,9 +470,16 @@ citations behind the old value show as disagreeing from then on, and the
 value they stated stays in their `says`. Both versions are kept, each with its
 source, as the `pwr-research` standard requires.
 
-A value is verified when the verified citations agreeing with it come from
-one source with `class = 'primary'`, or from two distinct sources with
-`class = 'secondary'`. Two citations from one source count once.
+A value is verified when either holds:
+
+1. Josh verified a citation that agrees with it.
+2. The citations agreeing with it, verified or unverified, come from one
+   source with `class = 'primary'`, or from two distinct sources with
+   `class = 'secondary'`. Two citations from one source count once.
+
+Dismissed citations and disagreeing citations count toward neither. A source
+with no class counts toward neither threshold. The second rule only labels a
+value already in the row; a dataset row still changes only at Verify.
 
 On a record page each value shows its agreeing citations, and below it any
 other version: "Other version: 21 Mar 1975, *Wrestling Revue* June 1975,
@@ -513,16 +545,16 @@ page:
 5. Insert:
 
 ```sql
-INSERT INTO citations (source_id, object_id, derivative_id, locator, quote, says, proposed_by)
-SELECT $source, $object, $derivative, $locator, $quote, $says, 'reign@v1'
+INSERT INTO citations (source_id, object_id, derivative_id, locator, quote, says, says_key, proposed_by)
+SELECT $source, $object, $derivative, $locator, $quote, $says, $says_key, 'reign@v1'
 WHERE NOT EXISTS (
   SELECT 1 FROM citations c
   WHERE c.derivative_id = $derivative AND c.locator = $locator
-    AND c.says->>'kind' = 'reign')
+    AND c.says_key = $says_key)
 ON CONFLICT DO NOTHING;
 ```
 
-The `NOT EXISTS` skips a range Josh already highlighted for that kind; the
+The `NOT EXISTS` skips a range Josh already highlighted for that statement; the
 partial unique index `citations_proposal_key` makes a repeated sweep a no-op,
 including over proposals Josh dismissed. A sweeper writes `citations` and
 `lake.sweeps` and no other table; its database role is granted `INSERT` on
@@ -560,10 +592,10 @@ sweeper.
 
 The wrestler page (`app/wrestler/[id]`) and the territory page
 (`app/territory/[id]`) load, alongside the rows they show today, one query
-for the verified citations on all of them:
+for the verified and unverified citations on all of them:
 
 ```sql
-SELECT c.id, c.target_table, c.target_id, c.says, c.quote, c.locator,
+SELECT c.id, c.target_table, c.target_id, c.status, c.says, c.quote, c.locator,
        c.object_id, c.verified_at, u.name AS verified_by_name,
        s.id AS source_id, s.description, s.url, s."class",
        o.bucket, o.key, o.sha256, o.source_url, o.captured_at
@@ -571,7 +603,7 @@ FROM citations c
 JOIN research_sources s ON s.id = c.source_id
 JOIN lake.objects o ON o.id = c.object_id
 LEFT JOIN auth_user u ON u.id = c.verified_by
-WHERE c.status = 'verified'
+WHERE c.status <> 'dismissed'
   AND ((c.target_table = 'wrestlers' AND c.target_id = $wrestler_id)
     OR (c.target_table = 'wrestler_territory_runs' AND c.target_id = ANY($run_ids))
     OR (c.target_table = 'reigns' AND c.target_id = ANY($reign_ids)));
@@ -580,8 +612,13 @@ WHERE c.status = 'verified'
 `idx_citations_target` serves it. The page groups the rows by target and
 column in TypeScript (`lib/queries/citations.ts`) and computes, per value,
 the agreeing citations, the other versions and verified or unverified
-(section 4). A row with no verified citation shows as unverified, which is
-every row today.
+(section 4). An unverified citation counts only when its target is set. A
+sweeper sets the target at proposal time when the statement's subject finds
+exactly one existing row by the search in section 3 (a run by wrestler and
+territory, a reign by title and start date, a name or wrestler by wrestler);
+an ingest-script sweeper sets the row it wrote. Otherwise the target waits
+for Verify. A row meeting neither rule shows as unverified, which is every
+row today.
 
 Each citation shows the quote, the source and its class, who verified it and
 when, and links to `/lake/scrub/<object-id>?c=<citation-id>`, which opens the
@@ -610,9 +647,8 @@ counts, with the source description and class, sorted by unverified count.
 5. OCR: Tesseract on every page, ignoring text already embedded in
    archive.org PDFs. Order: PDFs linked to `periodical_issues` first; which
    periodical first.
-6. Transcripts: faster-whisper on Frontera's CPU, or YouTube's captions for
-   videos still online; and whether transcripts wait until the magazine side
-   works.
+6. Transcripts: the subscribed service's name and API, and whether
+   transcripts wait until the magazine side works.
 7. Sweeper model and money: the model (`covers/describe_covers.py` uses
    Claude Haiku 4.5), the daily budget, the credit limit on the worker's
    OpenRouter key, and sign-off before the backlog sweep.

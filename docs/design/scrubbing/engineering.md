@@ -128,8 +128,10 @@ Depends on WBK-297. Can be built beside 9a.
   `source_id` and `verified_by` as foreign keys (`research_sources`,
   `auth_user`), `object_id` and `derivative_id` as foreign keys into `lake`,
   `status` and `target_table` under check constraints (`wrestlers`,
-  `wrestler_territory_runs`, `reigns` to start), `created_at`, and indexes on
-  `(object_id, status)` and `(target_table, target_id)`.
+  `wrestler_territory_runs`, `reigns` to start), `created_at`, `says_key`
+  from `statementKey(says)` (architecture section 3), and indexes on
+  `(object_id, status)`, `(target_table, target_id)` and the partial unique
+  `(derivative_id, locator, says_key)` for proposals.
 - `insertCitation` takes the page text as an argument and refuses a quote
   that differs from `quoteAt(text, locator)`, so the db-op tests run without
   Silo.
@@ -213,10 +215,13 @@ Depends on 10c.
 Depends on 10c; reigns after 10d.
 
 - Touches: `lib/queries/citations.ts` (new `citationsForRows(db, table,
-  ids)`: one query per table per page, returning counts and the citations);
+  ids)`: one query per table per page for the citations not dismissed, and a
+  pure `isVerified(value, citations)` that applies architecture section 4: a
+  verified citation agreeing with the value, or agreeing citations from one
+  primary or two distinct secondary sources, disagreeing ones excluded);
   `components/Provenance.tsx` (new server component: an "unverified" mark
-  when a row has no verified citation; otherwise each citation's quote,
-  source and class, verifier and date, and a link to
+  when `isVerified` is false; each citation's quote, source and class, status,
+  verifier and date, and a link to
   `/lake/scrub/<object-id>?page=<n>#c<citation-id>`);
   `app/wrestler/[id]/page.tsx` (the wrestler row, its runs, and a new title
   reigns section queried from `reigns` with its id, since
@@ -224,9 +229,15 @@ Depends on 10c; reigns after 10d.
   (runs).
 - The chain from citation to `lake.objects` (Silo key, hash, original URL,
   capture date) is the header built in 10b.
-- Tests: integration test for `citationsForRows`. By hand: a wrestler with
-  no citations shows every row unverified; after one verify, the run shows
-  its quote and the link opens the page at the highlight.
+- Tests: unit tests for `isVerified`: one verified citation from a
+  secondary source is verified; one unverified citation from a secondary
+  source is not; two unverified from distinct secondary sources are; two
+  from the same secondary source are not; one unverified from a primary
+  source is; only disagreeing citations, verified or not, are not; dismissed
+  and classless citations count for nothing. Integration test for
+  `citationsForRows`. By hand: a wrestler with no citations shows every row
+  unverified; after one verify, the run shows its quote and the link opens
+  the page at the highlight.
 
 ### 12a. First sweeper, on magazine text (M)
 
@@ -237,7 +248,8 @@ Depends on 9a, 10a.
   `lake/steps/sweep-magazine.ts` (worker step: each `text-layer` derivative
   with no sweeps row for this sweeper); `lake/sweepers/prompts.ts` (one prompt
   per kind: `run`, `reign`); `lib/db-ops/citations.ts` `proposeCitation`
-  (`findQuote`, then insert `unverified` with `proposed_by`, or discard);
+  (`findQuote`, then insert `unverified` with `proposed_by` and `says_key`,
+  setting the target when the subject finds exactly one row, or discard);
   `mcp/api/index.ts` and `mcp/types/api.d.ts` (`citations.propose`, the same
   db-op, for 12b and for research sessions); `package.json`
   (`@anthropic-ai/sdk`); gwp_infra `pwr/docker-compose.yml` (an
@@ -251,7 +263,9 @@ Depends on 9a, 10a.
 - Tests: unit tests turning a canned model response into proposals (quote
   found, quote absent, quote found twice). Integration: `proposeCitation`
   writes `unverified` rows and leaves the dataset tables' row counts
-  unchanged; a second run of the step skips derivatives with a sweeps row.
+  unchanged; two `run` statements from one passage for two wrestlers write
+  two citations, and the same statement proposed twice writes one; a second
+  run of the step skips derivatives with a sweeps row.
   By hand: run on five pages and read the queue for wrong and missed claims.
 
 ### 12b. Ingest scripts as sweepers (L in total, S or M per script)
@@ -274,14 +288,17 @@ its capture under `scrape/`"). One PR per script, starting with
 
 Depends on WBK-297 and WBK-300.
 
-- Touches: `lake/steps/video-transcript.ts` (for kept videos still online:
-  `yt-dlp --skip-download --write-subs --write-auto-subs --sub-format vtt`,
-  then a VTT parser into `pw-curated/text/v1/<object-id>/transcript.json`
-  with `text` and `cues: [[start, end, t_start_s, t_end_s], ...]`).
-- Speech-to-text (Whisper or whisper.cpp) is left out until the share of
-  videos with no subtitles is known.
-- Tests: unit test of the VTT parser on a fixture with rolling auto-caption
-  lines, which repeat text from cue to cue and must be de-duplicated.
+- Touches: `lake/steps/video-transcript.ts` (for kept videos still on
+  YouTube: a call to the YouTube transcription service Josh subscribes to,
+  with the video URL; its timestamped segments are mapped into
+  `pw-curated/text/v1/<object-id>/transcript.json` with `text` and
+  `cues: [[start, end, t_start_s, t_end_s], ...]`); `lake/transcripts/client.ts`
+  (the service client, its key read from the worker's environment and never
+  logged).
+- Speech-to-text (Whisper or whisper.cpp) is left out until kept videos
+  missing from YouTube need it.
+- Tests: unit test of the mapping from a recorded service response fixture to
+  `text` and `cues`, with offsets in code points; the client is stubbed.
 
 ### 10e. Transcript pane on the scrubbing page (M)
 
@@ -400,7 +417,7 @@ Depends on 10c.
     `node_modules`, are from Next.js 16.2.4, while `package.json` pins
     16.5.0. Route handler and server action details are checked against an
     install of the pinned version before 10b and 10c are written.
-16. **Auto-captions.** YouTube's automatic captions for 1970s and 1980s
-    footage are poor or missing, and rolling captions repeat text across cues.
-    The share of kept videos with usable subtitles decides whether
-    speech-to-text is needed.
+16. **Transcript quality.** The service's text for 1970s and 1980s footage
+    (crowd noise, interview audio) may be poor, and a kept video taken down
+    from YouTube gets none. Their share decides whether speech-to-text is
+    needed.
