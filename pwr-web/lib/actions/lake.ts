@@ -12,6 +12,7 @@ import {
   LAKE_KINDS,
   type LakeDecision,
   type LakeKind,
+  recordDecision,
   recordReview,
 } from "@/lib/db-ops/lake-reviews";
 import { getStr } from "./_helpers";
@@ -39,13 +40,9 @@ export async function quickReviewAction(objectId: number, formData: FormData) {
   const userId = await reviewerId();
   const decision = getStr(formData, "decision") as LakeDecision | null;
   if (!decision || !LAKE_DECISIONS.includes(decision)) redirect(safeNext(formData, "/lake"));
-  await recordReview(
-    db,
-    objectId,
-    { decision, kind: decision === "not_wrestling" ? "not_wrestling" : null },
-    userId,
-  );
+  await recordDecision(db, objectId, decision, userId);
   revalidatePath("/lake");
+  revalidatePath(`/lake/${objectId}`);
   redirect(safeNext(formData, "/lake"));
 }
 

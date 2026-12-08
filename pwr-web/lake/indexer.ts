@@ -4,13 +4,15 @@
 // size, SHA-256, ffprobe or pdfinfo facts, the metadata that came with the
 // file, a thumbnail in pw-curated/thumbs/, and duplicate status. A re-run
 // indexes nothing twice: (bucket, key) is unique and existing keys are skipped.
+// The one thing a re-run revisits is YouTube metadata whose fetch failed for
+// an operational reason (timeout, rate limit, no network).
 
 import { createHash } from "node:crypto";
 import { createReadStream } from "node:fs";
 import { mkdtemp, readFile, rm, stat } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import path from "node:path";
-import { and, eq, sql } from "drizzle-orm";
+import { and, eq, isNotNull, isNull, sql } from "drizzle-orm";
 import type { PostgresJsDatabase } from "drizzle-orm/postgres-js";
 import type * as schema from "@/lib/db/schema";
 import { lake_objects } from "@/lib/db/schema/lake";
@@ -83,6 +85,13 @@ export async function indexBucket(opts: IndexerOptions): Promise<IndexerResult> 
   const work = await mkdtemp(path.join(tmpdir(), "pwr-lake-"));
 
   try {
+    for (const added of await retryMetadata()) {
+      if (present.has(added)) continue;
+      present.add(added);
+      queue.push(added);
+      result.fetchedInfo++;
+    }
+
     for (let i = 0; i < queue.length; i++) {
       if (opts.limit !== undefined && result.indexed >= opts.limit) break;
       const key = queue[i];
@@ -151,7 +160,9 @@ export async function indexBucket(opts: IndexerOptions): Promise<IndexerResult> 
             wrote = `youtube/${facts.youtubeId}/info.json`;
             await store.put(rawBucket, wrote, JSON.stringify(fetched.info), "application/json");
           } else {
-            row.source_available = false;
+            // Unknown until YouTube answers for this video; retryMetadata
+            // asks again on the next pass.
+            row.source_available = fetched.gone ? false : null;
             row.raw_meta = { fetch_error: fetched.error };
           }
         }
@@ -200,6 +211,62 @@ export async function indexBucket(opts: IndexerOptions): Promise<IndexerResult> 
     }
   }
 
+  /**
+   * Asks YouTube again for each video whose last metadata fetch failed for a
+   * reason other than the video being gone. Returns the info.json keys written.
+   */
+  async function retryMetadata(): Promise<string[]> {
+    const pending = await db
+      .select({
+        id: lake_objects.id,
+        youtube_id: lake_objects.youtube_id,
+        source_title: lake_objects.source_title,
+        source_url: lake_objects.source_url,
+      })
+      .from(lake_objects)
+      .where(
+        and(
+          eq(lake_objects.bucket, rawBucket),
+          isNull(lake_objects.source_available),
+          isNotNull(lake_objects.youtube_id),
+          sql`${lake_objects.raw_meta} ? 'fetch_error'`,
+        ),
+      );
+    const written: string[] = [];
+    for (const p of pending) {
+      const youtubeId = p.youtube_id as string;
+      const fetched = await tools.fetchYoutubeInfo(youtubeId);
+      const update: Partial<typeof lake_objects.$inferInsert> = { source_checked_at: new Date() };
+      if (fetched.ok) {
+        const row: InfoColumns = {
+          youtube_id: youtubeId,
+          source_title: p.source_title,
+          source_url: p.source_url,
+        };
+        applyInfo(row, fetched.info);
+        Object.assign(update, {
+          source_available: true,
+          source_title: row.source_title,
+          source_channel: row.source_channel,
+          source_published_at: row.source_published_at,
+          source_url: row.source_url,
+          raw_meta: row.raw_meta,
+        });
+        const infoKey = `youtube/${youtubeId}/info.json`;
+        if (!present.has(infoKey)) {
+          await store.put(rawBucket, infoKey, JSON.stringify(fetched.info), "application/json");
+          written.push(infoKey);
+        }
+      } else {
+        if (fetched.gone) update.source_available = false;
+        update.raw_meta = { fetch_error: fetched.error };
+        log(`metadata for ${youtubeId} still unavailable: ${fetched.error.split("\n")[0]}`);
+      }
+      await db.update(lake_objects).set(update).where(eq(lake_objects.id, p.id));
+    }
+    return written;
+  }
+
   async function findSidecar(
     key: string,
     youtubeId: string | null,
@@ -219,13 +286,15 @@ export async function indexBucket(opts: IndexerOptions): Promise<IndexerResult> 
   }
 
   async function markDuplicate(id: number): Promise<void> {
-    // The earliest original with the same bytes, or else the same YouTube
-    // video downloaded again with different bytes.
+    // The earliest earlier object with the same bytes, or else the same
+    // YouTube video downloaded again with different bytes. A match that is
+    // itself a duplicate stands in for its original, so a copy of a second
+    // download still points at the first one.
     await db.execute(sql`
       UPDATE lake.objects o
       SET duplicate_of = (
-        SELECT d.id FROM lake.objects d
-        WHERE d.id < o.id AND d.duplicate_of IS NULL
+        SELECT COALESCE(d.duplicate_of, d.id) FROM lake.objects d
+        WHERE d.id < o.id
           AND (d.sha256 = o.sha256 OR (o.youtube_id IS NOT NULL AND d.youtube_id = o.youtube_id))
         ORDER BY (d.sha256 = o.sha256) DESC, d.id
         LIMIT 1)
@@ -243,7 +312,17 @@ function toVideoColumns(v: VideoFacts): Partial<typeof lake_objects.$inferInsert
   };
 }
 
-function applyInfo(row: typeof lake_objects.$inferInsert, info: Record<string, unknown>): void {
+type InfoColumns = Pick<
+  typeof lake_objects.$inferInsert,
+  | "source_title"
+  | "source_channel"
+  | "source_published_at"
+  | "youtube_id"
+  | "source_url"
+  | "raw_meta"
+>;
+
+function applyInfo(row: InfoColumns, info: Record<string, unknown>): void {
   const f = fromInfoJson(info);
   row.source_title = f.sourceTitle ?? row.source_title;
   row.source_channel = f.sourceChannel;

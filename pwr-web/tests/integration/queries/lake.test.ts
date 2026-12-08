@@ -2,7 +2,7 @@ import { eq, sql } from "drizzle-orm";
 import { afterAll, describe, expect, it } from "vitest";
 import { guessPending } from "@/lake/guess";
 import { lake_objects, lake_reviews } from "@/lib/db/schema";
-import { recordReview } from "@/lib/db-ops/lake-reviews";
+import { recordDecision, recordReview } from "@/lib/db-ops/lake-reviews";
 import { deletionList, getLakeObject, listLakeVideos } from "@/lib/queries/lake";
 import { closeTestDb, withTx } from "../../helpers/db";
 
@@ -131,6 +131,49 @@ describe("recordReview", () => {
       expect((await getLakeObject(tx, ids.a))?.stage).toBe("dropped");
       const reviews = await tx.select().from(lake_reviews);
       expect(reviews).toHaveLength(2);
+    });
+  });
+
+  it("keeps the latest kind, notes, guesses and match times when only the decision changes", async () => {
+    await withTx(async (tx) => {
+      const ids = await seed(tx);
+      const full = {
+        kind: "full_show" as const,
+        notes: "good copy",
+        guessed: { promotion: "WWA", date: "1975-03", wrestlers: ["Dick the Bruiser"] },
+        matches: [{ start_s: 750, end_s: 1185, title: "Bruiser vs Crusher" }],
+      };
+      await recordReview(tx, ids.a, { decision: "keep", ...full }, null);
+      const kept = (await getLakeObject(tx, ids.a))?.review;
+
+      await recordDecision(tx, ids.a, "drop", null);
+      let obj = await getLakeObject(tx, ids.a);
+      expect(obj?.stage).toBe("dropped");
+      expect(obj?.review).toMatchObject({
+        decision: "drop",
+        kind: kept?.kind,
+        notes: kept?.notes,
+        guessed: kept?.guessed,
+      });
+
+      // Not wrestling sets that kind; a later keep does not carry it over.
+      await recordDecision(tx, ids.a, "not_wrestling", null);
+      obj = await getLakeObject(tx, ids.a);
+      expect(obj?.review).toMatchObject({ kind: "not_wrestling", notes: "good copy" });
+      await recordDecision(tx, ids.a, "keep", null);
+      obj = await getLakeObject(tx, ids.a);
+      expect(obj?.review).toMatchObject({ decision: "keep", kind: null, guessed: kept?.guessed });
+
+      // With no earlier decision there is nothing to keep, and the machine
+      // guess stays a guess.
+      await guessPending(tx);
+      await recordDecision(tx, ids.b, "keep", null);
+      expect((await getLakeObject(tx, ids.b))?.review).toMatchObject({
+        decision: "keep",
+        kind: null,
+        notes: null,
+        guessed: null,
+      });
     });
   });
 

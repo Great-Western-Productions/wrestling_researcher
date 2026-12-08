@@ -10,6 +10,8 @@ import { startMinio } from "../../helpers/minio";
 
 const RAW = "pw-raw";
 const CURATED = "pw-curated";
+const DUPS = "pw-raw-dups";
+const FLAKY = "pw-raw-flaky";
 const DASH = "—";
 
 let minio: StartedTestContainer;
@@ -29,7 +31,7 @@ const tools: IndexerTools = {
   thumbPdf: async (_f, out) => writeFile(out, "jpeg"),
   fetchYoutubeInfo: async (id) => {
     fetched.push(id);
-    if (id === "CCCCCCCCCCC") return { ok: false, error: "ERROR: Video unavailable" };
+    if (id === "CCCCCCCCCCC") return { ok: false, gone: true, error: "ERROR: Video unavailable" };
     return {
       ok: true,
       info: {
@@ -44,7 +46,7 @@ const tools: IndexerTools = {
 };
 
 beforeAll(async () => {
-  const started = await startMinio([RAW, CURATED]);
+  const started = await startMinio([RAW, CURATED, DUPS, FLAKY]);
   minio = started.container;
   store = new S3Store(started.config);
 
@@ -194,6 +196,73 @@ describe("indexBucket", () => {
         curatedBucket: CURATED,
       });
       expect(await countIndexed(db, RAW)).toBe(first.indexed + second.indexed);
+    });
+  });
+
+  it("links a copy to the original when its bytes match an earlier duplicate", async () => {
+    const put = (key: string, body: string) =>
+      store.put(DUPS, key, body, "application/octet-stream");
+    // A and B are the same YouTube video with different bytes; C has B's bytes
+    // and no YouTube id. The listing order indexes A, then B, then C.
+    await put(`drive/WRESTLING_ARCHIVE/downloads/DDDDDDDDDDD ${DASH} A.mp4`, "bytes-one");
+    await put(`drive/WRESTLING_ARCHIVE/downloads/DDDDDDDDDDD ${DASH} B.mp4`, "bytes-two");
+    await put("drive/WRESTLING_ARCHIVE/restored/c.mp4", "bytes-two");
+
+    await withTx(async (db) => {
+      await indexBucket({ db, store, tools, rawBucket: DUPS, curatedBucket: CURATED });
+      const rows = await db.select().from(lake_objects).where(eq(lake_objects.bucket, DUPS));
+      const byKey = new Map(rows.map((r) => [r.key, r]));
+      const a = byKey.get(`drive/WRESTLING_ARCHIVE/downloads/DDDDDDDDDDD ${DASH} A.mp4`);
+      const b = byKey.get(`drive/WRESTLING_ARCHIVE/downloads/DDDDDDDDDDD ${DASH} B.mp4`);
+      const c = byKey.get("drive/WRESTLING_ARCHIVE/restored/c.mp4");
+      expect(a?.duplicate_of).toBeNull();
+      expect(b?.duplicate_of).toBe(a?.id);
+      expect(c?.duplicate_of).toBe(a?.id);
+    });
+  });
+
+  it("retries metadata after a failure that does not mean the video is gone", async () => {
+    await store.put(
+      FLAKY,
+      `drive/WRESTLING_ARCHIVE/downloads/EEEEEEEEEEE ${DASH} Flaky.mp4`,
+      "video-e",
+      "application/octet-stream",
+    );
+    let online = false;
+    const flaky: IndexerTools = {
+      ...tools,
+      fetchYoutubeInfo: async (id) =>
+        online
+          ? { ok: true, info: { id, title: `Fetched ${id}`, channel: "Vault" } }
+          : { ok: false, gone: false, error: "Unable to download webpage: timed out" },
+    };
+
+    await withTx(async (db) => {
+      const opts = { db, store, tools: flaky, rawBucket: FLAKY, curatedBucket: CURATED };
+      await indexBucket(opts);
+      const [down] = await db.select().from(lake_objects).where(eq(lake_objects.bucket, FLAKY));
+      expect(down.source_available).toBeNull();
+      expect(down.source_checked_at).not.toBeNull();
+
+      online = true;
+      const again = await indexBucket(opts);
+      expect(again.failed).toBe(0);
+      const rows = await db.select().from(lake_objects).where(eq(lake_objects.bucket, FLAKY));
+      const byKey = new Map(rows.map((r) => [r.key, r]));
+      expect(byKey.get(down.key)).toMatchObject({
+        source_available: true,
+        source_title: "Fetched EEEEEEEEEEE",
+        source_channel: "Vault",
+      });
+      expect(byKey.get(down.key)?.raw_meta).not.toHaveProperty("fetch_error");
+      // The fetched info.json lands in raw and in the catalog, as on a first pass.
+      expect(byKey.has("youtube/EEEEEEEEEEE/info.json")).toBe(true);
+
+      // Once known, the source is not fetched a third time.
+      online = false;
+      await indexBucket(opts);
+      const [after] = await db.select().from(lake_objects).where(eq(lake_objects.key, down.key));
+      expect(after.source_available).toBe(true);
     });
   });
 });
