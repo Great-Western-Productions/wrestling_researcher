@@ -40,7 +40,7 @@ export default async function LakeDeletionsPage() {
           {rows.map((r) => (
             <tr key={r.id}>
               <td className="title">
-                <Link href={`/lake/${r.id}`}>{r.source_title ?? `#${r.id}`}</Link>
+                <Link href={`/lake/${r.id}`}>{r.source_title ?? r.key.split("/").pop()}</Link>
               </td>
               <td>
                 <code className="small">{r.key}</code>

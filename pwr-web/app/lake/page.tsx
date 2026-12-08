@@ -182,7 +182,8 @@ export default async function LakePage({ searchParams }: { searchParams: SearchP
               <td>
                 <form
                   action={quickReviewAction.bind(null, r.id)}
-                  style={{ display: "flex", gap: ".25rem" }}
+                  className="inline-merge"
+                  style={{ display: "flex", gap: ".25rem", flexWrap: "nowrap" }}
                 >
                   <input type="hidden" name="next" value={here} />
                   <button type="submit" name="decision" value="keep">

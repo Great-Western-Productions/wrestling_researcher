@@ -965,6 +965,32 @@ table.territories-table a:hover {
   text-decoration: none;
 }
 
+/* Filter pill: a link or button styled as a toggle; .active marks the
+   current filter. Used on /pending and /lake. */
+.btn-pill {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border: 1px solid var(--burgundy);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--burgundy);
+  font-family: var(--inter);
+  font-size: 0.8rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+.btn-pill:hover {
+  background: var(--paper-warm);
+  text-decoration: none;
+}
+.btn-pill.active {
+  background: var(--burgundy);
+  color: #fff;
+}
+.btn-pill.active .dim {
+  color: #f1ebd6;
+}
+
 /* ============================================================
    FOOTER
    ============================================================ */
