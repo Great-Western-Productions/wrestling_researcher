@@ -15,6 +15,7 @@ export const LAKE_KINDS = [
   "interview",
   "commercial",
   "documentary",
+  "not_wrestling",
   "other",
 ] as const;
 export type LakeKind = (typeof LAKE_KINDS)[number];

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { formatTime } from "@/lake/matches";
 import { quickReviewAction } from "@/lib/actions/lake";
+import { requireSessionOrRedirect } from "@/lib/auth/require-session";
 import { db } from "@/lib/db/client";
 import { LAKE_KINDS } from "@/lib/db-ops/lake-reviews";
 import { buildQueryString } from "@/lib/format";
@@ -31,6 +32,7 @@ function decisionLabel(d: string | null): string {
 }
 
 export default async function LakePage({ searchParams }: { searchParams: SearchParams }) {
+  await requireSessionOrRedirect();
   const params = await searchParams;
   const decisionRaw = pick(params.decision);
   const filters: LakeFilters = {
@@ -167,6 +169,17 @@ export default async function LakePage({ searchParams }: { searchParams: SearchP
               <td className="title">
                 <Link href={`/lake/${r.id}`}>{r.source_title ?? r.key.split("/").pop()}</Link>
                 {r.duplicate_of && <div className="dim small">duplicate of #{r.duplicate_of}</div>}
+                {r.duplicates.length > 0 && (
+                  <div className="dim small">
+                    also at{" "}
+                    {r.duplicates.map((d, i) => (
+                      <span key={d.id}>
+                        {i > 0 && ", "}
+                        <Link href={`/lake/${d.id}`}>{d.key}</Link>
+                      </span>
+                    ))}
+                  </div>
+                )}
                 {r.source_available === false && <div className="dim small">gone from YouTube</div>}
               </td>
               <td>{r.source_channel ?? <span className="dim">—</span>}</td>
@@ -177,7 +190,13 @@ export default async function LakePage({ searchParams }: { searchParams: SearchP
               </td>
               <td>
                 {decisionLabel(r.decision)}
-                {r.kind && <div className="dim small">{r.kind.replace("_", " ")}</div>}
+                {r.kind ? (
+                  <div className="dim small">{r.kind.replace("_", " ")}</div>
+                ) : (
+                  r.guessed_kind && (
+                    <div className="dim small">guess: {r.guessed_kind.replace("_", " ")}</div>
+                  )
+                )}
               </td>
               <td>
                 <form

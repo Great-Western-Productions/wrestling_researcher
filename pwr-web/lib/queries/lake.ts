@@ -39,6 +39,9 @@ export type LakeVideoRow = {
   stage: string;
   decision: string | null;
   kind: string | null;
+  /** The kind the machine guessed, when Josh has not set one. */
+  guessed_kind: string | null;
+  duplicates: { id: number; key: string }[];
 };
 
 export interface LakeListResult {
@@ -51,15 +54,22 @@ export interface LakeListResult {
   channels: string[];
 }
 
-// The newest review per object.
+// lr: Josh's newest decision. mg: the machine's guess (a row with no decision).
 const LATEST = sql`
   LEFT JOIN LATERAL (
     SELECT r.decision, r.kind, r.notes, r.guessed, r.decided_at
       FROM lake.reviews r
-     WHERE r.object_id = o.id
+     WHERE r.object_id = o.id AND r.decision IS NOT NULL
      ORDER BY r.decided_at DESC, r.id DESC
      LIMIT 1
-  ) lr ON true`;
+  ) lr ON true
+  LEFT JOIN LATERAL (
+    SELECT r.kind, r.guessed
+      FROM lake.reviews r
+     WHERE r.object_id = o.id AND r.decision IS NULL
+     ORDER BY r.id DESC
+     LIMIT 1
+  ) mg ON true`;
 
 function where(filters: LakeFilters, withDecision: boolean): SQL {
   const parts: SQL[] = [sql`o.content_type LIKE 'video/%'`];
@@ -73,7 +83,7 @@ function where(filters: LakeFilters, withDecision: boolean): SQL {
   if (filters.channel) parts.push(sql`o.source_channel = ${filters.channel}`);
   if (filters.source) parts.push(sql`o.source_kind = ${filters.source}`);
   if (filters.stage) parts.push(sql`o.stage = ${filters.stage}`);
-  if (filters.kind) parts.push(sql`lr.kind = ${filters.kind}`);
+  if (filters.kind) parts.push(sql`COALESCE(lr.kind, mg.kind) = ${filters.kind}`);
   if (withDecision && filters.decision) {
     parts.push(
       filters.decision === "undecided"
@@ -95,7 +105,9 @@ export async function listLakeVideos(db: Db, filters: LakeFilters): Promise<Lake
     SELECT o.id, o.key, o.source_kind, o.source_title, o.source_channel, o.source_url,
            o.source_published_at::text AS source_published_at, o.source_available, o.filed_under,
            o.duration_s, o.width, o.height, o.size_bytes::float8 AS size_bytes, o.thumbnail_key,
-           o.duplicate_of, o.stage, lr.decision, lr.kind
+           o.duplicate_of, o.stage, lr.decision, lr.kind, mg.kind AS guessed_kind,
+           COALESCE((SELECT json_agg(json_build_object('id', d.id, 'key', d.key) ORDER BY d.id)
+                       FROM lake.objects d WHERE d.duplicate_of = o.id), '[]'::json) AS duplicates
       FROM lake.objects o ${LATEST}
      WHERE ${where(filters, true)}
      ORDER BY lr.decided_at DESC NULLS LAST, o.id
@@ -151,13 +163,16 @@ export type LakeObjectDetail = LakeVideoRow & {
     guessed: LakeGuesses | null;
     decided_at: string;
   } | null;
-  duplicates: { id: number; key: string }[];
+  /** The machine's first-pass guess, when one was made. */
+  machine: { kind: string | null; guessed: LakeGuesses | null } | null;
   derivatives: { id: number; purpose: string; bucket: string; key: string }[];
 };
 
 export async function getLakeObject(db: Db, id: number): Promise<LakeObjectDetail | null> {
   const rows = await db.execute<
-    Omit<LakeObjectDetail, "review" | "duplicates" | "derivatives"> & {
+    Omit<LakeObjectDetail, "review" | "machine" | "duplicates" | "derivatives"> & {
+      m_kind: string | null;
+      m_guessed: LakeGuesses | null;
       r_decision: string | null;
       r_kind: string | null;
       r_notes: string | null;
@@ -170,7 +185,7 @@ export async function getLakeObject(db: Db, id: number): Promise<LakeObjectDetai
            o.duration_s, o.width, o.height, o.size_bytes::float8 AS size_bytes, o.thumbnail_key,
            o.duplicate_of, o.stage, o.sha256, o.content_type, o.video_codec, o.audio_codec, o.pages,
            o.captured_at::text AS captured_at, o.indexed_at::text AS indexed_at, o.raw_meta,
-           lr.decision, lr.kind,
+           lr.decision, lr.kind, mg.kind AS guessed_kind, mg.kind AS m_kind, mg.guessed AS m_guessed,
            lr.decision AS r_decision, lr.kind AS r_kind, lr.notes AS r_notes,
            lr.guessed AS r_guessed, lr.decided_at::text AS r_decided_at
       FROM lake.objects o ${LATEST}
@@ -188,7 +203,7 @@ export async function getLakeObject(db: Db, id: number): Promise<LakeObjectDetai
   }>(sql`
     SELECT id, purpose, bucket, key FROM lake.derivatives WHERE object_id = ${id} ORDER BY id`);
 
-  const { r_decision, r_kind, r_notes, r_guessed, r_decided_at, ...rest } = row;
+  const { r_decision, r_kind, r_notes, r_guessed, r_decided_at, m_kind, m_guessed, ...rest } = row;
   return {
     ...rest,
     review:
@@ -201,6 +216,7 @@ export async function getLakeObject(db: Db, id: number): Promise<LakeObjectDetai
             decided_at: r_decided_at,
           }
         : null,
+    machine: m_kind || m_guessed ? { kind: m_kind, guessed: m_guessed } : null,
     duplicates: [...duplicates],
     derivatives: [...derivatives],
   };

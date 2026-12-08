@@ -1,5 +1,6 @@
-import { eq } from "drizzle-orm";
+import { eq, sql } from "drizzle-orm";
 import { afterAll, describe, expect, it } from "vitest";
+import { guessPending } from "@/lake/guess";
 import { lake_objects, lake_reviews } from "@/lib/db/schema";
 import { recordReview } from "@/lib/db-ops/lake-reviews";
 import { deletionList, getLakeObject, listLakeVideos } from "@/lib/queries/lake";
@@ -152,6 +153,44 @@ describe("deletionList", () => {
       const list = await deletionList(tx);
       expect(list.map((r) => r.key)).toEqual(["drive/W/downloads/b.mp4"]);
       expect(list[0].size_bytes).toBe(10);
+    });
+  });
+});
+
+describe("guessPending", () => {
+  it("writes one machine guess per video, which is not a decision", async () => {
+    await withTx(async (tx) => {
+      const ids = await seed(tx);
+      await tx.execute(
+        sql`INSERT INTO territories (name, short_name) VALUES ('World Wrestling Association (Indianapolis)', 'WWA')`,
+      );
+      await tx.execute(sql`INSERT INTO wrestlers (primary_ring_name) VALUES ('Dick the Bruiser')`);
+      await tx
+        .update(lake_objects)
+        .set({ source_title: "WWA: Dick the Bruiser vs Crusher, March 1975" })
+        .where(eqId(ids.a));
+
+      expect(await guessPending(tx)).toBe(2); // a and b; the duplicate and the PDF are skipped
+      expect(await guessPending(tx)).toBe(0);
+
+      const a = await getLakeObject(tx, ids.a);
+      expect(a?.review).toBeNull();
+      expect(a?.machine).toEqual({
+        kind: "match",
+        guessed: {
+          promotion: "World Wrestling Association (Indianapolis)",
+          date: "1975-03",
+          wrestlers: ["Dick the Bruiser"],
+        },
+      });
+
+      const list = await listLakeVideos(tx, {});
+      expect(list.counts.undecided).toBe(2);
+      const rowA = list.rows.find((r) => r.id === ids.a);
+      expect(rowA?.guessed_kind).toBe("match");
+      expect(rowA?.decision).toBeNull();
+      expect(rowA?.duplicates).toEqual([{ id: ids.dup, key: "drive/W/restored/a-copy.mp4" }]);
+      expect((await listLakeVideos(tx, { kind: "match" })).rows.map((r) => r.id)).toContain(ids.a);
     });
   });
 });

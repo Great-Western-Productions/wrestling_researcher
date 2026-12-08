@@ -1,3 +1,4 @@
+import { redirect } from "next/navigation";
 import type { Session } from "next-auth";
 import { auth } from "@/auth";
 
@@ -20,4 +21,14 @@ export async function requireSessionOrThrow(): Promise<Session> {
  */
 export async function getSession(): Promise<Session | null> {
   return auth();
+}
+
+/**
+ * For pages that are signed-in only (the /lake review pages, WBK-298): sends a
+ * visitor without a session to /login.
+ */
+export async function requireSessionOrRedirect(): Promise<Session> {
+  const session = await auth();
+  if (!session?.user) redirect("/login");
+  return session;
 }

@@ -1,4 +1,5 @@
-// The indexer as a service: index pw-raw, sleep, repeat. `--once` runs one
+// The indexer as a service: index pw-raw, write machine guesses for new
+// videos (lake/guess.ts), sleep, repeat. `--once` runs one
 // pass and exits. Runs from the `lake` image (pwr-web/Dockerfile) on Frontera.
 //
 // Environment:
@@ -12,6 +13,7 @@
 //   PWR_LAKE_INDEX_LIMIT             new objects per pass, default no limit
 
 import { db, sql } from "@/lib/db/client";
+import { guessPending } from "./guess";
 import { indexBucket } from "./indexer";
 import { probePdf, probeVideo, thumbPdf, thumbVideo } from "./probe";
 import { S3Store, s3ConfigFromEnv } from "./storage";
@@ -40,6 +42,8 @@ async function main() {
   do {
     try {
       await indexBucket({ db, store, tools, rawBucket, curatedBucket, limit, log });
+      const guessed = await guessPending(db);
+      if (guessed > 0) log(`guessed ${guessed} videos`);
     } catch (err) {
       log(`pass failed: ${(err as Error).message}`);
       if (once) process.exitCode = 1;

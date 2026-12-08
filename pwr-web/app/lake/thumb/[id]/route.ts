@@ -1,11 +1,13 @@
 import { sql } from "drizzle-orm";
 import { lakeStoreFromEnv } from "@/lake/storage";
+import { getSession } from "@/lib/auth/require-session";
 import { db } from "@/lib/db/client";
 
 const CURATED = process.env.PWR_LAKE_CURATED_BUCKET ?? "pw-curated";
 
-/** A lake object's thumbnail from pw-curated. Reads need no login. */
+/** A lake object's thumbnail from pw-curated. Signed-in only, like /lake. */
 export async function GET(_req: Request, { params }: { params: Promise<{ id: string }> }) {
+  if (!(await getSession())) return new Response(null, { status: 401 });
   const { id } = await params;
   const oid = Number.parseInt(id, 10);
   if (!Number.isFinite(oid)) return new Response("Not found", { status: 404 });

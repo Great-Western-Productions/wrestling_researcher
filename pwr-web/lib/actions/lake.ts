@@ -42,7 +42,7 @@ export async function quickReviewAction(objectId: number, formData: FormData) {
   await recordReview(
     db,
     objectId,
-    { decision, kind: decision === "not_wrestling" ? "other" : null },
+    { decision, kind: decision === "not_wrestling" ? "not_wrestling" : null },
     userId,
   );
   revalidatePath("/lake");

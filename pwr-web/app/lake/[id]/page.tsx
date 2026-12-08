@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { formatMatchLines, formatTime } from "@/lake/matches";
 import { reviewAction } from "@/lib/actions/lake";
+import { requireSessionOrRedirect } from "@/lib/auth/require-session";
 import { db } from "@/lib/db/client";
 import { LAKE_DECISIONS, LAKE_KINDS } from "@/lib/db-ops/lake-reviews";
 import { getLakeObject } from "@/lib/queries/lake";
@@ -20,6 +21,7 @@ function mb(bytes: number): string {
 }
 
 export default async function LakeObjectPage({ params, searchParams }: Props) {
+  await requireSessionOrRedirect();
   const { id } = await params;
   const oid = Number.parseInt(id, 10);
   if (!Number.isFinite(oid)) notFound();
@@ -34,7 +36,9 @@ export default async function LakeObjectPage({ params, searchParams }: Props) {
       : null;
   const embedId = youtubeId ?? o.source_url?.match(/[?&]v=([A-Za-z0-9_-]{11})/)?.[1] ?? null;
   const web = o.derivatives.find((d) => d.purpose === "web");
-  const g = o.review?.guessed ?? null;
+  // Josh's last review wins; until there is one, the form starts from the machine guess.
+  const g = o.review?.guessed ?? o.machine?.guessed ?? null;
+  const kindDefault = o.review?.kind ?? o.machine?.kind ?? "";
 
   return (
     <>
@@ -51,6 +55,7 @@ export default async function LakeObjectPage({ params, searchParams }: Props) {
             {o.review.decided_at.slice(0, 10)}
           </>
         )}
+        {!o.review && o.machine && <> · not reviewed; the form starts from the machine guess</>}
       </p>
 
       {error && (
@@ -158,7 +163,7 @@ export default async function LakeObjectPage({ params, searchParams }: Props) {
         </fieldset>
         <label>
           Kind
-          <select name="kind" defaultValue={o.review?.kind ?? ""}>
+          <select name="kind" defaultValue={kindDefault}>
             <option value="">(not set)</option>
             {LAKE_KINDS.map((k) => (
               <option key={k} value={k}>

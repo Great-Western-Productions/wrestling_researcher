@@ -1,10 +1,12 @@
 import Link from "next/link";
+import { requireSessionOrRedirect } from "@/lib/auth/require-session";
 import { db } from "@/lib/db/client";
 import { deletionList } from "@/lib/queries/lake";
 
 export const dynamic = "force-dynamic";
 
 export default async function LakeDeletionsPage() {
+  await requireSessionOrRedirect();
   const rows = await deletionList(db);
   const total = rows.reduce((acc, r) => acc + r.size_bytes, 0);
 
