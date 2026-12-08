@@ -1,4 +1,4 @@
-import { eq } from "drizzle-orm";
+import { and, desc, eq, isNotNull } from "drizzle-orm";
 import type { PostgresJsDatabase } from "drizzle-orm/postgres-js";
 import type { MatchTime } from "@/lake/matches";
 import type * as schema from "@/lib/db/schema";
@@ -74,4 +74,38 @@ export async function recordReview(
     }
     return row.id;
   });
+}
+
+/**
+ * A decision on its own, from the one-click buttons on the /lake list. The
+ * kind, notes, guesses and match times of the object's newest decision carry
+ * over, so changing the decision does not blank what the review form holds.
+ * Not wrestling sets that kind, and a later keep or drop clears it. Machine
+ * guesses never carry over: only Josh's own reviews do.
+ */
+export async function recordDecision(
+  db: Db,
+  objectId: number,
+  decision: LakeDecision,
+  userId: string | null,
+): Promise<number> {
+  const [prev] = await db
+    .select({ kind: lake_reviews.kind, notes: lake_reviews.notes, guessed: lake_reviews.guessed })
+    .from(lake_reviews)
+    .where(and(eq(lake_reviews.object_id, objectId), isNotNull(lake_reviews.decision)))
+    .orderBy(desc(lake_reviews.decided_at), desc(lake_reviews.id))
+    .limit(1);
+
+  const prevKind = (prev?.kind ?? null) as LakeKind | null;
+  const kind: LakeKind | null =
+    decision === "not_wrestling" ? "not_wrestling" : prevKind === "not_wrestling" ? null : prevKind;
+  const { matches, ...guessed } = (prev?.guessed ?? {}) as NonNullable<ReviewInput["guessed"]> & {
+    matches?: MatchTime[];
+  };
+  return recordReview(
+    db,
+    objectId,
+    { decision, kind, notes: prev?.notes ?? null, guessed, matches },
+    userId,
+  );
 }
