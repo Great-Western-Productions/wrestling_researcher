@@ -54,7 +54,7 @@ export const lake_objects = lake.table(
 export const lake_reviews = lake.table("reviews", {
   id: integer().primaryKey().generatedByDefaultAsIdentity(),
   object_id: integer().notNull(),
-  decision: text().notNull(),
+  decision: text(),
   kind: text(),
   notes: text(),
   guessed: jsonb(),
