@@ -1,0 +1,227 @@
+import { type SQL, sql } from "drizzle-orm";
+import type { PostgresJsDatabase } from "drizzle-orm/postgres-js";
+import type { MatchTime } from "@/lake/matches";
+import type * as schema from "@/lib/db/schema";
+
+type Db = PostgresJsDatabase<typeof schema>;
+
+export type LakeDecisionFilter = "undecided" | "keep" | "drop" | "not_wrestling";
+
+export interface LakeFilters {
+  q?: string;
+  decision?: LakeDecisionFilter;
+  kind?: string;
+  channel?: string;
+  source?: string;
+  stage?: string;
+  /** Include objects marked as a duplicate of another. */
+  duplicates?: boolean;
+  page?: number;
+  perPage?: number;
+}
+
+export type LakeVideoRow = {
+  id: number;
+  key: string;
+  source_kind: string;
+  source_title: string | null;
+  source_channel: string | null;
+  source_url: string | null;
+  source_published_at: string | null;
+  source_available: boolean | null;
+  filed_under: string | null;
+  duration_s: number | null;
+  width: number | null;
+  height: number | null;
+  size_bytes: number;
+  thumbnail_key: string | null;
+  duplicate_of: number | null;
+  stage: string;
+  decision: string | null;
+  kind: string | null;
+};
+
+export interface LakeListResult {
+  rows: LakeVideoRow[];
+  total: number;
+  page: number;
+  perPage: number;
+  pages: number;
+  counts: { undecided: number; keep: number; drop: number; not_wrestling: number };
+  channels: string[];
+}
+
+// The newest review per object.
+const LATEST = sql`
+  LEFT JOIN LATERAL (
+    SELECT r.decision, r.kind, r.notes, r.guessed, r.decided_at
+      FROM lake.reviews r
+     WHERE r.object_id = o.id
+     ORDER BY r.decided_at DESC, r.id DESC
+     LIMIT 1
+  ) lr ON true`;
+
+function where(filters: LakeFilters, withDecision: boolean): SQL {
+  const parts: SQL[] = [sql`o.content_type LIKE 'video/%'`];
+  if (!filters.duplicates) parts.push(sql`o.duplicate_of IS NULL`);
+  if (filters.q) {
+    const like = `%${filters.q}%`;
+    parts.push(
+      sql`(o.source_title ILIKE ${like} OR o.key ILIKE ${like} OR o.source_channel ILIKE ${like})`,
+    );
+  }
+  if (filters.channel) parts.push(sql`o.source_channel = ${filters.channel}`);
+  if (filters.source) parts.push(sql`o.source_kind = ${filters.source}`);
+  if (filters.stage) parts.push(sql`o.stage = ${filters.stage}`);
+  if (filters.kind) parts.push(sql`lr.kind = ${filters.kind}`);
+  if (withDecision && filters.decision) {
+    parts.push(
+      filters.decision === "undecided"
+        ? sql`lr.decision IS NULL`
+        : sql`lr.decision = ${filters.decision}`,
+    );
+  }
+  return sql.join(parts, sql` AND `);
+}
+
+export async function listLakeVideos(db: Db, filters: LakeFilters): Promise<LakeListResult> {
+  const perPage = filters.perPage ?? 50;
+  const page = Math.max(1, filters.page ?? 1);
+
+  const [{ total }] = await db.execute<{ total: number }>(sql`
+    SELECT count(*)::int AS total FROM lake.objects o ${LATEST} WHERE ${where(filters, true)}`);
+
+  const rows = await db.execute<LakeVideoRow>(sql`
+    SELECT o.id, o.key, o.source_kind, o.source_title, o.source_channel, o.source_url,
+           o.source_published_at::text AS source_published_at, o.source_available, o.filed_under,
+           o.duration_s, o.width, o.height, o.size_bytes::float8 AS size_bytes, o.thumbnail_key,
+           o.duplicate_of, o.stage, lr.decision, lr.kind
+      FROM lake.objects o ${LATEST}
+     WHERE ${where(filters, true)}
+     ORDER BY lr.decided_at DESC NULLS LAST, o.id
+     LIMIT ${perPage} OFFSET ${(page - 1) * perPage}`);
+
+  const countRows = await db.execute<{ decision: string | null; n: number }>(sql`
+    SELECT lr.decision, count(*)::int AS n
+      FROM lake.objects o ${LATEST}
+     WHERE ${where(filters, false)}
+     GROUP BY lr.decision`);
+  const counts = { undecided: 0, keep: 0, drop: 0, not_wrestling: 0 };
+  for (const r of countRows) {
+    if (r.decision === null) counts.undecided = r.n;
+    else if (r.decision in counts) counts[r.decision as keyof typeof counts] = r.n;
+  }
+
+  const channels = await db.execute<{ source_channel: string }>(sql`
+    SELECT DISTINCT source_channel FROM lake.objects
+     WHERE content_type LIKE 'video/%' AND source_channel IS NOT NULL
+     ORDER BY source_channel`);
+
+  return {
+    rows: [...rows],
+    total,
+    page,
+    perPage,
+    pages: Math.max(1, Math.ceil(total / perPage)),
+    counts,
+    channels: channels.map((c) => c.source_channel),
+  };
+}
+
+export interface LakeGuesses {
+  promotion?: string | null;
+  date?: string | null;
+  wrestlers?: string[];
+  matches?: MatchTime[];
+}
+
+export type LakeObjectDetail = LakeVideoRow & {
+  sha256: string;
+  content_type: string | null;
+  video_codec: string | null;
+  audio_codec: string | null;
+  pages: number | null;
+  captured_at: string | null;
+  indexed_at: string;
+  raw_meta: Record<string, unknown> | null;
+  review: {
+    decision: string;
+    kind: string | null;
+    notes: string | null;
+    guessed: LakeGuesses | null;
+    decided_at: string;
+  } | null;
+  duplicates: { id: number; key: string }[];
+  derivatives: { id: number; purpose: string; bucket: string; key: string }[];
+};
+
+export async function getLakeObject(db: Db, id: number): Promise<LakeObjectDetail | null> {
+  const rows = await db.execute<
+    Omit<LakeObjectDetail, "review" | "duplicates" | "derivatives"> & {
+      r_decision: string | null;
+      r_kind: string | null;
+      r_notes: string | null;
+      r_guessed: LakeGuesses | null;
+      r_decided_at: string | null;
+    }
+  >(sql`
+    SELECT o.id, o.key, o.source_kind, o.source_title, o.source_channel, o.source_url,
+           o.source_published_at::text AS source_published_at, o.source_available, o.filed_under,
+           o.duration_s, o.width, o.height, o.size_bytes::float8 AS size_bytes, o.thumbnail_key,
+           o.duplicate_of, o.stage, o.sha256, o.content_type, o.video_codec, o.audio_codec, o.pages,
+           o.captured_at::text AS captured_at, o.indexed_at::text AS indexed_at, o.raw_meta,
+           lr.decision, lr.kind,
+           lr.decision AS r_decision, lr.kind AS r_kind, lr.notes AS r_notes,
+           lr.guessed AS r_guessed, lr.decided_at::text AS r_decided_at
+      FROM lake.objects o ${LATEST}
+     WHERE o.id = ${id}`);
+  const row = rows[0];
+  if (!row) return null;
+
+  const duplicates = await db.execute<{ id: number; key: string }>(sql`
+    SELECT id, key FROM lake.objects WHERE duplicate_of = ${id} ORDER BY id`);
+  const derivatives = await db.execute<{
+    id: number;
+    purpose: string;
+    bucket: string;
+    key: string;
+  }>(sql`
+    SELECT id, purpose, bucket, key FROM lake.derivatives WHERE object_id = ${id} ORDER BY id`);
+
+  const { r_decision, r_kind, r_notes, r_guessed, r_decided_at, ...rest } = row;
+  return {
+    ...rest,
+    review:
+      r_decision && r_decided_at
+        ? {
+            decision: r_decision,
+            kind: r_kind,
+            notes: r_notes,
+            guessed: r_guessed,
+            decided_at: r_decided_at,
+          }
+        : null,
+    duplicates: [...duplicates],
+    derivatives: [...derivatives],
+  };
+}
+
+export type DeletionRow = {
+  id: number;
+  bucket: string;
+  key: string;
+  size_bytes: number;
+  source_title: string | null;
+  decided_at: string;
+};
+
+/** Objects whose newest decision is drop: the list Josh approves before deletion. */
+export async function deletionList(db: Db): Promise<DeletionRow[]> {
+  const rows = await db.execute<DeletionRow>(sql`
+    SELECT o.id, o.bucket, o.key, o.size_bytes::float8 AS size_bytes, o.source_title,
+           lr.decided_at::text AS decided_at
+      FROM lake.objects o ${LATEST}
+     WHERE lr.decision = 'drop'
+     ORDER BY o.key`);
+  return [...rows];
+}

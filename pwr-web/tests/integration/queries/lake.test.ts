@@ -1,0 +1,157 @@
+import { eq } from "drizzle-orm";
+import { afterAll, describe, expect, it } from "vitest";
+import { lake_objects, lake_reviews } from "@/lib/db/schema";
+import { recordReview } from "@/lib/db-ops/lake-reviews";
+import { deletionList, getLakeObject, listLakeVideos } from "@/lib/queries/lake";
+import { closeTestDb, withTx } from "../../helpers/db";
+
+afterAll(closeTestDb);
+
+type Tx = Parameters<Parameters<typeof withTx>[0]>[0];
+
+async function seed(tx: Tx) {
+  const base = { bucket: "pw-raw", size_bytes: 10, stage: "indexed" };
+  const [a, b, dup, pdf] = await tx
+    .insert(lake_objects)
+    .values([
+      {
+        ...base,
+        key: "youtube/AAAAAAAAAAA/a.mkv",
+        sha256: "a",
+        content_type: "video/x-matroska",
+        source_kind: "youtube",
+        youtube_id: "AAAAAAAAAAA",
+        source_title: "WWA Wrestling 1975",
+        source_channel: "Indy Vault",
+        duration_s: 1800,
+        thumbnail_key: "thumbs/1.jpg",
+      },
+      {
+        ...base,
+        key: "drive/W/downloads/b.mp4",
+        sha256: "b",
+        content_type: "video/mp4",
+        source_kind: "drive",
+        source_title: "Book promo",
+        source_channel: "Publisher",
+      },
+      {
+        ...base,
+        key: "drive/W/restored/a-copy.mp4",
+        sha256: "a",
+        content_type: "video/mp4",
+        source_kind: "drive",
+        source_title: "WWA Wrestling 1975 copy",
+      },
+      {
+        ...base,
+        key: "publications/x/1969-05/x.pdf",
+        sha256: "p",
+        content_type: "application/pdf",
+        source_kind: "publication",
+      },
+    ])
+    .returning({ id: lake_objects.id });
+  await tx.update(lake_objects).set({ duplicate_of: a.id }).where(eqId(dup.id));
+  return { a: a.id, b: b.id, dup: dup.id, pdf: pdf.id };
+}
+
+function eqId(id: number) {
+  return eq(lake_objects.id, id);
+}
+
+describe("listLakeVideos", () => {
+  it("lists videos that are not duplicates, newest decision first, with filters", async () => {
+    await withTx(async (tx) => {
+      const ids = await seed(tx);
+      const all = await listLakeVideos(tx, {});
+      expect(all.rows.map((r) => r.id).sort()).toEqual([ids.a, ids.b].sort());
+      expect(all.counts).toEqual({ undecided: 2, keep: 0, drop: 0, not_wrestling: 0 });
+
+      expect((await listLakeVideos(tx, { duplicates: true })).total).toBe(3);
+      expect((await listLakeVideos(tx, { q: "promo" })).rows.map((r) => r.id)).toEqual([ids.b]);
+      expect((await listLakeVideos(tx, { channel: "Indy Vault" })).rows.map((r) => r.id)).toEqual([
+        ids.a,
+      ]);
+      expect((await listLakeVideos(tx, { source: "drive" })).rows.map((r) => r.id)).toEqual([
+        ids.b,
+      ]);
+
+      await recordReview(tx, ids.b, { decision: "not_wrestling", kind: null }, null);
+      await recordReview(tx, ids.a, { decision: "drop", kind: "full_show" }, null);
+      await recordReview(tx, ids.a, { decision: "keep", kind: "full_show" }, null);
+
+      const after = await listLakeVideos(tx, {});
+      expect(after.counts).toEqual({ undecided: 0, keep: 1, drop: 0, not_wrestling: 1 });
+      const keep = await listLakeVideos(tx, { decision: "keep" });
+      expect(keep.rows.map((r) => [r.id, r.decision, r.kind])).toEqual([
+        [ids.a, "keep", "full_show"],
+      ]);
+      expect((await listLakeVideos(tx, { decision: "undecided" })).total).toBe(0);
+      expect((await listLakeVideos(tx, { kind: "full_show" })).rows.map((r) => r.id)).toEqual([
+        ids.a,
+      ]);
+    });
+  });
+});
+
+describe("recordReview", () => {
+  it("keeps every decision, moves the stage, and stores guesses and match times", async () => {
+    await withTx(async (tx) => {
+      const ids = await seed(tx);
+      await recordReview(
+        tx,
+        ids.a,
+        {
+          decision: "keep",
+          kind: "full_show",
+          notes: "good copy",
+          guessed: { promotion: "WWA", date: "1975-03", wrestlers: ["Dick the Bruiser"] },
+          matches: [{ start_s: 750, end_s: 1185, title: "Bruiser vs Crusher" }],
+        },
+        null,
+      );
+      const obj = await getLakeObject(tx, ids.a);
+      expect(obj?.stage).toBe("reviewed");
+      expect(obj?.review).toMatchObject({
+        decision: "keep",
+        kind: "full_show",
+        notes: "good copy",
+        guessed: {
+          promotion: "WWA",
+          date: "1975-03",
+          wrestlers: ["Dick the Bruiser"],
+          matches: [{ start_s: 750, end_s: 1185, title: "Bruiser vs Crusher" }],
+        },
+      });
+      expect(obj?.duplicates.map((d) => d.id)).toEqual([ids.dup]);
+
+      await recordReview(tx, ids.a, { decision: "drop", kind: null }, null);
+      expect((await getLakeObject(tx, ids.a))?.stage).toBe("dropped");
+      const reviews = await tx.select().from(lake_reviews);
+      expect(reviews).toHaveLength(2);
+    });
+  });
+
+  it("refuses an object that does not exist", async () => {
+    await withTx(async (tx) => {
+      await expect(
+        recordReview(tx, 999_999, { decision: "keep", kind: null }, null),
+      ).rejects.toThrow();
+    });
+  });
+});
+
+describe("deletionList", () => {
+  it("lists objects whose latest decision is drop, with their duplicates", async () => {
+    await withTx(async (tx) => {
+      const ids = await seed(tx);
+      await recordReview(tx, ids.b, { decision: "drop", kind: null }, null);
+      await recordReview(tx, ids.a, { decision: "drop", kind: null }, null);
+      await recordReview(tx, ids.a, { decision: "keep", kind: null }, null);
+      const list = await deletionList(tx);
+      expect(list.map((r) => r.key)).toEqual(["drive/W/downloads/b.mp4"]);
+      expect(list[0].size_bytes).toBe(10);
+    });
+  });
+});
