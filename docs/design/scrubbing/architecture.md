@@ -277,7 +277,11 @@ with `Authorization: Basic <token>` and a body of `{ "ids": [...] }`, up to 50
 YouTube video ids per request, at most 5 requests per 10 seconds (a 429 carries
 `Retry-After`). The token is `YOUTUBE_TRANSCRIPT_IO_TOKEN` in the worker's
 environment. Each video not fetched before uses one transcript from the plan.
-The service's timestamped segments are written into the shape below, so nothing downstream depends on the service. A kept video no longer
+The response is one item per video, `{ id, tracks: [{ transcript: [{ text,
+... }] }] }`, the shape the service's own n8n example reads (it joins
+`tracks[0].transcript[].text`). The time fields on each `transcript` entry
+are not in that example. The worker writes the entries into the shape below,
+so nothing downstream depends on the service. A kept video no longer
 on YouTube gets no transcript until a speech-to-text step is needed. One file
 per video, `purpose = 'transcript'`:
 

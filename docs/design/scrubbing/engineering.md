@@ -291,7 +291,9 @@ Depends on WBK-297 and WBK-300.
 - Touches: `lake/steps/video-transcript.ts` (for kept videos still on
   YouTube: `POST https://www.youtube-transcript.io/api/transcripts` with up
   to 50 video ids per request, throttled to 5 requests per 10 seconds and
-  honoring `Retry-After` on a 429; its timestamped segments are mapped into
+  honoring `Retry-After` on a 429; each response item is
+  `{ id, tracks: [{ transcript: [{ text, ... }] }] }`, and the entries of
+  `tracks[0].transcript` are mapped into
   `pw-curated/text/v1/<object-id>/transcript.json` with `text` and
   `cues: [[start, end, t_start_s, t_end_s], ...]`); `lake/transcripts/client.ts`
   (the service client, its key read from the worker's environment and never
@@ -423,9 +425,10 @@ Depends on 10c.
     (crowd noise, interview audio) may be poor, and a kept video taken down
     from YouTube gets none. Their share decides whether speech-to-text is
     needed.
-17. **Transcript response shape.** youtube-transcript.io's API page documents
-    the request but not the response: the segment field names, time units,
-    whether the text is YouTube's captions or its own speech-to-text, and what
-    a video with no captions returns. One call on a known video, saved as the
-    test fixture, settles them before 9b is written. If the response carries
-    no timestamps, click-to-seek in story 10 has nothing to seek by.
+17. **Transcript response shape.** The service's n8n example shows the
+    response as `{ id, tracks: [{ transcript: [{ text }] }] }` per video. It
+    leaves out the time fields on each entry and their units, what the other
+    tracks are (languages, or captions against auto-captions), and what a
+    video with no captions returns. One call on a known video, saved as the
+    test fixture, settles them before 9b is written. If the entries carry no
+    times, click-to-seek in story 10 has nothing to seek by.
