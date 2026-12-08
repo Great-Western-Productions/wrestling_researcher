@@ -164,9 +164,9 @@ object marked keep, it writes or updates the dataset rows and a
   folder that no longer exists.
 - An ingest capture feeds the ingest script, which now reads from `pw-raw`.
 
-Every promoted record follows the `pwr-research` rules: it is verified only
-when found in one primary or two secondary sources, and when sources disagree
-both versions are kept.
+Every promoted record follows the `pwr-research` rules: it is verified when
+Josh verifies a citation for it, or when it is found in one primary or two
+secondary sources, and when sources disagree both versions are kept.
 
 ## Where things run
 
@@ -257,8 +257,9 @@ Every value on a record page links to its citations. Each citation shows the
 quote, the source and its class, who verified it and when, and opens the
 scrubbing page at the highlight. From there the chain runs to the
 `lake.objects` row: the Silo key, the hash, the original URL and the capture
-date. A row with no verified citation shows as unverified; that covers every
-row in the dataset today.
+date. A row with neither a verified citation nor agreeing citations from one
+primary or two secondary sources shows as unverified; that covers every row in
+the dataset today.
 
 ### Sweeper agents
 
