@@ -1,0 +1,55 @@
+// The indexer as a service: index pw-raw, sleep, repeat. `--once` runs one
+// pass and exits. Runs from the `lake` image (pwr-web/Dockerfile) on Frontera.
+//
+// Environment:
+//   DATABASE_URL                     pwr-db
+//   PWR_LAKE_S3_ENDPOINT             Silo, e.g. http://silo:9000
+//   PWR_LAKE_S3_ACCESS_KEY_ID        the pw-lake user
+//   PWR_LAKE_S3_SECRET_ACCESS_KEY
+//   PWR_LAKE_RAW_BUCKET              default pw-raw
+//   PWR_LAKE_CURATED_BUCKET          default pw-curated
+//   PWR_LAKE_INTERVAL_S              seconds between passes, default 900
+//   PWR_LAKE_INDEX_LIMIT             new objects per pass, default no limit
+
+import { db, sql } from "@/lib/db/client";
+import { indexBucket } from "./indexer";
+import { probePdf, probeVideo, thumbPdf, thumbVideo } from "./probe";
+import { S3Store, s3ConfigFromEnv } from "./storage";
+import { fetchYoutubeInfo } from "./youtube";
+
+const once = process.argv.includes("--once");
+const rawBucket = process.env.PWR_LAKE_RAW_BUCKET ?? "pw-raw";
+const curatedBucket = process.env.PWR_LAKE_CURATED_BUCKET ?? "pw-curated";
+const intervalS = Number.parseInt(process.env.PWR_LAKE_INTERVAL_S ?? "900", 10);
+const limitEnv = process.env.PWR_LAKE_INDEX_LIMIT;
+const limit = limitEnv ? Number.parseInt(limitEnv, 10) : undefined;
+
+const store = new S3Store(s3ConfigFromEnv());
+const tools = { probeVideo, probePdf, thumbVideo, thumbPdf, fetchYoutubeInfo };
+const log = (line: string) => console.log(`${new Date().toISOString()} lake-indexer ${line}`);
+
+let stopping = false;
+for (const signal of ["SIGINT", "SIGTERM"] as const) {
+  process.on(signal, () => {
+    stopping = true;
+    log(`${signal}: stopping after this pass`);
+  });
+}
+
+async function main() {
+  do {
+    try {
+      await indexBucket({ db, store, tools, rawBucket, curatedBucket, limit, log });
+    } catch (err) {
+      log(`pass failed: ${(err as Error).message}`);
+      if (once) process.exitCode = 1;
+    }
+    if (once || stopping) break;
+    for (let waited = 0; waited < intervalS && !stopping; waited++) {
+      await new Promise((r) => setTimeout(r, 1000));
+    }
+  } while (!stopping);
+  await sql.end();
+}
+
+void main();
