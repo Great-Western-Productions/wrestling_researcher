@@ -6,5 +6,6 @@
 // expect. Do not rename columns or change types here without coordinating
 // with bibliography/, calendar/, covers/, magazine_downloader/.
 
+export * from "./lake";
 export * from "./relations";
 export * from "./tables";
