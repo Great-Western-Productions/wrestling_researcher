@@ -158,10 +158,16 @@ export default async function LakePage({ searchParams }: { searchParams: SearchP
         <tbody>
           {result.rows.map((r) => (
             <tr key={r.id}>
-              <td style={{ width: "128px" }}>
+              <td className="thumb">
                 {r.thumbnail_key ? (
                   // biome-ignore lint/performance/noImgElement: thumbnails come from a route handler, not the image optimizer
-                  <img src={`/lake/thumb/${r.id}`} alt="" width={120} loading="lazy" />
+                  <img
+                    className="thumb"
+                    src={`/lake/thumb/${r.id}`}
+                    alt=""
+                    width={120}
+                    loading="lazy"
+                  />
                 ) : (
                   <span className="dim small">no thumbnail</span>
                 )}
