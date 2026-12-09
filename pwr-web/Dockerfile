@@ -26,13 +26,13 @@ USER node
 EXPOSE 8080
 CMD ["node_modules/.bin/tsx", "mcp/http.ts"]
 
-# lake: the tools tree plus ffmpeg, poppler and yt-dlp, for the lake
+# lake: the tools tree plus ffmpeg, poppler, Tesseract and yt-dlp, for the lake
 # indexer (`node_modules/.bin/tsx lake/indexer-service.ts`). yt-dlp comes from
 # its GitHub release rather than Debian, whose package lags YouTube changes.
 FROM tools AS lake
 USER root
 RUN apt-get update \
-  && apt-get install -y --no-install-recommends ffmpeg poppler-utils python3 ca-certificates curl \
+  && apt-get install -y --no-install-recommends ffmpeg poppler-utils tesseract-ocr tesseract-ocr-eng python3 ca-certificates curl \
   && curl -fsSL https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp -o /usr/local/bin/yt-dlp \
   && chmod 0755 /usr/local/bin/yt-dlp \
   && apt-get purge -y curl && apt-get autoremove -y && rm -rf /var/lib/apt/lists/*
