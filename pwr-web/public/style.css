@@ -552,6 +552,14 @@ table.books td.title,
 table.territories-table td.title {
   max-width: 420px;
 }
+/* Tailwind's base `img { max-width: 100% }` lets a full-width table squeeze
+   the thumbnail column to its padding and draw the image at 0x0 (/lake). */
+table.books td.thumb {
+  width: 128px;
+}
+table.books img.thumb {
+  max-width: none;
+}
 table.books a,
 table.periodicals a,
 table.territories-table a {
