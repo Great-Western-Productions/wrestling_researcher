@@ -6,7 +6,8 @@
 //
 // with a `lake.derivatives` row, `purpose = 'transcript'`. A video with no
 // captions gets an empty layer, so it is not asked for (and paid for) again.
-// A video the service leaves out of its answer is asked for next pass.
+// A video the service leaves out of its answer, or that a failed request
+// never reached, is asked for next pass.
 
 import { sql } from "drizzle-orm";
 import type { PostgresJsDatabase } from "drizzle-orm/postgres-js";
@@ -21,8 +22,14 @@ type Db = PostgresJsDatabase<typeof schema>;
 export interface TranscriptOptions {
   db: Db;
   store: ObjectStore;
-  /** Transcripts by YouTube id (lake/transcripts/client.ts, fetchTranscripts). */
-  fetch: (ids: string[]) => Promise<Map<string, TranscriptLayer>>;
+  /**
+   * Asks for transcripts by YouTube id and hands each answered batch to
+   * `onBatch` (lake/transcripts/client.ts, fetchTranscripts).
+   */
+  fetch: (
+    ids: string[],
+    onBatch: (layers: Map<string, TranscriptLayer>) => Promise<void>,
+  ) => Promise<unknown>;
   curatedBucket: string;
   /** Videos per call; the next pass carries on. */
   limit?: number;
@@ -57,25 +64,37 @@ export async function transcribePending(opts: TranscriptOptions): Promise<number
   if (pending.length === 0) return 0;
 
   const ids = [...new Set(pending.map((p) => p.youtube_id))];
-  const layers = await opts.fetch(ids);
   const stamp = layerStamp(now());
+  const answered = new Set<string>();
 
+  // Each batch is written as it arrives, so a failure partway keeps the
+  // batches already paid for and leaves only the rest pending.
   let written = 0;
-  for (const obj of pending) {
-    const layer = layers.get(obj.youtube_id);
-    if (!layer) continue;
-    const key = `text/${obj.id}/transcript-${stamp}.json`;
-    await store.put(curatedBucket, key, JSON.stringify(layer), "application/json");
-    await db.insert(lake_derivatives).values({
-      object_id: obj.id,
-      purpose: "transcript",
-      bucket: curatedBucket,
-      key,
-      made_by: "youtube-transcript.io",
-    });
-    written++;
+  const writeBatch = async (layers: Map<string, TranscriptLayer>) => {
+    for (const obj of pending) {
+      const layer = layers.get(obj.youtube_id);
+      if (!layer) continue;
+      const key = `text/${obj.id}/transcript-${stamp}.json`;
+      await store.put(curatedBucket, key, JSON.stringify(layer), "application/json");
+      await db.insert(lake_derivatives).values({
+        object_id: obj.id,
+        purpose: "transcript",
+        bucket: curatedBucket,
+        key,
+        made_by: "youtube-transcript.io",
+      });
+      written++;
+    }
+    for (const id of layers.keys()) answered.add(id);
+  };
+
+  let failure = "";
+  try {
+    await opts.fetch(ids, writeBatch);
+  } catch (err) {
+    failure = `, stopped: ${(err as Error).message}`;
   }
-  const missing = ids.filter((id) => !layers.has(id)).length;
-  log(`transcripts: ${written} written${missing ? `, ${missing} not answered` : ""}`);
+  const missing = ids.filter((id) => !answered.has(id)).length;
+  log(`transcripts: ${written} written${missing ? `, ${missing} not answered` : ""}${failure}`);
   return written;
 }

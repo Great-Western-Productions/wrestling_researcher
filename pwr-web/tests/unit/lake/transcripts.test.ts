@@ -104,4 +104,16 @@ describe("fetchTranscripts", () => {
     const broken = fakeService([() => new Response("nope", { status: 401 })]);
     await expect(fetchTranscripts(["AAAAAAAAAAA"], "tok", broken.deps)).rejects.toThrow(/401/);
   });
+
+  it("hands each answered batch over before asking for the next", async () => {
+    const ids = Array.from({ length: 51 }, (_, i) => `vid${String(i).padStart(8, "0")}`);
+    const svc = fakeService([(i) => ok(i), () => new Response("down", { status: 503 })]);
+    const batches: string[][] = [];
+    await expect(
+      fetchTranscripts(ids, "tok", svc.deps, async (layers) => {
+        batches.push([...layers.keys()]);
+      }),
+    ).rejects.toThrow(/503/);
+    expect(batches).toEqual([ids.slice(0, 50)]);
+  });
 });

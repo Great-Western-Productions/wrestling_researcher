@@ -96,11 +96,14 @@ interface ServiceItem {
 /**
  * Transcripts for `ids`. A video the service answered with no tracks maps to
  * an empty layer; a video it left out of its answer is left out of the map.
+ * `onBatch` gets each answered batch before the next is asked for, so a later
+ * failure leaves the earlier batches with the caller.
  */
 export async function fetchTranscripts(
   ids: string[],
   token: string,
   deps: TranscriptDeps = realDeps,
+  onBatch?: (layers: Map<string, TranscriptLayer>) => Promise<void>,
 ): Promise<Map<string, TranscriptLayer>> {
   const out = new Map<string, TranscriptLayer>();
   const sent: number[] = [];
@@ -135,10 +138,13 @@ export async function fetchTranscripts(
       : Array.isArray((body as { data?: unknown })?.data)
         ? (body as { data: ServiceItem[] }).data
         : [];
+    const answered = new Map<string, TranscriptLayer>();
     for (const item of items) {
       if (!item?.id || !batch.includes(item.id)) continue;
-      out.set(item.id, toTranscriptLayer(item.tracks?.[0]?.transcript ?? []));
+      answered.set(item.id, toTranscriptLayer(item.tracks?.[0]?.transcript ?? []));
     }
+    for (const [id, layer] of answered) out.set(id, layer);
+    await onBatch?.(answered);
   }
   return out;
 }

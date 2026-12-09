@@ -19,7 +19,7 @@ import { db, sql } from "@/lib/db/client";
 import { guessPending } from "./guess";
 import { indexBucket } from "./indexer";
 import { probePdf, probeVideo, thumbPdf, thumbVideo } from "./probe";
-import { ocrPending } from "./steps/magazine-text";
+import { type OcrFailures, ocrPending } from "./steps/magazine-text";
 import { transcribePending } from "./steps/video-transcript";
 import { S3Store, s3ConfigFromEnv } from "./storage";
 import { ocrTools } from "./text/ocr-tools";
@@ -57,6 +57,8 @@ async function step(name: string, fn: () => Promise<unknown>) {
   }
 }
 
+const ocrFailures: OcrFailures = new Map();
+
 async function main() {
   do {
     await step("index", async () => {
@@ -70,14 +72,22 @@ async function main() {
           db,
           store,
           curatedBucket,
-          fetch: (ids) => fetchTranscripts(ids, transcriptToken),
+          fetch: (ids, onBatch) => fetchTranscripts(ids, transcriptToken, undefined, onBatch),
           log,
         }),
       );
     }
     if (!stopping) {
       await step("ocr", () =>
-        ocrPending({ db, store, tools: ocrTools, curatedBucket, limit: ocrLimit, log }),
+        ocrPending({
+          db,
+          store,
+          tools: ocrTools,
+          curatedBucket,
+          limit: ocrLimit,
+          failures: ocrFailures,
+          log,
+        }),
       );
     }
     if (once || stopping) break;

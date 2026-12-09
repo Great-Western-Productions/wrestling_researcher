@@ -11,6 +11,11 @@
 // Pages are sized by their long side, not by dpi: archive.org PDFs declare
 // page sizes from 4 to 30 inches tall, so a fixed dpi gives images from too
 // small to read to 50 megapixels. 3300 px is 300 dpi on a letter page.
+//
+// A PDF that fails is set aside for an hour, then twice as long after each
+// further failure, up to a day, so a few unreadable files cannot take every
+// slot of every pass. The worker keeps that record in memory; a restart tries
+// each failed PDF once more.
 
 export const OCR_LONG_SIDE = 3300;
 export const DISPLAY_LONG_SIDE = 1650;
@@ -42,6 +47,12 @@ export interface OcrTools {
   ocr(png: string): Promise<string>;
 }
 
+/** Failed PDFs by object id: how often they failed and when to try again. */
+export type OcrFailures = Map<number, { tries: number; retryAt: Date }>;
+
+const HOUR_MS = 60 * 60 * 1000;
+const MAX_BACKOFF_MS = 24 * HOUR_MS;
+
 export interface OcrOptions {
   db: Db;
   store: ObjectStore;
@@ -49,6 +60,8 @@ export interface OcrOptions {
   curatedBucket: string;
   /** PDFs per call; the next pass carries on. */
   limit?: number;
+  /** Kept by the caller across passes; failed PDFs wait their turn. */
+  failures?: OcrFailures;
   log?: (line: string) => void;
   now?: () => Date;
 }
@@ -62,6 +75,8 @@ export async function ocrPending(opts: OcrOptions): Promise<number> {
   const { db, store, tools, curatedBucket } = opts;
   const log = opts.log ?? (() => {});
   const now = opts.now ?? (() => new Date());
+  const failures = opts.failures;
+  const waiting = [...(failures ?? [])].filter(([, f]) => f.retryAt > now()).map(([id]) => id);
 
   const pending = await db.execute<Pending>(sql`
     SELECT o.id, o.bucket, o.key FROM lake.objects o
@@ -69,6 +84,14 @@ export async function ocrPending(opts: OcrOptions): Promise<number> {
        AND o.duplicate_of IS NULL
        AND o.stage <> 'dropped'
        AND NOT EXISTS (SELECT 1 FROM lake.derivatives d WHERE d.object_id = o.id AND d.purpose = 'ocr')
+       ${
+         waiting.length
+           ? sql`AND o.id NOT IN (${sql.join(
+               waiting.map((id) => sql`${id}`),
+               sql`, `,
+             )})`
+           : sql``
+       }
      ORDER BY o.id
      ${opts.limit !== undefined ? sql`LIMIT ${opts.limit}` : sql``}`);
 
@@ -111,9 +134,13 @@ export async function ocrPending(opts: OcrOptions): Promise<number> {
         made_by: "tesseract",
       });
       done++;
+      failures?.delete(obj.id);
       log(`ocr object ${obj.id}: ${pages} pages`);
     } catch (err) {
-      log(`ocr failed for object ${obj.id} (${obj.key}): ${(err as Error).message}`);
+      const tries = (failures?.get(obj.id)?.tries ?? 0) + 1;
+      const wait = Math.min(HOUR_MS * 2 ** (tries - 1), MAX_BACKOFF_MS);
+      failures?.set(obj.id, { tries, retryAt: new Date(now().getTime() + wait) });
+      log(`ocr failed for object ${obj.id} (${obj.key}), try ${tries}: ${(err as Error).message}`);
     } finally {
       await rm(work, { recursive: true, force: true });
     }

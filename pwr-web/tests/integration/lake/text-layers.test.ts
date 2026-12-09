@@ -1,4 +1,4 @@
-import { writeFile } from "node:fs/promises";
+import { readFile, writeFile } from "node:fs/promises";
 import { and, eq } from "drizzle-orm";
 import type { StartedTestContainer } from "testcontainers";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
@@ -128,6 +128,45 @@ describe("ocrPending", () => {
       expect(lines.join("\n")).toContain(`object ${b.id}`);
     });
   });
+  it("backs off a PDF that failed so the next one gets its turn", async () => {
+    await withTx(async (db) => {
+      const [a, b] = await pdfs(db);
+      const tools = fakeOcr();
+      // The first PDF never opens; the second is fine.
+      tools.pageCount = async (file) => {
+        if ((await readFile(file, "utf8")) === "%PDF-a") throw new Error("unreadable");
+        return 2;
+      };
+      let now = NOW();
+      const failures = new Map();
+      const opts = {
+        db,
+        store,
+        tools,
+        curatedBucket: CURATED,
+        limit: 1,
+        failures,
+        now: () => now,
+      };
+
+      expect(await ocrPending(opts)).toBe(0);
+      expect(failures.get(a.id)).toMatchObject({ tries: 1 });
+      // Still backing off: the next pass takes the second PDF.
+      expect(await ocrPending(opts)).toBe(1);
+      expect(await ocrPending(opts)).toBe(0);
+      const done = await db
+        .select()
+        .from(lake_derivatives)
+        .where(eq(lake_derivatives.purpose, "ocr"));
+      expect(done.map((r) => r.object_id)).toEqual([b.id]);
+
+      // An hour on, the first PDF is tried again, and waits twice as long after.
+      now = new Date(NOW().getTime() + 60 * 60 * 1000);
+      expect(await ocrPending(opts)).toBe(0);
+      expect(failures.get(a.id)).toMatchObject({ tries: 2 });
+      expect(failures.get(a.id).retryAt).toEqual(new Date(now.getTime() + 2 * 60 * 60 * 1000));
+    });
+  });
 });
 
 describe("transcribePending", () => {
@@ -178,14 +217,17 @@ describe("transcribePending", () => {
       await recordReview(db, b.id, { decision: "drop", kind: null }, null);
 
       const asked: string[][] = [];
-      const fetch = async (ids: string[]) => {
+      const fetch = async (
+        ids: string[],
+        onBatch: (layers: Map<string, TranscriptLayer>) => Promise<void>,
+      ) => {
         asked.push(ids);
         const m = new Map<string, TranscriptLayer>();
         if (ids.includes("AAAAAAAAAAA"))
           m.set("AAAAAAAAAAA", { text: "Welcome back", segments: [[0, 12, 0, 2.5]] });
         // EEEEEEEEEEE has no captions; the service answers with an empty layer.
         if (ids.includes("EEEEEEEEEEE")) m.set("EEEEEEEEEEE", { text: "", segments: [] });
-        return m;
+        await onBatch(m);
       };
       const opts = { db, store, fetch, curatedBucket: CURATED, now: NOW };
 
@@ -211,6 +253,39 @@ describe("transcribePending", () => {
       // Both now have a layer, so a rerun asks for nothing.
       expect(await transcribePending(opts)).toBe(0);
       expect(asked).toHaveLength(1);
+    });
+  });
+
+  it("keeps the batches written before the service failed", async () => {
+    await withTx(async (db) => {
+      const [a, , , , e] = await videos(db);
+      for (const v of [a, e])
+        await recordReview(db, v.id, { decision: "keep", kind: "match" }, null);
+
+      const fetch = async (
+        _ids: string[],
+        onBatch: (layers: Map<string, TranscriptLayer>) => Promise<void>,
+      ) => {
+        await onBatch(new Map([["AAAAAAAAAAA", { text: "Welcome back", segments: [] }]]));
+        throw new Error("youtube-transcript.io answered 503");
+      };
+      const lines: string[] = [];
+      const opts = {
+        db,
+        store,
+        fetch,
+        curatedBucket: CURATED,
+        now: NOW,
+        log: (l: string) => lines.push(l),
+      };
+
+      expect(await transcribePending(opts)).toBe(1);
+      expect(lines.join("\n")).toContain("503");
+      const rows = await db
+        .select()
+        .from(lake_derivatives)
+        .where(eq(lake_derivatives.purpose, "transcript"));
+      expect(rows.map((r) => r.object_id)).toEqual([a.id]);
     });
   });
 });
