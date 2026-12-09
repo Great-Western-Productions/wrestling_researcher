@@ -365,6 +365,7 @@ export async function mergeWrestlers(
       { table: "reign_participants", cols: ["reign_id"] },
       { table: "wrestler_book_citations", cols: ["book_id", "page"] },
       { table: "faction_members", cols: ["faction_id", "joined_year"] },
+      { table: "video_appearances", cols: ["video_id"] },
     ];
     for (const ck of conflictKeys) {
       const tableSql = sql.raw(`"${ck.table}"`);

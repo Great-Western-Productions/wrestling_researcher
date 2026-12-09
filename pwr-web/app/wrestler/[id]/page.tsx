@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { db } from "@/lib/db/client";
 import { categoryLabel, ifnull } from "@/lib/format";
+import { videosForWrestler } from "@/lib/queries/videos";
 import {
   citationsForWrestler,
   getWrestlerById,
@@ -27,10 +28,11 @@ export default async function WrestlerDetail({ params }: Props) {
   const w = await getWrestlerById(db, wid);
   if (!w) notFound();
 
-  const [runs, related, citations] = await Promise.all([
+  const [runs, related, citations, videos] = await Promise.all([
     runsForWrestler(db, wid),
     relatedBooksForWrestler(db, w.primary_ring_name),
     citationsForWrestler(db, wid),
+    videosForWrestler(db, wid),
   ]);
 
   const heightDisplay = w.height_inches
@@ -218,6 +220,34 @@ export default async function WrestlerDetail({ params }: Props) {
           <p className="dim">No territory runs recorded yet.</p>
         )}
       </section>
+
+      {videos.length > 0 && (
+        <section>
+          <h2>Videos ({videos.length})</h2>
+          <table className="books">
+            <thead>
+              <tr>
+                <th>Title</th>
+                <th>Kind</th>
+                <th>Date</th>
+                <th>Promotion</th>
+              </tr>
+            </thead>
+            <tbody>
+              {videos.map((v) => (
+                <tr key={v.id}>
+                  <td className="title">
+                    <Link href={`/video/${v.id}`}>{v.title}</Link>
+                  </td>
+                  <td>{ifnull(v.kind?.replace("_", " "))}</td>
+                  <td>{ifnull(v.video_date)}</td>
+                  <td>{ifnull(v.territory_name)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </section>
+      )}
 
       {citations.length > 0 && (
         <section>

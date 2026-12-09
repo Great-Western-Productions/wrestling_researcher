@@ -262,4 +262,35 @@ describe("mergeWrestlers", () => {
       expect(rows[0]!.excerpt).toBe("survivor excerpt");
     });
   });
+  it("moves the duplicate's video appearances and drops one the survivor already has", async () => {
+    await withTx(async (tx) => {
+      const { id: survId } = await insertWrestler(tx, {
+        ...blankWrestler,
+        primary_ring_name: "Dick the Bruiser",
+      });
+      const { id: dupId } = await insertWrestler(tx, {
+        ...blankWrestler,
+        primary_ring_name: "The Bruiser",
+      });
+      const objs = await tx.execute<{ id: number }>(sql`
+        INSERT INTO lake.objects (bucket, key, sha256, size_bytes, source_kind)
+        VALUES ('pw-raw', 'a.mp4', 'a', 1, 'drive'), ('pw-raw', 'b.mp4', 'b', 1, 'drive') RETURNING id`);
+      const vids = await tx.execute<{ id: number }>(sql`
+        INSERT INTO videos (lake_object_id, title)
+        VALUES (${objs[0].id}, 'Both'), (${objs[1].id}, 'Duplicate only') RETURNING id`);
+      await tx.execute(sql`
+        INSERT INTO video_appearances (video_id, wrestler_id)
+        VALUES (${vids[0].id}, ${survId}), (${vids[0].id}, ${dupId}), (${vids[1].id}, ${dupId})`);
+
+      await mergeWrestlers(tx, survId, dupId);
+
+      const rows = await tx.execute<{ video_id: number; wrestler_id: number }>(
+        sql`SELECT video_id, wrestler_id FROM video_appearances ORDER BY video_id`,
+      );
+      expect(rows.map((r) => [r.video_id, r.wrestler_id])).toEqual([
+        [vids[0].id, survId],
+        [vids[1].id, survId],
+      ]);
+    });
+  });
 });

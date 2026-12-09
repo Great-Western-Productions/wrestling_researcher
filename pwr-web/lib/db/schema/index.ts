@@ -9,3 +9,4 @@
 export * from "./lake";
 export * from "./relations";
 export * from "./tables";
+export * from "./videos";

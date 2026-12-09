@@ -16,6 +16,15 @@ export interface ListedObject {
   size: number;
 }
 
+/** Part or all of an object, for serving video with Range requests. */
+export interface ObjectStream {
+  body: ReadableStream<Uint8Array>;
+  contentType: string | null;
+  contentLength: number | null;
+  /** Set when a range was asked for, e.g. "bytes 0-99/1000". */
+  contentRange: string | null;
+}
+
 export interface ObjectStore {
   list(bucket: string, prefix?: string): AsyncIterable<ListedObject>;
   download(bucket: string, key: string, dest: string): Promise<void>;
@@ -77,6 +86,25 @@ export class S3Store implements ObjectStore {
     try {
       const res = await this.client.send(new GetObjectCommand({ Bucket: bucket, Key: key }));
       return (await res.Body?.transformToString("utf-8")) ?? null;
+    } catch (err) {
+      if (err instanceof NoSuchKey) return null;
+      throw err;
+    }
+  }
+
+  /** `range` is an HTTP Range header value such as "bytes=0-"; null when the key is missing. */
+  async stream(bucket: string, key: string, range?: string | null): Promise<ObjectStream | null> {
+    try {
+      const res = await this.client.send(
+        new GetObjectCommand({ Bucket: bucket, Key: key, Range: range ?? undefined }),
+      );
+      if (!res.Body) return null;
+      return {
+        body: res.Body.transformToWebStream() as ReadableStream<Uint8Array>,
+        contentType: res.ContentType ?? null,
+        contentLength: res.ContentLength ?? null,
+        contentRange: res.ContentRange ?? null,
+      };
     } catch (err) {
       if (err instanceof NoSuchKey) return null;
       throw err;
