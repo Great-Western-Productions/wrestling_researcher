@@ -20,6 +20,7 @@ export interface ObjectStore {
   list(bucket: string, prefix?: string): AsyncIterable<ListedObject>;
   download(bucket: string, key: string, dest: string): Promise<void>;
   getText(bucket: string, key: string): Promise<string | null>;
+  getBytes(bucket: string, key: string): Promise<Uint8Array | null>;
   put(bucket: string, key: string, body: Buffer | string, contentType: string): Promise<void>;
 }
 
@@ -82,6 +83,16 @@ export class S3Store implements ObjectStore {
     }
   }
 
+  async getBytes(bucket: string, key: string): Promise<Uint8Array | null> {
+    try {
+      const res = await this.client.send(new GetObjectCommand({ Bucket: bucket, Key: key }));
+      return (await res.Body?.transformToByteArray()) ?? null;
+    } catch (err) {
+      if (err instanceof NoSuchKey) return null;
+      throw err;
+    }
+  }
+
   async put(
     bucket: string,
     key: string,
@@ -91,5 +102,14 @@ export class S3Store implements ObjectStore {
     await this.client.send(
       new PutObjectCommand({ Bucket: bucket, Key: key, Body: body, ContentType: contentType }),
     );
+  }
+}
+
+/** The lake store when the PWR_LAKE_S3_* variables are set, else null. */
+export function lakeStoreFromEnv(env: NodeJS.ProcessEnv = process.env): S3Store | null {
+  try {
+    return new S3Store(s3ConfigFromEnv(env));
+  } catch {
+    return null;
   }
 }
