@@ -1,0 +1,122 @@
+// OCR text layers for magazine PDFs (docs/design/scrubbing/architecture.md,
+// "Magazine PDFs"; Kaneo WBK-376). For each PDF with no `ocr` layer, every
+// page is rasterized grayscale for Tesseract and as a display JPEG, and the
+// page JSON and JPEG go under one prefix per run:
+//
+//   pw-curated/text/<object-id>/ocr-<YYYYMMDDTHHMMSS>/0001.json, 0001.jpg
+//
+// One `lake.derivatives` row per run, `purpose = 'ocr'`, `key` = the prefix,
+// written after the last page so a half-done run is redone next pass.
+//
+// Pages are sized by their long side, not by dpi: archive.org PDFs declare
+// page sizes from 4 to 30 inches tall, so a fixed dpi gives images from too
+// small to read to 50 megapixels. 3300 px is 300 dpi on a letter page.
+
+export const OCR_LONG_SIDE = 3300;
+export const DISPLAY_LONG_SIDE = 1650;
+
+import { mkdtemp, readFile, rm } from "node:fs/promises";
+import { tmpdir } from "node:os";
+import path from "node:path";
+import { sql } from "drizzle-orm";
+import type { PostgresJsDatabase } from "drizzle-orm/postgres-js";
+import type * as schema from "@/lib/db/schema";
+import { lake_derivatives } from "@/lib/db/schema/lake";
+import type { ObjectStore } from "../storage";
+import { parseTesseractTsv } from "../text/tesseract";
+import { layerStamp } from "./stamp";
+
+type Db = PostgresJsDatabase<typeof schema>;
+
+export interface OcrTools {
+  pageCount(file: string): Promise<number | null>;
+  /** Renders one page with its longer side `longSide` pixels. */
+  renderPage(
+    file: string,
+    page: number,
+    longSide: number,
+    format: "png" | "jpeg",
+    out: string,
+  ): Promise<void>;
+  /** Tesseract's `tsv` output for one page image. */
+  ocr(png: string): Promise<string>;
+}
+
+export interface OcrOptions {
+  db: Db;
+  store: ObjectStore;
+  tools: OcrTools;
+  curatedBucket: string;
+  /** PDFs per call; the next pass carries on. */
+  limit?: number;
+  log?: (line: string) => void;
+  now?: () => Date;
+}
+
+type Pending = { id: number; bucket: string; key: string };
+
+const pad = (n: number) => String(n).padStart(4, "0");
+
+/** OCRs PDFs that have no layer yet; returns how many it finished. */
+export async function ocrPending(opts: OcrOptions): Promise<number> {
+  const { db, store, tools, curatedBucket } = opts;
+  const log = opts.log ?? (() => {});
+  const now = opts.now ?? (() => new Date());
+
+  const pending = await db.execute<Pending>(sql`
+    SELECT o.id, o.bucket, o.key FROM lake.objects o
+     WHERE o.content_type = 'application/pdf'
+       AND o.duplicate_of IS NULL
+       AND o.stage <> 'dropped'
+       AND NOT EXISTS (SELECT 1 FROM lake.derivatives d WHERE d.object_id = o.id AND d.purpose = 'ocr')
+     ORDER BY o.id
+     ${opts.limit !== undefined ? sql`LIMIT ${opts.limit}` : sql``}`);
+
+  let done = 0;
+  for (const obj of pending) {
+    const work = await mkdtemp(path.join(tmpdir(), "pwr-ocr-"));
+    try {
+      const pdf = path.join(work, "in.pdf");
+      await store.download(obj.bucket, obj.key, pdf);
+      const pages = await tools.pageCount(pdf);
+      if (!pages) throw new Error("no page count");
+
+      const prefix = `text/${obj.id}/ocr-${layerStamp(now())}`;
+      for (let p = 1; p <= pages; p++) {
+        const png = path.join(work, `page-p${p}.png`);
+        const jpg = path.join(work, `page-p${p}.jpg`);
+        await tools.renderPage(pdf, p, OCR_LONG_SIDE, "png", png);
+        await tools.renderPage(pdf, p, DISPLAY_LONG_SIDE, "jpeg", jpg);
+        const page = parseTesseractTsv(await tools.ocr(png));
+        await store.put(
+          curatedBucket,
+          `${prefix}/${pad(p)}.json`,
+          JSON.stringify({ page: p, ...page }),
+          "application/json",
+        );
+        await store.put(
+          curatedBucket,
+          `${prefix}/${pad(p)}.jpg`,
+          await readFile(jpg),
+          "image/jpeg",
+        );
+        await rm(png, { force: true });
+        await rm(jpg, { force: true });
+      }
+      await db.insert(lake_derivatives).values({
+        object_id: obj.id,
+        purpose: "ocr",
+        bucket: curatedBucket,
+        key: prefix,
+        made_by: "tesseract",
+      });
+      done++;
+      log(`ocr object ${obj.id}: ${pages} pages`);
+    } catch (err) {
+      log(`ocr failed for object ${obj.id} (${obj.key}): ${(err as Error).message}`);
+    } finally {
+      await rm(work, { recursive: true, force: true });
+    }
+  }
+  return done;
+}
