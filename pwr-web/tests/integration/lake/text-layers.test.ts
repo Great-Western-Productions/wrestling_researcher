@@ -150,6 +150,25 @@ describe("ocrPending", () => {
     });
   });
 
+  it("fails the PDF, not the page, when storage fails", async () => {
+    await withTx(async (db) => {
+      await pdfs(db);
+      const tools = fakeOcr();
+      const flaky = Object.create(store) as typeof store;
+      flaky.put = async (bucket, key, body, type) => {
+        if (key.endsWith("0001.jpg")) throw new Error("Silo unavailable");
+        return store.put(bucket, key, body, type);
+      };
+      const opts = { db, store: flaky, tools, curatedBucket: CURATED, now: NOW, limit: 1 };
+      expect(await ocrPending(opts)).toBe(0);
+      const rows = await db
+        .select()
+        .from(lake_derivatives)
+        .where(eq(lake_derivatives.purpose, "ocr"));
+      expect(rows).toHaveLength(0);
+    });
+  });
+
   it("fails a PDF when no page can be read", async () => {
     await withTx(async (db) => {
       await pdfs(db);

@@ -5,6 +5,7 @@ import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { type VideoTools, webPending } from "@/lake/steps/video-web";
 import { S3Store } from "@/lake/storage";
 import { lake_derivatives, lake_objects, lake_reviews } from "@/lib/db/schema/lake";
+import { videos as videoRows } from "@/lib/db/schema/videos";
 import { closeTestDb, withTx } from "../../helpers/db";
 import { startMinio } from "../../helpers/minio";
 
@@ -128,6 +129,26 @@ describe("webPending", () => {
       expect(await store.getText(CURATED, `matches/${a.id}/0120-0300.mp4`)).toBe("CLIP 120-300");
       expect(tools.calls.filter((c) => c === "transcode")).toHaveLength(1);
       expect(tools.calls.filter((c) => c.startsWith("cut"))).toHaveLength(2);
+    });
+  });
+
+  it("gives an already promoted video its web copy", async () => {
+    await withTx(async (db) => {
+      const { a, b } = await videos(db);
+      await db.insert(videoRows).values([
+        { lake_object_id: a.id, title: "A" },
+        { lake_object_id: b.id, title: "B" },
+      ]);
+      await webPending({ db, store, tools: fakeTools(), curatedBucket: CURATED });
+      const rows = await db.select().from(videoRows);
+      expect(rows.find((r) => r.lake_object_id === a.id)).toMatchObject({
+        web_bucket: CURATED,
+        web_key: `web/${a.id}.mp4`,
+      });
+      expect(rows.find((r) => r.lake_object_id === b.id)).toMatchObject({
+        web_bucket: RAW,
+        web_key: "youtube/b/b.mp4",
+      });
     });
   });
 

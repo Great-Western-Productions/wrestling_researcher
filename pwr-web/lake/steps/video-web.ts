@@ -11,15 +11,17 @@
 //   A match added later is cut on the next pass.
 //
 // The promotion script copies the `web` derivative onto `videos.web_key`,
-// which the player on /video/<id> streams. ffmpeg runs in the `lake` image.
+// which the player on /video/<id> streams; a video promoted before its copy
+// existed gets the key here. ffmpeg runs in the `lake` image.
 
 import { mkdtemp, rm } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import path from "node:path";
-import { sql } from "drizzle-orm";
+import { eq, sql } from "drizzle-orm";
 import type { PostgresJsDatabase } from "drizzle-orm/postgres-js";
 import type * as schema from "@/lib/db/schema";
 import { lake_derivatives } from "@/lib/db/schema/lake";
+import { videos } from "@/lib/db/schema/videos";
 import type { MatchTime } from "../matches";
 import type { ObjectStore } from "../storage";
 
@@ -121,27 +123,20 @@ export async function webPending(opts: WebOptions): Promise<number> {
       await store.download(v.bucket, v.key, src);
 
       if (!v.has_web) {
-        if (playsInBrowser(v)) {
-          await db.insert(lake_derivatives).values({
-            object_id: v.id,
-            purpose: "web",
-            bucket: v.bucket,
-            key: v.key,
-            made_by: "as-is",
-          });
-        } else {
+        let web = { bucket: v.bucket, key: v.key, made_by: "as-is" };
+        if (!playsInBrowser(v)) {
           const out = path.join(work, "web.mp4");
           await tools.transcode(src, out);
-          const key = `web/${v.id}.mp4`;
-          await store.putFile(curatedBucket, key, out, "video/mp4");
-          await db.insert(lake_derivatives).values({
-            object_id: v.id,
-            purpose: "web",
-            bucket: curatedBucket,
-            key,
-            made_by: "ffmpeg",
-          });
+          web = { bucket: curatedBucket, key: `web/${v.id}.mp4`, made_by: "ffmpeg" };
+          await store.putFile(web.bucket, web.key, out, "video/mp4");
         }
+        await db.insert(lake_derivatives).values({ object_id: v.id, purpose: "web", ...web });
+        // A video promoted before its copy existed plays it from now on;
+        // promotion skips videos it already wrote.
+        await db
+          .update(videos)
+          .set({ web_bucket: web.bucket, web_key: web.key, updated_at: new Date() })
+          .where(eq(videos.lake_object_id, v.id));
       }
 
       for (const m of v.clips) {

@@ -125,9 +125,34 @@ export async function ocrPending(opts: OcrOptions): Promise<number> {
         const png = path.join(work, `page-p${p}.png`);
         const jpg = path.join(work, `page-p${p}.jpg`);
         try {
-          await tools.renderPage(pdf, p, OCR_LONG_SIDE, "png", png);
-          await tools.renderPage(pdf, p, DISPLAY_LONG_SIDE, "jpeg", jpg);
-          const page = parseTesseractTsv(await tools.ocr(png));
+          // Only rendering and OCR count against the page: a storage failure
+          // fails the whole run, which is retried, so a readable page is
+          // never stored as unreadable.
+          let page: ReturnType<typeof parseTesseractTsv>;
+          try {
+            await tools.renderPage(pdf, p, OCR_LONG_SIDE, "png", png);
+            await tools.renderPage(pdf, p, DISPLAY_LONG_SIDE, "jpeg", jpg);
+            page = parseTesseractTsv(await tools.ocr(png));
+          } catch (err) {
+            // One damaged page keeps its place in the layer with no text, so
+            // the rest of the magazine is still read.
+            const reason = (err as Error).message.split("\n")[0];
+            await store.put(
+              curatedBucket,
+              `${prefix}/${pad(p)}.json`,
+              JSON.stringify({
+                page: p,
+                width: 0,
+                height: 0,
+                text: "",
+                words: [],
+                unreadable: reason,
+              }),
+              "application/json",
+            );
+            log(`ocr object ${obj.id} page ${p} unreadable: ${reason}`);
+            return;
+          }
           await store.put(
             curatedBucket,
             `${prefix}/${pad(p)}.json`,
@@ -141,24 +166,6 @@ export async function ocrPending(opts: OcrOptions): Promise<number> {
             "image/jpeg",
           );
           read++;
-        } catch (err) {
-          // One damaged page keeps its place in the layer with no text, so
-          // the rest of the magazine is still read.
-          const reason = (err as Error).message.split("\n")[0];
-          await store.put(
-            curatedBucket,
-            `${prefix}/${pad(p)}.json`,
-            JSON.stringify({
-              page: p,
-              width: 0,
-              height: 0,
-              text: "",
-              words: [],
-              unreadable: reason,
-            }),
-            "application/json",
-          );
-          log(`ocr object ${obj.id} page ${p} unreadable: ${reason}`);
         } finally {
           await rm(png, { force: true });
           await rm(jpg, { force: true });
