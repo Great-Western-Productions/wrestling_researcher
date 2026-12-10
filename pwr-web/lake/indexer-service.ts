@@ -13,6 +13,8 @@
 //   PWR_LAKE_INTERVAL_S              seconds between passes, default 900
 //   PWR_LAKE_INDEX_LIMIT             new objects per pass, default no limit
 //   PWR_LAKE_OCR_LIMIT               PDFs OCRed per pass, default 5
+//   PWR_LAKE_OCR_PAGES               pages OCRed at once, default 8
+//   PWR_LAKE_WEB_LIMIT               kept videos copied or cut per pass, default 2
 //   YOUTUBE_TRANSCRIPT_IO_TOKEN      youtube-transcript.io; no transcripts when unset
 
 import { db, sql } from "@/lib/db/client";
@@ -21,8 +23,10 @@ import { indexBucket } from "./indexer";
 import { probePdf, probeVideo, thumbPdf, thumbVideo } from "./probe";
 import { type OcrFailures, ocrPending } from "./steps/magazine-text";
 import { transcribePending } from "./steps/video-transcript";
+import { type WebFailures, webPending } from "./steps/video-web";
 import { S3Store, s3ConfigFromEnv } from "./storage";
 import { ocrTools } from "./text/ocr-tools";
+import { videoTools } from "./text/video-tools";
 import { fetchTranscripts } from "./transcripts/client";
 import { fetchYoutubeInfo } from "./youtube";
 
@@ -33,6 +37,8 @@ const intervalS = Number.parseInt(process.env.PWR_LAKE_INTERVAL_S ?? "900", 10);
 const limitEnv = process.env.PWR_LAKE_INDEX_LIMIT;
 const limit = limitEnv ? Number.parseInt(limitEnv, 10) : undefined;
 const ocrLimit = Number.parseInt(process.env.PWR_LAKE_OCR_LIMIT ?? "5", 10);
+const ocrPages = Number.parseInt(process.env.PWR_LAKE_OCR_PAGES ?? "8", 10);
+const webLimit = Number.parseInt(process.env.PWR_LAKE_WEB_LIMIT ?? "2", 10);
 const transcriptToken = process.env.YOUTUBE_TRANSCRIPT_IO_TOKEN;
 
 const store = new S3Store(s3ConfigFromEnv());
@@ -58,6 +64,7 @@ async function step(name: string, fn: () => Promise<unknown>) {
 }
 
 const ocrFailures: OcrFailures = new Map();
+const webFailures: WebFailures = new Map();
 
 async function main() {
   do {
@@ -85,7 +92,21 @@ async function main() {
           tools: ocrTools,
           curatedBucket,
           limit: ocrLimit,
+          pageConcurrency: ocrPages,
           failures: ocrFailures,
+          log,
+        }),
+      );
+    }
+    if (!stopping) {
+      await step("web", () =>
+        webPending({
+          db,
+          store,
+          tools: videoTools,
+          curatedBucket,
+          limit: webLimit,
+          failures: webFailures,
           log,
         }),
       );

@@ -128,6 +128,75 @@ describe("ocrPending", () => {
       expect(lines.join("\n")).toContain(`object ${b.id}`);
     });
   });
+  it("keeps the rest of a PDF when one page cannot be read", async () => {
+    await withTx(async (db) => {
+      const [a] = await pdfs(db);
+      const tools = fakeOcr();
+      tools.pageCount = async () => 3;
+      const render = tools.renderPage;
+      tools.renderPage = async (file, page, longSide, format, out) => {
+        if (page === 2) throw new Error("Syntax Error: Kid object (page 2) is wrong type");
+        return render(file, page, longSide, format, out);
+      };
+      const opts = { db, store, tools, curatedBucket: CURATED, now: NOW, limit: 1 };
+
+      expect(await ocrPending(opts)).toBe(1);
+      const prefix = `text/${a.id}/ocr-20261209T030405`;
+      const page2 = JSON.parse((await store.getText(CURATED, `${prefix}/0002.json`)) ?? "{}");
+      expect(page2).toMatchObject({ page: 2, text: "", words: [] });
+      expect(page2.unreadable).toContain("Kid object");
+      expect(await store.getText(CURATED, `${prefix}/0002.jpg`)).toBeNull();
+      expect(await store.getText(CURATED, `${prefix}/0003.jpg`)).toBe("jpeg-3");
+    });
+  });
+
+  it("fails a PDF when no page can be read", async () => {
+    await withTx(async (db) => {
+      await pdfs(db);
+      const tools = fakeOcr();
+      tools.renderPage = async () => {
+        throw new Error("bad");
+      };
+      const opts = { db, store, tools, curatedBucket: CURATED, now: NOW, limit: 1 };
+      expect(await ocrPending(opts)).toBe(0);
+    });
+  });
+
+  it("reads several pages at once", async () => {
+    await withTx(async (db) => {
+      const [a] = await pdfs(db);
+      const tools = fakeOcr();
+      tools.pageCount = async () => 8;
+      let inFlight = 0;
+      let most = 0;
+      const ocr = tools.ocr;
+      tools.ocr = async (png) => {
+        inFlight++;
+        most = Math.max(most, inFlight);
+        await new Promise((r) => setTimeout(r, 20));
+        inFlight--;
+        return ocr(png);
+      };
+      const opts = {
+        db,
+        store,
+        tools,
+        curatedBucket: CURATED,
+        now: NOW,
+        limit: 1,
+        pageConcurrency: 4,
+      };
+
+      expect(await ocrPending(opts)).toBe(1);
+      expect(most).toBe(4);
+      const prefix = `text/${a.id}/ocr-20261209T030405`;
+      for (let p = 1; p <= 8; p++) {
+        const page = JSON.parse((await store.getText(CURATED, `${prefix}/000${p}.json`)) ?? "{}");
+        expect(page.page).toBe(p);
+      }
+    });
+  });
+
   it("backs off a PDF that failed so the next one gets its turn", async () => {
     await withTx(async (db) => {
       const [a, b] = await pdfs(db);

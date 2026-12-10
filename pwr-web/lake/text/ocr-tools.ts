@@ -36,6 +36,8 @@ export const ocrTools: OcrTools = {
   async ocr(png) {
     const { stdout } = await run("nice", ["-n", "10", "tesseract", png, "-", "-l", "eng", "tsv"], {
       maxBuffer: BIG,
+      // Pages run in parallel, so each Tesseract keeps to one thread.
+      env: { ...process.env, OMP_THREAD_LIMIT: "1" },
     });
     return stdout;
   },
