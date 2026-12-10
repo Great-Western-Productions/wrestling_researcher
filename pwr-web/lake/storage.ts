@@ -1,6 +1,7 @@
 // Silo (MinIO) access for the lake, through the S3 API.
 
-import { createWriteStream } from "node:fs";
+import { createReadStream, createWriteStream } from "node:fs";
+import { stat } from "node:fs/promises";
 import type { Readable } from "node:stream";
 import { pipeline } from "node:stream/promises";
 import {
@@ -31,6 +32,8 @@ export interface ObjectStore {
   getText(bucket: string, key: string): Promise<string | null>;
   getBytes(bucket: string, key: string): Promise<Uint8Array | null>;
   put(bucket: string, key: string, body: Buffer | string, contentType: string): Promise<void>;
+  /** Uploads a file from disk without reading it into memory. */
+  putFile(bucket: string, key: string, file: string, contentType: string): Promise<void>;
 }
 
 export interface S3Config {
@@ -129,6 +132,19 @@ export class S3Store implements ObjectStore {
   ): Promise<void> {
     await this.client.send(
       new PutObjectCommand({ Bucket: bucket, Key: key, Body: body, ContentType: contentType }),
+    );
+  }
+
+  async putFile(bucket: string, key: string, file: string, contentType: string): Promise<void> {
+    const { size } = await stat(file);
+    await this.client.send(
+      new PutObjectCommand({
+        Bucket: bucket,
+        Key: key,
+        Body: createReadStream(file),
+        ContentLength: size,
+        ContentType: contentType,
+      }),
     );
   }
 }

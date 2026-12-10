@@ -12,6 +12,10 @@
 // page sizes from 4 to 30 inches tall, so a fixed dpi gives images from too
 // small to read to 50 megapixels. 3300 px is 300 dpi on a letter page.
 //
+// Pages are read several at a time (`pageConcurrency`). A page that cannot
+// be rendered or read is stored with empty text and an `unreadable` reason;
+// a PDF fails only when no page at all can be read.
+//
 // A PDF that fails is set aside for an hour, then twice as long after each
 // further failure, up to a day, so a few unreadable files cannot take every
 // slot of every pass. The worker keeps that record in memory; a restart tries
@@ -60,6 +64,8 @@ export interface OcrOptions {
   curatedBucket: string;
   /** PDFs per call; the next pass carries on. */
   limit?: number;
+  /** Pages read at once; the box has cores to spare. Default 8. */
+  pageConcurrency?: number;
   /** Kept by the caller across passes; failed PDFs wait their turn. */
   failures?: OcrFailures;
   log?: (line: string) => void;
@@ -69,6 +75,15 @@ export interface OcrOptions {
 type Pending = { id: number; bucket: string; key: string };
 
 const pad = (n: number) => String(n).padStart(4, "0");
+
+/** Runs `fn` for pages 1..count, at most `width` at a time. */
+async function eachPage(count: number, width: number, fn: (page: number) => Promise<void>) {
+  let next = 1;
+  const lane = async () => {
+    while (next <= count) await fn(next++);
+  };
+  await Promise.all(Array.from({ length: Math.max(1, Math.min(width, count)) }, lane));
+}
 
 /** OCRs PDFs that have no layer yet; returns how many it finished. */
 export async function ocrPending(opts: OcrOptions): Promise<number> {
@@ -105,27 +120,58 @@ export async function ocrPending(opts: OcrOptions): Promise<number> {
       if (!pages) throw new Error("no page count");
 
       const prefix = `text/${obj.id}/ocr-${layerStamp(now())}`;
-      for (let p = 1; p <= pages; p++) {
+      let read = 0;
+      await eachPage(pages, opts.pageConcurrency ?? 8, async (p) => {
         const png = path.join(work, `page-p${p}.png`);
         const jpg = path.join(work, `page-p${p}.jpg`);
-        await tools.renderPage(pdf, p, OCR_LONG_SIDE, "png", png);
-        await tools.renderPage(pdf, p, DISPLAY_LONG_SIDE, "jpeg", jpg);
-        const page = parseTesseractTsv(await tools.ocr(png));
-        await store.put(
-          curatedBucket,
-          `${prefix}/${pad(p)}.json`,
-          JSON.stringify({ page: p, ...page }),
-          "application/json",
-        );
-        await store.put(
-          curatedBucket,
-          `${prefix}/${pad(p)}.jpg`,
-          await readFile(jpg),
-          "image/jpeg",
-        );
-        await rm(png, { force: true });
-        await rm(jpg, { force: true });
-      }
+        try {
+          // Only rendering and OCR count against the page: a storage failure
+          // fails the whole run, which is retried, so a readable page is
+          // never stored as unreadable.
+          let page: ReturnType<typeof parseTesseractTsv>;
+          try {
+            await tools.renderPage(pdf, p, OCR_LONG_SIDE, "png", png);
+            await tools.renderPage(pdf, p, DISPLAY_LONG_SIDE, "jpeg", jpg);
+            page = parseTesseractTsv(await tools.ocr(png));
+          } catch (err) {
+            // One damaged page keeps its place in the layer with no text, so
+            // the rest of the magazine is still read.
+            const reason = (err as Error).message.split("\n")[0];
+            await store.put(
+              curatedBucket,
+              `${prefix}/${pad(p)}.json`,
+              JSON.stringify({
+                page: p,
+                width: 0,
+                height: 0,
+                text: "",
+                words: [],
+                unreadable: reason,
+              }),
+              "application/json",
+            );
+            log(`ocr object ${obj.id} page ${p} unreadable: ${reason}`);
+            return;
+          }
+          await store.put(
+            curatedBucket,
+            `${prefix}/${pad(p)}.json`,
+            JSON.stringify({ page: p, ...page }),
+            "application/json",
+          );
+          await store.put(
+            curatedBucket,
+            `${prefix}/${pad(p)}.jpg`,
+            await readFile(jpg),
+            "image/jpeg",
+          );
+          read++;
+        } finally {
+          await rm(png, { force: true });
+          await rm(jpg, { force: true });
+        }
+      });
+      if (read === 0) throw new Error(`none of ${pages} pages could be read`);
       await db.insert(lake_derivatives).values({
         object_id: obj.id,
         purpose: "ocr",
@@ -135,7 +181,7 @@ export async function ocrPending(opts: OcrOptions): Promise<number> {
       });
       done++;
       failures?.delete(obj.id);
-      log(`ocr object ${obj.id}: ${pages} pages`);
+      log(`ocr object ${obj.id}: ${read} of ${pages} pages`);
     } catch (err) {
       const tries = (failures?.get(obj.id)?.tries ?? 0) + 1;
       const wait = Math.min(HOUR_MS * 2 ** (tries - 1), MAX_BACKOFF_MS);
