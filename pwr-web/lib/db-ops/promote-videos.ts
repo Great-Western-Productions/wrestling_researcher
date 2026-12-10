@@ -3,16 +3,20 @@
 // never on a schedule.
 //
 // The facts come only from Josh's newest review (lake.reviews with a
-// decision); the machine guess is never promoted. Names are matched against
-// the curated tables and never invented: a wrestler name that matches no
-// curated wrestler goes to pending_wrestlers, one that matches several is
-// reported and left off, and a promotion that matches no territory is left
-// blank. Every write is logged in lake.promotions.
+// decision); the machine guess is never promoted. A review saved with the
+// pickers (WBK-377) names its territory and wrestlers by id, and a pending
+// wrestler counts once it is resolved to a curated one. An older review holds
+// names only; those are matched against the curated tables and never
+// invented: a wrestler name that matches no curated wrestler goes to
+// pending_wrestlers, one that matches several is reported and left off, and a
+// promotion that matches no territory is left blank. Every write is logged in
+// lake.promotions.
 
 import { sql } from "drizzle-orm";
 import type { PostgresJsDatabase } from "drizzle-orm/postgres-js";
 import type * as schema from "@/lib/db/schema";
 import { normalizeName } from "@/lib/dedup";
+import { loadTerritoryIndex, loadWrestlerIndex, type NameIndex } from "@/lib/queries/lake-pickers";
 
 type Db = PostgresJsDatabase<typeof schema>;
 
@@ -68,51 +72,19 @@ const VIDEO_KINDS = new Set([
   "other",
 ]);
 
-function splitNames(...values: (string | null)[]): string[] {
-  return values
-    .flatMap((v) => (v ? v.split(/[|;,]/) : []))
-    .map((s) => s.trim())
-    .filter(Boolean);
-}
-
-/** normalized name → ids that carry it. */
-type NameIndex = Map<string, Set<number>>;
-
-function addName(index: NameIndex, name: string, id: number) {
-  const key = normalizeName(name);
-  if (!key) return;
-  const ids = index.get(key) ?? new Set<number>();
-  ids.add(id);
-  index.set(key, ids);
-}
-
 async function loadIndexes(db: Db) {
-  const ws = await db.execute<{
+  const wrestlers: NameIndex = (await loadWrestlerIndex(db)).index;
+  const resolved = await db.execute<{
     id: number;
-    primary_ring_name: string;
-    other_ring_names: string | null;
-  }>(sql`SELECT id, primary_ring_name, other_ring_names FROM wrestlers`);
-  const wrestlers: NameIndex = new Map();
-  for (const w of ws) {
-    for (const n of [w.primary_ring_name, ...splitNames(w.other_ring_names)])
-      addName(wrestlers, n, w.id);
-  }
-  const resolved = await db.execute<{ normalized_name: string; resolved_wrestler_id: number }>(
-    sql`SELECT normalized_name, resolved_wrestler_id FROM pending_wrestlers WHERE resolved_wrestler_id IS NOT NULL`,
+    normalized_name: string;
+    resolved_wrestler_id: number;
+  }>(
+    sql`SELECT id, normalized_name, resolved_wrestler_id FROM pending_wrestlers WHERE resolved_wrestler_id IS NOT NULL`,
   );
   const pendingResolved = new Map(resolved.map((r) => [r.normalized_name, r.resolved_wrestler_id]));
-
-  const ts = await db.execute<{
-    id: number;
-    name: string;
-    short_name: string | null;
-    aliases: string | null;
-  }>(sql`SELECT id, name, short_name, aliases FROM territories`);
-  const territories: NameIndex = new Map();
-  for (const t of ts) {
-    for (const n of [t.name, ...splitNames(t.short_name, t.aliases)]) addName(territories, n, t.id);
-  }
-  return { wrestlers, pendingResolved, territories };
+  const pendingById = new Map(resolved.map((r) => [r.id, r.resolved_wrestler_id]));
+  const territories: NameIndex = (await loadTerritoryIndex(db)).index;
+  return { wrestlers, pendingResolved, pendingById, territories };
 }
 
 type Candidate = {
@@ -124,6 +96,9 @@ type Candidate = {
   duration_s: number | null;
   kind: string | null;
   guessed: { promotion?: string | null; date?: string | null; wrestlers?: string[] } | null;
+  territory_id: number | null;
+  /** The review's picked wrestlers in order; empty for a review saved as names. */
+  picks: { wrestler_id: number | null; pending_wrestler_id: number | null; name: string }[] | null;
   video_id: number | null;
   web_bucket: string | null;
   web_key: string | null;
@@ -136,15 +111,27 @@ type Candidate = {
 async function candidates(db: Db): Promise<Candidate[]> {
   return db.execute<Candidate>(sql`
     SELECT o.id AS object_id, o.key, o.source_title, o.source_url, o.source_channel, o.duration_s,
-           lr.kind, lr.guessed, v.id AS video_id, web.bucket AS web_bucket, web.key AS web_key
+           lr.kind, lr.guessed, lr.territory_id, picks.picks,
+           v.id AS video_id, web.bucket AS web_bucket, web.key AS web_key
       FROM lake.objects o
       JOIN LATERAL (
-        SELECT r.decision, r.kind, r.guessed, r.decided_at
+        SELECT r.id, r.decision, r.kind, r.guessed, r.territory_id, r.decided_at
           FROM lake.reviews r
          WHERE r.object_id = o.id AND r.decision IS NOT NULL
          ORDER BY r.decided_at DESC, r.id DESC
          LIMIT 1
       ) lr ON true
+      LEFT JOIN LATERAL (
+        SELECT json_agg(json_build_object(
+                 'wrestler_id', rw.wrestler_id,
+                 'pending_wrestler_id', rw.pending_wrestler_id,
+                 'name', COALESCE(w.primary_ring_name, pw.printed_name))
+               ORDER BY rw.position) AS picks
+          FROM lake.review_wrestlers rw
+          LEFT JOIN wrestlers w ON w.id = rw.wrestler_id
+          LEFT JOIN pending_wrestlers pw ON pw.id = rw.pending_wrestler_id
+         WHERE rw.review_id = lr.id
+      ) picks ON true
       LEFT JOIN videos v ON v.lake_object_id = o.id
       LEFT JOIN LATERAL (
         SELECT d.bucket, d.key FROM lake.derivatives d
@@ -183,10 +170,24 @@ function plan(c: Candidate, idx: Awaited<ReturnType<typeof loadIndexes>>): Promo
   if (c.kind && !VIDEO_KINDS.has(c.kind)) p.skipped = `kind is ${c.kind}`;
 
   const promotion = g.promotion?.trim();
-  if (promotion) {
+  if (c.territory_id !== null) p.territoryId = c.territory_id;
+  else if (promotion) {
     const ids = idx.territories.get(normalizeName(promotion));
     if (ids?.size === 1) p.territoryId = [...ids][0];
     else p.unmatchedPromotion = promotion;
+  }
+
+  if (c.picks && c.picks.length > 0) {
+    for (const pick of c.picks) {
+      const id =
+        pick.wrestler_id ??
+        (pick.pending_wrestler_id !== null
+          ? idx.pendingById.get(pick.pending_wrestler_id)
+          : undefined);
+      if (id === undefined) p.unmatchedWrestlers.push(pick.name);
+      else if (!p.wrestlerIds.includes(id)) p.wrestlerIds.push(id);
+    }
+    return p;
   }
 
   for (const raw of g.wrestlers ?? []) {

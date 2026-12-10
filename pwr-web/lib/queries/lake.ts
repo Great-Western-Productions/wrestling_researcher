@@ -57,7 +57,7 @@ export interface LakeListResult {
 // lr: Josh's newest decision. mg: the machine's guess (a row with no decision).
 const LATEST = sql`
   LEFT JOIN LATERAL (
-    SELECT r.decision, r.kind, r.notes, r.guessed, r.decided_at
+    SELECT r.id, r.decision, r.kind, r.notes, r.guessed, r.territory_id, r.decided_at
       FROM lake.reviews r
      WHERE r.object_id = o.id AND r.decision IS NOT NULL
      ORDER BY r.decided_at DESC, r.id DESC
@@ -162,6 +162,10 @@ export type LakeObjectDetail = LakeVideoRow & {
     notes: string | null;
     guessed: LakeGuesses | null;
     decided_at: string;
+    /** The promotion picked from territories, when one was. */
+    territory: { id: number; name: string } | null;
+    /** The wrestlers picked, in order; a name no curated wrestler matched is pending. */
+    wrestlers: { wrestlerId: number | null; pendingId: number | null; name: string }[];
   } | null;
   /** The machine's first-pass guess, when one was made. */
   machine: { kind: string | null; guessed: LakeGuesses | null } | null;
@@ -178,6 +182,9 @@ export async function getLakeObject(db: Db, id: number): Promise<LakeObjectDetai
       r_notes: string | null;
       r_guessed: LakeGuesses | null;
       r_decided_at: string | null;
+      r_id: number | null;
+      r_territory_id: number | null;
+      r_territory_name: string | null;
     }
   >(sql`
     SELECT o.id, o.key, o.source_kind, o.source_title, o.source_channel, o.source_url,
@@ -187,8 +194,10 @@ export async function getLakeObject(db: Db, id: number): Promise<LakeObjectDetai
            o.captured_at::text AS captured_at, o.indexed_at::text AS indexed_at, o.raw_meta,
            lr.decision, lr.kind, mg.kind AS guessed_kind, mg.kind AS m_kind, mg.guessed AS m_guessed,
            lr.decision AS r_decision, lr.kind AS r_kind, lr.notes AS r_notes,
-           lr.guessed AS r_guessed, lr.decided_at::text AS r_decided_at
+           lr.guessed AS r_guessed, lr.decided_at::text AS r_decided_at,
+           lr.id AS r_id, lr.territory_id AS r_territory_id, t.name AS r_territory_name
       FROM lake.objects o ${LATEST}
+      LEFT JOIN territories t ON t.id = lr.territory_id
      WHERE o.id = ${id}`);
   const row = rows[0];
   if (!row) return null;
@@ -203,7 +212,29 @@ export async function getLakeObject(db: Db, id: number): Promise<LakeObjectDetai
   }>(sql`
     SELECT id, purpose, bucket, key FROM lake.derivatives WHERE object_id = ${id} ORDER BY id`);
 
-  const { r_decision, r_kind, r_notes, r_guessed, r_decided_at, m_kind, m_guessed, ...rest } = row;
+  const {
+    r_decision,
+    r_kind,
+    r_notes,
+    r_guessed,
+    r_decided_at,
+    r_id,
+    r_territory_id,
+    r_territory_name,
+    m_kind,
+    m_guessed,
+    ...rest
+  } = row;
+  const picked = r_id
+    ? await db.execute<{ wrestlerId: number | null; pendingId: number | null; name: string }>(sql`
+        SELECT rw.wrestler_id AS "wrestlerId", rw.pending_wrestler_id AS "pendingId",
+               COALESCE(w.primary_ring_name, pw.printed_name) AS name
+          FROM lake.review_wrestlers rw
+          LEFT JOIN wrestlers w ON w.id = rw.wrestler_id
+          LEFT JOIN pending_wrestlers pw ON pw.id = rw.pending_wrestler_id
+         WHERE rw.review_id = ${r_id}
+         ORDER BY rw.position`)
+    : [];
   return {
     ...rest,
     review:
@@ -214,6 +245,11 @@ export async function getLakeObject(db: Db, id: number): Promise<LakeObjectDetai
             notes: r_notes,
             guessed: r_guessed,
             decided_at: r_decided_at,
+            territory:
+              r_territory_id && r_territory_name
+                ? { id: r_territory_id, name: r_territory_name }
+                : null,
+            wrestlers: picked.map((w) => ({ ...w })),
           }
         : null,
     machine: m_kind || m_guessed ? { kind: m_kind, guessed: m_guessed } : null,

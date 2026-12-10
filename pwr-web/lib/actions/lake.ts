@@ -4,6 +4,7 @@ import { eq } from "drizzle-orm";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { parseMatchLines } from "@/lake/matches";
+import { parseWrestlerPicks } from "@/lake/picks";
 import { requireSessionOrThrow } from "@/lib/auth/require-session";
 import { db } from "@/lib/db/client";
 import { auth_user } from "@/lib/db/schema";
@@ -46,7 +47,10 @@ export async function quickReviewAction(objectId: number, formData: FormData) {
   redirect(safeNext(formData, "/lake"));
 }
 
-/** The full review form on /lake/<id>: decision, kind, guesses and match times. */
+/**
+ * The full review form on /lake/<id>: decision, kind, the picked promotion and
+ * wrestlers, date and match times.
+ */
 export async function reviewAction(objectId: number, formData: FormData) {
   const userId = await reviewerId();
   const decision = getStr(formData, "decision") as LakeDecision | null;
@@ -58,10 +62,11 @@ export async function reviewAction(objectId: number, formData: FormData) {
   const { matches, errors } = parseMatchLines(getStr(formData, "matches") ?? "");
   if (errors.length > 0) redirect(`${back}?error=${encodeURIComponent(errors.join("; "))}`);
 
-  const wrestlers = (getStr(formData, "wrestlers") ?? "")
-    .split(/[\n,]/)
-    .map((w) => w.trim())
-    .filter(Boolean);
+  const wrestlers = parseWrestlerPicks(
+    formData.getAll("wrestler").filter((v): v is string => typeof v === "string"),
+  );
+  const territoryRaw = getStr(formData, "territory_id");
+  const territoryId = territoryRaw && /^\d+$/.test(territoryRaw) ? Number(territoryRaw) : null;
 
   await recordReview(
     db,
@@ -73,9 +78,10 @@ export async function reviewAction(objectId: number, formData: FormData) {
       guessed: {
         promotion: getStr(formData, "promotion"),
         date: getStr(formData, "date"),
-        ...(wrestlers.length > 0 ? { wrestlers } : {}),
       },
       matches,
+      territoryId,
+      wrestlers,
     },
     userId,
   );
