@@ -9,6 +9,7 @@ import {
   integer,
   jsonb,
   pgSchema,
+  primaryKey,
   text,
   timestamp,
   unique,
@@ -58,9 +59,28 @@ export const lake_reviews = lake.table("reviews", {
   kind: text(),
   notes: text(),
   guessed: jsonb(),
+  /** The promotion picked on the review form (migration 0013). */
+  territory_id: integer(),
   decided_at: timestamp({ withTimezone: true }).defaultNow().notNull(),
   decided_by: text(),
 });
+
+/**
+ * The wrestlers picked on one review, in order (migration 0013): a curated
+ * wrestler, or a pending wrestler for a name no curated wrestler matched.
+ */
+export const lake_review_wrestlers = lake.table(
+  "review_wrestlers",
+  {
+    review_id: integer().notNull(),
+    position: integer().notNull(),
+    wrestler_id: integer(),
+    pending_wrestler_id: integer(),
+  },
+  (table) => [
+    primaryKey({ name: "review_wrestlers_pkey", columns: [table.review_id, table.position] }),
+  ],
+);
 
 export const lake_derivatives = lake.table(
   "derivatives",

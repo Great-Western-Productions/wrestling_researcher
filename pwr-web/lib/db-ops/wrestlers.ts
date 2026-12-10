@@ -358,6 +358,14 @@ export async function mergeWrestlers(
       `);
       repointed.push({ table: t.table, rows: result.length });
     }
+    // Review picks on /lake (schema lake); a review may then list the survivor
+    // twice, which promotion reads once.
+    const picks = await tx.execute<{ id: number }>(sql`
+      UPDATE lake.review_wrestlers SET wrestler_id = ${survivorId}
+       WHERE wrestler_id = ${duplicateId}
+      RETURNING 1 AS id
+    `);
+    repointed.push({ table: "lake.review_wrestlers", rows: picks.length });
 
     // Tables with a UNIQUE involving wrestler_id: drop duplicate's row when
     // survivor already has the same key, then UPDATE the rest.

@@ -1,11 +1,13 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { PromotionPicker, type WrestlerChip, WrestlersPicker } from "@/components/lake/Pickers";
 import { formatMatchLines, formatTime } from "@/lake/matches";
 import { reviewAction } from "@/lib/actions/lake";
 import { requireSessionOrRedirect } from "@/lib/auth/require-session";
 import { db } from "@/lib/db/client";
 import { LAKE_DECISIONS, LAKE_KINDS } from "@/lib/db-ops/lake-reviews";
 import { getLakeObject } from "@/lib/queries/lake";
+import { resolveTerritoryName, resolveWrestlerNames } from "@/lib/queries/lake-pickers";
 
 export const dynamic = "force-dynamic";
 
@@ -39,6 +41,16 @@ export default async function LakeObjectPage({ params, searchParams }: Props) {
   // Josh's last review wins; until there is one, the form starts from the machine guess.
   const g = o.review?.guessed ?? o.machine?.guessed ?? null;
   const kindDefault = o.review?.kind ?? o.machine?.kind ?? "";
+  // Picks saved with the review come back as they were; names saved as text
+  // (older reviews, the machine guess) are matched to the curated tables.
+  const territory = o.review?.territory ?? (await resolveTerritoryName(db, g?.promotion));
+  const promotionInitial = territory
+    ? { id: territory.id, text: territory.name }
+    : { id: null, text: g?.promotion ?? "" };
+  const wrestlersInitial: WrestlerChip[] =
+    o.review && o.review.wrestlers.length > 0
+      ? o.review.wrestlers.map((w) => ({ wrestlerId: w.wrestlerId, name: w.name }))
+      : await resolveWrestlerNames(db, g?.wrestlers ?? []);
 
   return (
     <>
@@ -172,10 +184,7 @@ export default async function LakeObjectPage({ params, searchParams }: Props) {
             ))}
           </select>
         </label>
-        <label>
-          Promotion
-          <input type="text" name="promotion" defaultValue={g?.promotion ?? ""} />
-        </label>
+        <PromotionPicker initial={promotionInitial} />
         <label>
           Date
           <input
@@ -185,15 +194,7 @@ export default async function LakeObjectPage({ params, searchParams }: Props) {
             placeholder="1975-03-14, 1975-03 or 1975"
           />
         </label>
-        <label>
-          Wrestlers
-          <textarea
-            name="wrestlers"
-            rows={3}
-            defaultValue={(g?.wrestlers ?? []).join("\n")}
-            placeholder="One per line"
-          />
-        </label>
+        <WrestlersPicker initial={wrestlersInitial} />
         <label>
           Match times
           <textarea

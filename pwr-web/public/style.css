@@ -1025,3 +1025,97 @@ code {
   font-family: var(--mono);
   font-size: 0.92em;
 }
+
+/* Typeahead pickers on the /lake/<id> review form (components/lake/Pickers.tsx). */
+.add-form .picker-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+.add-form .picker {
+  position: relative;
+}
+.add-form .picker > input[type="text"] {
+  width: 100%;
+  box-sizing: border-box;
+}
+.add-form .picker-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  align-items: center;
+  padding: 0.35rem;
+  border: 1px solid #888;
+  border-radius: 2px;
+  background: var(--paper-soft);
+}
+.add-form .picker-chips:focus-within {
+  border-color: var(--burgundy);
+  box-shadow: 0 0 0 2px rgba(90, 31, 46, 0.2);
+}
+.add-form .picker-chips > input[type="text"] {
+  flex: 1;
+  min-width: 12rem;
+  width: auto;
+  border: 0;
+  box-shadow: none;
+  padding: 0.25rem 0.35rem;
+}
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.15rem 0.2rem 0.15rem 0.55rem;
+  border: 1px solid var(--burgundy);
+  border-radius: 2px;
+  background: var(--paper-warm);
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+.chip-pending {
+  border-style: dashed;
+  border-color: var(--muted);
+}
+.chip-tag {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+.add-form .chip button {
+  border: 0;
+  background: none;
+  box-shadow: none;
+  padding: 0 0.3rem;
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1;
+  color: var(--ink-soft);
+  cursor: pointer;
+}
+.picker-list {
+  position: absolute;
+  z-index: 20;
+  left: 0;
+  right: 0;
+  top: 100%;
+  margin-top: 2px;
+  background: var(--paper-soft);
+  border: 1px solid var(--ink);
+  box-shadow: 3px 3px 0 var(--ink);
+  max-height: 18rem;
+  overflow-y: auto;
+  font-weight: 400;
+}
+.picker-list > div {
+  padding: 0.45rem 0.7rem;
+  cursor: pointer;
+}
+.picker-list > div.active {
+  background: var(--paper-warm);
+  color: var(--burgundy);
+}
+.picker-note {
+  font-weight: 400;
+  min-height: 1em;
+}
