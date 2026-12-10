@@ -9,26 +9,26 @@
 
 import { type KeyboardEvent, useEffect, useId, useRef, useState } from "react";
 import { encodeWrestlerPick } from "@/lake/picks";
+import { hitsFor, type Loaded } from "@/lake/suggestions";
 
 type Hit = { id: number; label: string; detail: string | null };
 
 function useSuggestions(type: "wrestler" | "territory", q: string, open: boolean): Hit[] {
-  const [hits, setHits] = useState<Hit[]>([]);
+  // Each result set keeps the query it answers; hitsFor drops it as soon as
+  // the field holds other text, so stale hits are never shown or picked.
+  const [loaded, setLoaded] = useState<Loaded<Hit>>(null);
   useEffect(() => {
     const s = q.trim();
-    if (!open || !s) {
-      setHits([]);
-      return;
-    }
+    if (!open || !s) return;
     const ctrl = new AbortController();
     const timer = setTimeout(async () => {
       try {
         const res = await fetch(`/lake/search?t=${type}&q=${encodeURIComponent(s)}`, {
           signal: ctrl.signal,
         });
-        if (res.ok) setHits(await res.json());
+        if (res.ok) setLoaded({ q: s, hits: await res.json() });
       } catch {
-        // Aborted by the next keystroke, or offline: keep the last list.
+        // Aborted by the next keystroke, or offline: no hits for this text.
       }
     }, 150);
     return () => {
@@ -36,7 +36,7 @@ function useSuggestions(type: "wrestler" | "territory", q: string, open: boolean
       ctrl.abort();
     };
   }, [type, q, open]);
-  return hits;
+  return open ? hitsFor(loaded, q) : [];
 }
 
 /** One list row; `hit` is null for the wrestler picker's "add as a new name" row. */
