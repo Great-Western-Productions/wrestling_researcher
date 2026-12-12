@@ -20,6 +20,8 @@ export interface OcrMagazine {
   /** The masthead or title from issue.json, else the file name. */
   title: string;
   pages: number | null;
+  /** The newest OCR derivative's id. */
+  layerId: number;
   layerBucket: string;
   layerKey: string;
 }
@@ -37,6 +39,7 @@ type Row = {
   source_title: string | null;
   issue: string | null;
   masthead: string | null;
+  layer_id: number;
   layer_bucket: string;
   layer_key: string;
 };
@@ -46,10 +49,10 @@ function select(where: SQL): SQL {
     SELECT o.id, o.key, o.pages, o.source_title,
            CASE WHEN jsonb_typeof(o.raw_meta->'issue') = 'string' THEN o.raw_meta->>'issue' END AS issue,
            CASE WHEN jsonb_typeof(o.raw_meta->'masthead') = 'string' THEN o.raw_meta->>'masthead' END AS masthead,
-           d.bucket AS layer_bucket, d.key AS layer_key
+           d.id AS layer_id, d.bucket AS layer_bucket, d.key AS layer_key
       FROM lake.objects o
       JOIN LATERAL (
-        SELECT d.bucket, d.key FROM lake.derivatives d
+        SELECT d.id, d.bucket, d.key FROM lake.derivatives d
          WHERE d.object_id = o.id AND d.purpose = 'ocr'
          ORDER BY d.made_at DESC, d.id DESC
          LIMIT 1
@@ -68,6 +71,7 @@ function toMagazine(r: Row): OcrMagazine {
     issue: issueLabel(r.issue ?? folder),
     title: r.masthead ?? r.source_title ?? r.key.split("/").pop() ?? r.key,
     pages: r.pages,
+    layerId: Number(r.layer_id),
     layerBucket: r.layer_bucket,
     layerKey: r.layer_key,
   };

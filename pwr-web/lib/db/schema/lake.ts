@@ -104,3 +104,19 @@ export const lake_promotions = lake.table("promotions", {
   promoted_at: timestamp({ withTimezone: true }).defaultNow().notNull(),
   promoted_by: text(),
 });
+
+/** Facts highlighted on magazine pages (migration 0014, Kaneo WBK-381). */
+export const lake_facts = lake.table("facts", {
+  id: integer().primaryKey().generatedByDefaultAsIdentity(),
+  object_id: integer().notNull(),
+  /** The OCR layer whose page text `start` and `end` count into. */
+  derivative_id: integer().notNull(),
+  page: integer().notNull(),
+  /** Code points into the page's text, like the layer's word boxes. */
+  start: integer().notNull(),
+  end: integer().notNull(),
+  quote: text().notNull(),
+  note: text(),
+  created_by: text(),
+  created_at: timestamp({ withTimezone: true }).defaultNow().notNull(),
+});

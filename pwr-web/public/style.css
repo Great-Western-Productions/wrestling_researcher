@@ -1174,9 +1174,9 @@ code {
   align-items: start;
 }
 .reader-scan img {
+  display: block;
   width: 100%;
   height: auto;
-  border: 1px solid var(--border);
 }
 .reader-text {
   max-height: calc(100vh - 2rem);
@@ -1198,4 +1198,82 @@ code {
     max-height: none;
     position: static;
   }
+}
+
+/* Facts highlighted on magazine pages (WBK-381) */
+.scan-frame {
+  position: relative;
+  border: 1px solid var(--border);
+}
+.scan-mark {
+  position: absolute;
+  background: rgba(255, 213, 0, 0.4);
+  pointer-events: none;
+}
+.fact-mark {
+  background: rgba(255, 213, 0, 0.55);
+  color: inherit;
+}
+.fact-form {
+  margin: 0 0 1rem;
+  padding: 0.75rem;
+  background: var(--paper-warm);
+  border: 1px solid var(--border-mid);
+}
+.fact-quote {
+  white-space: pre-wrap;
+  font-style: italic;
+  margin: 0 0 0.5rem;
+}
+.fact-form label {
+  display: block;
+  font-family: var(--inter);
+  font-size: 0.85rem;
+}
+.fact-form textarea {
+  display: block;
+  width: 100%;
+  margin-top: 0.25rem;
+  font: inherit;
+  background: var(--paper-soft);
+  border: 1px solid var(--border-mid);
+}
+.fact-buttons {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+.fact-buttons button {
+  padding: 0.3rem 0.9rem;
+  background: var(--burgundy);
+  color: #fff;
+  border: 0;
+  border-radius: 2px;
+  font-family: var(--inter);
+  font-weight: 600;
+  cursor: pointer;
+}
+.fact-buttons button.secondary {
+  background: transparent;
+  color: var(--burgundy);
+  border: 1px solid var(--burgundy);
+}
+.facts {
+  margin-top: 2rem;
+}
+.facts ul {
+  list-style: none;
+  padding: 0;
+}
+.facts li {
+  padding: 0.75rem 0;
+  border-top: 1px solid var(--border);
+}
+.facts blockquote {
+  margin: 0 0 0.25rem;
+  white-space: pre-wrap;
+  font-style: italic;
+}
+.facts p {
+  margin: 0.25rem 0;
 }
