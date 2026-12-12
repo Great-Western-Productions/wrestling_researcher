@@ -1119,3 +1119,83 @@ code {
   font-weight: 400;
   min-height: 1em;
 }
+
+/* Magazine reader (/magazines, WBK-380) */
+.periodical-index {
+  display: flex;
+  gap: 0.25rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+.periodical-group {
+  margin-bottom: 2rem;
+  scroll-margin-top: 1rem;
+}
+.reader-nav {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 0.75rem 0 1rem;
+  font-family: var(--inter);
+}
+.reader-nav a {
+  color: var(--burgundy);
+  text-decoration: underline;
+}
+.reader-jump {
+  display: flex;
+  gap: 0.4rem;
+  align-items: center;
+}
+.reader-jump input {
+  width: 5rem;
+  padding: 0.3rem 0.5rem;
+  border: 1px solid #888;
+  border-radius: 2px;
+  background: var(--paper-soft);
+  font-family: var(--inter);
+  color: var(--ink);
+}
+.reader-jump button {
+  padding: 0.3rem 0.9rem;
+  background: var(--burgundy);
+  color: #fff;
+  border: 0;
+  border-radius: 2px;
+  font-family: var(--inter);
+  font-weight: 600;
+  cursor: pointer;
+}
+.reader {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+.reader-scan img {
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--border);
+}
+.reader-text {
+  max-height: calc(100vh - 2rem);
+  overflow-y: auto;
+  position: sticky;
+  top: 1rem;
+}
+.ocr-text {
+  white-space: pre-wrap;
+  font-family: var(--lora);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+@media (max-width: 800px) {
+  .reader {
+    grid-template-columns: 1fr;
+  }
+  .reader-text {
+    max-height: none;
+    position: static;
+  }
+}

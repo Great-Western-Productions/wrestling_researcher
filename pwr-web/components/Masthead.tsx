@@ -24,6 +24,7 @@ const NAV: Array<{ href: string; label: string; activeWhen: (p: string) => boole
   },
   { href: "/pending", label: "Pending", activeWhen: (p) => p.startsWith("/pending") },
   { href: "/lake", label: "Lake", activeWhen: (p) => p.startsWith("/lake") },
+  { href: "/magazines", label: "Magazines", activeWhen: (p) => p.startsWith("/magazines") },
   { href: "/about", label: "About", activeWhen: (p) => p === "/about" },
 ];
 
