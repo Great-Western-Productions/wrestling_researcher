@@ -1,5 +1,11 @@
 import { describe, expect, it } from "vitest";
-import { issueLabel, pageKey, periodicalName, periodicalOf } from "@/lib/lake/magazines";
+import {
+  issueLabel,
+  layerStamp,
+  pageKey,
+  periodicalName,
+  periodicalOf,
+} from "@/lib/lake/magazines";
 
 describe("periodicalOf", () => {
   it("is the folder under publications/", () => {
@@ -44,5 +50,11 @@ describe("pageKey", () => {
     expect(pageKey("text/54/ocr-20261209T030405", 1, "json")).toBe(
       "text/54/ocr-20261209T030405/0001.json",
     );
+  });
+});
+
+describe("layerStamp", () => {
+  it("is the last part of the layer prefix", () => {
+    expect(layerStamp("text/54/ocr-20261209T030405")).toBe("ocr-20261209T030405");
   });
 });

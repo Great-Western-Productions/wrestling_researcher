@@ -51,6 +51,11 @@ export function issueLabel(issue: string | null): string | null {
   return m && month >= 1 && month <= 12 ? `${MONTHS[month - 1]} ${m[1]}` : issue;
 }
 
+/** The last part of a layer prefix, e.g. "ocr-20261209T030405". */
+export function layerStamp(prefix: string): string {
+  return prefix.slice(prefix.lastIndexOf("/") + 1);
+}
+
 export function pageKey(prefix: string, page: number, ext: "json" | "jpg"): string {
   return `${prefix}/${String(page).padStart(4, "0")}.${ext}`;
 }

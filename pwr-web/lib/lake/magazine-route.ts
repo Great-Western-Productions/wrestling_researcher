@@ -3,11 +3,12 @@
 import { lakeStoreFromEnv } from "@/lake/storage";
 import { getSession } from "@/lib/auth/require-session";
 import { db } from "@/lib/db/client";
-import { pageKey } from "@/lib/lake/magazines";
+import { layerStamp, pageKey } from "@/lib/lake/magazines";
 import { getOcrMagazine } from "@/lib/queries/magazines";
 
 /** Streams one file of page `n` of a magazine's newest OCR layer. */
 export async function streamPage(
+  req: Request,
   params: Promise<{ id: string; n: string }>,
   ext: "jpg" | "json",
 ): Promise<Response> {
@@ -27,8 +28,12 @@ export async function streamPage(
   if (!obj) return new Response("Not found", { status: 404 });
   const headers = new Headers({
     "Content-Type": ext === "jpg" ? "image/jpeg" : "application/json",
-    // A layer's prefix never changes once written; a new run gets a new prefix.
-    "Cache-Control": "private, max-age=86400",
+    // A layer never changes once written, but a newer run moves this URL to a new
+    // layer, so only a URL naming the current layer (?layer=<stamp>) is cached.
+    "Cache-Control":
+      new URL(req.url).searchParams.get("layer") === layerStamp(magazine.layerKey)
+        ? "private, max-age=86400"
+        : "private, no-cache",
   });
   if (obj.contentLength !== null) headers.set("Content-Length", String(obj.contentLength));
   return new Response(obj.body, { headers });

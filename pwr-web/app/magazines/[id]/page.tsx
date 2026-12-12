@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { lakeStoreFromEnv } from "@/lake/storage";
 import { requireSessionOrRedirect } from "@/lib/auth/require-session";
 import { db } from "@/lib/db/client";
-import { countPages, readPage } from "@/lib/lake/magazines";
+import { countPages, layerStamp, readPage } from "@/lib/lake/magazines";
 import { getOcrMagazine } from "@/lib/queries/magazines";
 
 export const dynamic = "force-dynamic";
@@ -87,7 +87,10 @@ export default async function MagazineReaderPage({ params, searchParams }: Props
               <p className="dim">No scan: the page could not be rendered.</p>
             ) : (
               // biome-ignore lint/performance/noImgElement: the scan comes from a route handler, not the image optimizer
-              <img src={`/magazines/${m.id}/pages/${n}/jpg`} alt={`Page ${n}`} />
+              <img
+                src={`/magazines/${m.id}/pages/${n}/jpg?layer=${layerStamp(m.layerKey)}`}
+                alt={`Page ${n}`}
+              />
             )}
           </div>
           <div className="reader-text">

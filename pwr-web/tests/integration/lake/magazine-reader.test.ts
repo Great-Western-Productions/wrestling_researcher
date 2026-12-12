@@ -247,9 +247,9 @@ describe("page routes", () => {
     await getTestDb().delete(lake_objects).where(inArray(lake_objects.id, all));
   });
 
-  async function jpg(id: number | string, n: number | string) {
+  async function jpg(id: number | string, n: number | string, query = "") {
     const { GET } = await import("@/app/magazines/[id]/pages/[n]/jpg/route");
-    return GET(new Request(`http://localhost/magazines/${id}/pages/${n}/jpg`), {
+    return GET(new Request(`http://localhost/magazines/${id}/pages/${n}/jpg${query}`), {
       params: Promise.resolve({ id: String(id), n: String(n) }),
     });
   }
@@ -272,6 +272,15 @@ describe("page routes", () => {
     expect(res.status).toBe(200);
     expect(res.headers.get("content-type")).toBe("image/jpeg");
     expect(Buffer.from(await res.arrayBuffer())).toEqual(JPEG);
+  });
+
+  it("caches a page only when its URL names the current layer", async () => {
+    currentSession = { user: { id: "u1", email: "josh@example.test" } };
+    const current = await jpg(ids.may, 1, "?layer=ocr-20261209T030405");
+    expect(current.headers.get("cache-control")).toBe("private, max-age=86400");
+    const stale = await jpg(ids.may, 1, "?layer=ocr-20261201T000000");
+    expect(stale.headers.get("cache-control")).toBe("private, no-cache");
+    expect((await jpg(ids.may, 1)).headers.get("cache-control")).toBe("private, no-cache");
   });
 
   it("streams a page's JSON, including an unreadable page's reason", async () => {
