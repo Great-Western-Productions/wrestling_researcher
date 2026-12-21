@@ -875,8 +875,9 @@ Commission" (1948), the "Nevada State Boxing Commission" (1966) and the
   each ticket sold for admission to a live professional boxing contest, match
   or exhibition which is held in this state." The money funds grants to
   organizations that promote amateur boxing. Wrestling is not named, and the
-  1989 volumes contain no page with the word "wrestl". The legislature made no
-  change to wrestling regulation in 1989.
+  1989 volumes contain no page with the word "wrestl". The fee did not reach
+  wrestling shows. The one 1989 change that did reach wrestling promoters is
+  the bond amendment in ch. 504, in the entry above.
 - **Source:** https://www.leg.state.nv.us/Statutes/65th/Stats198911.html#Stats198911page2197
   (primary; p. 2197 read).
 - **Status:** verified
