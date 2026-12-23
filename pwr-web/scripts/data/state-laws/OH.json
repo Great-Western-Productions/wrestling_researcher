@@ -1,0 +1,855 @@
+{
+  "state": "OH",
+  "title": "Ohio: laws on pro wrestling, 1868 to 2004",
+  "first_year": 1868,
+  "last_year": 2004,
+  "researched_on": "2026-12-23",
+  "laws": [
+    {
+      "kind": "law",
+      "heading": "1868: Prize-fight act",
+      "short_name": "Prize-fight act",
+      "year_label": "1868",
+      "year_from": 1868,
+      "year_to": null,
+      "citation": "65 Ohio Laws 29 (Rev. Stat. secs. 6888, 6889, 7117 to 7119)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Principals in a prize fight: penitentiary, 1 to 10 years.\n• Backers, trainers, seconds, umpires, assistants, reporters and those who attend: fine of $50 to $500 and jail of 10 days to 3 months.\n• Police: sheriffs, constables, marshals and other officers arrest a person about to fight or in training for one, who may be bound over in $500 to $10,000.\n• Wrestling: not named.",
+      "source_text": "https://archive.org/download/revisedstatutes00ohiogoog/revisedstatutes00ohiogoog_djvu.txt (primary; secs. 6888, 6889, 7117 to 7119 read, Revised Statutes in force January 1, 1890)",
+      "status": "verified_in_part",
+      "status_note": "The provisions were read as codified in the 1890 Revised Statutes, which cite 65 v. 29. The session law was not read, and the year comes from other acts in volume 65 that the same book dates to 1868.",
+      "disagreement": null,
+      "repeal_text": "Still in force in 1931 as General Code sec. 12800, quoted in Fischer v. Cleveland. A sheriff's duty to suppress a prize fight remains as Revised Code sec. 3773.13. The date the offence itself was repealed was not established.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1881: Sunday exhibition ban",
+      "short_name": "Sunday exhibition ban",
+      "year_label": "1881",
+      "year_from": 1881,
+      "year_to": null,
+      "citation": "78 Ohio Laws 126, April 9, 1881 (Rev. Stat. sec. 7032a)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Offence: taking part in or showing a listed entertainment to the public on Sunday, with or without an admission charge.\n• List: includes theatrical and circus performances, sparring exhibitions, variety shows, baseball and ten-pins, \"or other games of similar kind or kinds\".\n• Penalty: fine up to $100, or county jail up to 6 months, or both.\n• Wrestling: not named.",
+      "source_text": "https://archive.org/download/revisedstatutes00ohiogoog/revisedstatutes00ohiogoog_djvu.txt (primary; sec. 7032a and appendix note read)",
+      "status": "verified",
+      "status_note": "Read as codified in the 1890 Revised Statutes. Whether it was applied to wrestling was not established. Later amendments and repeal were not traced.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1888: Sparring and boxing ban with athletic club exception",
+      "short_name": "Sparring and boxing ban with athletic club exception",
+      "year_label": "1888",
+      "year_from": 1888,
+      "year_to": null,
+      "citation": "85 Ohio Laws 204, April 12, 1888 (Rev. Stat. sec. 6890; Gen. Code secs. 12802, 12803)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Offence: agreeing to fight and fighting or boxing at fisticuffs, or engaging in a public sparring or boxing exhibition, with or without gloves.\n• Also liable: those who aid or attend, and owners or lessees who let a building or grounds be used.\n• Penalty: fine up to $250, or jail up to 3 months, or both.\n• Exception: a public gymnasium or athletic club with written permission for the specific purpose from the county sheriff, or from the mayor inside a municipality.\n• Wrestling: not named.",
+      "source_text": "https://archive.org/download/revisedstatutes00ohiogoog/revisedstatutes00ohiogoog_djvu.txt (primary; sec. 6890 and appendix note read)\nhttps://www.ohioattorneygeneral.gov/getattachment/43478688-cf16-45b7-8165-60fc8e4d8fc6/1933-1635.aspx (primary; quotes General Code secs. 12802 and 12803)",
+      "status": "verified",
+      "status_note": "Read as codified. The appendix to the 1890 Revised Statutes says the section was also amended April 14, 1884 (81 v. 203) and \"materially changed\". The 1884 text was not read, so which parts date from 1884 is not known.",
+      "disagreement": null,
+      "repeal_text": "Still in force as General Code secs. 12802 and 12803 in December 1940. The date of repeal was not established. The code index at law.onecle.com lists secs. 3773.09 to 3773.12 as repealed January 1, 1974 and sec. 3773.08 as repealed July 27, 1981, without their text.",
+      "body": null
+    },
+    {
+      "kind": "case",
+      "heading": "1892: Seville v. State",
+      "short_name": "Seville v. State",
+      "year_label": "1892",
+      "year_from": 1892,
+      "year_to": null,
+      "citation": "49 Ohio St. 117 (Ohio, March 2, 1892)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://static.case.law/ohio-st/49/cases/0117-01.json (primary; syllabus read; body searched for wrestling)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "The Ohio Supreme Court upheld an indictment under Revised Statutes sec. 6888 that charged a premeditated fight for prize and reward, and held that it need not negate the athletic club proviso in sec. 6890. The opinion mentions a paper from Nelsonville citizens stating that they meant to form an athletic club \"for the purpose of training in wrestling, boxing and other athletic exercise\". It does not rule on wrestling."
+    },
+    {
+      "kind": "city",
+      "heading": "1896: Columbus prize-fight ordinance",
+      "short_name": "Columbus prize-fight ordinance",
+      "year_label": "1896",
+      "year_from": 1896,
+      "year_to": null,
+      "citation": "Ordinances of the City of Columbus, 1896, sec. 276",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Offence: promoting, engaging in or being concerned in a prize fight, fist fight, dog fight or contest in the city.\n• Penalty: fine of $5 to $100, or up to 30 days in jail, or both.\n• Wrestling: not named here or elsewhere in the scan searched.",
+      "source_text": "https://archive.org/download/ordinancesofcity0000colu_q8k0/ordinancesofcity0000colu_q8k0_djvu.txt (primary; sec. 276 read)",
+      "status": "verified",
+      "status_note": "The year is that of the codification. The adoption date was not found.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "case",
+      "heading": "1901: State ex rel. Sheets v. Hobart",
+      "short_name": "State ex rel. Sheets v. Hobart",
+      "year_label": "1901",
+      "year_from": 1901,
+      "year_to": null,
+      "citation": "8 Ohio N.P. 246 (Hamilton County Common Pleas, 1901)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://static.case.law/ohio-np/8/cases/0246-02.json (primary; syllabus read; body searched for permits and wrestling)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "The attorney general obtained an injunction against the Jeffries and Ruhlin boxing contest planned for Cincinnati on February 15, 1901, for which the mayor had given a permit. The court held that a contest for a prize was a crime even in an athletic club and a public nuisance. Wrestling appears only in the contest rules, which barred it. The case limited what a mayor's permit under sec. 6890 could cover."
+    },
+    {
+      "kind": "city",
+      "heading": "1907: Cleveland ban on boxing contests",
+      "short_name": "Cleveland ban on boxing contests",
+      "year_label": "1907",
+      "year_from": 1907,
+      "year_to": null,
+      "citation": "Ordinances of the City of Cleveland, 1907, sec. 1533",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Offence: engaging in, or aiding, any sparring or boxing match, glove fight, exhibition or contest.\n• Penalty: fine up to $50 for a first offence; up to $100, or 30 days in the workhouse, or both, after that.\n• Wrestling: not named here or elsewhere in the scan searched.",
+      "source_text": "https://archive.org/download/ordinancesofcity00clev/ordinancesofcity00clev_djvu.txt (primary; sec. 1533 read)",
+      "status": "verified",
+      "status_note": "The year is that of the codification. The adoption date was not found.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1924: Cleveland Boxing and Wrestling Commission",
+      "short_name": "Cleveland Boxing and Wrestling Commission",
+      "year_label": "1924",
+      "year_from": 1924,
+      "year_to": null,
+      "citation": "Municipal Code of Cleveland, 1924, sec. 206 and following",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Body: a five-member boxing and wrestling commission is named in 1931, with Arthur Clulee as chairman.\n• Permission: the commission, the mayor and the city manager all approved the July 3, 1931 stadium boxing match, which was to follow the commission's boxing rules.\n• Origin: Mayor Harry L. Davis (1916 to 1919) appointed the city's first boxing commission. When wrestling was added was not found.\n• Discipline: the commission is reported to have suspended Antonino Rocca for missing a show on January 17, 1963.\n• After 1981: the commission no longer regulated professional boxing but kept professional wrestling and amateur boxing.",
+      "source_text": "https://static.case.law/ohio-app/42/cases/0075-01.json (primary; whole findings of fact read)\nhttps://case.edu/ech/articles/b/boxing-wrestling (secondary; commission passages read)\nhttps://legacyofwrestling.com/Cleveland.html (secondary; 1963 entry read)",
+      "status": "verified_in_part",
+      "status_note": "Verified from the 1931 opinion: the commission, its members and its code sections. The first appointment, the 1963 suspension and the position after 1981 each rest on one secondary source. The ordinance text was not read, and the opinion cites the sections as they stood in 1931, so 1924 is the year of the code only.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1928: Newburgh Heights Ordinance 699",
+      "short_name": "Newburgh Heights Ordinance 699",
+      "year_label": "1928",
+      "year_from": 1928,
+      "year_to": null,
+      "citation": "Village of Newburgh Heights Ordinance No. 699, May 1928",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Before May 1928: an ordinance let the mayor appoint an advisory committee as a boxing and wrestling commission. Exhibitions needed a mayor's permit, and the village took a percentage of proceeds.\n• Ordinance 699: council appointed its own members as the Village Boxing and Wrestling Commission, and the mayor had to grant or refuse permits as it ordered.\n• Money: part of gross receipts paid to the village treasury, with guarantees posted. The percentage is not given.\n• Penalty: fine up to $1,000.",
+      "source_text": "https://static.case.law/ohio-app/32/cases/0248-01.json (primary; whole opinion read)",
+      "status": "verified",
+      "status_note": "Read as summarized in the court's opinion, not in the ordinance itself.",
+      "disagreement": "The court of appeals thought the ordinance conflicted with General Code sec. 12803 and doubted that council members could sit on the commission.",
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "case",
+      "heading": "1929: Village of Newburgh Heights v. Tegg",
+      "short_name": "Village of Newburgh Heights v. Tegg",
+      "year_label": "1929",
+      "year_from": 1929,
+      "year_to": null,
+      "citation": "32 Ohio App. 248, 167 N.E. 894 (Ohio Ct. App., Cuyahoga County, April 29, 1929)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://static.case.law/ohio-app/32/cases/0248-01.json (primary; whole opinion read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "The village sued to stop its mayor from issuing boxing and wrestling permits after council had taken that power for itself in Ordinance 699. The court said council could create a boxing and wrestling commission by ordinance, but that sec. 12803 made boxing lawful wherever the mayor gave written permission. It refused to settle a political dispute by injunction and sustained the mayor's demurrer."
+    },
+    {
+      "kind": "case",
+      "heading": "1931: Fischer v. City of Cleveland",
+      "short_name": "Fischer v. City of Cleveland",
+      "year_label": "1931",
+      "year_from": 1931,
+      "year_to": null,
+      "citation": "42 Ohio App. 75 (Ohio Ct. App., Cuyahoga County, June 8, 1931)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://static.case.law/ohio-app/42/cases/0075-01.json (primary; findings of fact and main opinion read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "A taxpayer tried to stop the Schmeling and Stribling boxing match at Cleveland Stadium. The court refused. It held that boxing in a public gymnasium was lawful under General Code sec. 12803 once the mayor gave written permission, and noted that the city's boxing and wrestling commission, set up by ordinance, had also approved."
+    },
+    {
+      "kind": "opinion",
+      "heading": "1933: Attorney General Opinion 1635",
+      "short_name": "Attorney General Opinion 1635",
+      "year_label": "1933",
+      "year_from": 1933,
+      "year_to": null,
+      "citation": "1933 Ohio Op. Att'y Gen. No. 1635, vol. II, p. 1493 (September 27, 1933)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://www.ohioattorneygeneral.gov/getattachment/43478688-cf16-45b7-8165-60fc8e4d8fc6/1933-1635.aspx (primary; syllabus and opinion read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "Attorney General John W. Bricker advised that any charter or non-charter municipality could create boxing or wrestling commissions by ordinance, let them issue permits, and charge a percentage of gross receipts. He wrote that \"there is no provision in the General Code expressly regulating or prohibiting the holding of wrestling exhibitions in this state\", so a city could require a wrestling licence from its commission. Boxing still needed the mayor's written permission under sec. 12803. A mayor could not create a commission or charge a fee under that section alone, and non-charter cities had to pay commission money into the treasury. The request said many municipalities already had such commissions."
+    },
+    {
+      "kind": "city",
+      "heading": "1934 to 1939: Columbus Boxing and Wrestling Commission",
+      "short_name": "Columbus Boxing and Wrestling Commission",
+      "year_label": "1934 to 1939",
+      "year_from": 1934,
+      "year_to": 1939,
+      "citation": null,
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Titles: approved the Earl McCann and Billy Thom match for a world junior middleweight title in April 1934.\n• Discipline: gave Ray Steele a win over Everette Marshall in early 1937, withheld Marshall's pay and suspended Marshall for 90 days for foul tactics.\n• Officers: Alfred E. Ballin was chairman in 1937, and Dr. J.B. Eckstorm was commission physician.\n• 1939: suspended the boxer Paul Dixon indefinitely in May.",
+      "source_text": "https://legacyofwrestling.com/Columbus34.html (secondary; notes citing the Columbus Dispatch read)\nhttps://legacyofwrestling.com/Columbus37.html (secondary; notes citing the Columbus Dispatch read)\nhttps://archive.org/download/circleville-herald-1939-05-10/circleville-herald-1939-05-10_djvu.txt (secondary; Circleville Herald, May 10, 1939, item read)",
+      "status": "verified_in_part",
+      "status_note": "Two independent sources show that the commission existed under this name. The wrestling actions and officers rest on one website, which paraphrases the Columbus Dispatch. The ordinance was not found. The years are those of the reports, not the commission's life.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1936: State admissions tax on gross receipts",
+      "short_name": "State admissions tax on gross receipts",
+      "year_label": "1936",
+      "year_from": 1936,
+      "year_to": null,
+      "citation": "116 Ohio Laws, pt. 2, 353 (Gen. Code sec. 5544-2)",
+      "title_text": null,
+      "effective_text": "December 30, 1936",
+      "provisions": "• Tax: 3 percent of the amounts received for admission to any place, paid by the operator.\n• Before: 1 cent on each 10 cents or fraction, paid by the customer (115 Ohio Laws 657).\n• Base: city commission tax could not be deducted first, per Leader v. Glander.\n• Wrestling: not named, but covered by the words \"any place\".",
+      "source_text": "https://static.case.law/ohio-st/149/cases/0001-01.json (primary; opinion quoting both versions read)",
+      "status": "verified",
+      "status_note": "That the tax reached wrestling is a reading of its general words, not a finding in the opinion.",
+      "disagreement": null,
+      "repeal_text": "Repealed before January 14, 1948, when the opinion says it \"has since been repealed\".",
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1936 to 1959: Cincinnati Boxing and Wrestling Commission",
+      "short_name": "Cincinnati Boxing and Wrestling Commission",
+      "year_label": "1936 to 1959",
+      "year_from": 1936,
+      "year_to": 1959,
+      "citation": null,
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• City tax: tickets in Leader v. Glander carried a Cincinnati boxing commission tax of $5 on each $100 of established price.\n• Discipline: June Byers, Joe Christie and Kola Kwariani were banned for six months in January 1951 for conduct at a show on January 17.\n• Women: the commission considered banning women's matches altogether in 1951. No ban was found.\n• Licences: the commission is reported to have revoked and later restored Dick the Bruiser's licence after a spectator was hurt at Cincinnati Gardens on April 25, 1959.",
+      "source_text": "https://static.case.law/ohio-st/149/cases/0001-01.json (primary; opinion read)\nhttps://legacyofwrestling.com/Cincinnati.html (secondary; 1951 entry read)\nhttps://memoriesofthegardens.blogspot.com/2015/04 (secondary; commission passages read)",
+      "status": "verified_in_part",
+      "status_note": "Verified: the tax, from the opinion. The two websites agree on the commission's name and on its talk of banning women's matches, but may share one press report. The 1951 suspensions and the licence revocation have one source each. The ordinance was not found. The opening year is that of the state tax period in the case, not the commission's founding.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "case",
+      "heading": "1939: Caldwell v. Maupin",
+      "short_name": "Caldwell v. Maupin",
+      "year_label": "1939",
+      "year_from": 1939,
+      "year_to": null,
+      "citation": "61 Ohio App. 161 (Ohio Ct. App., January 23, 1939)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://static.case.law/ohio-app/61/cases/0161-01.json (primary; whole opinion read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "A spectator in the front row at the Toledo Civic Auditorium said a wrestler thrown over the ropes landed on them on November 25, 1937. The trial court dismissed the claim against promoter Clifford C. Maupin. The court of appeals reversed, holding that the petition stated a cause of action because the wrestlers were alleged to be the promoter's employees doing what they were hired to do. No commission or licence is mentioned."
+    },
+    {
+      "kind": "city",
+      "heading": "1939: Toledo Wrestling Commission",
+      "short_name": "Toledo Wrestling Commission",
+      "year_label": "1939",
+      "year_from": 1939,
+      "year_to": null,
+      "citation": null,
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Body: a wrestling commission separate from the boxing commission, with Harold Ramisch as chairman.\n• Proposal: in April 1939 Ramisch asked council for power to license wrestlers, referees and promoters and to suspend rule breakers.\n• City share: 5 percent of the gross of all programs, up to $1,000, was to continue.\n• Terms: three years for members, as proposed.\n• Masks: a newspaper is quoted as saying the commission had an old edict against masked wrestlers.",
+      "source_text": "https://legacyofwrestling.com/ToledoTerritory.html (secondary; 1939 entry read)\nhttps://legacyofwrestling.com/Toledo39.html (secondary; 1939 notes read)",
+      "status": "unverified",
+      "status_note": "Both pages come from one website. The ordinance was not found, and whether council adopted the 1939 proposal is not known.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "opinion",
+      "heading": "1940: Attorney General Opinion 3157",
+      "short_name": "Attorney General Opinion 3157",
+      "year_label": "1940",
+      "year_from": 1940,
+      "year_to": null,
+      "citation": "1940 Ohio Op. Att'y Gen. No. 3157, p. 1098 (December 21, 1940)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://ohioattorneygeneral.gov/getattachment/e0487666-6b44-49aa-9c4a-a28bf077238d/1940-3157.aspx (primary; whole opinion read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "A county sheriff had appointed a five-member commission that supervised boxing and wrestling and took a percentage of the gate. Attorney General Thomas J. Herbert advised that neither General Code sec. 12803 nor any other law let a sheriff appoint such a commission, so it had no authority to permit or supervise matches or to assess fees. The county is not named."
+    },
+    {
+      "kind": "case",
+      "heading": "1948: Leader v. Glander",
+      "short_name": "Leader v. Glander",
+      "year_label": "1948",
+      "year_from": 1948,
+      "year_to": null,
+      "citation": "149 Ohio St. 1 (Ohio, January 14, 1948)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://static.case.law/ohio-st/149/cases/0001-01.json (primary; whole opinion read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "The operator of the Quality Athletic Club in Cincinnati argued that the 3 percent state admissions tax applied only to the established ticket price, before the state tax and the Cincinnati boxing commission tax. The Ohio Supreme Court held that it applied to everything received from patrons except the federal tax. The opinion speaks of exhibitions and does not name wrestling. A secondary source names Ross Leader as a Cincinnati wrestling promoter in 1951; that this is the same person was not confirmed."
+    },
+    {
+      "kind": "law",
+      "heading": "1981: State Boxing Commission act (Senate Bill 60)",
+      "short_name": "State Boxing Commission act (Senate Bill 60)",
+      "year_label": "1981",
+      "year_from": 1981,
+      "year_to": null,
+      "citation": "Senate Bill 60, 114th General Assembly (R.C. 505.93, 3773.31 and following)",
+      "title_text": null,
+      "effective_text": "July 27, 1981",
+      "provisions": "• Agency: a three-member state commission appointed by the governor, which licensed boxers, trainers and promoters.\n• Licence: before 1996, R.C. 3773.32 required a licence and a permit for \"any prize fight or public boxing match or exhibition\". The sentence quoted by the court does not name wrestling.\n• Tax: 5 percent of gross proceeds to the commission under R.C. 3773.54, as a 1996 opinion describes it.\n• Townships: R.C. 505.93 let trustees ban boxing matches in unincorporated areas. It does not name wrestling.\n• Boxers: R.C. 3773.48 bars a financial interest in a boxer competing on premises a person owns or leases.\n• Cities: Cleveland's commission kept professional wrestling.",
+      "source_text": "https://codes.ohio.gov/ohio-revised-code/section-505.93 (primary; 1981 text read)\nhttps://codes.ohio.gov/ohio-revised-code/section-3773.48 (primary; 1981 text read)\nhttps://static.case.law/ohio-app-3d/110/cases/0288-01.json (primary; quotes pre-1996 R.C. 3773.32)\nhttps://case.edu/ech/articles/b/boxing-wrestling (secondary; 1981 passage read)",
+      "status": "verified_in_part",
+      "status_note": "Verified: the bill, its effective date, secs. 505.93 and 3773.48, and the later wording of sec. 3773.32. The session law was not read, so it is an inference, not a finding, that no section of the 1981 act reached wrestling. The commission's makeup and Cleveland's position rest on one secondary source. The quoted wording and tax are as they stood in 1996.",
+      "disagreement": "The Encyclopedia of Cleveland History calls the new body a \"state-wide boxing and wrestling commission\" but says the Cleveland commission stayed in charge of professional wrestling. A search extract of the Chillicothe city code gives October 27, 1981 as the effective date, against July 27, 1981 in the official code. The same extract says the state regulated boxing only in cities that had not created or reaffirmed a city commission by April 15, 1982.",
+      "repeal_text": "Senate Bill 240, effective September 3, 1996, changed the state act and gave it professional wrestling. Not every section of the 1981 act was traced.",
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1982: Cleveland 5 percent wrestling fee",
+      "short_name": "Cleveland 5 percent wrestling fee",
+      "year_label": "1982",
+      "year_from": 1982,
+      "year_to": null,
+      "citation": "Cleveland Codified Ordinances sec. 165.041, Ord. No. 430-82, passed December 13, 1982",
+      "title_text": null,
+      "effective_text": "December 16, 1982",
+      "provisions": "• Wrestling: the holder of a professional wrestling permit pays the city treasurer 5 percent of gross receipts.\n• Exempt: wrestling shows put on by a charity or church.\n• Boxing: a separate 5 percent tax on ticket sales, tied to R.C. 3773.54.",
+      "source_text": "https://codelibrary.amlegal.com/codes/cleveland/latest/cleveland_oh/0-0-0-4499 (not read; the site refuses automated access, and the terms come from a web search extract of this page)",
+      "status": "unverified",
+      "status_note": "Seen only as a search engine's extract. The section itself must be read before it is relied on.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "case",
+      "heading": "1996: Ohio State Boxing Commission v. Adore, Ltd.",
+      "short_name": "Ohio State Boxing Commission v. Adore, Ltd.",
+      "year_label": "1996",
+      "year_from": 1996,
+      "year_to": null,
+      "citation": "110 Ohio App. 3d 288, 673 N.E.2d 1016 (Ohio Ct. App., 9th Dist., April 10, 1996)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://static.case.law/ohio-app-3d/110/cases/0288-01.json (primary; whole opinion read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "The state commission sought to stop an unlicensed Toughman Contest at Cuyahoga Falls. The court held that it was a prize fight and a boxing match under R.C. 3773.32. Wrestling was not at issue. The opinion matters here because it quotes the licensing sentence as it stood before Senate Bill 240, with boxing and prize fights as its only subjects."
+    },
+    {
+      "kind": "law",
+      "heading": "1996: Ohio Athletic Commission act (Senate Bill 240)",
+      "short_name": "Ohio Athletic Commission act (Senate Bill 240)",
+      "year_label": "1996",
+      "year_from": 1996,
+      "year_to": null,
+      "citation": "Senate Bill 240, 121st General Assembly (R.C. 3773.31 to 3773.57)",
+      "title_text": null,
+      "effective_text": "September 3, 1996",
+      "provisions": "• Agency: created the Ohio Athletic Commission, which replaced the State Boxing Commission.\n• Definition: \"public boxing or wrestling match or exhibition\" includes professional wrestling. The separate term \"public boxing match or exhibition\" excludes it.\n• Sham matches: banned \"unless the sport is professional wrestling\".\n• Age: no one under 18 may take part in a boxing or wrestling match.\n• Betting: barred at boxing and wrestling events.\n• Tax: the 5 percent gross proceeds tax applies to boxing, not to professional wrestling.\n• Bond: wrestling promoters are exempt from the $1,000 tax bond.\n• Tickets: price must be printed and advertised, and sales may not exceed capacity.\n• Exempt: school, college and listed amateur wrestling.",
+      "source_text": "https://codes.ohio.gov/ohio-revised-code/section-3773.31 (primary; 1996 text read)\nhttps://codes.ohio.gov/ohio-revised-code/section-3773.46 (primary; 1996 text read)\nhttps://codes.ohio.gov/ohio-revised-code/section-3773.49 (primary; 1996 text read)\nhttps://codes.ohio.gov/ohio-revised-code/section-3773.50 (primary; 1996 text read)\nhttps://codes.ohio.gov/ohio-revised-code/section-3773.54 (primary; 1996 text read)\nhttps://www.lsc.ohio.gov/assets/legislation/126/hb66/en/files/hb66-ath-greenbook-as-enrolled-126th-general-assembly.pdf (primary; creation by S.B. 240)\nhttps://lsc.ohio.gov/assets/organizations/legislative-service-commission/files/ga-135-ath-ohio-athletic-commision.pdf (primary; replacement of the State Boxing Commission)",
+      "status": "verified",
+      "status_note": "Only sections whose official text still dates from September 3, 1996 are used. Sections amended later, among them licensing, fees and the promoter's bond, were not read in their 1996 form. The enrolled bill was not read, so it is not shown line by line which wrestling terms were new.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "opinion",
+      "heading": "2004: Attorney General Opinion 2004-009",
+      "short_name": "Attorney General Opinion 2004-009",
+      "year_label": "2004",
+      "year_from": 2004,
+      "year_to": null,
+      "citation": "2004 Ohio Op. Att'y Gen. No. 2004-009 (March 19, 2004)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://ohioattorneygeneral.gov/getattachment/8edc10ce-0105-4c3e-a3dd-3672f79801b3/2004-009.aspx (primary; whole opinion read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "Attorney General Jim Petro advised that a person who conducts a public boxing or wrestling match must comply with R.C. 3773.31 to 3773.57 even when the contestants are unpaid, unless a listed exception applies. The opinion quotes R.C. 3773.32 as requiring a licence and a permit for a professional wrestling match. It also describes a promoter's bond of at least $5,000 and notes that the state may not issue a permit where a city or township bans such matches."
+    }
+  ],
+  "regulators": [
+    {
+      "body": "City boxing and wrestling commissions",
+      "years_text": "1920s to 1980s, dates vary by city",
+      "from_year": null,
+      "to_year": null,
+      "parent_agency": "City or village government",
+      "reach": "Wrestling inside each municipality. Commissions were found for Cleveland, Newburgh Heights, Cincinnati, Columbus and Toledo.",
+      "source_text": "https://www.ohioattorneygeneral.gov/getattachment/43478688-cf16-45b7-8165-60fc8e4d8fc6/1933-1635.aspx (primary; many municipalities had them by 1933)"
+    },
+    {
+      "body": "Cleveland Boxing and Wrestling Commission",
+      "years_text": "In being by 1931, still in charge of wrestling after 1981",
+      "from_year": null,
+      "to_year": null,
+      "parent_agency": "City of Cleveland",
+      "reach": "Boxing and wrestling. After 1981, professional wrestling and amateur boxing only.",
+      "source_text": "https://static.case.law/ohio-app/42/cases/0075-01.json (primary; findings of fact)\nhttps://case.edu/ech/articles/b/boxing-wrestling (secondary)"
+    },
+    {
+      "body": "Ohio State Boxing Commission",
+      "years_text": "1981 to 1996",
+      "from_year": 1981,
+      "to_year": 1996,
+      "parent_agency": null,
+      "reach": "Prize fights and boxing. No wrestling power was found.",
+      "source_text": "https://static.case.law/ohio-app-3d/110/cases/0288-01.json (primary; quotes R.C. 3773.32)\nhttps://case.edu/ech/articles/b/boxing-wrestling (secondary)"
+    },
+    {
+      "body": "Ohio Athletic Commission",
+      "years_text": "1996 to present",
+      "from_year": 1996,
+      "to_year": null,
+      "parent_agency": null,
+      "reach": "Boxing, professional wrestling, karate, kick boxing and tough man contests; later mixed martial arts.",
+      "source_text": "https://codes.ohio.gov/ohio-revised-code/section-3773.33 (primary; current text)\nhttps://codes.ohio.gov/ohio-revised-code/section-3773.31 (primary; 1996 text)"
+    }
+  ],
+  "sources": [
+    {
+      "ref": "https://archive.org/download/revisedstatutes00ohiogoog/revisedstatutes00ohiogoog_djvu.txt",
+      "description": "Revised Statutes of Ohio, laws in force January 1, 1890",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes"
+    },
+    {
+      "ref": "https://codes.ohio.gov/ohio-revised-code/section-505.93",
+      "description": "Ohio Revised Code sec. 505.93",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes"
+    },
+    {
+      "ref": "https://codes.ohio.gov/ohio-revised-code/section-3773.13",
+      "description": "Ohio Revised Code sec. 3773.13",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes"
+    },
+    {
+      "ref": "https://codes.ohio.gov/ohio-revised-code/section-3773.31",
+      "description": "Ohio Revised Code sec. 3773.31",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes"
+    },
+    {
+      "ref": "https://codes.ohio.gov/ohio-revised-code/section-3773.32",
+      "description": "Ohio Revised Code sec. 3773.32",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes"
+    },
+    {
+      "ref": "https://codes.ohio.gov/ohio-revised-code/section-3773.33",
+      "description": "Ohio Revised Code sec. 3773.33",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes"
+    },
+    {
+      "ref": "https://codes.ohio.gov/ohio-revised-code/section-3773.46",
+      "description": "Ohio Revised Code sec. 3773.46",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes"
+    },
+    {
+      "ref": "https://codes.ohio.gov/ohio-revised-code/section-3773.48",
+      "description": "Ohio Revised Code sec. 3773.48",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes"
+    },
+    {
+      "ref": "https://codes.ohio.gov/ohio-revised-code/section-3773.49",
+      "description": "Ohio Revised Code sec. 3773.49",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes"
+    },
+    {
+      "ref": "https://codes.ohio.gov/ohio-revised-code/section-3773.50",
+      "description": "Ohio Revised Code sec. 3773.50",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes"
+    },
+    {
+      "ref": "https://codes.ohio.gov/ohio-revised-code/section-3773.54",
+      "description": "Ohio Revised Code sec. 3773.54",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes"
+    },
+    {
+      "ref": "https://law.onecle.com/ohio/title-37/chapter-3773/index.html",
+      "description": "Index of R.C. chapter 3773 with dates of repealed sections",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes"
+    },
+    {
+      "ref": "https://www.ohioattorneygeneral.gov/getattachment/43478688-cf16-45b7-8165-60fc8e4d8fc6/1933-1635.aspx",
+      "description": "1933 Attorney General Opinion 1635",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Opinions"
+    },
+    {
+      "ref": "https://ohioattorneygeneral.gov/getattachment/e0487666-6b44-49aa-9c4a-a28bf077238d/1940-3157.aspx",
+      "description": "1940 Attorney General Opinion 3157",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Opinions"
+    },
+    {
+      "ref": "https://ohioattorneygeneral.gov/getattachment/8edc10ce-0105-4c3e-a3dd-3672f79801b3/2004-009.aspx",
+      "description": "2004 Attorney General Opinion 2004-009",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Opinions"
+    },
+    {
+      "ref": "https://static.case.law/ohio-st/49/cases/0117-01.json",
+      "description": "Seville v. State, 1892",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Cases"
+    },
+    {
+      "ref": "https://static.case.law/ohio-np/8/cases/0246-02.json",
+      "description": "State ex rel. Sheets v. Hobart, 1901",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Cases"
+    },
+    {
+      "ref": "https://static.case.law/ohio-app/32/cases/0248-01.json",
+      "description": "Newburgh Heights v. Tegg, 1929",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Cases"
+    },
+    {
+      "ref": "https://static.case.law/ohio-app/42/cases/0075-01.json",
+      "description": "Fischer v. Cleveland, 1931",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Cases"
+    },
+    {
+      "ref": "https://static.case.law/ohio-app/61/cases/0161-01.json",
+      "description": "Caldwell v. Maupin, 1939",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Cases"
+    },
+    {
+      "ref": "https://static.case.law/ohio-st/149/cases/0001-01.json",
+      "description": "Leader v. Glander, 1948",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Cases"
+    },
+    {
+      "ref": "https://static.case.law/ohio-app-3d/110/cases/0288-01.json",
+      "description": "Ohio State Boxing Commission v. Adore, 1996",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Cases"
+    },
+    {
+      "ref": "https://archive.org/download/ordinancesofcity0000colu_q8k0/ordinancesofcity0000colu_q8k0_djvu.txt",
+      "description": "Ordinances of the City of Columbus, 1896",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Cities"
+    },
+    {
+      "ref": "https://archive.org/download/ordinancesofcity00clev/ordinancesofcity00clev_djvu.txt",
+      "description": "Ordinances of the City of Cleveland, 1907",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Cities"
+    },
+    {
+      "ref": "https://case.edu/ech/articles/b/boxing-wrestling",
+      "description": "Encyclopedia of Cleveland History, Boxing and Wrestling",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Cities"
+    },
+    {
+      "ref": "https://legacyofwrestling.com/Cleveland.html",
+      "description": "Legacy of Wrestling page: Cleveland",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Cities"
+    },
+    {
+      "ref": "https://legacyofwrestling.com/Cincinnati.html",
+      "description": "Legacy of Wrestling page: Cincinnati",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Cities"
+    },
+    {
+      "ref": "https://legacyofwrestling.com/Columbus30.html",
+      "description": "Legacy of Wrestling page: Columbus30",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Cities"
+    },
+    {
+      "ref": "https://legacyofwrestling.com/AlHaft.html",
+      "description": "Legacy of Wrestling page: AlHaft",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Cities"
+    },
+    {
+      "ref": "https://legacyofwrestling.com/Columbus34.html",
+      "description": "Legacy of Wrestling page: Columbus34",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Cities"
+    },
+    {
+      "ref": "https://legacyofwrestling.com/Columbus37.html",
+      "description": "Legacy of Wrestling page: Columbus37",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Cities"
+    },
+    {
+      "ref": "https://legacyofwrestling.com/ToledoTerritory.html",
+      "description": "Legacy of Wrestling page: ToledoTerritory",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Cities"
+    },
+    {
+      "ref": "https://legacyofwrestling.com/Toledo39.html",
+      "description": "Legacy of Wrestling page: Toledo39",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Cities"
+    },
+    {
+      "ref": "https://memoriesofthegardens.blogspot.com/2015/04",
+      "description": "Memories of the Gardens blog, April 2015, on Cincinnati Gardens",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Cities"
+    },
+    {
+      "ref": "https://lsc.ohio.gov/assets/organizations/legislative-service-commission/files/ga-135-ath-ohio-athletic-commision.pdf",
+      "description": "Legislative Service Commission report on the Ohio Athletic Commission",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Agency"
+    },
+    {
+      "ref": "https://www.lsc.ohio.gov/assets/legislation/126/hb66/en/files/hb66-ath-greenbook-as-enrolled-126th-general-assembly.pdf",
+      "description": "Legislative Service Commission budget analysis, H.B. 66",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Agency"
+    },
+    {
+      "ref": "https://codelibrary.amlegal.com/codes/cleveland/latest/cleveland_oh/0-0-0-4499",
+      "description": "Cleveland Codified Ordinances sec. 165.041. The site returned 403; only a search extract was seen",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Cities"
+    },
+    {
+      "ref": "https://codelibrary.amlegal.com/codes/chillicothe/latest/chillicothe_oh/0-0-0-16991",
+      "description": "Chillicothe Codified Ordinances ch. 705, note on Senate Bill 60. The site returned 403; only a search extract was seen",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Cities"
+    },
+    {
+      "ref": "https://codelibrary.amlegal.com/codes/lorain/latest/lorain_oh/0-0-0-11125",
+      "description": "Lorain Codified Ordinances, boxing and wrestling. The site returned 403",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Cities"
+    },
+    {
+      "ref": "https://codelibrary.amlegal.com/codes/elyria/latest/elyria_oh/0-0-0-76945",
+      "description": "Elyria Codified Ordinances, boxing and wrestling. The site returned 403",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Cities"
+    },
+    {
+      "ref": "https://boxrec.com/wiki/index.php/USA:_Ohio_Laws",
+      "description": "BoxRec chronology of Ohio boxing law. The site refused automated access",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes"
+    },
+    {
+      "ref": "https://www.legislature.ohio.gov/legislation/121/sb240",
+      "description": "Legislature page for Senate Bill 240, 121st General Assembly. The site returned 403",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes"
+    },
+    {
+      "ref": "https://archive.org/download/circleville-herald-1939-05-10/circleville-herald-1939-05-10_djvu.txt",
+      "description": "Circleville Herald, May 10, 1939, item on the Columbus commission",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Cities"
+    },
+    {
+      "ref": "https://archive.org/download/marion-star-1953-08-17/marion-star-1953-08-17_djvu.txt",
+      "description": "Marion Star, August 17, 1953, item on the Ohio Boxing and Wrestling Commission",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Cities"
+    },
+    {
+      "ref": "https://archive.org/download/circleville-herald-1955-07-11/circleville-herald-1955-07-11_djvu.txt",
+      "description": "Circleville Herald, July 11, 1955, item on the Ohio Boxing and Wrestling Commission",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Cities"
+    },
+    {
+      "ref": "https://archive.org/download/east-liverpool-review-1933-01-18/east-liverpool-review-1933-01-18_djvu.txt",
+      "description": "East Liverpool Review, January 18, 1933, item on the Cleveland commission",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Cities"
+    }
+  ],
+  "notes": [
+    {
+      "section": "overview",
+      "heading": null,
+      "body": "Ohio had no state law on professional wrestling for most of the period. State law banned prize fights and public boxing outside permitted athletic clubs, and the attorney general wrote in 1933 that nothing in the General Code regulated or prohibited wrestling. Cities filled the gap with their own boxing and wrestling commissions, which issued permits and took a share of the gate. A state boxing commission began in 1981, but the text found names boxing only. The state act effective September 3, 1996 covers professional wrestling. The 1981 session law, the enrolled 1996 bill and nearly all city ordinances could not be read."
+    },
+    {
+      "section": "regulators",
+      "heading": "No state commission before 1981",
+      "body": "The 1933 and 1940 attorney general opinions describe only municipal commissions, mayors and sheriffs, and the Encyclopedia of Cleveland History dates the first statewide commission to July 1981. The Legacy of Wrestling pages for Columbus 1930 and Al Haft mention an Ohio State Boxing Commission and an Ohio State Athletic Commission around 1930 and 1931. No law creating either was found, and the names may refer to a city body. Newspapers of 1953 and 1955 report officers of an Ohio Boxing and Wrestling Commission from Toledo, Youngstown, Mansfield, Marion, Cincinnati and Cleveland, and in January 1933 the Cleveland commission joined an Ohio Boxing Association. These look like associations of city commissions, which is an inference. Sources: https://archive.org/download/marion-star-1953-08-17/marion-star-1953-08-17_djvu.txt, https://archive.org/download/circleville-herald-1955-07-11/circleville-herald-1955-07-11_djvu.txt, https://archive.org/download/east-liverpool-review-1933-01-18/east-liverpool-review-1933-01-18_djvu.txt."
+    },
+    {
+      "section": "open_question",
+      "heading": "Did the 1981 act touch wrestling?",
+      "body": "The session law of Senate Bill 60 was not found online. No Ohio session laws or annotated code for 1981 to 1996 were found on archive.org. The sections and quotations read name boxing only, and Cleveland's commission kept wrestling. The full 1981 text is needed to settle it."
+    },
+    {
+      "section": "open_question",
+      "heading": "What the 1996 bill changed",
+      "body": "The enrolled text of Senate Bill 240 was not reached, so the wrestling language it added has not been compared with the law it replaced. The 1996 licence fee and permit fee for wrestling were not found."
+    },
+    {
+      "section": "open_question",
+      "heading": "City ordinances",
+      "body": "Searches were run for Cleveland, Columbus, Cincinnati, Toledo, Dayton, Akron, Canton, Youngstown, Lorain, Elyria and Barberton. Current codes for several of these cities sit on a site that refuses automated access. Search extracts show wrestling chapters in Cleveland, Lorain (3 percent of gross receipts), Elyria and Barberton, without adoption dates. No wrestling ordinance text was found for Columbus, Cincinnati, Toledo, Dayton, Akron, Canton or Youngstown. A full-text search of archive.org found newspaper mentions of the Cleveland, Columbus and Toledo commissions but no ordinance text later than the Columbus book of 1896 and the Cleveland book of 1907."
+    },
+    {
+      "section": "open_question",
+      "heading": "Dayton",
+      "body": "A search extract from BoxRec says the Dayton and Montgomery County boxing commissions merged in 1936. The page could not be read, and nothing found shows that the body governed wrestling."
+    },
+    {
+      "section": "open_question",
+      "heading": "Repeal of the boxing ban",
+      "body": "General Code secs. 12800 to 12803 were in force into the 1930s or 1940s. Their Revised Code numbers after 1953 and the dates of repeal were not confirmed."
+    },
+    {
+      "section": "open_question",
+      "heading": "Women's wrestling",
+      "body": "One website says Cincinnati's commission discussed a ban on women's matches in 1951 and a second says it considered one. Whether any Ohio city or the state adopted a ban was not established."
+    },
+    {
+      "section": "bills",
+      "heading": null,
+      "body": "No failed or vetoed Ohio bill on wrestling was found. Two searches were run for proposals from the 1930s to the 1970s. A search extract from BoxRec mentions a 1913 bill to legalize boxing that passed the lower house; its outcome and any wrestling terms are unknown."
+    },
+    {
+      "section": "rules",
+      "heading": null,
+      "body": "No wrestling rules from before 1990 were found in text. The state's present wrestling rules, Ohio Administrative Code chapter 3773-8, took effect July 1, 2010 and fall outside this period."
+    }
+  ]
+}

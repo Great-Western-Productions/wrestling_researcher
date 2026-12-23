@@ -1,0 +1,928 @@
+{
+  "state": "KY",
+  "title": "Kentucky: laws on pro wrestling, 1869 to 1990",
+  "first_year": 1869,
+  "last_year": 1990,
+  "researched_on": "2026-12-23",
+  "laws": [
+    {
+      "kind": "law",
+      "heading": "1869: Prize fight act",
+      "short_name": "Prize fight act",
+      "year_label": "1869",
+      "year_from": 1869,
+      "year_to": null,
+      "citation": "1869 act; later Ky. Stat. secs. 1284 to 1290; recodified 1942 as KRS 229.020 and 229.030",
+      "title_text": "an act to prevent Prize-fighting and training for Prize-fighting in this Commonwealth",
+      "effective_text": null,
+      "provisions": "• Prize fights, by the summary of the 1869 act: anyone who fought a prize fight, or fought for a bet, wager or stakes, could be fined up to $1,000 and imprisoned for up to one year.\n• Prize fights, by the 1899 statutes: a fine of $1,000 and six months in the county jail (sec. 1284).\n• Seconds, those who helped arrange a fight, landholders who allowed one, and trainers, by the 1899 statutes: a fine of $500 and three months in the county jail (secs. 1285, 1287 and 1288).\n• Bettors and willing spectators, by the 1899 statutes: a fine of $100 (sec. 1286).\n• Deaths: if a fighter died, the opponent and the others involved were guilty of manslaughter, with two to ten years in prison.\n• Officers: judges, mayors, sheriffs and other officers had to suppress a fight they knew of. One who willfully failed was fined $500 and forfeited the office (sec. 1289, as quoted in 1903).\n• Wrestling: not named in either source read.",
+      "source_text": "https://apps.legislature.ky.gov/LegislativeMoments/moments06RS/26_web_leg_moments.htm (secondary; Kentucky Historical Society summary on the legislature's site)\nhttps://static.case.law/ky/116/cases/0212-01.json (primary; 1903 report, prints secs. 1284 to 1289 of the 1899 statutes in the argument of counsel)\nhttps://apps.legislature.ky.gov/law/statutes/statute.aspx?id=10767 (primary; KRS 229.020 history note)\nhttps://apps.legislature.ky.gov/law/statutes/statute.aspx?id=10769 (primary; KRS 229.030 history note)",
+      "status": "verified_in_part",
+      "status_note": "The 1899 penalties were read in the statute text printed with the 1903 case. The 1869 date and that act's own penalties rest on one secondary summary. The session act was not read.",
+      "disagreement": "The summary of the 1869 act gives a fine of up to $1,000 and up to one year. The 1899 text gives $1,000 and six months in the county jail. The lawyers in the 1903 case called the offence a felony, one of them with time in the penitentiary, but the text they printed says county jail.",
+      "repeal_text": "KRS 229.020 and 229.030, which carried the prize-fight sections, were repealed by 1964 Ky. Acts ch. 170, sec. 26.",
+      "body": null
+    },
+    {
+      "kind": "case",
+      "heading": "1903: Commonwealth v. McGovern",
+      "short_name": "Commonwealth v. McGovern",
+      "year_label": "1903",
+      "year_from": 1903,
+      "year_to": null,
+      "citation": "116 Ky. 212 (June 20, 1903)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://static.case.law/ky/116/cases/0212-01.json (primary)",
+      "status": "verified",
+      "status_note": "The first half of the opinion and the ruling were read in the reporter scan. Included because it shows how the prize-fight ban was applied to ticketed ring shows before 1920.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "The state sued to stop the Terry McGovern and Young Corbett fight set for September 22, 1902 at the Auditorium in Louisville. The Court of Appeals held that a gloved contest under Queensberry rules was a prize fight, that an equal split of the purse did not change this, and that a court could stop the event by injunction as a public nuisance. Three judges dissented. The opinion does not deal with wrestling."
+    },
+    {
+      "kind": "city",
+      "heading": "1915: Lexington boxing and wrestling licence",
+      "short_name": "Lexington boxing and wrestling licence",
+      "year_label": "1915",
+      "year_from": 1915,
+      "year_to": null,
+      "citation": "Revised Ordinances of the City of Lexington, Ky. (1915), ch. 7, licence list items 5 and 6, p. 58",
+      "title_text": null,
+      "effective_text": "The adopting ordinance passed June 4, 1915 declared the revision in force on May 1, 1915.",
+      "provisions": "• Clubs: an athletic club that held boxing and wrestling contests with paid admission owed $100 a year.\n• Single shows: boxing or wrestling bouts, contests or tournaments with paid admission owed $10 a performance, unless the club or person had paid the $100 annual fee.",
+      "source_text": "https://archive.org/details/revisedordinance00lexi (primary; p. 58 and adopting ordinance read in full text)",
+      "status": "verified",
+      "status_note": "The year is that of the revision. When the two licence items were first enacted was not found.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1919: Louisville wrestling exhibition licence",
+      "short_name": "Louisville wrestling exhibition licence",
+      "year_label": "1919",
+      "year_from": 1919,
+      "year_to": null,
+      "citation": "Louisville licence ordinance approved June 5, 1919, sec. 108; 1919 Compilation of General Ordinances, p. 369",
+      "title_text": null,
+      "effective_text": "In force from its passage; approved June 5, 1919.",
+      "provisions": "• Licence: \"License for each exhibition of wrestling or wrestling matches shall be $200.00.\"\n• Where paid: into the city's Sinking Fund.\n• Late payment: a penalty of 5 percent a month on the licence due.\n• Fine: $5 to $100 for each offence where no other fine was set (sec. 128).",
+      "source_text": "https://archive.org/details/cu31924030540524 (primary; secs. 108, 124, 128 and 132 read in full text)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Replaced by the 1920 licence ordinance, which kept the same $200 fee.",
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1920: Louisville wrestling licence renewed",
+      "short_name": "Louisville wrestling licence renewed",
+      "year_label": "1920",
+      "year_from": 1920,
+      "year_to": null,
+      "citation": "Louisville licence ordinance approved June 25, 1920, sec. 93; Supplement to the 1919 Compilation, p. 1296",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Licence: $200 for each wrestling exhibition or match, as in 1919.\n• Theatres: a separate licence ordinance in the same supplement let theatres with a yearly licence hold other shows with no special licence, but not shows \"relating to boxing, sparring or wrestling\" (sec. 5).\n• Boxing clubs: an ordinance approved April 20, 1921 set a $500 yearly licence for clubs that held boxing, sparring or like contests. It does not name wrestling.",
+      "source_text": "https://archive.org/details/supplementtonine9582loui (primary; sec. 93, theatre section and the 1921 boxing club ordinance read in full text)",
+      "status": "verified_in_part",
+      "status_note": "The fees and the quoted words were read. The scan of sec. 93 is poor and the approval date is taken from the end of the ordinance that contains it. How long the $200 fee lasted was not found.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1920: State Athletic Board of Control act",
+      "short_name": "State Athletic Board of Control act",
+      "year_label": "1920",
+      "year_from": 1920,
+      "year_to": null,
+      "citation": "1920 Ky. Acts ch. 155, p. 666; later Ky. Stat. secs. 1290a-1 to 1290a-16",
+      "title_text": "An Act to establish an Athletic Board of Control and prescribing the duties and power of same and to license and regulate the giving or holding of boxing or sparring contests or exhibitions, in this State, providing for the payment of a tax and license, and prohibiting any betting or gaming at any such contest, and providing of penalty for violation of this act",
+      "effective_text": null,
+      "provisions": "• Board: created the State Athletic Board of Control, three members appointed by the governor, with a secretary chosen by the board.\n• Boxing: licensed, taxed and regulated boxing and sparring matches or exhibitions.\n• Wrestling: not covered. The Court of Appeals said in 1933 that neither the title nor the body of the act mentions it.\n• Money: expenses were capped at $5,000 a year and the rest went to the school fund (sec. 13).\n• Betting: the title says the act barred betting or gaming at the contests.",
+      "source_text": "https://static.case.law/ky/249/cases/0358-01.json (primary; 1933 opinion quoting the title and describing the body)\nhttps://static.case.law/ky/285/cases/0795-01.json (primary; 1941 opinion quoting sec. 13)",
+      "status": "verified_in_part",
+      "status_note": "The title, the scope, the board's makeup and sec. 13 were read in two Court of Appeals opinions. The session act was not read, so the fees and tax rate are not known.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1928: Wrestling amendment, held void in 1933",
+      "short_name": "Wrestling amendment, held void in 1933",
+      "year_label": "1928",
+      "year_from": 1928,
+      "year_to": null,
+      "citation": "1928 Ky. Acts ch. 153",
+      "title_text": "An Act to amend and re-enact Sections 1290a-3, 1290a-6, 1290a-8, 1290a-9 and 1290a-15 of an act entitled State Athletic Board of Control, being Chapter 155 of an act approved March, 1920, Carroll's Kentucky Statutes, 6th edition, 1922 Baldwin's Blue Book.",
+      "effective_text": null,
+      "provisions": "• Purpose: put wrestling matches and exhibitions under the State Athletic Board of Control on the same terms as boxing and sparring.\n• Method: added the words \"wrestling match\" or \"wrestling matches\" after \"sparring match\" or \"sparring matches\" in secs. 3, 8, 9 and 15 of the 1920 act.\n• Fate: held invalid on May 23, 1933 because the title gave no notice that the act dealt with wrestling.",
+      "source_text": "https://static.case.law/ky/249/cases/0358-01.json (primary; opinion quoting the title and describing the text)\nhttps://slamwrestling.net/archive/the-mystery-of-the-derby-eve-wrestling-ticket/ (secondary; background)",
+      "status": "verified",
+      "status_note": "Read through the opinion that struck it down. The session act was not read.",
+      "disagreement": "John Cosper writes that the amendment spoke only of \"sparring and boxing\" and that the board argued wrestling was a form of sparring. The Court of Appeals says the amendment inserted the word wrestling and that the fault lay in its title.",
+      "repeal_text": "Held unconstitutional in State Athletic Board of Control v. Blake Amusement Co., 249 Ky. 358 (1933).",
+      "body": null
+    },
+    {
+      "kind": "case",
+      "heading": "1933: State Athletic Board of Control v. Blake Amusement Co.",
+      "short_name": "State Athletic Board of Control v. Blake Amusement Co.",
+      "year_label": "1933",
+      "year_from": 1933,
+      "year_to": null,
+      "citation": "249 Ky. 358, 60 S.W.2d 950 (May 23, 1933)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://static.case.law/ky/249/cases/0358-01.json (primary)\nhttps://slamwrestling.net/archive/the-mystery-of-the-derby-eve-wrestling-ticket/ (secondary; background on the promoter)",
+      "status": "verified",
+      "status_note": "The opinion was read in full. The 1931 trial court history comes from one secondary article.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "The Court of Appeals struck down the 1928 act that had put wrestling under the State Athletic Board of Control. Section 51 of the Kentucky constitution requires a law's subject to be expressed in its title, and the 1928 title named only section numbers of a boxing act. The court said the body \"introduces an entirely new subject\". The ruling ended the board's power over wrestling until the law was changed. According to John Cosper, Louisville promoter C.B. Blake had refused in 1931 to renew his licence and had already won in the trial court before Judge John Marshall."
+    },
+    {
+      "kind": "law",
+      "heading": "1934: Athletic board act amended",
+      "short_name": "Athletic board act amended",
+      "year_label": "1934",
+      "year_from": 1934,
+      "year_to": null,
+      "citation": "1934 Ky. Acts ch. 26, p. 109; Ky. Stat. secs. 1290a-1 to 1290a-16 (Baldwin's 1936 revision)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Amended the 1920 State Athletic Board of Control act and kept the $5,000 yearly limit on expenses.\n• Wrestling: the text was not found. John Cosper writes that within a few years of the 1933 ruling a new law governed both boxing and wrestling without ambiguity, and that Blake fought it and lost. This act may be that law.\n• Money: a 1934 special session act (ch. 2, sec. 14-B) sent the board's fees to the state general fund each month and gave the board $4,000 to operate.",
+      "source_text": "https://static.case.law/ky/285/cases/0795-01.json (primary; 1941 opinion citing chapter, page and effect)\nhttps://slamwrestling.net/archive/the-mystery-of-the-derby-eve-wrestling-ticket/ (secondary; new law on wrestling, act not named)",
+      "status": "verified_in_part",
+      "status_note": "The citation and the money rules were read in a Court of Appeals opinion. That this act added wrestling is an inference and is not verified.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1936: Transfer to Department of Business Regulation",
+      "short_name": "Transfer to Department of Business Regulation",
+      "year_label": "1936",
+      "year_from": 1936,
+      "year_to": null,
+      "citation": "1936 (1st Extra. Sess.) Ky. Acts ch. 1, sec. 113; Ky. Stat. sec. 4618-113",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Moved the work of the athletic board to the new Department of Business Regulation.\n• One director, under the head of that department, took the place of the three-member board. The unit was called the Division of Athletic Control.",
+      "source_text": "https://static.case.law/ky/285/cases/0795-01.json (primary; 1941 opinion describing sec. 113)\nhttps://static.case.law/sw2d/307/cases/0920-01.json (primary; 1957 opinion on the division's name)",
+      "status": "verified",
+      "status_note": "Read through two Court of Appeals opinions, not in the session act.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "case",
+      "heading": "1941: Mattingly v. Kirtley",
+      "short_name": "Mattingly v. Kirtley",
+      "year_label": "1941",
+      "year_from": 1941,
+      "year_to": null,
+      "citation": "285 Ky. 795 (March 21, 1941)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://static.case.law/ky/285/cases/0795-01.json (primary)",
+      "status": "verified",
+      "status_note": "Read in the reporter scan. Used here for the history of the agency.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "The director of athletic control sued the head of the Department of Business Regulation to settle how much the division could spend. The Court of Appeals held that the $6,500 yearly appropriation made in 1940 replaced the $5,000 limit in the 1920 act. The opinion traces the athletic board from 1920 through the 1934 amendment and the 1936 transfer. It does not mention wrestling."
+    },
+    {
+      "kind": "law",
+      "heading": "1942: Kentucky Revised Statutes chapter 229",
+      "short_name": "Kentucky Revised Statutes chapter 229",
+      "year_label": "1942",
+      "year_from": 1942,
+      "year_to": null,
+      "citation": "1942 Ky. Acts ch. 208, sec. 1; KRS 229.020 to 229.160 and 229.990",
+      "title_text": null,
+      "effective_text": "Effective October 1, 1942.",
+      "provisions": "• Moved the athletic board sections into the new code as KRS chapter 229.\n• Subjects shown by the section headings: licences, licence fee, exemptions and special permits, a bond before a licence, a report and tax on each match, a limit on length, an examination of contestants, building rules and penalties.\n• Residents: only residents could conduct matches or exhibitions (229.050).\n• Sham bouts: \"Sham matches or exhibitions prohibited.\" (229.160, from Ky. Stat. sec. 1290a-8).\n• Wrestling: the section headings say match or exhibition and do not name a sport. A letter of about 1947 from the attorney general's office gives the chapter's title as Prize Fighting and Wrestling.",
+      "source_text": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=10773 (primary; 229.050 note)\nhttps://apps.legislature.ky.gov/law/statutes/statute.aspx?id=10777 (primary; 229.070 note)\nhttps://apps.legislature.ky.gov/law/statutes/statute.aspx?id=10781 (primary; 229.090 note)\nhttps://apps.legislature.ky.gov/law/statutes/statute.aspx?id=10783 (primary; 229.100 note)\nhttps://apps.legislature.ky.gov/law/statutes/statute.aspx?id=10789 (primary; 229.130 note)\nhttps://apps.legislature.ky.gov/law/statutes/statute.aspx?id=10796 (primary; 229.160 note)\nhttps://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=38356 (primary; section list)\nhttps://archive.org/download/surveyofboxingla00duff/surveyofboxingla00duff_djvu.txt (secondary; 1947 thesis printing the letter)",
+      "status": "verified_in_part",
+      "status_note": "The section headings at repeal and the history notes were read in the official code. The text of the sections, with the fee, tax and bond amounts, was not found.",
+      "disagreement": null,
+      "repeal_text": "Repealed by 1964 Ky. Acts ch. 170, sec. 26.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1944 to 1946: Exemptions from tax or licence",
+      "short_name": "Exemptions from tax or licence",
+      "year_label": "1944 to 1946",
+      "year_from": 1944,
+      "year_to": 1946,
+      "citation": "1944 Ky. Acts ch. 127, sec. 1; 1946 Ky. Acts ch. 79, sec. 1; KRS 229.080",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Both acts amended the section headed \"Exemptions from tax or license -- Special permit.\"\n• By about 1947 the section let the department give accredited colleges, universities, schools and the YMCA a permit for boxing matches between their own students or members, with no tax or licence. No boxer or wrestler who had been paid could appear.\n• What each act changed was not found.",
+      "source_text": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=10779 (primary; history note)\nhttps://archive.org/download/surveyofboxingla00duff/surveyofboxingla00duff_djvu.txt (secondary; 1947 thesis printing a letter that describes KRS 229.080)",
+      "status": "verified_in_part",
+      "status_note": "The citations and the heading were read in the official code. The content of the section rests on the attorney general's office letter as printed in one thesis.",
+      "disagreement": null,
+      "repeal_text": "Repealed by 1964 Ky. Acts ch. 170, sec. 26.",
+      "body": null
+    },
+    {
+      "kind": "opinion",
+      "heading": "1947: Attorney general letter on state control of wrestling",
+      "short_name": "Attorney general letter on state control of wrestling",
+      "year_label": "1947",
+      "year_from": 1947,
+      "year_to": null,
+      "citation": "Letter from the office of Attorney General Eldon S. Dummit, undated, printed in Duffy, A survey of boxing laws of the forty-eight states (Boston University thesis, 1947)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://archive.org/download/surveyofboxingla00duff/surveyofboxingla00duff_djvu.txt (secondary; Kentucky section, prints the letter)",
+      "status": "unverified",
+      "status_note": "The letter was read only as printed in one thesis. The thesis gives no date for it, so 1947 is the year of the thesis. It is an answer to a survey and has no opinion number.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "The letter says \"Prize fighting and wrestling in this state are controlled\" by the Department of Business Regulation under chapter 229 of the Kentucky Revised Statutes. It says the department had sole control over boxing matches and exhibitions and that all boxing matches had to be licensed. It does not say in so many words that wrestling matches needed a licence."
+    },
+    {
+      "kind": "law",
+      "heading": "1948: Under-18 ban",
+      "short_name": "Under-18 ban",
+      "year_label": "1948",
+      "year_from": 1948,
+      "year_to": null,
+      "citation": "1948 Ky. Acts ch. 28, secs. 1 and 2; KRS 229.170 and 229.990",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Age: section headed \"Contestant under eighteen not to participate in professional match.\"\n• Penalties: the same act amended the penalty section.",
+      "source_text": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=10798 (primary; history note)\nhttps://apps.legislature.ky.gov/law/statutes/statute.aspx?id=10809 (primary; penalties history note)",
+      "status": "verified_in_part",
+      "status_note": "Only the headings and citations were read. Whether the text named wrestling was not seen.",
+      "disagreement": null,
+      "repeal_text": "Repealed by 1964 Ky. Acts ch. 170, sec. 26. The 1964 act had its own age limit.",
+      "body": null
+    },
+    {
+      "kind": "case",
+      "heading": "1957: Gordon v. Marshall",
+      "short_name": "Gordon v. Marshall",
+      "year_label": "1957",
+      "year_from": 1957,
+      "year_to": null,
+      "citation": "307 S.W.2d 920 (Ky. Dec. 13, 1957)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://static.case.law/sw2d/307/cases/0920-01.json (primary)",
+      "status": "verified",
+      "status_note": "Read in full. It shows that wrestling promoters needed a state licence and a tax bond by 1956.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "Joe and Kenneth Marshall, who ran the Bowling Green Wrestling Club, were refused renewal of their licence to hold boxing and wrestling exhibitions for the year from October 27, 1956. They had not verified the application or filed a bond for taxes. A trial court ordered the renewal and said the State Athletic Board of Control no longer existed in law. The licence was then issued, so the Court of Appeals dismissed the appeal as moot. It said the agency \"established to regulate boxing and wrestling\" was properly the Division of Athletic Control in the Department of Business Regulation."
+    },
+    {
+      "kind": "law",
+      "heading": "1962: Boxing Commissioner created",
+      "short_name": "Boxing Commissioner created",
+      "year_label": "1962",
+      "year_from": 1962,
+      "year_to": null,
+      "citation": "1962 Ky. Acts ch. 106, art. V, secs. 9 and 10; KRS 229.010 and 229.015",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Added a definitions section and a section headed \"Boxing Commissioner.\"\n• The code headings then gave the commissioner control of licences, taxes and decisions.",
+      "source_text": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=10764 (primary; history note)\nhttps://apps.legislature.ky.gov/law/statutes/statute.aspx?id=10766 (primary; history note)\nhttps://apps.legislature.ky.gov/law/statutes/statute.aspx?id=10771 (primary; heading of 229.040)",
+      "status": "verified_in_part",
+      "status_note": "Only headings and citations were read. Which department held the office was not found.",
+      "disagreement": null,
+      "repeal_text": "Repealed by 1964 Ky. Acts ch. 170, sec. 26.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1964: Kentucky Athletic Commission act",
+      "short_name": "Kentucky Athletic Commission act",
+      "year_label": "1964",
+      "year_from": 1964,
+      "year_to": null,
+      "citation": "1964 Ky. Acts ch. 170, secs. 1 to 26; KRS 229.011 to 229.240 and 229.991",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Commission: created the Kentucky Athletic Commission, with sole control of professional boxing, sparring and wrestling matches or exhibitions and of all licences.\n• Wrestling: a professional match was a \"boxing, sparring, or wrestling match or exhibition\" with a professional in it. A professional was a boxer or wrestler who competed for money.\n• Closed circuit: an exhibition included a paid closed circuit television showing.\n• Gate tax: 5 percent of gross receipts from ticket sales, with a written report, both due within 24 hours of the show.\n• Broadcast tax: 5 percent of gross receipts from all other sources, including broadcasting, television and motion picture rights. Stations had to notify the commission before a show.\n• Contracts: promoters filed contestants' contracts and any contract that paid them.\n• Bond: a bond for the tax had to be filed before a permit was granted. The amount in 1964 was not found.\n• Licence and permit: no one could conduct or advertise a professional match without both.\n• Residence: licences required 60 days of Kentucky residence, and Kentucky residents had preference for wrestling permits. These rules were read in the 2005 text of a section amended in 1982, 1990 and 1992.\n• Doctor: contestants were examined by a physician appointed by the commission.\n• Age: no contestant under 18, in boxing or wrestling. The fine was $100 to $500 and a one-year ban.\n• Exempt: schools, colleges, YMCAs, YMHAs and like groups could hold shows between their own students or members free of tax and licence fee. American Legion posts and charities paid no licence fee but owed the tax and bond.\n• Penalties: $100 to $1,000, six months in jail or both for a match without a licence.",
+      "source_text": "https://apps.legislature.ky.gov/law/acts/05RS/documents/0011.pdf (primary; 2005 act reprinting the sections, secs. 2 to 22 read)\nhttps://apps.legislature.ky.gov/law/acts/00RS/documents/0106.pdf (primary; 2000 act showing earlier wording)\nhttps://apps.legislature.ky.gov/law/acts/08RS/documents/0091.pdf (primary; 2008 act, sec. 11 on age)\nhttps://apps.legislature.ky.gov/law/statutes/statute.aspx?id=56222 (primary; 229.011 history)\nhttps://apps.legislature.ky.gov/law/statutes/statute.aspx?id=46091 (primary; 229.031 history)\nhttps://apps.legislature.ky.gov/law/statutes/statute.aspx?id=46109 (primary; 229.051 history)\nhttps://apps.legislature.ky.gov/law/statutes/statute.aspx?id=46110 (primary; 229.071 history)",
+      "status": "verified_in_part",
+      "status_note": "The 1964 session act was not read. The definitions, tax, licence and age sections have no amendment listed between 1964 and 2005 (2008 for the age limit), so their later official text stands in for the 1964 text. The licence and permit, residence, doctor, exemption and penalty rules had been amended before the text that was read.",
+      "disagreement": null,
+      "repeal_text": "Section 26 repealed the earlier chapter 229. The 1964 sections were rewritten in 2005, 2008 and 2017.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1978: Commission section amended",
+      "short_name": "Commission section amended",
+      "year_label": "1978",
+      "year_from": 1978,
+      "year_to": null,
+      "citation": "1978 Ky. Acts ch. 154, sec. 22; KRS 229.151",
+      "title_text": null,
+      "effective_text": "Effective June 17, 1978.",
+      "provisions": "• Amended the section on the commission's membership and officers. The change itself was not found.\n• The commission's 1979 rules were issued under the heading Department of Finance.",
+      "source_text": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=46096 (primary; history note)\nhttps://apps.legislature.ky.gov/law/kar/registers/05KyR_1978-79/12_Jul.pdf (primary; heading of the 1979 rules)",
+      "status": "verified_in_part",
+      "status_note": "Only the citation and effective date of the act were read.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "rule",
+      "heading": "1979: Athletic Commission wrestling rules",
+      "short_name": "Athletic Commission wrestling rules",
+      "year_label": "1979",
+      "year_from": 1979,
+      "year_to": null,
+      "citation": "201 KAR 27:005 to 27:070, 5 Ky.R. 1102 to 1110 (July 1, 1979)",
+      "title_text": null,
+      "effective_text": "27:005 and 27:040 took effect November 7, 1979.",
+      "provisions": "• Falls: both shoulders pinned for the referee's silent count of three. Flying and rolling falls did not count. Conceding also counted as a fall.\n• Barred: slugging, strangling, gouging, biting, kicking, hair-pulling, spitting and scratching.\n• Piledriver: \"The piledriver hold is prohibited.\"\n• Over the top rope: throwing an opponent over the ropes meant automatic disqualification.\n• Outside the ring: a wrestler who ignored the order to return was counted out at ten seconds. Breaks had to come by a count of three.\n• Contestants: any boxer or wrestler \"either male or female\", and any animal taking part in a show. No rule barring women or mixed matches was found in the text.\n• Honest effort: a contestant who failed to give an honest exhibition of skill forfeited the pay. The referee could stop a show if the contestants were not in earnest or there was collusion.\n• Doctor: an examination within eight hours before the show, with the physician at ringside.\n• Ring: 16 to 20 feet square inside the ropes, with a padded floor.\n• Permits: applications were due ten days before a show. Card changes needed approval and had to be announced.\n• Tickets: the commission approved ticket orders and could tax complimentary tickets.",
+      "source_text": "https://apps.legislature.ky.gov/law/kar/registers/05KyR_1978-79/12_Jul.pdf (primary; pp. 1102 to 1110 read from the scan)\nhttps://apps.legislature.ky.gov/law/kar/titles/201/027/005/ (primary; history note)\nhttps://apps.legislature.ky.gov/law/kar/titles/201/027/040/ (primary; history note)",
+      "status": "verified_in_part",
+      "status_note": "The text read is the proposed version adopted by the commission on May 30, 1979. The effective date was confirmed for 27:005 and 27:040 only. Whether the text changed after the August 16, 1979 hearing was not checked.",
+      "disagreement": null,
+      "repeal_text": "A separate rule on wrestling shows, 201 KAR 27:012, took effect June 11, 1993.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1982: Bond and licence amended",
+      "short_name": "Bond and licence amended",
+      "year_label": "1982",
+      "year_from": 1982,
+      "year_to": null,
+      "citation": "1982 Ky. Acts ch. 233, secs. 1 and 2; KRS 229.051 and 229.071",
+      "title_text": null,
+      "effective_text": "Effective July 15, 1982.",
+      "provisions": "• Amended the promoter's bond section and the licence section. The changes themselves were not found.\n• By 2000 the bond was $5,000, but which act set that figure was not found.",
+      "source_text": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=46109 (primary; 229.051 history)\nhttps://apps.legislature.ky.gov/law/statutes/statute.aspx?id=46110 (primary; 229.071 history)\nhttps://apps.legislature.ky.gov/law/acts/00RS/documents/0106.pdf (primary; bond text in 2000)",
+      "status": "verified_in_part",
+      "status_note": "Only the citations and effective date of the 1982 act were read.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1984: Commission fund",
+      "short_name": "Commission fund",
+      "year_label": "1984",
+      "year_from": 1984,
+      "year_to": null,
+      "citation": "1984 Ky. Acts ch. 404, sec. 31; KRS 229.250",
+      "title_text": null,
+      "effective_text": "Effective July 13, 1984.",
+      "provisions": "• Fees and charges collected by the commission went into its own account to pay for running the chapter.\n• The 2005 reprint puts the first $100,000 a year in that account and the rest in the general fund. Spending could not exceed the fees collected, apart from fiscal year 1984-85.",
+      "source_text": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=46102 (primary; history note)\nhttps://apps.legislature.ky.gov/law/acts/05RS/documents/0011.pdf (primary; sec. 19)",
+      "status": "verified_in_part",
+      "status_note": "The section was created in 1984 and first amended in 2005. Its text was read in the 2005 act, not in the 1984 act.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "opinion",
+      "heading": "1988: Attorney general letter on the television tax",
+      "short_name": "Attorney general letter on the television tax",
+      "year_label": "1988",
+      "year_from": 1988,
+      "year_to": null,
+      "citation": "Letter of a Kentucky assistant attorney general, March 7, 1988, described in Titan Sports, Inc. v. State Athletic Control Board, 11 N.J. Tax 259 (1990)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://www.courtlistener.com/opinion/8916830/titan-sports-inc-v-state-athletic-control-board/ (not read; page returned no text, search excerpt only)",
+      "status": "unverified",
+      "status_note": "Known only from a search excerpt. The letters do not appear in the copy of the opinion that was read.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "A search excerpt of the New Jersey opinion describes two letters shown at trial. In the first, the assistant attorney general who served as counsel to the Kentucky Athletic Commission said that professional wrestling or boxing matches held or promoted in Kentucky fell under the tax in KRS 229.031. The second, a commission letter of May 1988, went to all Kentucky-licensed promoters."
+    },
+    {
+      "kind": "law",
+      "heading": "1990: Licence sections amended",
+      "short_name": "Licence sections amended",
+      "year_label": "1990",
+      "year_from": 1990,
+      "year_to": null,
+      "citation": "1990 Ky. Acts ch. 184, secs. 1 and 2; KRS 229.071 and 229.081",
+      "title_text": null,
+      "effective_text": "Effective March 30, 1990.",
+      "provisions": "• Amended the promoter licence section and the section on licences for contestants and officials. The changes themselves were not found.",
+      "source_text": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=46110 (primary; 229.071 history)\nhttps://apps.legislature.ky.gov/law/statutes/statute.aspx?id=46111 (primary; 229.081 history)",
+      "status": "verified_in_part",
+      "status_note": "Only the citations and effective date were read.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "case",
+      "heading": "1990: Titan Sports, Inc. v. State Athletic Control Board",
+      "short_name": "Titan Sports, Inc. v. State Athletic Control Board",
+      "year_label": "1990",
+      "year_from": 1990,
+      "year_to": null,
+      "citation": "11 N.J. Tax 259 (Aug. 17, 1990)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://static.case.law/nj-tax/11/cases/0259-01.json (primary)",
+      "status": "verified",
+      "status_note": "The passage on Kentucky was read in the reporter text.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "In a case on New Jersey's own media rights tax, the Tax Court of New Jersey looked at other states' wrestling taxes. It said Kentucky had a law to \"regulate and tax boxing and wrestling events\", KRS 229.031, but that it was not clear whether the tax was meant to reach events held outside Kentucky or had ever been applied that way. The remark is a New Jersey court's comment and does not bind Kentucky."
+    }
+  ],
+  "regulators": [
+    {
+      "body": "State Athletic Board of Control",
+      "years_text": "1920 to 1936",
+      "from_year": 1920,
+      "to_year": 1936,
+      "parent_agency": null,
+      "reach": "Boxing and sparring from 1920. Wrestling from 1928 under an act held void on May 23, 1933. Whether the 1934 amendment restored wrestling was not confirmed.",
+      "source_text": "https://static.case.law/ky/249/cases/0358-01.json\nhttps://static.case.law/ky/285/cases/0795-01.json"
+    },
+    {
+      "body": "Division of Athletic Control",
+      "years_text": "1936 to about 1962",
+      "from_year": 1936,
+      "to_year": 1962,
+      "parent_agency": "Department of Business Regulation",
+      "reach": "Boxing and wrestling, by an attorney general's office letter printed in 1947 and the 1957 opinion. Its directors sometimes still used the old board's name.",
+      "source_text": "https://static.case.law/ky/285/cases/0795-01.json\nhttps://static.case.law/sw2d/307/cases/0920-01.json\nhttps://archive.org/download/surveyofboxingla00duff/surveyofboxingla00duff_djvu.txt"
+    },
+    {
+      "body": "Boxing Commissioner",
+      "years_text": "1962 to 1964",
+      "from_year": 1962,
+      "to_year": 1964,
+      "parent_agency": null,
+      "reach": "Licences, taxes and decisions under the old chapter 229. The parent department was not found.",
+      "source_text": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=10766\nhttps://apps.legislature.ky.gov/law/statutes/statute.aspx?id=10771"
+    },
+    {
+      "body": "Kentucky Athletic Commission",
+      "years_text": "1964 to 2005",
+      "from_year": 1964,
+      "to_year": 2005,
+      "parent_agency": "Department of Finance in 1979; Division of Occupations and Professions by 2005",
+      "reach": "Sole control of professional boxing, sparring and wrestling statewide.",
+      "source_text": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=46096\nhttps://apps.legislature.ky.gov/law/kar/registers/05KyR_1978-79/12_Jul.pdf\nhttps://apps.legislature.ky.gov/law/acts/05RS/documents/0011.pdf"
+    },
+    {
+      "body": "Kentucky Boxing and Wrestling Authority",
+      "years_text": "2005 to 2016",
+      "from_year": 2005,
+      "to_year": 2016,
+      "parent_agency": "Environmental and Public Protection Cabinet",
+      "reach": "Successor to the Athletic Commission, set up by Executive Order 2005-002 and 2005 Ky. Acts ch. 11. Replaced in 2016 by the Kentucky Boxing and Wrestling Commission.",
+      "source_text": "https://apps.legislature.ky.gov/law/acts/05RS/documents/0011.pdf\nhttps://apps.legislature.ky.gov/law/kar/titles/201/027/040/"
+    }
+  ],
+  "sources": [
+    {
+      "ref": "https://static.case.law/ky/249/cases/0358-01.json",
+      "description": "State Athletic Board of Control v. Blake Amusement Co., 1933, full opinion",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Court opinions"
+    },
+    {
+      "ref": "https://static.case.law/ky/285/cases/0795-01.json",
+      "description": "Mattingly v. Kirtley, 1941, agency history",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Court opinions"
+    },
+    {
+      "ref": "https://static.case.law/ky/116/cases/0212-01.json",
+      "description": "Commonwealth v. McGovern, 1903, prize-fight ban; main passages and the ruling read",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Court opinions"
+    },
+    {
+      "ref": "https://static.case.law/sw2d/307/cases/0920-01.json",
+      "description": "Gordon v. Marshall, 1957, full opinion",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Court opinions"
+    },
+    {
+      "ref": "https://static.case.law/nj-tax/11/cases/0259-01.json",
+      "description": "Titan Sports v. State Athletic Control Board, 1990, passage on Kentucky",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Court opinions"
+    },
+    {
+      "ref": "https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=38356",
+      "description": "KRS chapter 229 section list",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "State code and acts"
+    },
+    {
+      "ref": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=10764",
+      "description": "KRS 229.010: heading and history note",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "State code and acts"
+    },
+    {
+      "ref": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=10766",
+      "description": "KRS 229.015: heading and history note",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "State code and acts"
+    },
+    {
+      "ref": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=10767",
+      "description": "KRS 229.020: heading and history note",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "State code and acts"
+    },
+    {
+      "ref": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=10769",
+      "description": "KRS 229.030: heading and history note",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "State code and acts"
+    },
+    {
+      "ref": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=10771",
+      "description": "KRS 229.040: heading and history note",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "State code and acts"
+    },
+    {
+      "ref": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=10773",
+      "description": "KRS 229.050: heading and history note",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "State code and acts"
+    },
+    {
+      "ref": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=10777",
+      "description": "KRS 229.070: heading and history note",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "State code and acts"
+    },
+    {
+      "ref": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=10779",
+      "description": "KRS 229.080: heading and history note",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "State code and acts"
+    },
+    {
+      "ref": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=10781",
+      "description": "KRS 229.090: heading and history note",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "State code and acts"
+    },
+    {
+      "ref": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=10783",
+      "description": "KRS 229.100: heading and history note",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "State code and acts"
+    },
+    {
+      "ref": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=10789",
+      "description": "KRS 229.130: heading and history note",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "State code and acts"
+    },
+    {
+      "ref": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=10796",
+      "description": "KRS 229.160: heading and history note",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "State code and acts"
+    },
+    {
+      "ref": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=10798",
+      "description": "KRS 229.170: heading and history note",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "State code and acts"
+    },
+    {
+      "ref": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=10809",
+      "description": "KRS 229.990: heading and history note",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "State code and acts"
+    },
+    {
+      "ref": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=56222",
+      "description": "KRS 229.011: heading and history note",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "State code and acts"
+    },
+    {
+      "ref": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=46091",
+      "description": "KRS 229.031: heading and history note",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "State code and acts"
+    },
+    {
+      "ref": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=46109",
+      "description": "KRS 229.051: heading and history note",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "State code and acts"
+    },
+    {
+      "ref": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=46110",
+      "description": "KRS 229.071: heading and history note",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "State code and acts"
+    },
+    {
+      "ref": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=46111",
+      "description": "KRS 229.081: heading and history note",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "State code and acts"
+    },
+    {
+      "ref": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=46096",
+      "description": "KRS 229.151: heading and history note",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "State code and acts"
+    },
+    {
+      "ref": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=46102",
+      "description": "KRS 229.250: heading and history note",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "State code and acts"
+    },
+    {
+      "ref": "https://apps.legislature.ky.gov/law/acts/00RS/documents/0106.pdf",
+      "description": "2000 Ky. Acts ch. 106, with old wording in brackets",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "State code and acts"
+    },
+    {
+      "ref": "https://apps.legislature.ky.gov/law/acts/05RS/documents/0011.pdf",
+      "description": "2005 Ky. Acts ch. 11, reprints most of the chapter",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "State code and acts"
+    },
+    {
+      "ref": "https://apps.legislature.ky.gov/law/acts/08RS/documents/0091.pdf",
+      "description": "2008 Ky. Acts ch. 91, secs. 1 and 9 to 14 read",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "State code and acts"
+    },
+    {
+      "ref": "https://apps.legislature.ky.gov/law/kar/registers/05KyR_1978-79/12_Jul.pdf",
+      "description": "Administrative Register of Kentucky, vol. 5 no. 12, pp. 1102 to 1110",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Regulations"
+    },
+    {
+      "ref": "https://apps.legislature.ky.gov/law/kar/titles/201/027/005/",
+      "description": "201 KAR 27:005, history note",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Regulations"
+    },
+    {
+      "ref": "https://apps.legislature.ky.gov/law/kar/titles/201/027/040/",
+      "description": "201 KAR 27:040, history note",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Regulations"
+    },
+    {
+      "ref": "https://apps.legislature.ky.gov/law/kar/titles/201/027/012/",
+      "description": "201 KAR 27:012 on wrestling shows, history note",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Regulations"
+    },
+    {
+      "ref": "https://archive.org/details/cu31924030540524",
+      "description": "Louisville general ordinances, 1919 compilation",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "City ordinances"
+    },
+    {
+      "ref": "https://archive.org/details/supplementtonine9582loui",
+      "description": "Supplement to the 1919 Louisville compilation",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "City ordinances"
+    },
+    {
+      "ref": "https://archive.org/details/revisedordinance00lexi",
+      "description": "Revised Ordinances of Lexington, 1915",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "City ordinances"
+    },
+    {
+      "ref": "https://archive.org/details/eigthbiennialcom00loui",
+      "description": "Louisville general ordinances, 1910; full text searched, no wrestling, boxing or prize-fight hit",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "City ordinances"
+    },
+    {
+      "ref": "https://archive.org/details/louisvillecityco00loui",
+      "description": "Louisville city code, 1884; full text searched, no hit",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "City ordinances"
+    },
+    {
+      "ref": "https://archive.org/details/charterofcityofc00covi",
+      "description": "Covington charter and ordinances, 1864; full text searched, no hit",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "City ordinances"
+    },
+    {
+      "ref": "https://apps.legislature.ky.gov/LegislativeMoments/moments06RS/26_web_leg_moments.htm",
+      "description": "Kentucky Historical Society note on the 1869 prize-fight act",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Secondary"
+    },
+    {
+      "ref": "https://slamwrestling.net/archive/the-mystery-of-the-derby-eve-wrestling-ticket/",
+      "description": "John Cosper, The Mystery of the Derby Eve wrestling ticket, Slam Wrestling, December 25, 2022; based on Louisville newspapers",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Secondary"
+    },
+    {
+      "ref": "https://eatsleepwrestle.com/heywood-allen-louisvilles-greatest-showman/",
+      "description": "Eat Sleep Wrestle on Heywood Allen; no dates for the licence dispute",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Secondary"
+    },
+    {
+      "ref": "https://kyphotoarchive.com/2014/07/25/womens-wrestling-at-woodland-auditorium-1946/",
+      "description": "Lexington Herald-Leader photo archive on women's wrestling, 1946",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Secondary"
+    },
+    {
+      "ref": "https://archive.org/download/surveyofboxingla00duff/surveyofboxingla00duff_djvu.txt",
+      "description": "Duffy, A survey of boxing laws of the forty-eight states as applied to high schools, Boston University thesis, 1947. Kentucky section, with a letter from the attorney general's office.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Secondary"
+    },
+    {
+      "ref": "https://catalog.hathitrust.org/Record/100143504",
+      "description": "HathiTrust record for the Kentucky session acts; site refused automated access",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://babel.hathitrust.org/cgi/pt?id=mdp.35112104879517",
+      "description": "HathiTrust, Carroll's Kentucky Statutes supplement 1934/1935; site refused automated access",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://boxrec.com/wiki/index.php/Kentucky_Athletic_Commission",
+      "description": "BoxRec page on the commission; site refused automated access",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.courtlistener.com/opinion/8916830/titan-sports-inc-v-state-athletic-control-board/",
+      "description": "CourtListener copy of the Titan Sports opinion; page returned no text",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": null
+    }
+  ],
+  "notes": [
+    {
+      "section": "overview",
+      "heading": null,
+      "body": "Kentucky banned prize fights from 1869 and created a State Athletic Board of Control for boxing in 1920. A 1928 act added wrestling, but the Court of Appeals struck it down in 1933 because its title did not mention the sport. Wrestling was again under state control by about 1947 and under state licence by 1956, and a 1964 act gave the Kentucky Athletic Commission sole control, with a 5 percent tax on tickets and on broadcast income. No session act before 2000 could be opened, so the earlier laws were read through court opinions, code history notes and later reprints."
+    },
+    {
+      "section": "regulators",
+      "heading": null,
+      "body": "John Cosper reports that the board licensed rival promoters in Louisville in 1932 and early 1933, including Abe Finberg's Olympic Athletic Club, after C.B. Blake refused to renew his licence."
+    },
+    {
+      "section": "regulators",
+      "heading": null,
+      "body": "Eat Sleep Wrestle says Johnson S. Mattingly, head of the state agency, took away Heywood Allen's licence after Allen accused him of taking a bribe, and gave it back a few weeks later. The article gives no date."
+    },
+    {
+      "section": "laws",
+      "heading": null,
+      "body": "Wrestling was not deregulated by 1990. A 2008 act defined professional wrestling as entertainment whose outcome \"may be predetermined\" and took wrestlers out of the section that required a physician's examination (2008 Ky. Acts ch. 91, secs. 1 and 10)."
+    },
+    {
+      "section": "laws",
+      "heading": null,
+      "body": "No Sunday ban and no ban on women wrestlers was found in the texts read. The Lexington Herald-Leader photo archive shows women's professional wrestling at Woodland Auditorium in Lexington on November 5, 1946."
+    },
+    {
+      "section": "rules",
+      "heading": null,
+      "body": "The 1979 rules covered animals as contestants. They set no time limit or number of falls for wrestling and left both to the match agreement."
+    },
+    {
+      "section": "city",
+      "heading": null,
+      "body": "Web searches were run for Louisville, Lexington and the smaller cities of Covington, Newport, Paducah and Owensboro. Six city codes were searched in full text. Only Lexington and Louisville had wrestling rules, and no city wrestling commission was found."
+    },
+    {
+      "section": "bills",
+      "heading": null,
+      "body": "No failed or vetoed Kentucky bill on wrestling before 1990 was found. No legislative journals were searched."
+    },
+    {
+      "section": "cases",
+      "heading": null,
+      "body": "Case names in volumes 250 to 285 of the Kentucky Reports were checked for Blake, Savoy, athletic and wrestling. None matched, so the later case that Blake is said to have lost was not found."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "The text of 1934 Ky. Acts ch. 26 is needed to show whether it put wrestling back under the board, and on what terms. HathiTrust lists the 1934 acts but refused automated access."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "The licence fees, tax rate, bond amount and match length in force from 1920 to 1964 were not found."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "The gap in state control of wrestling after May 23, 1933 has no confirmed end date. The earliest evidence of state control found is an attorney general's office letter printed in a 1947 thesis. The earliest wrestling licence found is the Bowling Green licence for the year from October 1956."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "The changes made in 1978, 1982 and 1990 are known by citation only. The state posts its acts online from 2000."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "No numbered Kentucky attorney general opinion on wrestling was found, only the letters of about 1947 and 1988. The March 1988 letter should be checked in a full copy of the Titan Sports opinion."
+    },
+    {
+      "section": "sources",
+      "heading": null,
+      "body": "The 1979 rules and the city codes were read from scans with machine-made text, so small wording errors are possible."
+    }
+  ]
+}

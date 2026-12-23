@@ -1,0 +1,875 @@
+{
+  "state": "IN",
+  "title": "Indiana: laws on pro wrestling, 1895 to 1999",
+  "first_year": 1895,
+  "last_year": 1999,
+  "researched_on": "2026-12-23",
+  "laws": [
+    {
+      "kind": "case",
+      "heading": "1895: Columbian Athletic Club v. State ex rel. McMahan",
+      "short_name": "Columbian Athletic Club v. State ex rel. McMahan",
+      "year_label": "1895",
+      "year_from": 1895,
+      "year_to": null,
+      "citation": "143 Ind. 98 (Ind. June 4, 1895)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://static.case.law/ind/143/cases/0098-01.json (primary; full opinion)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "The state sued a boxing club for an injunction, a receiver and the loss of its charter over prize fights. The Indiana Supreme Court treated the \"prize fighting establishment\" as a public nuisance and said equity could restrain it even though the acts were also crimes. The opinion does not mention wrestling."
+    },
+    {
+      "kind": "law",
+      "heading": "1914: Prize fight statute (Burns section 2332)",
+      "short_name": "Prize fight statute (Burns section 2332)",
+      "year_label": "1914",
+      "year_from": 1914,
+      "year_to": null,
+      "citation": "Burns' Revised Statutes 1914, sec. 2332",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Prize fights: anyone who engaged as principal, or attended as backer, trainer, second, umpire, assistant or reporter, was fined $50 to $500, with up to six months in the county jail as an added penalty.\n• Wrestling: not named in the section.",
+      "source_text": "https://journals.indianapolis.iu.edu/index.php/ccci/article/download/15894/15958 (primary; council journal of October 6, 1919, pp. 562 to 564, quoting sec. 2332 in full)\nhttps://static.case.law/ind/143/cases/0098-01.json (primary; 1895 opinion treating prize fighting as a crime)",
+      "status": "verified_in_part",
+      "status_note": "The section text was read in a 1919 legal opinion that quotes it. The session act and the enactment year were not read; 1914 is the date of the code edition quoted. The 1895 opinion shows a state ban on prize fighting was already in force in 1893.",
+      "disagreement": null,
+      "repeal_text": "No repeal was read. The 1999 code said a contest that met the state boxing chapter was a boxing match and not a prize-fight (IC 25-9-1-9).",
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1914: Indianapolis Boxing Commission ordinance",
+      "short_name": "Indianapolis Boxing Commission ordinance",
+      "year_label": "1914",
+      "year_from": 1914,
+      "year_to": null,
+      "citation": "Indianapolis General Ordinance No. 24, 1914",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Commission: the Chief of Police, City Clerk and President of the Common Council, with power to make rules for \"sparring, boxing and wrestling matches or exhibitions.\"\n• Licence: $50, issued by the City Controller on the commission's approval.\n• Penalty: a fine of $100 to $500, with up to ten days in the work house.",
+      "source_text": "https://journals.indianapolis.iu.edu/index.php/ccci/article/download/15177/15463 (primary; April 6, 1914, p. 141)\nhttps://journals.indianapolis.iu.edu/index.php/ccci/article/download/15166/15453 (primary; index, showing it was stricken from the files)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Never passed. The council index records it as stricken from the files (p. 430).",
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1914: Indianapolis amusement licence classes",
+      "short_name": "Indianapolis amusement licence classes",
+      "year_label": "1914",
+      "year_from": 1914,
+      "year_to": null,
+      "citation": "Indianapolis General Ordinance No. 70, 1914",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Wrestling matches were a class of their own, the eleventh of twenty-one classes of entertainment.\n• Licence: $2.50 a day for a place seating 500 or fewer, rising by capacity to $30 a day at 5,000 seats or more.",
+      "source_text": "https://journals.indianapolis.iu.edu/index.php/ccci/article/download/15217/15500 (primary; December 7, 1914, p. 520 onward)\nhttps://journals.indianapolis.iu.edu/index.php/ccci/article/download/15166/15453 (primary; index)",
+      "status": "verified_in_part",
+      "status_note": "The text as introduced was read. The index read lists only the introduction and the referral to the Finance Committee; no later vote was found.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1919: Indianapolis athletic commission ordinance (vetoed)",
+      "short_name": "Indianapolis athletic commission ordinance (vetoed)",
+      "year_label": "1919",
+      "year_from": 1919,
+      "year_to": null,
+      "citation": "Indianapolis General Ordinance No. 73, 1919",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Commission: at least three citizens named by the mayor, unpaid, to grant permits for boxing, wrestling and other contests with paid or membership admission.\n• Fees: $10 a permit plus 5 percent of gross admission receipts to the city.\n• Limits: no more than two boxing and wrestling permits a month.\n• Penalty: a fine of up to $200.",
+      "source_text": "https://journals.indianapolis.iu.edu/index.php/ccci/article/download/15887/15950 (primary; August 18, 1919, pp. 387 and 388)\nhttps://journals.indianapolis.iu.edu/index.php/ccci/article/download/15894/15958 (primary; veto message, p. 562)\nhttps://journals.indianapolis.iu.edu/index.php/ccci/article/download/15867/15924 (primary; index)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Passed by the council and vetoed by Mayor Charles W. Jewett on September 23, 1919.",
+      "body": null
+    },
+    {
+      "kind": "opinion",
+      "heading": "1919: Indianapolis Corporation Counsel on boxing and wrestling permits",
+      "short_name": "Indianapolis Corporation Counsel on boxing and wrestling permits",
+      "year_label": "1919",
+      "year_from": 1919,
+      "year_to": null,
+      "citation": "Opinion of Samuel Ashby, Corporation Counsel, September 20, 1919, in Journal of the Common Council, October 6, 1919, pp. 562 to 564",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://journals.indianapolis.iu.edu/index.php/ccci/article/download/15894/15958 (primary; pp. 562 to 564)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "This is a city law officer's opinion, not one by the state attorney general. It held General Ordinance No. 73 invalid. It said any contest under the ordinance might break the state laws on prize fights, affrays, assault, mayhem or rout, and that state law gave the council no power to create an athletic commission."
+    },
+    {
+      "kind": "bill",
+      "heading": "1922: Indianapolis boxing and wrestling ordinance (failed)",
+      "short_name": "Indianapolis boxing and wrestling ordinance (failed)",
+      "year_label": "1922",
+      "year_from": 1922,
+      "year_to": null,
+      "citation": "Indianapolis General Ordinance No. 8, 1922",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Commission: at least three citizens named by the mayor for two-year terms.\n• Fees: $10 a permit plus 5 percent of gross admission receipts.\n• Limits: no more than two boxing and wrestling permits a month.",
+      "source_text": "https://journals.indianapolis.iu.edu/index.php/ccci/article/download/10764/10826 (primary; January 16, 1922, pp. 35 to 37)\nhttps://journals.indianapolis.iu.edu/index.php/ccci/article/download/10769/10831 (primary; March 6, 1922, adverse committee report, p. 105)\nhttps://journals.indianapolis.iu.edu/index.php/ccci/article/download/10761/10823 (primary; 1922 index: failed to pass, p. 113)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1922: Indianapolis Athletic Commission ordinance",
+      "short_name": "Indianapolis Athletic Commission ordinance",
+      "year_label": "1922",
+      "year_from": 1922,
+      "year_to": null,
+      "citation": "Indianapolis General Ordinance No. 28, 1922",
+      "title_text": null,
+      "effective_text": "In force after passage and publication. The mayor returned it unsigned, and the council passed it over his disapproval by 7 to 2 on April 17, 1922.",
+      "provisions": "• Scope: public boxing or wrestling with an admission fee was unlawful without a permit.\n• Commission: at least seven council members named by the council president for one year, unpaid, with no more than four from one party.\n• Fees: $10 a permit plus 5 percent of gross admission receipts to the city general fund.\n• Limits: no more than two boxing and wrestling permits a month unless the commission gave special permission.\n• Exemption: amateur events sanctioned by the Amateur Athletic Union.\n• Penalty: a fine of up to $200.",
+      "source_text": "https://journals.indianapolis.iu.edu/index.php/ccci/article/download/10769/10831 (primary; text as introduced March 6, 1922, pp. 108 and 109)\nhttps://journals.indianapolis.iu.edu/index.php/ccci/article/download/10770/10832 (primary; amendment and passage March 20, 1922, pp. 139 and 140)\nhttps://journals.indianapolis.iu.edu/index.php/ccci/article/download/10772/10834 (primary; return by the mayor and second passage April 17, 1922, pp. 164 and 165)\nhttps://journals.indianapolis.iu.edu/index.php/ccci/article/download/10830/10910 (primary; the commission's request of January 21, 1924 for a paid assistant secretary)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "The 1928 ordinance repealed conflicting ordinances.",
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1928: Indianapolis Athletic Commission reorganised",
+      "short_name": "Indianapolis Athletic Commission reorganised",
+      "year_label": "1928",
+      "year_from": 1928,
+      "year_to": null,
+      "citation": "Indianapolis General Ordinance No. 71, 1928",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Commission: three residents named by the mayor, with the President of the Board of Public Safety as chairman. It made rules for boxing and wrestling subject to that board's approval.\n• Contest wording: \"an exhibition of skill between two professional contestants\" of about equal weight, paid a flat sum and not a prize or a share of receipts.\n• Fees: $10 a permit plus 5 percent of the price of each paid admission.\n• Limits: one permit a week to each promoter.\n• Penalty: a fine of up to $300.",
+      "source_text": "https://journals.indianapolis.iu.edu/index.php/ccci/article/download/10931/11008 (primary; text as introduced October 1, 1928)\nhttps://journals.indianapolis.iu.edu/index.php/ccci/article/download/10933/11009 (primary; amended text and passage October 15, 1928, pp. 823 to 826)\nhttps://journals.indianapolis.iu.edu/index.php/ccci/article/download/10934/11010 (primary; mayor's approval dated October 24, 1928)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "General Ordinance No. 3, 1929 repealed conflicting ordinances.",
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1929: Indianapolis Athletic Commission: sham bouts, age and fee",
+      "short_name": "Indianapolis Athletic Commission: sham bouts, age and fee",
+      "year_label": "1929",
+      "year_from": 1929,
+      "year_to": null,
+      "citation": "Indianapolis General Ordinance No. 3, 1929",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Sham matches: contests had to be a good-faith exhibition of skill between professionals and \"free from sham or collusion.\"\n• Age: nobody under 18, and nobody in poor health, could take part.\n• Fee: $50 a permit in the February 18, 1929 amendment, replacing the $10 and 5 percent in the text first introduced.\n• Exemption: amateur events sanctioned by the Amateur Athletic Union.\n• Penalty: a fine of up to $300.",
+      "source_text": "https://journals.indianapolis.iu.edu/index.php/ccci/article/download/11067/11081 (primary; text as introduced January 7, 1929)\nhttps://journals.indianapolis.iu.edu/index.php/ccci/article/download/11074/11089 (primary; amended text February 18, 1929, pp. 83 to 85)\nhttps://journals.indianapolis.iu.edu/index.php/ccci/article/download/11078/11095 (primary; mayor's approval dated March 11, 1929)",
+      "status": "verified_in_part",
+      "status_note": "The amended text and the mayor's approval were read. The final vote was put off on February 18 and its record was not read, so a later change to the text cannot be ruled out.",
+      "disagreement": null,
+      "repeal_text": "No repeal was found.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1931: State boxing commission act",
+      "short_name": "State boxing commission act",
+      "year_label": "1931",
+      "year_from": 1931,
+      "year_to": null,
+      "citation": "Acts 1931, c. 93; later IC 25-9-1",
+      "title_text": null,
+      "effective_text": "Approved March 9, 1931, according to a copy of the law described in a 1947 thesis.",
+      "provisions": "• Commission: three members named by the governor for three-year terms, with an office in Indianapolis (IC 25-9-1-1 and 25-9-1-4 as later amended).\n• Wrestling: by 1999 the chapter regulated boxing and sparring only, apart from one clause. Section 22 required a bond \"before any person conducts any wrestling match or exhibition in this state.\" The bond was at least $10,000 by then.\n• Sham matches, age and betting: by 1999 the chapter barred sham or collusive boxing, contestants under 18 and gambling. Those sections did not name wrestling.",
+      "source_text": "https://web.archive.org/web/19990831014343/http://www.state.in.us/legislative/ic/code/title25/ar9/ch1.html (primary; full chapter as of August 1999 with section histories)\nhttps://www.in.gov/iara/files/governorsfa/Governor-Harry-G.-Leslie-Finding-AidOCR.pdf (primary; Leslie papers, box 44, on appointments to the \"newly created Boxing and Athletic Commission\")\nhttps://archive.org/download/surveyofboxingla00duff/surveyofboxingla00duff_djvu.txt (secondary; 1947 thesis describing the copy of the law sent by the commission secretary)",
+      "status": "verified_in_part",
+      "status_note": "Verified: the 1931 chapter number, the commission and the later wrestling bond clause. The approval date rests on one secondary source. The 1931 session law was not read, so its original wrestling wording, fees, tax rate and bond are not stated here.",
+      "disagreement": "Search excerpts of a BoxRec page, which refused automated reading, say the act covered boxing and wrestling, took 10 percent of gross receipts and was signed by Governor Leslie on March 9, 1933. The 1947 thesis gives March 9, 1931 as the approval date and the code history also dates the act to 1931, so the BoxRec year looks like an error. The gross receipts rate for 1931 was not confirmed; the tax was 5 percent of admissions by 1999. The code calls the body the state boxing commission; press reports of the 1940s and 1950s call it the Indiana State Athletic Commission.",
+      "repeal_text": "Wrestling dropped out of the chapter fully in 1999. The boxing regime moved to the Indiana Gaming Commission under P.L.113-2010.",
+      "body": null
+    },
+    {
+      "kind": "rule",
+      "heading": "1946: Team wrestling ban",
+      "short_name": "Team wrestling ban",
+      "year_label": "1946",
+      "year_from": 1946,
+      "year_to": null,
+      "citation": "Announcement of October 23, 1946",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Commissioner Curtis Pitts announced a statewide ban on team wrestling after a disputed match in Evansville on October 9, 1946.",
+      "source_text": "https://www.legacyofwrestling.com/IndianapolisTerritory.html (secondary)",
+      "status": "unverified",
+      "status_note": "One secondary source. No commission order was read and no end date was found.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "rule",
+      "heading": "1946: Amateur matches and discipline",
+      "short_name": "Amateur matches and discipline",
+      "year_label": "1946",
+      "year_from": 1946,
+      "year_to": null,
+      "citation": "Indiana State Athletic Commission rules 113 and 114, 1946 booklet",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Rule 113: amateur boxing, sparring or wrestling matches, in which the contestants received no pay or share of the gate, were outside the law and needed no licence or supervision.\n• Rule 114: the commission could control, penalize and discipline any person, club, corporation or association under its jurisdiction for breaking the letter or spirit of the laws and rules.\n• Wrestling: the thesis describes the booklet as holding the rules and the law governing boxing and wrestling.",
+      "source_text": "https://archive.org/download/surveyofboxingla00duff/surveyofboxingla00duff_djvu.txt (secondary; 1947 thesis reporting rules sent by Walter Hinger, commission secretary)",
+      "status": "unverified",
+      "status_note": "One secondary source, which reports two rules from the booklet. The booklet was not read, and the date each rule was adopted is not given.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1951: Boxing commission act amended",
+      "short_name": "Boxing commission act amended",
+      "year_label": "1951",
+      "year_from": 1951,
+      "year_to": null,
+      "citation": "Acts 1951, c. 77",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Amended the sections on jurisdiction, physicians and bout rules, and the gate tax and bond (secs. 5, 18 and 23 of the 1931 act).",
+      "source_text": "https://web.archive.org/web/19990831014343/http://www.state.in.us/legislative/ic/code/title25/ar9/ch1.html (primary; section history notes)",
+      "status": "verified_in_part",
+      "status_note": "The citation and the sections amended come from the code history notes. The session law was not read, so its effect on wrestling is unknown.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1953: Licence and permit sections amended",
+      "short_name": "Licence and permit sections amended",
+      "year_label": "1953",
+      "year_from": 1953,
+      "year_to": null,
+      "citation": "Acts 1953, c. 190",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Amended the sections on licences and permits, applications, and physicians and bout rules (secs. 6, 7 and 18 of the 1931 act).",
+      "source_text": "https://web.archive.org/web/19990831014343/http://www.state.in.us/legislative/ic/code/title25/ar9/ch1.html (primary; section history notes)",
+      "status": "verified_in_part",
+      "status_note": "The citation and the sections amended come from the code history notes. The session law was not read, so its effect on wrestling is unknown.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "rule",
+      "heading": "1954: Non-Communist oath for boxers and wrestlers",
+      "short_name": "Non-Communist oath for boxers and wrestlers",
+      "year_label": "1954",
+      "year_from": 1954,
+      "year_to": null,
+      "citation": "Announcement of October 1954",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• No boxer or wrestler could perform in Indiana without first swearing \"that he is not now and never has been a Communist.\"\n• New licence applications were being issued, according to the Harvard Crimson.",
+      "source_text": "https://content.time.com/time/subscriber/article/0,33009,823670,00.html (secondary; November 1, 1954)\nhttps://thecrimson.com/article/1954/10/29/ring-reds-pindiana-seems-to-be (secondary; October 29, 1954)",
+      "status": "verified",
+      "status_note": "Two contemporary press reports. The commission's own text and any end date were not found.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1955: Jurisdiction, licence and tax sections amended",
+      "short_name": "Jurisdiction, licence and tax sections amended",
+      "year_label": "1955",
+      "year_from": 1955,
+      "year_to": null,
+      "citation": "Acts 1955, c. 122",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Amended the sections on jurisdiction, licence refusals, and the gate tax and bond (secs. 5, 10 and 23 of the 1931 act).",
+      "source_text": "https://web.archive.org/web/19990831014343/http://www.state.in.us/legislative/ic/code/title25/ar9/ch1.html (primary; section history notes)",
+      "status": "verified_in_part",
+      "status_note": "The citation and the sections amended come from the code history notes. The session law was not read, so its effect on wrestling is unknown.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "rule",
+      "heading": "1958: Piledriver ban",
+      "short_name": "Piledriver ban",
+      "year_label": "1958",
+      "year_from": 1958,
+      "year_to": null,
+      "citation": "Commission rule reported in a March 20, 1958 result",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• The piledriver \"was banned in Indiana\"; a wrestler was disqualified for using it in Indianapolis on March 20, 1958.\n• In January 1958 commission chairman Stan Goldberg refused a substitute wrestler, and Wilbur Snyder was reported suspended for missing a card.",
+      "source_text": "https://www.legacyofwrestling.com/Indianapolis58.html (secondary)",
+      "status": "unverified",
+      "status_note": "One secondary source, partly quoting the Indianapolis Star. The rule text was not read.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1971: Closed-circuit telecast tax",
+      "short_name": "Closed-circuit telecast tax",
+      "year_label": "1971",
+      "year_from": 1971,
+      "year_to": null,
+      "citation": "Acts 1971, P.L. 370, sec. 1; later IC 25-9-1-22.5",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Tax: 5 percent of gross receipts from closed-circuit showings, in the 1999 text.\n• Wrestling: not named. The 1999 text covers boxing or sparring matches.",
+      "source_text": "https://web.archive.org/web/19990831014343/http://www.state.in.us/legislative/ic/code/title25/ar9/ch1.html (primary; sec. 22.5 and its history note)",
+      "status": "verified_in_part",
+      "status_note": "Read only as amended to 1999. The 1971 wording was not read.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1979: Jurisdiction and sham match sections amended",
+      "short_name": "Jurisdiction and sham match sections amended",
+      "year_label": "1979",
+      "year_from": 1979,
+      "year_to": null,
+      "citation": "Acts 1979, P.L. 243",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Amended the sections on jurisdiction, and on sham matches, age and gambling (IC 25-9-1-5, 25-9-1-16 and 25-9-1-17).",
+      "source_text": "https://web.archive.org/web/19990831014343/http://www.state.in.us/legislative/ic/code/title25/ar9/ch1.html (primary; section history notes)",
+      "status": "verified_in_part",
+      "status_note": "The citation and the sections amended come from the code history notes. The session law was not read, so its effect on wrestling is unknown.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1981: Boxing chapter overhaul",
+      "short_name": "Boxing chapter overhaul",
+      "year_label": "1981",
+      "year_from": 1981,
+      "year_to": null,
+      "citation": "Acts 1981, P.L. 222, secs. 75 to 102 and 296",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Amended most of the chapter and repealed IC 25-9-1-14 and 25-9-1-29.",
+      "source_text": "https://web.archive.org/web/19990831014343/http://www.state.in.us/legislative/ic/code/title25/ar9/ch1.html (primary; section history notes)",
+      "status": "verified_in_part",
+      "status_note": "The citation and the sections amended come from the code history notes. The session law was not read, so its effect on wrestling is unknown.",
+      "disagreement": "A search excerpt that appears to come from a Kayfabe Memories page says the commission was dismantled in the early 1980s. The code shows the state boxing commission still in being in 1999, and its wrestling rules were not repealed until 1992.",
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "rule",
+      "heading": "1992: Repeal of the wrestling rules",
+      "short_name": "Repeal of the wrestling rules",
+      "year_label": "1992",
+      "year_from": 1992,
+      "year_to": null,
+      "citation": "808 IAC 3 (repealed); 16 IR 1176",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• The State Boxing Commission repealed Article 3, Wrestling, of its rules. The repeal was filed December 1, 1992.",
+      "source_text": "https://web.archive.org/web/20040304221942/http://www.in.gov/legislative/iac/T08080/A00030.PDF (primary; Indiana Administrative Code, p. 1)\nhttps://law.cornell.edu/regulations/indiana/Tit-808-art-3-IAC (primary; current copy of the note)",
+      "status": "verified",
+      "status_note": "The text of the repealed rules was not found.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1995: Boxing chapter amended",
+      "short_name": "Boxing chapter amended",
+      "year_label": "1995",
+      "year_from": 1995,
+      "year_to": null,
+      "citation": "P.L.236-1995, secs. 27 to 44",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Amended much of the chapter, including jurisdiction, sham matches, and the gate tax and bond.\n• The wrestling bond clause was still in the chapter in August 1999.",
+      "source_text": "https://web.archive.org/web/19990831014343/http://www.state.in.us/legislative/ic/code/title25/ar9/ch1.html (primary; section history notes)",
+      "status": "verified_in_part",
+      "status_note": "The citation and the sections amended come from the code history notes. The session law was not read, so its effect on wrestling is unknown.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1999: Wrestling bond clause removed",
+      "short_name": "Wrestling bond clause removed",
+      "year_label": "1999",
+      "year_from": 1999,
+      "year_to": null,
+      "citation": "P.L.113-1999, sec. 16, amending IC 25-9-1-22",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Bond: the section no longer named wrestling. It required a bond only for boxing or sparring matches, elimination contests and exhibitions.\n• This took the last mention of wrestling out of the chapter.",
+      "source_text": "https://web.archive.org/web/19990831014343/http://www.state.in.us/legislative/ic/code/title25/ar9/ch1.html (primary; text before the amendment)\nhttps://web.archive.org/web/20051106082612/http://www.in.gov/legislative/ic/code/title25/ar9/ch1.html (primary; text after the amendment, with the history note)",
+      "status": "verified_in_part",
+      "status_note": "Verified by comparing two official code copies; P.L.113-1999 is the only amendment to the section between them. The public law itself and its effective date were not read.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    }
+  ],
+  "regulators": [
+    {
+      "body": "Indianapolis Athletic Commission (council members)",
+      "years_text": "1922 to 1928",
+      "from_year": 1922,
+      "to_year": 1928,
+      "parent_agency": "Indianapolis Common Council",
+      "reach": "Boxing and wrestling with paid admission in Indianapolis. Also called the Boxing Commission in council records.",
+      "source_text": "https://journals.indianapolis.iu.edu/index.php/ccci/article/download/10769/10831 (primary; 1922 ordinance)\nhttps://journals.indianapolis.iu.edu/index.php/ccci/article/download/10901/10981 (primary; 1928 members)"
+    },
+    {
+      "body": "Indianapolis Athletic Commission (mayor's appointees)",
+      "years_text": "1928 to an unknown date",
+      "from_year": 1928,
+      "to_year": null,
+      "parent_agency": "Indianapolis Board of Public Safety",
+      "reach": "Boxing and wrestling in Indianapolis. No end date was found; the state commission dates from 1931.",
+      "source_text": "https://journals.indianapolis.iu.edu/index.php/ccci/article/download/10933/11009 (primary; 1928 ordinance)\nhttps://journals.indianapolis.iu.edu/index.php/ccci/article/download/11074/11089 (primary; 1929 ordinance)"
+    },
+    {
+      "body": "State Boxing Commission (also reported as the Indiana State Athletic Commission)",
+      "years_text": "1931 to about 1992 for wrestling",
+      "from_year": 1931,
+      "to_year": 1992,
+      "parent_agency": null,
+      "reach": "Statewide. Its wrestling rules were repealed in 1992 and a wrestling bond clause stayed in the code until 1999. By 1999 the Indiana Professional Licensing Agency handled its applications and staff.",
+      "source_text": "https://web.archive.org/web/19990831014343/http://www.state.in.us/legislative/ic/code/title25/ar9/ch1.html (primary; code chapter)\nhttps://web.archive.org/web/20040304221942/http://www.in.gov/legislative/iac/T08080/A00030.PDF (primary; repeal of the wrestling rules)"
+    }
+  ],
+  "sources": [
+    {
+      "ref": "https://web.archive.org/web/19990831014343/http://www.state.in.us/legislative/ic/code/title25/ar9/ch1.html",
+      "description": "Indiana Code 25-9-1, official copy, August 30, 1999",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "State law"
+    },
+    {
+      "ref": "https://web.archive.org/web/20051106082612/http://www.in.gov/legislative/ic/code/title25/ar9/ch1.html",
+      "description": "Indiana Code 25-9-1, official copy, November 6, 2005",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "State law"
+    },
+    {
+      "ref": "https://web.archive.org/web/20080919172950/http://www.in.gov/legislative/ic/code/title25/ar9/ch1.html",
+      "description": "Indiana Code 25-9-1, official copy, September 19, 2008, with P.L.112-2007 on defining professional wrestling",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "State law"
+    },
+    {
+      "ref": "https://web.archive.org/web/20130707040913/http://www.in.gov/legislative/ic/code/title4/ar33/ch22.html",
+      "description": "Indiana Code 4-33-22, official copy archived July 2013, Indiana Gaming Commission chapter",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "State law"
+    },
+    {
+      "ref": "https://web.archive.org/web/20040304221942/http://www.in.gov/legislative/iac/T08080/A00030.PDF",
+      "description": "Indiana Administrative Code, 808 IAC 3, Wrestling (repealed)",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "State rules"
+    },
+    {
+      "ref": "https://law.cornell.edu/regulations/indiana/Tit-808-art-3-IAC",
+      "description": "808 IAC 3 repeal note, Legal Information Institute copy",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "State rules"
+    },
+    {
+      "ref": "https://law.cornell.edu/regulations/indiana/title-808",
+      "description": "808 IAC contents, with the note on the 2009 change of name",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "State rules"
+    },
+    {
+      "ref": "https://static.case.law/ind/143/cases/0098-01.json",
+      "description": "Columbian Athletic Club v. State ex rel. McMahan, 143 Ind. 98",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Cases"
+    },
+    {
+      "ref": "https://www.in.gov/iara/files/governorsfa/Governor-Harry-G.-Leslie-Finding-AidOCR.pdf",
+      "description": "Indiana Archives finding aid, Governor Harry G. Leslie papers",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Archives"
+    },
+    {
+      "ref": "https://journals.indianapolis.iu.edu/index.php/ccci/article/download/15177/15463",
+      "description": "Journal of the Common Council of Indianapolis, April 6, 1914",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Indianapolis Common Council journals"
+    },
+    {
+      "ref": "https://journals.indianapolis.iu.edu/index.php/ccci/article/download/15217/15500",
+      "description": "Journal of the Common Council of Indianapolis, December 7, 1914",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Indianapolis Common Council journals"
+    },
+    {
+      "ref": "https://journals.indianapolis.iu.edu/index.php/ccci/article/download/15166/15453",
+      "description": "Journal of the Common Council of Indianapolis, index with the 1914 ordinances",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Indianapolis Common Council journals"
+    },
+    {
+      "ref": "https://journals.indianapolis.iu.edu/index.php/ccci/article/download/15887/15950",
+      "description": "Journal of the Common Council of Indianapolis, August 18, 1919",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Indianapolis Common Council journals"
+    },
+    {
+      "ref": "https://journals.indianapolis.iu.edu/index.php/ccci/article/download/15894/15958",
+      "description": "Journal of the Common Council of Indianapolis, October 6, 1919",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Indianapolis Common Council journals"
+    },
+    {
+      "ref": "https://journals.indianapolis.iu.edu/index.php/ccci/article/download/15867/15924",
+      "description": "Journal of the Common Council of Indianapolis, index with the 1919 ordinances",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Indianapolis Common Council journals"
+    },
+    {
+      "ref": "https://journals.indianapolis.iu.edu/index.php/ccci/article/download/10764/10826",
+      "description": "Journal of the Common Council of Indianapolis, January 16, 1922",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Indianapolis Common Council journals"
+    },
+    {
+      "ref": "https://journals.indianapolis.iu.edu/index.php/ccci/article/download/10769/10831",
+      "description": "Journal of the Common Council of Indianapolis, March 6, 1922",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Indianapolis Common Council journals"
+    },
+    {
+      "ref": "https://journals.indianapolis.iu.edu/index.php/ccci/article/download/10770/10832",
+      "description": "Journal of the Common Council of Indianapolis, March 20, 1922",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Indianapolis Common Council journals"
+    },
+    {
+      "ref": "https://journals.indianapolis.iu.edu/index.php/ccci/article/download/10772/10834",
+      "description": "Journal of the Common Council of Indianapolis, April 17, 1922",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Indianapolis Common Council journals"
+    },
+    {
+      "ref": "https://journals.indianapolis.iu.edu/index.php/ccci/article/download/10761/10823",
+      "description": "Journal of the Common Council of Indianapolis, 1922 index",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Indianapolis Common Council journals"
+    },
+    {
+      "ref": "https://journals.indianapolis.iu.edu/index.php/ccci/article/download/10830/10910",
+      "description": "Journal of the Common Council of Indianapolis, January 21, 1924",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Indianapolis Common Council journals"
+    },
+    {
+      "ref": "https://journals.indianapolis.iu.edu/index.php/ccci/article/download/10844/10924",
+      "description": "Journal of the Common Council of Indianapolis, June 16, 1924, licence receipts",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Indianapolis Common Council journals"
+    },
+    {
+      "ref": "https://journals.indianapolis.iu.edu/index.php/ccci/article/download/8814/8879",
+      "description": "Journal of the Common Council of Indianapolis, February 16, 1925, licence receipts",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Indianapolis Common Council journals"
+    },
+    {
+      "ref": "https://journals.indianapolis.iu.edu/index.php/ccci/article/download/10901/10981",
+      "description": "Journal of the Common Council of Indianapolis, January 2, 1928",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Indianapolis Common Council journals"
+    },
+    {
+      "ref": "https://journals.indianapolis.iu.edu/index.php/ccci/article/download/10931/11008",
+      "description": "Journal of the Common Council of Indianapolis, October 1, 1928",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Indianapolis Common Council journals"
+    },
+    {
+      "ref": "https://journals.indianapolis.iu.edu/index.php/ccci/article/download/10933/11009",
+      "description": "Journal of the Common Council of Indianapolis, October 15, 1928",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Indianapolis Common Council journals"
+    },
+    {
+      "ref": "https://journals.indianapolis.iu.edu/index.php/ccci/article/download/10934/11010",
+      "description": "Journal of the Common Council of Indianapolis, November 5, 1928",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Indianapolis Common Council journals"
+    },
+    {
+      "ref": "https://journals.indianapolis.iu.edu/index.php/ccci/article/download/11067/11081",
+      "description": "Journal of the Common Council of Indianapolis, January 7, 1929",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Indianapolis Common Council journals"
+    },
+    {
+      "ref": "https://journals.indianapolis.iu.edu/index.php/ccci/article/download/11074/11089",
+      "description": "Journal of the Common Council of Indianapolis, February 18, 1929",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Indianapolis Common Council journals"
+    },
+    {
+      "ref": "https://journals.indianapolis.iu.edu/index.php/ccci/article/download/11078/11095",
+      "description": "Journal of the Common Council of Indianapolis, March 19, 1929",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Indianapolis Common Council journals"
+    },
+    {
+      "ref": "https://journals.indianapolis.iu.edu/index.php/ccci/article/download/16225/16369",
+      "description": "Journal of the Common Council of Indianapolis, July 3, 1939",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Indianapolis Common Council journals"
+    },
+    {
+      "ref": "https://archive.org/download/revisionactsgen00cowegoog/revisionactsgen00cowegoog_djvu.txt",
+      "description": "Revision of 1910, acts controlling Indianapolis; text searched, no wrestling, sparring or prize fight entry found",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "City codes"
+    },
+    {
+      "ref": "https://archive.org/download/generalordinance00fort/generalordinance00fort_djvu.txt",
+      "description": "General ordinances of Fort Wayne, 1901; text searched, no wrestling entry found",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "City codes"
+    },
+    {
+      "ref": "https://archive.org/download/charterrevisedor00fort/charterrevisedor00fort_djvu.txt",
+      "description": "Charter and revised ordinances of Fort Wayne, 1887; text searched, no wrestling entry found",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "City codes"
+    },
+    {
+      "ref": "https://content.time.com/time/subscriber/article/0,33009,823670,00.html",
+      "description": "Time, November 1, 1954, Left Hook",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Press and histories"
+    },
+    {
+      "ref": "https://thecrimson.com/article/1954/10/29/ring-reds-pindiana-seems-to-be",
+      "description": "Harvard Crimson, October 29, 1954, Ring Reds",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Press and histories"
+    },
+    {
+      "ref": "https://www.legacyofwrestling.com/IndianapolisTerritory.html",
+      "description": "Legacy of Wrestling, Indianapolis territory page",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Press and histories"
+    },
+    {
+      "ref": "https://www.legacyofwrestling.com/Indianapolis58.html",
+      "description": "Legacy of Wrestling, Indianapolis 1958 results and notes",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Press and histories"
+    },
+    {
+      "ref": "https://indyencyclopedia.org/boxing",
+      "description": "Encyclopedia of Indianapolis, boxing",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Press and histories"
+    },
+    {
+      "ref": "https://archive.org/download/surveyofboxingla00duff/surveyofboxingla00duff_djvu.txt",
+      "description": "Duffy, A survey of boxing laws of the forty-eight states as applied to high schools, Boston University thesis, 1947. Indiana section, with the approval date of the 1931 act and rules 113 and 114.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Press and histories"
+    },
+    {
+      "ref": "https://boxrec.com/wiki/index.php/USA:_Indiana_Laws",
+      "description": "BoxRec Indiana laws timeline; refused automated access, known only from search excerpts",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not read"
+    },
+    {
+      "ref": "https://kayfabememories.com/Regions/wwa-ind/wwaindintro-2.htm",
+      "description": "Kayfabe Memories WWA page; refused automated access, the likely source of a search excerpt",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not read"
+    },
+    {
+      "ref": "https://law.justia.com/codes/indiana/title-25/article-9/",
+      "description": "Justia, Indiana Code title 25 article 9; refused automated access",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not read"
+    },
+    {
+      "ref": "https://legiscan.com/IN/text/SB0262/2010",
+      "description": "LegiScan, 2010 Senate Bill 262; refused automated access",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not read"
+    },
+    {
+      "ref": "https://archive.org/details/indianacodecompr00indi",
+      "description": "Indiana Code of 1976; lending copy only",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not read"
+    },
+    {
+      "ref": "https://archive.org/details/chartergeneralor00evan",
+      "description": "Evansville charter and ordinances, 1871; the text file returned a server error",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not read"
+    },
+    {
+      "ref": "https://newspapers.library.in.gov/?a=q&hs=1&r=1&results=1&txq=%22boxing+commission%22+wrestling+bill&dafyq=1931&datyq=1931&e=-------en-20--1--txt-txIN-------",
+      "description": "Hoosier State Chronicles newspaper search; refused automated access",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not read"
+    },
+    {
+      "ref": "https://babel.hathitrust.org/cgi/ls?q1=%22state+athletic+commission%22+indiana+1931&anyall1=phrase",
+      "description": "HathiTrust full-text search for the 1931 act; refused automated access",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not read"
+    }
+  ],
+  "notes": [
+    {
+      "section": "overview",
+      "heading": null,
+      "body": "Indiana had a prize-fight ban that did not name wrestling, and Indianapolis licensed wrestling through a city athletic commission from 1922. The state created a commission by Acts 1931, chapter 93, and press reports show it governing wrestling from the 1940s. The commission repealed its wrestling rules in 1992, and the last wrestling clause left its code chapter in 1999. The 1931 session law, its amendments to 1995 and the text of the wrestling rules could not be reached."
+    },
+    {
+      "section": "regulators",
+      "heading": null,
+      "body": "No statewide commission was found before 1931. The Indianapolis counsel's 1919 opinion said no state law authorised a city athletic commission either, and the council created one anyway in 1922."
+    },
+    {
+      "section": "regulators",
+      "heading": null,
+      "body": "P.L.160-2009 renamed the State Boxing Commission the State Athletic Commission from July 1, 2009, and P.L.113-2010 put boxing and unarmed combat under the Indiana Gaming Commission. That chapter let the gaming commission adopt rules on professional wrestling. P.L.112-2007 had already told the boxing commission to define professional wrestling by rule."
+    },
+    {
+      "section": "laws",
+      "heading": null,
+      "body": "The code history notes also list these amendments, whose public laws were not read: P.L.255-1973 (drug convictions), P.L.119-1976, P.L.2-1978 (penalties), P.L.154-1982, P.L.132-1984 (licensing agency duties and the tax and bond section), P.L.240-1985, P.L.155-1986, P.L.7-1987, P.L.214-1993 and P.L.84-1998."
+    },
+    {
+      "section": "city",
+      "heading": null,
+      "body": "Indianapolis reported boxing and wrestling licence receipts of $270 and 5 percent gate receipts of $2,973.95 in a June 1924 report. A February 1925 report shows $370 and $3,710.69."
+    },
+    {
+      "section": "city",
+      "heading": null,
+      "body": "An ordinance introduced in Indianapolis on July 3, 1939 set a $500 daily licence for endurance contests and exempted wrestling matches. Its outcome was not checked."
+    },
+    {
+      "section": "city",
+      "heading": null,
+      "body": "Searches for Fort Wayne, Evansville and Hammond found no wrestling ordinance or city commission. Fort Wayne's 1887 and 1901 ordinance books have no wrestling entry in their searchable text. This does not show that later rules did not exist."
+    },
+    {
+      "section": "open_question",
+      "heading": "1931 act text",
+      "body": "The text of the 1931 act was not read. A 1947 thesis gives its approval date, March 9, 1931, and shows that by 1946 the commission issued the law with rules for boxing and wrestling. The act's first wrestling wording, licence fees, gate tax and bond need a copy of Acts 1931, chapter 93."
+    },
+    {
+      "section": "open_question",
+      "heading": "When wrestling was deregulated",
+      "body": "The date wrestling left the commission's jurisdiction is unknown. By August 1999 the jurisdiction section named only boxing and sparring; it was amended in 1951, 1955, 1979, 1981, 1995 and 1998, and the wrestling rules were repealed in 1992."
+    },
+    {
+      "section": "open_question",
+      "heading": "Wrestling rules",
+      "body": "The text of 808 IAC 3 was not found. The commission had a rule book by 1946 with at least 114 rules, but only rules 113 and 114 are known, from a 1947 thesis. Rules on physicians, women, mixed bouts and Sunday shows are unknown."
+    },
+    {
+      "section": "open_question",
+      "heading": "Opinions and cases",
+      "body": "No Indiana attorney general opinion or appellate case on professional wrestling was found. The searches were web searches, not a check of the printed opinion volumes."
+    },
+    {
+      "section": "open_question",
+      "heading": "End of city control",
+      "body": "It is not known when the Indianapolis commission stopped work or whether the 1929 ordinance was repealed after the state act."
+    },
+    {
+      "section": "sources",
+      "heading": null,
+      "body": "State law was read mainly in archived official code copies from 1999 to 2013. City law was read in the digitised Indianapolis council journals."
+    }
+  ]
+}

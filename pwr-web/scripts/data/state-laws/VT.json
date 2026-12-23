@@ -1,0 +1,727 @@
+{
+  "state": "VT",
+  "title": "Vermont: laws on pro wrestling, 1824 to 2012",
+  "first_year": 1824,
+  "last_year": 2012,
+  "researched_on": "2026-12-23",
+  "laws": [
+    {
+      "kind": "law",
+      "heading": "1824 to 1851: Bans on paid shows and feats of agility",
+      "short_name": "Bans on paid shows and feats of agility",
+      "year_label": "1824 to 1851",
+      "year_from": 1824,
+      "year_to": 1851,
+      "citation": "1824, ch. 26; 1832, No. 6; 1833, No. 17; 1836, No. 24; Compiled Statutes 1851, ch. 110, ss. 15-21 (earlier R.S. ch. 101); 1844, No. 22; 1848, No. 45; 1849, No. 26",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• 1824: a fine of $10 to $50 for taking money to exhibit shows \"such as living animals, wax figures\" or other curiosities. Selectmen could permit living animals and natural curiosities for up to two days, for $2 to $50.\n• 1832: the 1824 act was extended to circus riding and theatrical exhibitions, with a licence fee of at least $10.\n• 1833: the fine for unlicensed shows rose to between $50 and $300.\n• 1836: circus riding, theatrical exhibitions, juggling, ventriloquism and magic arts for money became public nuisances, with a fine of up to $200.\n• 1851 compilation, s. 16: a fine of up to $200 for exhibiting on any public stage or place games, tricks, plays, tumbling, rope dancing or \"feats of uncommon dexterity or agility of body\". Under s. 17 an owner or occupier who allowed it could be fined up to $50.\n• 1851 compilation, s. 18: a fine of up to $200 for using a circus or any space or building \"for sports\" for reward or gain.\n• Wrestling: not named. A paid wrestling show might have fallen under the general words of ss. 16 and 18. That is a reading of the text; no case was found.",
+      "source_text": "https://archive.org/download/esrp422695083/1824.100_djvu.txt (primary; ch. 26 read); https://archive.org/download/esrp422695083/1832.100_djvu.txt (primary; No. 6 read); https://archive.org/download/esrp422695083/1833.100_djvu.txt (primary; No. 17 read); https://archive.org/download/esrp422695083/1836.100_djvu.txt (primary; No. 24 read); https://archive.org/download/compiledstatute00willgoog/compiledstatute00willgoog_djvu.txt (primary; ch. 110, ss. 15-21, pp. 565-566)",
+      "status": "verified",
+      "status_note": "The acts and the 1851 compilation were read in scans. The end year is that of the last text read; when ss. 16 and 18 were repealed was not found.",
+      "disagreement": null,
+      "repeal_text": "An 1848 act let selectmen permit the circuses and shows barred by s. 18 for a fee; it was repealed in 1849. The later code traces 31 V.S.A. s. 406, on showing circuses and animals without permission, back to these sections.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1865: State and town licences for shows",
+      "short_name": "State and town licences for shows",
+      "year_label": "1865",
+      "year_from": 1865,
+      "year_to": null,
+      "citation": "1865, No. 50; 1867, No. 56; R.L. s. 4078; V.S. s. 4873; P.S. ss. 5677-5678; 1904, No. 148; 1915, No. 203; 1921, No. 210; 1923, No. 140; 1927, No. 126; 1947, No. 24; later 32 V.S.A. ss. 9901-9910 and 31 V.S.A. ss. 401-404",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Reach: circuses, menageries, wild west and itinerant shows, and carnival shows. Wrestling is not named in the parts read.\n• State licence: required for those shows under 32 V.S.A. ss. 9901-9910; issued by the secretary of state in the late code.\n• Town permit (31 V.S.A. s. 401, 1999 text): $10 to $100 for each day of exhibition, paid to the town.\n• Revocation (s. 402): the selectmen could revoke the licence if the exhibition disturbed the public peace.\n• Penalty (s. 404): $1,000 to $3,000 for showing without the state and town licences.",
+      "source_text": "http://web.archive.org/web/19990224073100id_/http://www.leg.state.vt.us:80/statutes/title31/chap009.htm (primary; chapter text as published in 1999); https://archive.org/download/gov.vt.code/release81.2021.07/gov.vt.vsa.title.31.rtf (primary; 31 V.S.A. ch. 9 source notes); https://archive.org/download/gov.vt.code/release81.2021.07/gov.vt.vsa.title.32.rtf (primary; 32 V.S.A. ch. 235 history note)",
+      "status": "verified_in_part",
+      "status_note": "The town permit text was read as it stood in 1999, and the chain of acts comes from the code's source notes. The 1865 to 1947 session laws and the text of the state licence sections were not read, so the early fees are not known.",
+      "disagreement": null,
+      "repeal_text": "The state licence sections, 32 V.S.A. ss. 9901-9910, were repealed by 1991, No. 167 (Adj. Sess.), s. 66(6). The town permit sections remained.",
+      "body": null
+    },
+    {
+      "kind": "case",
+      "heading": "1884: State v. Burnham",
+      "short_name": "State v. Burnham",
+      "year_label": "1884",
+      "year_from": 1884,
+      "year_to": null,
+      "citation": "State v. Burnham, 56 Vt. 445 (1884)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://static.case.law/vt/56/cases/0445-01.json (primary; full opinion read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "Edward Burnham and a man named Bloxham boxed several rounds with gloves before a crowd on a village fair ground. Burnham was convicted of breach of the peace. His counsel argued that such a boxing match was not a statutory crime. The Vermont Supreme Court affirmed. It said sparring with gloves as an ordinary athletic sport is not unlawful, but a bout can be carried far enough to be a breach of the peace or \"degenerate into a prize fight\", and the fighters' consent is no defence. The prosecution rested on breach of the peace. The opinion does not mention wrestling."
+    },
+    {
+      "kind": "city",
+      "heading": "1908: Barre show licence",
+      "short_name": "Barre show licence",
+      "year_label": "1908",
+      "year_from": 1908,
+      "year_to": null,
+      "citation": "Revised Ordinances of the City of Barre, 1908, ch. XXIX",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Licence: no person could \"exhibit a show of any kind\" in the city without a licence from the city clerk.\n• Fee: $50 for a menagerie or circus; $2 for each day's performances for all other shows.\n• Suppression: the chief of police could order a show stopped if it disturbed the peace.\n• Penalty: a fine of $5 to $50.\n• Wrestling: not named. The word does not appear in the volume.",
+      "source_text": "https://archive.org/download/revisedordinance00barr/revisedordinance00barr_djvu.txt (primary; ch. XXIX read, whole volume searched)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1910: Municipal licences for theatres and shows",
+      "short_name": "Municipal licences for theatres and shows",
+      "year_label": "1910",
+      "year_from": 1910,
+      "year_to": null,
+      "citation": "1910, No. 224; 1915, No. 204; 1919, No. 193; 1935, No. 201; V.S. 1947 ss. 7650-7651; 31 V.S.A. ss. 442-443",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Licence: a town's selectmen, village trustees or a city's aldermen may license theatres, shows, moving picture shows or concert halls run for profit, and fix the fee.\n• Refusal: they may revoke a licence, or refuse one after a hearing when the public good requires.\n• Penalty: up to $100 a day for operating without a licence where the municipality requires one.\n• Wrestling: not named. No source read says whether a wrestling card counted as a show.",
+      "source_text": "http://web.archive.org/web/19990224073100id_/http://www.leg.state.vt.us:80/statutes/title31/chap009.htm (primary; ss. 442-443 as published in 1999); https://archive.org/download/gov.vt.code/release81.2021.07/gov.vt.vsa.title.31.rtf (primary; source notes to ss. 442-443)",
+      "status": "verified_in_part",
+      "status_note": "The 1999 text and the list of source acts were read. The session laws of 1910, 1915, 1919 and 1935 were not, so the original wording and penalty are not confirmed.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1917: Sunday law in the General Laws",
+      "short_name": "Sunday law in the General Laws",
+      "year_label": "1917",
+      "year_from": 1917,
+      "year_to": null,
+      "citation": "G.L. 1917, s. 7097; earlier P.S. s. 5955, V.S. s. 5140 and R.L. s. 4315, traced by the code to 1787",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Sunday: the ban on dances, games and other Sunday activities reached the promoter, the organizer and all participants, including a person who went to a house of entertainment for amusement on Sunday.\n• Wrestling: not named in the court's summary.",
+      "source_text": "https://static.case.law/vt/128/cases/0539-01.json (primary; State v. Giant of St. Albans, 128 Vt. 539, history of the statute); https://archive.org/download/gov.vt.code/release81.2021.07/gov.vt.vsa.title.13.rtf (primary; 13 V.S.A. ch. 73 history note)",
+      "status": "verified_in_part",
+      "status_note": "Read through the Vermont Supreme Court's 1970 summary and the code's history note. The statute itself was not read.",
+      "disagreement": null,
+      "repeal_text": "Relaxed by 1921, No. 215.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1921: Sunday ban limited to paid sports",
+      "short_name": "Sunday ban limited to paid sports",
+      "year_label": "1921",
+      "year_from": 1921,
+      "year_to": null,
+      "citation": "1921, No. 215",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Sunday: the ban on play, games, sports and entertainment was narrowed to those for which compensation was received.\n• Effect on wrestling: a paid Sunday sport stayed unlawful. Wrestling is not named.",
+      "source_text": "https://static.case.law/vt/128/cases/0539-01.json (primary; court's summary of the 1921 act); https://archive.org/download/gov.vt.code/release81.2021.07/gov.vt.vsa.title.13.rtf (primary; 13 V.S.A. ch. 73 history note)",
+      "status": "verified_in_part",
+      "status_note": "Read through the Vermont Supreme Court's summary. The session law was not read, and applying it to wrestling is a reading of the general words.",
+      "disagreement": null,
+      "repeal_text": "Rewritten by 1939, No. 230.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1939 to 1976: Sunday exemptions and town votes",
+      "short_name": "Sunday exemptions and town votes",
+      "year_label": "1939 to 1976",
+      "year_from": 1939,
+      "year_to": 1976,
+      "citation": "1939, No. 230; 1949, No. 70; 1955, No. 65; 1961, No. 273; 1967, No. 139; 13 V.S.A. ss. 3301-3308",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• 1939: winter sports, tennis and golf were taken out of the Sunday ban, and towns could vote to allow Sunday baseball, movies, lectures or concerts.\n• 1949: basketball and football were added to the town options.\n• 1955: Sunday roller skating was allowed.\n• 1961: water sports, bowling and horse shows were added to the full exemptions.\n• 1967: pool, billiards and pari-mutuel racing were exempted.\n• Text quoted in 1970: no person could \"operate, promote or engage in any play, game, sport or entertainment\" on Sunday, outside the exemptions, if it disturbed the peace or brought any compensation.\n• Wrestling: neither wrestling nor boxing is in the exemptions quoted, or in the town options the court lists.",
+      "source_text": "https://static.case.law/vt/128/cases/0539-01.json (primary; quotes 13 V.S.A. s. 3301 and reviews the acts of 1921 to 1967); https://archive.org/download/gov.vt.code/release81.2021.07/gov.vt.vsa.title.13.rtf (primary; 13 V.S.A. ch. 73 history note); https://larrycoffin.blogspot.com/2015/12/not-on-sunday.html (secondary)",
+      "status": "verified_in_part",
+      "status_note": "Section 3301 was read as quoted in the 1970 opinion. The town option sections and the session laws were not read. No prosecution over Sunday wrestling was found.",
+      "disagreement": "A local history blog dates the exemption of winter sports, tennis and golf to 1947. The Vermont Supreme Court dates it to 1939, No. 230.",
+      "repeal_text": "Repealed by 1975, No. 207 (Adj. Sess.), s. 2, effective March 27, 1976. The chapter that followed, 13 V.S.A. ch. 74, made a common day of rest and barred business on it; its last sections were repealed by 1983, No. 80, effective April 29, 1983.",
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1941: Lyndonville charter power over wrestling",
+      "short_name": "Lyndonville charter power over wrestling",
+      "year_label": "1941",
+      "year_from": 1941,
+      "year_to": null,
+      "citation": "1941, No. 235, comprehensive revision, amended 1953, No. 310; 1961, No. 318; 1968, No. 388; 24 App. V.S.A. s. 237-4(g)(5)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Power: the village could pass ordinances on the taxing, licensing and regulation of \"boxing and wrestling matches, professional and amateur sports\", along with shows, theatres and other amusements.\n• This is the only municipal charter in the 2021 code found to name wrestling.",
+      "source_text": "https://archive.org/download/gov.vt.code/release81.2021.07/gov.vt.vsa.title.24A.rtf (primary; 24 App. V.S.A. ch. 237, s. 237-4 and source note, July 2021 release)",
+      "status": "verified_in_part",
+      "status_note": "The charter text was read in the 2021 code. The source note dates the charter's comprehensive revision to 1941 and lists later amendments; which act added the wrestling words was not confirmed. No Lyndonville wrestling ordinance was found.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1944: Burlington ban on youths at matches",
+      "short_name": "Burlington ban on youths at matches",
+      "year_label": "1944",
+      "year_from": 1944,
+      "year_to": null,
+      "citation": null,
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Age limit: youths under 16 were barred from wrestling matches at Memorial Auditorium.\n• Reason reported: frequent fights among spectators.",
+      "source_text": "https://www.sevendaysvt.com/arts-culture/andre-the-giants-early-matches-in-burlington-set-the-stage-for-his-iconic-wrestling-career-37341703 (secondary)",
+      "status": "unverified",
+      "status_note": "One secondary source. The city's order or ordinance was not found.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1946: Burlington ban on wrestling and boxing",
+      "short_name": "Burlington ban on wrestling and boxing",
+      "year_label": "1946",
+      "year_from": 1946,
+      "year_to": null,
+      "citation": null,
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Ban: a five-year ban on wrestling and boxing shows at Memorial Auditorium, pushed by Mayor John Burns.\n• End: the source says the ban ended in the early 1950s and promoter Ira Blow then brought wrestling back.",
+      "source_text": "https://www.sevendaysvt.com/arts-culture/andre-the-giants-early-matches-in-burlington-set-the-stage-for-his-iconic-wrestling-career-37341703 (secondary)",
+      "status": "unverified",
+      "status_note": "One secondary source. The vote, its date and its wording were not found, and a 1948 newspaper report shows wrestling at the auditorium inside the five years. The ban may have started later, ended early or never been fully applied.",
+      "disagreement": "Two newspapers conflict with an unbroken five-year ban from 1946. The University of Vermont student paper, the Vermont Cynic, reported in its issue of November 17, 1948 that a women's bout had been held \"the other night at Memorial Auditorium\" before an overflow crowd, and told readers with a free Thursday to go: https://archive.org/download/vermontcynic6667unse/vermontcynic6667unse_djvu.txt. A Burlington Free Press advertisement dated May 3, 1951 shows a wrestling match at the auditorium: http://web.archive.org/web/2023id_/https://libraryexhibits.uvm.edu/omeka/items/show/2416",
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1947: Boxing Control Board act",
+      "short_name": "Boxing Control Board act",
+      "year_label": "1947",
+      "year_from": 1947,
+      "year_to": null,
+      "citation": "1947, No. 18; V.S. 1947 ss. 10,402-10,414; 31 V.S.A. ss. 101-113",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Board: three members named by the governor, one a physician, with the first terms running from July 1, 1947.\n• Reach (s. 103): the board could \"supervise and regulate boxing contests and training exhibitions\" held for a prize or purse or with paid admission. Wrestling does not appear anywhere in the 1999 text of the chapter.\n• Licences: a permit to hold a contest, and a licence for contestants, seconds, managers, matchmakers, promoters, referees and judges.\n• Bond: $500 from an out-of-state promoter.\n• Tax: 5 percent of the gross receipts of a boxing contest, less federal tax, with five days' notice to the board.\n• Penalty: a fine up to $500, up to six months in prison, or both.\n• Later acts: 1951, No. 225 (receipts); 1959, No. 329 (Adj. Sess.), s. 37(b); 1963, No. 193, s. 19 (members' pay); 1973, No. 154 (Adj. Sess.) (receipts); 1977, No. 146 (Adj. Sess.) (audit section repealed); 1983, No. 230 (Adj. Sess.) (hearings); 1997, No. 59 (fees); 1997, No. 145 (Adj. Sess.) (members' pay section repealed). The 1999 text does not name wrestling; the versions between 1947 and 1999 were not read.",
+      "source_text": "http://web.archive.org/web/19991105104003id_/http://www.leg.state.vt.us:80/statutes/title31/chap003.htm (primary; whole chapter as published in 1999); https://archive.org/download/gov.vt.code/release81.2021.07/gov.vt.vsa.title.31.rtf (primary; history note to former ss. 101-113)",
+      "status": "verified_in_part",
+      "status_note": "The whole chapter was read as it stood in 1999, and its derivation from 1947, No. 18 was read in the code's history note. The 1947 session law was not read, so its original amounts and wording are not confirmed.",
+      "disagreement": null,
+      "repeal_text": "Repealed by 1999, No. 133 (Adj. Sess.), s. 48, effective January 1, 2001.",
+      "body": null
+    },
+    {
+      "kind": "opinion",
+      "heading": "1947: Attorney general's letter on boxing law",
+      "short_name": "Attorney general's letter on boxing law",
+      "year_label": "1947",
+      "year_from": 1947,
+      "year_to": null,
+      "citation": "Letter from the office of Attorney General Alban J. Parker, quoted in A Survey of Boxing Laws of the Forty-Eight States as Applied to High Schools (1947)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://archive.org/download/surveyofboxingla00duff/surveyofboxingla00duff_djvu.txt (secondary; Vermont section and Table 5)",
+      "status": "verified_in_part",
+      "status_note": "The letter was read as quoted in the 1947 survey. Its date is not given. That it came before the 1947 act is an inference from its content.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "The survey quotes the attorney general's office: \"Vermont does not have in its statutes any laws relative to Boxing.\" The survey's author concluded that common law governed boxing in Vermont. The letter does not mention wrestling. It is an answer to an inquiry, not a formal opinion."
+    },
+    {
+      "kind": "law",
+      "heading": "1969: Municipal power over entertainments",
+      "short_name": "Municipal power over entertainments",
+      "year_label": "1969",
+      "year_from": 1969,
+      "year_to": null,
+      "citation": "1969, No. 170 (Adj. Sess.), s. 9; 24 V.S.A. s. 2291(11)",
+      "title_text": null,
+      "effective_text": "Effective March 2, 1970",
+      "provisions": "• Power: a town, city or village may regulate, license, tax or prohibit circuses, carnivals and menageries, and all plays, concerts, entertainments or exhibitions of any kind for which money is received.\n• Purpose: the power is for promoting public health, safety, welfare and convenience.\n• Wrestling: not named. A paid wrestling card would fit the general words; no ruling on that was found.",
+      "source_text": "https://static.case.law/vt/131/cases/0449-01.json (primary; quotes the statute in 1973); https://archive.org/download/gov.vt.code/release81.2021.07/gov.vt.vsa.title.24.rtf (primary; 24 V.S.A. s. 2291 and history note)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "case",
+      "heading": "1973: Champlain Valley Exposition v. Essex Junction",
+      "short_name": "Champlain Valley Exposition v. Essex Junction",
+      "year_label": "1973",
+      "year_from": 1973,
+      "year_to": null,
+      "citation": "Champlain Valley Exposition, Inc. v. Village of Essex Junction, 131 Vt. 449, 309 A.2d 25 (1973)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://static.case.law/vt/131/cases/0449-01.json (primary; full opinion read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "Essex Junction passed two ordinances in 1971: a 10 percent tax on admissions to entertainments, and a $10 a day licence fee for each show, exhibit or ride. The Vermont Supreme Court held the admission tax invalid, because it only raised revenue and did not serve the public health, safety or welfare purpose of 24 V.S.A. s. 2291. The licence fee stood. The case concerned a fair and a carnival, not wrestling, but it set limits on local amusement taxes under the general law."
+    },
+    {
+      "kind": "rule",
+      "heading": "1974: Boxing Control Board rules (undated)",
+      "short_name": "Boxing Control Board rules",
+      "year_label": "between 1974 and 1990",
+      "year_from": 1974,
+      "year_to": 1990,
+      "citation": "Administrative Rules for Boxing, under 31 V.S.A. s. 103; undated",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Reach: licences, bouts and officials in boxing. The rules make no provision for wrestling matches.\n• Wrestling: named only as conduct inside a boxing match, such as wrestling at the ropes or in a clinch.\n• Licence fees: contestants and seconds $5 a year, managers $15, promoters $25, referees $10; out-of-state promoters $10 more a show.\n• Bond: $500 from an out-of-state promoter.\n• Age: 18 at least for a professional boxer.",
+      "source_text": "https://outside.vermont.gov/dept/sos/office_professional_regulation/professions/boxing/boxing_administrative_rules.pdf (primary; searched in full for wrestling, licensing pages read); https://archive.org/download/gov.vt.code/release81.2021.07/gov.vt.vsa.title.03.rtf (primary; history note to former 3 V.S.A. s. 114a)",
+      "status": "verified_in_part",
+      "status_note": "The text was read, but it carries no adoption date. The years are an inference: the rules send appeals to a panel under 3 V.S.A. s. 114a, enacted by 1973, No. 267 (Adj. Sess.) and repealed by 1989, No. 250 (Adj. Sess.). Earlier rules of the board were not found.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1975: Burlington police and security at matches",
+      "short_name": "Burlington police and security at matches",
+      "year_label": "1975",
+      "year_from": 1975,
+      "year_to": null,
+      "citation": null,
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Staffing: police and firefighters assigned to wrestling at Memorial Auditorium rose from six to 14 after they objected to the duty.\n• Promoters: wrestling promoters had to hire additional private security.",
+      "source_text": "https://www.sevendaysvt.com/arts-culture/andre-the-giants-early-matches-in-burlington-set-the-stage-for-his-iconic-wrestling-career-37341703 (secondary)",
+      "status": "unverified",
+      "status_note": "One secondary source. The city's order was not found.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "2000: Boxing Control Board abolished",
+      "short_name": "Boxing Control Board abolished",
+      "year_label": "2000",
+      "year_from": 2000,
+      "year_to": null,
+      "citation": "1999, No. 133 (Adj. Sess.), ss. 37, 48; 31 V.S.A. ch. 21, ss. 1101-1113",
+      "title_text": null,
+      "effective_text": "Boxing sections effective January 1, 2001",
+      "provisions": "• Board: abolished. The director of the Office of Professional Regulation took jurisdiction over professional boxing, with two advisors.\n• Tax: 5 percent of gross receipts on professional boxing matches kept.\n• Definition: a boxing match is one scored by striking an opponent's head and upper torso with padded fists.\n• Wrestling: the word does not appear in the act.",
+      "source_text": "http://web.archive.org/web/2001id_/http://www.leg.state.vt.us/docs/2000/acts/ACT133.HTM (primary; ss. 37 and 48 read, whole act searched for wrestling); https://legislature.vermont.gov/statutes/fullchapter/31/003 (primary; repeal note)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Redesignated as 26 V.S.A. ch. 109 by 2021, No. 69, s. 16(b).",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "2012: Wrestling left out of martial arts",
+      "short_name": "Wrestling left out of martial arts",
+      "year_label": "2012",
+      "year_from": 2012,
+      "year_to": null,
+      "citation": "2011, No. 116 (Adj. Sess.), s. 65 (H.524); 31 V.S.A. s. 1101(7)",
+      "title_text": null,
+      "effective_text": "Approved May 9, 2012; effective July 1, 2012",
+      "provisions": "• Definition: martial arts meant unarmed combative sport or entertainment that allows contact striking, \"except boxing or wrestling\".\n• Reach: the same section made kickboxing, martial arts and mixed martial arts count as matches under the boxing chapter. By the definition, wrestling did not.\n• Effect: the only mention of wrestling found in the state's boxing chapters, and it is an exclusion.",
+      "source_text": "https://legislature.vermont.gov/Documents/2012/Docs/ACTS/ACT116/ACT116%20As%20Enacted.pdf (primary; s. 65 and s. 71 read, whole act searched for wrestling); https://archive.org/download/gov.vt.code/release81.2021.07/gov.vt.vsa.title.31.rtf (primary; 31 V.S.A. s. 1101 and amendment note, July 2021 release)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Section moved to 26 V.S.A. s. 6001 and amended by 2021, No. 69. The current chapter 109 does not mention wrestling.",
+      "body": null
+    }
+  ],
+  "regulators": [
+    {
+      "body": "Vermont Boxing Control Board (boxing only, no authority over wrestling)",
+      "years_text": "1947 to 2000",
+      "from_year": 1947,
+      "to_year": 2000,
+      "parent_agency": "Administered through the Office of the Secretary of State under its undated rules",
+      "reach": "Boxing contests and training exhibitions for a prize or purse or with paid admission. Wrestling is not in its statute.",
+      "source_text": "http://web.archive.org/web/19991105104003id_/http://www.leg.state.vt.us:80/statutes/title31/chap003.htm; https://archive.org/download/gov.vt.code/release81.2021.07/gov.vt.vsa.title.31.rtf; https://outside.vermont.gov/dept/sos/office_professional_regulation/professions/boxing/boxing_administrative_rules.pdf"
+    },
+    {
+      "body": "Office of Professional Regulation, Secretary of State (boxing only)",
+      "years_text": "2001 on",
+      "from_year": 2001,
+      "to_year": null,
+      "parent_agency": "Secretary of State",
+      "reach": "Professional boxing; from July 1, 2012 also kickboxing, martial arts and mixed martial arts, by 2011, No. 116 (Adj. Sess.). Wrestling is excluded from the martial arts definition and is not in the current chapter.",
+      "source_text": "http://web.archive.org/web/2001id_/http://www.leg.state.vt.us/docs/2000/acts/ACT133.HTM; https://legislature.vermont.gov/statutes/fullchapter/26/109; https://legislature.vermont.gov/Documents/2012/Docs/ACTS/ACT116/ACT116%20As%20Enacted.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "ref": "http://web.archive.org/web/19991105104003id_/http://www.leg.state.vt.us:80/statutes/title31/chap003.htm",
+      "description": "31 V.S.A. ch. 3, Boxing Control Board, as published by the legislature in 1999. Read in full.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "http://web.archive.org/web/19990224073100id_/http://www.leg.state.vt.us:80/statutes/title31/chap009.htm",
+      "description": "31 V.S.A. ch. 9, Municipal Regulation of Entertainment, as published in 1999. Read in full.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/gov.vt.code/release81.2021.07/gov.vt.vsa.title.31.rtf",
+      "description": "Annotated Vermont Statutes, Title 31, July 2021 release. History notes for chs. 3 and 9; ch. 21 definitions.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/gov.vt.code/release81.2021.07/gov.vt.vsa.title.13.rtf",
+      "description": "Annotated Vermont Statutes, Title 13, July 2021 release. History notes for chs. 73 and 74, Sunday law. Searched for boxing, prize fight and wrestling: none found.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/gov.vt.code/release81.2021.07/gov.vt.vsa.title.32.rtf",
+      "description": "Annotated Vermont Statutes, Title 32, July 2021 release. History note for ch. 235, shows and concessions.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/gov.vt.code/release81.2021.07/gov.vt.vsa.title.24A.rtf",
+      "description": "Annotated Vermont Statutes, Title 24 Appendix, municipal charters, July 2021 release. Searched for wrestling and shows.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/gov.vt.code/release81.2021.07/gov.vt.vsa.title.24.rtf",
+      "description": "Annotated Vermont Statutes, Title 24, July 2021 release. Section 2291 and annotations.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "http://web.archive.org/web/2001id_/http://www.leg.state.vt.us/docs/2000/acts/ACT133.HTM",
+      "description": "1999, No. 133 (Adj. Sess.). Boxing sections 37 and 48.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://legislature.vermont.gov/statutes/fullchapter/31/003",
+      "description": "Vermont Statutes Online, 31 V.S.A. ch. 3, repeal note.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://legislature.vermont.gov/statutes/fullchapter/26/109",
+      "description": "Vermont Statutes Online, 26 V.S.A. ch. 109, Boxing and Mixed Martial Arts, current text. Searched for wrestling: none found.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://legislature.vermont.gov/statutes/fullchapter/31/009",
+      "description": "Vermont Statutes Online, 31 V.S.A. ch. 9, current text.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://legislature.vermont.gov/statutes/fullchapter/32/235",
+      "description": "Vermont Statutes Online, 32 V.S.A. ch. 235, repeal note.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://outside.vermont.gov/dept/sos/office_professional_regulation/professions/boxing/boxing_administrative_rules.pdf",
+      "description": "Vermont Boxing Control Board, Administrative Rules for Boxing, undated.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://static.case.law/vt/56/cases/0445-01.json",
+      "description": "State v. Burnham, 56 Vt. 445 (1884), full opinion.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://static.case.law/vt/128/cases/0539-01.json",
+      "description": "State v. Giant of St. Albans, Inc., 128 Vt. 539 (1970). Quotes and traces the Sunday law.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://static.case.law/vt/131/cases/0449-01.json",
+      "description": "Champlain Valley Exposition v. Village of Essex Junction, 131 Vt. 449 (1973). Full opinion read.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/revisedordinance00barr/revisedordinance00barr_djvu.txt",
+      "description": "Revised Ordinances of the City of Barre, Vermont, 1908.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "http://web.archive.org/web/2023id_/https://libraryexhibits.uvm.edu/omeka/items/show/2416",
+      "description": "Record of a Burlington Free Press wrestling advertisement, May 3, 1951.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/surveyofboxingla00duff/surveyofboxingla00duff_djvu.txt",
+      "description": "A Survey of Boxing Laws of the Forty-Eight States as Applied to High Schools, 1947. Vermont section.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.sevendaysvt.com/arts-culture/andre-the-giants-early-matches-in-burlington-set-the-stage-for-his-iconic-wrestling-career-37341703",
+      "description": "Seven Days article on wrestling at Burlington's Memorial Auditorium, 1930s to 1970s.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://larrycoffin.blogspot.com/2015/12/not-on-sunday.html",
+      "description": "Local history blog on Vermont Sunday laws.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://vtdigger.org/2017/10/15/popular-sport-made-vermonters-stars/",
+      "description": "VTDigger article on nineteenth-century Vermont wrestling. No law mentioned.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.wrestling-titles.com/us/vt/",
+      "description": "List of promoters and promotions active in Vermont.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://libraryexhibits.uvm.edu/omeka/items/show/2398",
+      "description": "UVM exhibit item titled Robitaille Heads Vt. Boxing Field. The site refused the connection and no archived copy was found.",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.loc.gov/collections/chronicling-america/?q=wrestling&location_state=vermont",
+      "description": "Chronicling America, Vermont newspapers. The site put up an automated access check after one general search.",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://babel.hathitrust.org/cgi/ls?q1=%22boxing+control+board%22+vermont+1947",
+      "description": "HathiTrust full-text search. Refused automated access (403).",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "Acts and Resolves of Vermont, 1947, No. 18",
+      "description": "Session law that created the Boxing Control Board. No open scan was found. Archive.org was searched by title and by full text; its Vermont session laws stop at 1857.",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/esrp422695083/1824.100_djvu.txt",
+      "description": "Vermont session laws, 1824. ch. 26, shows.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/esrp422695083/1832.100_djvu.txt",
+      "description": "Vermont session laws, 1832. No. 6, circus riding and theatrical exhibitions.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/esrp422695083/1833.100_djvu.txt",
+      "description": "Vermont session laws, 1833. No. 17, fines for unlicensed shows.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/esrp422695083/1836.100_djvu.txt",
+      "description": "Vermont session laws, 1836. No. 24, circus riding and theatrical exhibitions.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/esrp422695083/1844.100_djvu.txt",
+      "description": "Vermont session laws, 1844. No. 22, permits for living animals.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/esrp422695083/1848.100_djvu.txt",
+      "description": "Vermont session laws, 1848. No. 45, permits for circuses.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/esrp422695083/1849.100_djvu.txt",
+      "description": "Vermont session laws, 1849. No. 26, repeal of the 1848 act.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/compiledstatute00willgoog/compiledstatute00willgoog_djvu.txt",
+      "description": "Compiled Statutes of Vermont, 1851, covering the laws of 1839 to 1850. Ch. 110, ss. 15-21, on shows. Searched for wrestling and prize fights: none found.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://legislature.vermont.gov/Documents/2012/Docs/ACTS/ACT116/ACT116%20As%20Enacted.pdf",
+      "description": "2011, No. 116 (Adj. Sess.), as enacted. Sections 65 and 71.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/gov.vt.code/release81.2021.07/gov.vt.vsa.title.03.rtf",
+      "description": "Annotated Vermont Statutes, Title 3, July 2021 release. History note to former s. 114a.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/vermontcynic6667unse/vermontcynic6667unse_djvu.txt",
+      "description": "Vermont Cynic, 1948 to 1950. Report of women wrestlers at Memorial Auditorium, November 17, 1948.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/vermontcynic6465unse/vermontcynic6465unse_djvu.txt",
+      "description": "Vermont Cynic, 1946 to 1948. A February 1947 item mentions a downstairs wrestling arena at Memorial Auditorium. No report of a ban found.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/11-33-ordinance/11-33%20Ordinance_djvu.txt",
+      "description": "City of Barre, Ordinance 1997-4, Code s. 11-33, on circuses, carnivals and other shows. Read in full; wrestling not named.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/advancedsearch.php?q=identifier%3ACityOfRutlandAnnualReport19*&fl%5B%5D=identifier&rows=200&output=json",
+      "description": "City of Rutland annual reports, 1900 to 1990 except 1983. Text files listed by this search were word-searched for wrestling and boxing.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    }
+  ],
+  "notes": [
+    {
+      "section": "overview",
+      "heading": null,
+      "body": "No Vermont statute found by this research licensed or taxed professional wrestling, and no state body was given charge of it. The Boxing Control Board, created in 1947, covered boxing only in the text read. Wrestling fell under general law: early bans on paid shows, the Sunday ban on paid sports, and municipal power to license shows and entertainments. Session laws were read for 1824 to 1849 and for 2000 and 2012. Those of 1858 to 1998, the text of the 1947 act, and attorney general opinions on wrestling were not reached."
+    },
+    {
+      "section": "regulators",
+      "heading": "No commission over wrestling",
+      "body": "The 1999 text of the Boxing Control Board chapter limits the board to boxing contests and training exhibitions and does not mention wrestling. The 2000 act that replaced the board does not mention it either. The attorney general's office told the author of a 1947 survey that Vermont had no boxing laws, so no state boxing body is likely to have existed before the 1947 act."
+    },
+    {
+      "section": "regulators",
+      "heading": "Atlantic Athletic Commission",
+      "body": "A title-history site lists an Atlantic Athletic Commission in Vermont from 1957 to 1960. It appears there in a list of wrestling promotions, not as a state agency. Source: https://www.wrestling-titles.com/us/vt/"
+    },
+    {
+      "section": "laws",
+      "heading": "Prize-fight ban",
+      "body": "No Vermont prize-fight statute was found. The session laws of 1779 to 1857 on archive.org and the 1851 Compiled Statutes were word-searched for prize fights, boxing, pugilism and wrestling, with no result on fighting or wrestling; scan errors could hide a mention. In State v. Burnham (1884) the charge was breach of the peace, and counsel argued that the match was not a statutory crime. The annotated Title 13 as of July 2021 has no mention of prize fights or boxing. The Vermont Statutes of 1894, the Public Statutes of 1906, the General Laws of 1917, the Public Laws of 1933 and the 1947 revision were not found as open scans, so a ban enacted after 1857 and repealed before 2021 cannot be ruled out."
+    },
+    {
+      "section": "city",
+      "heading": "Burlington charter",
+      "body": "Burlington's charter, s. 3-48(3), lets the city regulate, license, tax or prohibit shows of every kind and \"athletic contests, exhibitions, or entertainments for money\", and tax admissions to them. The date these words were added was not found. Source: https://archive.org/download/gov.vt.code/release81.2021.07/gov.vt.vsa.title.24A.rtf"
+    },
+    {
+      "section": "city",
+      "heading": "Rutland charter",
+      "body": "Rutland's charter, s. 9-3.1(42), lets the city regulate, license, tax or prohibit entertainments of every kind exhibited for money. The date these words were added was not found. Source: https://archive.org/download/gov.vt.code/release81.2021.07/gov.vt.vsa.title.24A.rtf"
+    },
+    {
+      "section": "city",
+      "heading": "Ordinance searches",
+      "body": "Web searches on Burlington, Rutland and Barre, and a word search of the 1908 Barre ordinances and the 2021 municipal charters, found no city wrestling commission and no ordinance that names wrestling. Rutland annual reports on archive.org for 1900 to 1990, except 1983, were also word-searched: wrestling appears only as school and recreation classes or as a figure of speech. A 1997 Barre ordinance on circuses, carnivals and other shows does not name wrestling: https://archive.org/download/11-33-ordinance/11-33%20Ordinance_djvu.txt"
+    },
+    {
+      "section": "open_question",
+      "heading": "1947 session law",
+      "body": "The text of 1947, No. 18 was not read. Archive.org has no scan of the 1947 acts or of the 1947 revision found by title or full-text search. The act should be checked for original fees and penalties and for any mention of wrestling later dropped."
+    },
+    {
+      "section": "open_question",
+      "heading": "Burlington bans",
+      "body": "The 1944 and 1946 Burlington measures rest on one magazine article, and a November 1948 student newspaper reports wrestling at the auditorium during the supposed ban. The Burlington annual reports found on archive.org end at 1932. A search of the Vermont Cynic for 1943 to 1952 found no mention of either measure. City council minutes or the Burlington Free Press would give the dates, wording and end of the ban."
+    },
+    {
+      "section": "open_question",
+      "heading": "Failed bills",
+      "body": "No bill to regulate wrestling in Vermont was found, but legislative journals were not searched."
+    },
+    {
+      "section": "open_question",
+      "heading": "Attorney general opinions",
+      "body": "No attorney general opinion on wrestling was found. The printed biennial reports were not read."
+    },
+    {
+      "section": "open_question",
+      "heading": "Enforcement of the Sunday law",
+      "body": "No source found shows the Sunday law being used against a wrestling show."
+    },
+    {
+      "section": "open_question",
+      "heading": "Show licences",
+      "body": "It is not known whether towns treated wrestling cards as shows needing a licence, or whether the state show licence was applied to wrestling at carnivals."
+    }
+  ]
+}

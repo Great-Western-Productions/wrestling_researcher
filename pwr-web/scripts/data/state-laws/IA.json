@@ -1,0 +1,807 @@
+{
+  "state": "IA",
+  "title": "Iowa: laws on pro wrestling, 1894 to 1997",
+  "first_year": 1894,
+  "last_year": 1997,
+  "researched_on": "2026-12-23",
+  "laws": [
+    {
+      "kind": "law",
+      "heading": "1894: Prize-fight ban",
+      "short_name": "Prize-fight ban",
+      "year_label": "1894",
+      "year_from": 1894,
+      "year_to": null,
+      "citation": "Acts of the 25th General Assembly (1894), ch. 97; Code of 1897, secs. 5036 to 5038; Code of 1966, secs. 727.2 to 727.4",
+      "title_text": "AN ACT to prevent and punish prize fighting.",
+      "effective_text": "Approved March 8, 1894; in force on newspaper publication, certified as March 9, 1894.",
+      "provisions": "• Principals in a prize fight: fine of $100 to $1,000, up to one year in the penitentiary, or both.\n• Aiding or assisting: fine up to $500 or up to 150 days in the county jail.\n• Peace officers with reason to expect a prize fight had to complain to a magistrate, who could require security to keep the peace.\n• Wrestling: not named. The attorney general wrote in 1915 that no Iowa law prohibited wrestling matches.",
+      "source_text": "https://www.legis.iowa.gov/docs/publications/iactc/25.1/CH0097.pdf (primary; session law pages 94 to 95); https://www.legis.iowa.gov/docs/shelves/code/ocr/1897%20Iowa%20Code.pdf (primary; secs. 5036 to 5038); https://www.legis.iowa.gov/docs/shelves/code/ocr/1966%20Iowa%20Code.pdf (primary; ch. 727)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Repealed by 1970 Iowa Acts (63rd G.A., 2nd Sess.), ch. 1279, sec. 10, approved April 29, 1970.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1900: Boxing and sparring ban",
+      "short_name": "Boxing and sparring ban",
+      "year_label": "1900",
+      "year_from": 1900,
+      "year_to": null,
+      "citation": "Acts of the 28th General Assembly (1900), ch. 133; Supplement to the Code, 1913, sec. 5038-a; Code of 1924, sec. 13225; Code of 1966, sec. 727.5",
+      "title_text": null,
+      "effective_text": "Approved April 6, 1900.",
+      "provisions": "• Offence: taking part in a boxing contest or sparring exhibition, with or without gloves, for a prize, reward or anything of value where an admission fee was charged directly or indirectly.\n• Also liable: anyone who knowingly aided, and owners or lessees who knowingly let the premises be used.\n• Penalty: fine up to $300 or up to 90 days in the county jail.\n• Wrestling: not named, and held by the attorney general in 1915 not to be prohibited.",
+      "source_text": "https://www.legis.iowa.gov/docs/publications/iactc/28.1/CH0133.pdf (primary; session law page 94); https://www.legis.iowa.gov/docs/shelves/code/ocr/1924%20Iowa%20Code.pdf (primary; sec. 13225); https://www.legis.iowa.gov/docs/shelves/code/ocr/1966%20Iowa%20Code.pdf (primary; sec. 727.5)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": "A search extract from BoxRec's Iowa laws page dates the boxing ban to 1913. The session law is from 1900; 1913 is the date of a Code supplement that reprinted it. The BoxRec page itself refused access and was not read.",
+      "repeal_text": "Repealed by 1970 Iowa Acts (63rd G.A., 2nd Sess.), ch. 1279, sec. 10, approved April 29, 1970.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1907: Memorial Day sports ban",
+      "short_name": "Memorial Day sports ban",
+      "year_label": "1907",
+      "year_from": 1907,
+      "year_to": null,
+      "citation": "Acts of the 32nd General Assembly (1907), ch. 186; amended by Acts of the 35th General Assembly (1913), ch. 311; Code of 1966, ch. 730",
+      "title_text": "AN ACT to prevent the desecration of Memorial Day and provide a penalty therefor.",
+      "effective_text": "Approved March 15, 1907; in force on newspaper publication, certified as March 16, 1907.",
+      "provisions": "• Ban: ball games, horse racing, or sports or entertainments that would interfere with observance of the day, before 3 p.m. on Memorial Day, called Decoration Day (May 30) from 1913.\n• Penalty: fine of $5 to $100 or up to 30 days in the county jail.\n• Wrestling: not named; the act used the general words sports and entertainments.",
+      "source_text": "https://www.legis.iowa.gov/docs/publications/iactc/32.1/CH0186.pdf (primary; session law pages 184 to 185); https://www.legis.iowa.gov/docs/publications/iactc/35.1/CH0311.pdf (primary); https://www.legis.iowa.gov/docs/shelves/code/ocr/1966%20Iowa%20Code.pdf (primary; ch. 730); https://www.legis.iowa.gov/docs/publications/iactc/62.1/CH0418.pdf (primary; repeal)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Repealed by Acts of the 62nd General Assembly (1967), ch. 418, approved June 26, 1967.",
+      "body": null
+    },
+    {
+      "kind": "case",
+      "heading": "1910: United States v. Mabray",
+      "short_name": "United States v. Mabray",
+      "year_label": "1910",
+      "year_from": 1910,
+      "year_to": null,
+      "citation": "United States v. Mabray, federal court at Council Bluffs, Iowa, March 1910 (trial; no reported opinion found)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://pubs.lib.uiowa.edu/palimpsest/article/21612/galley/130011/view (secondary; pages read on the indictment, trial and sentences); https://kenzimmermanjr.com/john-mabrays-gambling-ring (secondary)",
+      "status": "verified",
+      "status_note": "Verified from two secondary accounts; no court record was read.",
+      "disagreement": "The Palimpsest says fourteen defendants were found guilty and that most received two years and $10,000. Zimmerman says Mabray and eight co-defendants received that sentence and two others fourteen months and $1,500.",
+      "repeal_text": null,
+      "body": "John C. Mabray and others were tried for using the mails to defraud. The ring drew bettors into fixed wrestling matches, boxing matches and races, run largely from Council Bluffs. Judge Smith McPherson sentenced Mabray on March 21, 1910 to two years and a $10,000 fine. The charge was federal mail fraud, not an Iowa law on wrestling."
+    },
+    {
+      "kind": "opinion",
+      "heading": "1915: Wrestling matches not prohibited",
+      "short_name": "Wrestling matches not prohibited",
+      "year_label": "1915",
+      "year_from": 1915,
+      "year_to": null,
+      "citation": "Attorney General of Iowa, opinion to P. V. Plumb, Mayor of Silver City, March 29, 1915, Report for 1915-1916, p. 42",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://www.legis.iowa.gov/docs/publications/AGO/1043208.pdf (primary; opinion and index entry)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "The mayor asked how to stop wrestling and boxing matches in the town. Assistant Attorney General John Fletcher answered that boxing or sparring for a prize with an admission fee broke sec. 5038-a, but that there was no law in Iowa prohibiting wrestling matches. He added that betting on them was a misdemeanor with a fine up to $500 or up to one year in jail."
+    },
+    {
+      "kind": "law",
+      "heading": "1953: Sports bribery act",
+      "short_name": "Sports bribery act",
+      "year_label": "1953",
+      "year_from": 1953,
+      "year_to": null,
+      "citation": "Acts of the 55th General Assembly (1953), ch. 254; Code of 1954, sec. 739.12",
+      "title_text": null,
+      "effective_text": "Approved April 26, 1953.",
+      "provisions": "• Offence: giving, offering or conspiring to give a bribe to a participant, official, manager, trainer or connected person in any professional or amateur game, contest, match, race or sport, with intent to have it lost, fixed or thrown.\n• Penalty: fine up to $10,000, up to ten years in prison, or both.\n• Wrestling: not named. The act reached any professional match but did not address exhibitions with agreed finishes.",
+      "source_text": "https://www.legis.iowa.gov/docs/publications/iactc/55.1/CH0254.pdf (primary; session law page 382); https://www.legis.iowa.gov/docs/shelves/code/ocr/1954%20Iowa%20Code.pdf (primary; sec. 739.12)",
+      "status": "verified",
+      "status_note": "No prosecution or opinion applying the act to wrestling was found.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1969: Amateur boxing exemption",
+      "short_name": "Amateur boxing exemption",
+      "year_label": "1969",
+      "year_from": 1969,
+      "year_to": null,
+      "citation": "Acts of the 63rd General Assembly, 1st Session (1969), ch. 304 (S.F. 484)",
+      "title_text": "AN ACT relating to amateur boxing.",
+      "effective_text": "Approved April 23, 1969.",
+      "provisions": "• Change: added to sec. 727.5 the sentence \"This section shall not apply to amateur boxing.\"\n• Purpose stated in the bill: to permit prizes or trophies at amateur events such as Golden Gloves when admission was charged.\n• Wrestling: not affected.",
+      "source_text": "https://www.legis.iowa.gov/docs/publications/iactc/63.1/CH0304.pdf (primary; session law page 480); https://www.legis.iowa.gov/docs/publications/LGI/63/SF484.pdf (primary; bill and explanation)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Section 727.5 was repealed by 1970 Iowa Acts (63rd G.A., 2nd Sess.), ch. 1279, sec. 10, approved April 29, 1970.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1970: Professional Boxing and Wrestling Act",
+      "short_name": "Professional Boxing and Wrestling Act",
+      "year_label": "1970",
+      "year_from": 1970,
+      "year_to": null,
+      "citation": "1970 Iowa Acts (63rd G.A., 2nd Sess.), ch. 1279 (S.F. 326); Code of 1971, ch. 727A; ch. 99C in the Code of 1979; ch. 90A in the Code of 1987",
+      "title_text": "AN ACT to legalize professional boxing and wrestling.",
+      "effective_text": "Approved April 29, 1970.",
+      "provisions": "• Scope: any boxing, wrestling or sparring contest or exhibition open to the public for which the principals were paid.\n• Regulator: a state commissioner of athletics appointed by the governor and serving at the governor's pleasure, with a secretary.\n• Licence: no match except under the act; the commissioner could issue, suspend or revoke licences. The act set no licence fee.\n• Tax: five percent of gross ticket receipts, after any federal admission tax.\n• Report: verified report of tickets and receipts within 24 hours.\n• Bond: $5,000, payable to the state, before a licence issued.\n• Default: forfeit of $5,000, recoverable from the bond sureties, plus audit costs.\n• Boxing only: 15-round limit, gloves of at least six ounces, and a physician's examination. The act set no such conditions for wrestling.\n• Amateur boxing and wrestling exhibitions were not prohibited.\n• Repealed the prize-fight and boxing bans, secs. 727.2 to 727.5.",
+      "source_text": "https://www.legis.iowa.gov/docs/publications/iactc/63.2/CH1279.pdf (primary; session law pages 400 to 401); https://www.legis.iowa.gov/docs/shelves/code/ocr/1971%20Iowa%20Code.pdf (primary; ch. 727A); https://www.legis.iowa.gov/docs/publications/LGI/63/SF326.pdf (primary; bill, votes and explanation); https://www.legis.iowa.gov/docs/shelves/code/ocr/1979%20Iowa%20Code.pdf (primary; ch. 99C)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": "The title and the bill explanation speak of legalizing professional wrestling, but the attorney general wrote in 1915 that no Iowa law prohibited wrestling matches, and the four sections repealed in 1970 name only prize fights, boxing and sparring.",
+      "repeal_text": null,
+      "body": "The bill was filed on February 26, 1969 by Reichardt. As introduced, the secretary of state would have appointed the commissioner; a committee amendment changed this to the governor. The bill cover records Senate passage on April 3, 1970, 39 to 12, and House passage on April 15, 1970, 84 to 32 (handwritten figures)."
+    },
+    {
+      "kind": "rule",
+      "heading": "1971: Professional wrestling rules",
+      "short_name": "Professional wrestling rules",
+      "year_label": "1971",
+      "year_from": 1971,
+      "year_to": null,
+      "citation": "Iowa Departmental Rules, July 1971 Supplement, Athletics Commissioner, ch. 1, rules 1.1 to 1.18 (727A)",
+      "title_text": null,
+      "effective_text": "Filed February 9, 1971; effective March 11, 1971.",
+      "provisions": "• Wording: all professional wrestling programs under the commissioner were \"exhibitions only and not contests\" and could be advertised or announced only as exhibitions unless a special contest licence was issued.\n• Mixed bouts: no wrestling between men and women, including tag teams. Women could wrestle women.\n• Shows: no boxing bouts on a wrestling show and no wrestling bouts on a boxing show.\n• Falls: best of three unless the commissioner approved otherwise; a fall was both shoulders on the mat for three seconds.\n• Conduct: ten count for leaving the ring, four count to break a hold, no objects in the ring, no abuse of the referee, no wrestling outside the ring.\n• Health: the promoter had to keep out any wrestler with an illness or disability that impaired the exhibition or endangered either wrestler.\n• Police: at least one law enforcement officer, supplied by the promoter.\n• Promoters answered to the commissioner for compliance.",
+      "source_text": "https://www.legis.iowa.gov/docs/publications/IDR/797950.pdf (primary; rules pages 6 to 7)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Refiled in 1986 under the labor commissioner. The 2010 text keeps the same subjects, including the exhibition wording and the bar on mixed bouts.",
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1973: House File 268, one-year residence rule",
+      "short_name": "House File 268, one-year residence rule",
+      "year_label": "1973",
+      "year_from": 1973,
+      "year_to": null,
+      "citation": "House File 268 (65th G.A., 1973), by the Committee on Natural Resources",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Individuals: one year of Iowa residence before a boxing or wrestling licence.\n• Groups and corporations: incorporation in Iowa and at least ten members resident for one year.\n• Outcome: the residence rule enacted in 1974 was a different measure, Senate File 86, with a three-year term for individuals.",
+      "source_text": "https://www.legis.iowa.gov/docs/publications/LGI/65/HF268.pdf (primary; bill and explanation); https://www.legis.iowa.gov/docs/publications/iactc/65.2/CH1269.pdf (primary; the act that passed)",
+      "status": "verified_in_part",
+      "status_note": "The bill text was read. No record of its final disposition was found; the bill copy shows blank vote lines.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "opinion",
+      "heading": "1973: Residence rule for licences is constitutional",
+      "short_name": "Residence rule for licences is constitutional",
+      "year_label": "1973",
+      "year_from": 1973,
+      "year_to": null,
+      "citation": "Attorney General of Iowa, opinion No. 73-5-22 (Beamer to Woods), May 25, 1973, Report for 1973-1974, pp. 141 to 143",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://www.legis.iowa.gov/docs/publications/AGO/1043236.pdf (primary; opinion in full)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "A state representative asked whether House File 268 could require a year's residence before a licence to promote professional boxing or wrestling. The opinion said it could. It treated licensing as a use of the police power, said wrestling matches were \"proper subjects of control\" that could be prohibited altogether, and said a residence rule let the State Commissioner of Athletics check an applicant's background."
+    },
+    {
+      "kind": "law",
+      "heading": "1974: Promoter residence rule",
+      "short_name": "Promoter residence rule",
+      "year_label": "1974",
+      "year_from": 1974,
+      "year_to": null,
+      "citation": "1974 Iowa Acts (65th G.A.), ch. 1269 (S.F. 86); Code of 1975, sec. 727A.4",
+      "title_text": "AN ACT relating to licenses for professional boxing and wrestling matches.",
+      "effective_text": "Approved June 3, 1974; effective January 1, 1975.",
+      "provisions": "• Individuals: no licence without three years of Iowa residence immediately before the application.\n• Groups, clubs and associations: at least ten members, all Iowa residents for at least one year.\n• Corporations: at least ten members or stockholders, all Iowa residents for at least one year.\n• Reciprocity: residents of another state were excused if that state gave Iowa residents the same privilege.",
+      "source_text": "https://www.legis.iowa.gov/docs/publications/iactc/65.2/CH1269.pdf (primary; session law page 980); https://www.legis.iowa.gov/docs/shelves/code/ocr/1975%20Iowa%20Code.pdf (primary; sec. 727A.4)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Residence requirements struck by 1991 Iowa Acts, ch. 137, sec. 2.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1986: Transfer to the labor commissioner",
+      "short_name": "Transfer to the labor commissioner",
+      "year_label": "1986",
+      "year_from": 1986,
+      "year_to": null,
+      "citation": "1986 Iowa Acts (71st G.A.), ch. 1245, secs. 936 and 944; Code of 1987, ch. 90A",
+      "title_text": null,
+      "effective_text": "Approved May 29, 1986.",
+      "provisions": "• Regulator: the labor commissioner, appointed under sec. 91.2, also serves as state commissioner of athletics. The governor's separate appointment ended.\n• Agency: boxing and wrestling law assigned to the division of labor services in the department of employment services.\n• Codification: the act let the Code editor move ch. 99C, which became ch. 90A in the Code of 1987.\n• The licence, bond, report and five percent tax sections remained.",
+      "source_text": "https://www.legis.iowa.gov/docs/publications/iactc/71.2/CH1245.pdf (primary; division of labor services provisions and secs. 936 and 944); https://www.legis.iowa.gov/docs/shelves/code/ocr/1987%20Iowa%20Code.pdf (primary; ch. 90A)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "rule",
+      "heading": "1986: Wrestling rules refiled",
+      "short_name": "Wrestling rules refiled",
+      "year_label": "1986",
+      "year_from": 1986,
+      "year_to": null,
+      "citation": "Iowa Administrative Code, 875, ch. 172, history note (formerly 110, ch. 1, and 347, ch. 96)",
+      "title_text": null,
+      "effective_text": "Effective September 24, 1986.",
+      "provisions": "• The wrestling rules moved from the Athletics Commissioner's chapter 1 by an emergency filing of September 5, 1986, published and effective September 24, 1986.\n• The later text still classed wrestling programs as exhibitions, barred men wrestling women and required a police officer at each show.",
+      "source_text": "https://www.legis.iowa.gov/docs/iac/chapter/06-30-2010.875.172.rtf (primary; whole chapter and history note, June 30, 2010 edition)",
+      "status": "verified_in_part",
+      "status_note": "The filing dates and renumbering were read in the 2010 chapter's history note. The 1986 text itself was not read; the provisions are from the 2010 edition.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1990: Closed-circuit tax and boxing grants",
+      "short_name": "Closed-circuit tax and boxing grants",
+      "year_label": "1990",
+      "year_from": 1990,
+      "year_to": null,
+      "citation": "1990 Iowa Acts (73rd G.A.), ch. 1266 (S.F. 2280), sec. 38",
+      "title_text": null,
+      "effective_text": "Approved May 7, 1990, with item vetoes of other parts of the act.",
+      "provisions": "• Tax: the report and five percent tax extended to anyone charging admission to view a closed-circuit boxing or wrestling match in Iowa.\n• Deduction: state sales tax replaced federal admission tax as the amount deducted from gross receipts.\n• Use of money: receipts above administration costs went to grants for organizations promoting amateur boxing.\n• Advice: a six-member board drawn from two amateur boxing bodies advised on the grants.",
+      "source_text": "https://www.legis.iowa.gov/docs/publications/iactc/73.2/CH1266.pdf (primary; sec. 38 and item veto message)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1991: Boxing and wrestling amendments",
+      "short_name": "Boxing and wrestling amendments",
+      "year_label": "1991",
+      "year_from": 1991,
+      "year_to": null,
+      "citation": "1991 Iowa Acts (74th G.A.), ch. 137 (H.F. 152)",
+      "title_text": "AN ACT relating to boxing and wrestling laws administered by the athletic commissioner.",
+      "effective_text": "Approved May 8, 1991.",
+      "provisions": "• Scope: closed-circuit boxing or wrestling matches shown in Iowa for an admission charge added to the definition of a match.\n• Licence: the 1974 residence requirements removed, along with the sentence on amateur exhibitions.\n• Tax: the 1990 words on closed-circuit admission struck from the tax section, since the definition now covered them; the rate stayed at five percent.\n• Bond: the $5,000 bond to be filed with the athletic commissioner instead of the treasurer of state.\n• Boxing only: glove minimum raised from six to eight ounces.",
+      "source_text": "https://www.legis.iowa.gov/docs/publications/iactc/74.1/CH0137.pdf (primary; session law pages 183 to 184)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1992: Twenty-day report and tax deadline",
+      "short_name": "Twenty-day report and tax deadline",
+      "year_label": "1992",
+      "year_from": 1992,
+      "year_to": null,
+      "citation": "1992 Iowa Acts (74th G.A.), ch. 1032 (H.F. 2392)",
+      "title_text": "AN ACT relating to the time requirement for filing reports and paying taxes after a boxing or wrestling match has been conducted.",
+      "effective_text": "Approved April 6, 1992.",
+      "provisions": "• Deadline for the match report and the five percent tax changed from 24 hours to 20 days after a boxing or wrestling match.",
+      "source_text": "https://www.legis.iowa.gov/docs/publications/iactc/74.2/CH1032.pdf (primary; session law page 39)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1997: Chapter 90A rewrite",
+      "short_name": "Chapter 90A rewrite",
+      "year_label": "1997",
+      "year_from": 1997,
+      "year_to": null,
+      "citation": "1997 Iowa Acts (77th G.A.), ch. 29 (H.F. 589)",
+      "title_text": null,
+      "effective_text": "Approved April 14, 1997.",
+      "provisions": "• Promoter licence: required for a professional boxing or wrestling match, including pay-per-view and closed-circuit showings for admission; application at least seven days before the match.\n• Bond: $5,000 surety or cash.\n• Tax: five percent of gross admissions after state sales tax, due within 20 days. Complimentary tickets above five percent of tickets sold counted as receipts.\n• Unlicensed promoting: a serious misdemeanor.\n• Registration cards for boxers did not apply to professional wrestlers.",
+      "source_text": "https://www.legis.iowa.gov/docs/publications/iactc/77.1/CH0029.pdf (primary; session law pages 45 to 48)",
+      "status": "verified",
+      "status_note": "Later than the 1990 end point; included because it shows Iowa kept wrestling regulated.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    }
+  ],
+  "regulators": [
+    {
+      "body": "State Commissioner of Athletics",
+      "years_text": "1970 to 1986",
+      "from_year": 1970,
+      "to_year": 1986,
+      "parent_agency": "Appointed by the governor",
+      "reach": "Licensed, taxed and made rules for professional boxing and wrestling statewide.",
+      "source_text": "https://www.legis.iowa.gov/docs/publications/iactc/63.2/CH1279.pdf; https://www.legis.iowa.gov/docs/publications/iactc/71.2/CH1245.pdf"
+    },
+    {
+      "body": "Labor Commissioner, serving as State Commissioner of Athletics",
+      "years_text": "1986 to after 1997",
+      "from_year": 1986,
+      "to_year": null,
+      "parent_agency": "Division of Labor Services, Department of Employment Services (as of 1986)",
+      "reach": "Same powers under ch. 90A. The Code of 2027 names the director of the department of inspections, appeals, and licensing as commissioner instead.",
+      "source_text": "https://www.legis.iowa.gov/docs/publications/iactc/71.2/CH1245.pdf; https://www.legis.iowa.gov/docs/publications/iactc/77.1/CH0029.pdf; https://www.legis.iowa.gov/docs/code/90A.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "ref": "https://www.legis.iowa.gov/docs/publications/iactc/25.1/CH0097.pdf",
+      "description": "1894 prize-fight act",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://www.legis.iowa.gov/docs/publications/iactc/28.1/CH0133.pdf",
+      "description": "1900 boxing and sparring act",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://www.legis.iowa.gov/docs/publications/iactc/32.1/CH0186.pdf",
+      "description": "1907 Memorial Day act (opening only)",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://www.legis.iowa.gov/docs/publications/iactc/35.1/CH0311.pdf",
+      "description": "1913 Decoration Day amendment",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://www.legis.iowa.gov/docs/publications/iactc/55.1/CH0254.pdf",
+      "description": "1953 sports bribery act",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://www.legis.iowa.gov/docs/publications/iactc/62.1/CH0418.pdf",
+      "description": "1967 repeal of the Decoration Day chapter",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://www.legis.iowa.gov/docs/publications/iactc/63.1/CH0304.pdf",
+      "description": "1969 amateur boxing act",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://www.legis.iowa.gov/docs/publications/iactc/63.2/CH1279.pdf",
+      "description": "1970 boxing and wrestling act",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://www.legis.iowa.gov/docs/publications/iactc/65.2/CH1269.pdf",
+      "description": "1974 residence act",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://www.legis.iowa.gov/docs/publications/iactc/70.2/CH1106.pdf",
+      "description": "1984 amateur boxing age limit",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://www.legis.iowa.gov/docs/publications/iactc/71.2/CH1245.pdf",
+      "description": "1986 reorganization act, sections on labor services and athletics",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://www.legis.iowa.gov/docs/publications/iactc/73.2/CH1266.pdf",
+      "description": "1990 appropriations act, sec. 38",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://www.legis.iowa.gov/docs/publications/iactc/74.1/CH0137.pdf",
+      "description": "1991 boxing and wrestling act",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://www.legis.iowa.gov/docs/publications/iactc/74.2/CH1032.pdf",
+      "description": "1992 deadline act",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://www.legis.iowa.gov/docs/publications/iactc/77.1/CH0029.pdf",
+      "description": "1997 rewrite of ch. 90A",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://www.legis.iowa.gov/docs/shelves/code/ocr/1897%20Iowa%20Code.pdf",
+      "description": "Code of Iowa, 1897: text searched for wrestling, boxing and prize fights; relevant sections read",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://www.legis.iowa.gov/docs/shelves/code/ocr/1919%20Iowa%20Code.pdf",
+      "description": "Code of Iowa, 1919: text searched for wrestling, boxing and prize fights; relevant sections read",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://www.legis.iowa.gov/docs/shelves/code/ocr/1924%20Iowa%20Code.pdf",
+      "description": "Code of Iowa, 1924: text searched for wrestling, boxing and prize fights; relevant sections read",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://www.legis.iowa.gov/docs/shelves/code/ocr/1946%20Iowa%20Code.pdf",
+      "description": "Code of Iowa, 1946: text searched for wrestling, boxing and prize fights; relevant sections read",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://www.legis.iowa.gov/docs/shelves/code/ocr/1954%20Iowa%20Code.pdf",
+      "description": "Code of Iowa, 1954: text searched for wrestling, boxing and prize fights; relevant sections read",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://www.legis.iowa.gov/docs/shelves/code/ocr/1966%20Iowa%20Code.pdf",
+      "description": "Code of Iowa, 1966: text searched for wrestling, boxing and prize fights; relevant sections read",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://www.legis.iowa.gov/docs/shelves/code/ocr/1971%20Iowa%20Code.pdf",
+      "description": "Code of Iowa, 1971: text searched for wrestling, boxing and prize fights; relevant sections read",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://www.legis.iowa.gov/docs/shelves/code/ocr/1973%20Iowa%20Code.pdf",
+      "description": "Code of Iowa, 1973: text searched for wrestling, boxing and prize fights; relevant sections read",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://www.legis.iowa.gov/docs/shelves/code/ocr/1975%20Iowa%20Code.pdf",
+      "description": "Code of Iowa, 1975: text searched for wrestling, boxing and prize fights; relevant sections read",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://www.legis.iowa.gov/docs/shelves/code/ocr/1977%20Iowa%20Code.pdf",
+      "description": "Code of Iowa, 1977: text searched for wrestling, boxing and prize fights; relevant sections read",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://www.legis.iowa.gov/docs/shelves/code/ocr/1979%20Iowa%20Code.pdf",
+      "description": "Code of Iowa, 1979: text searched for wrestling, boxing and prize fights; relevant sections read",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://www.legis.iowa.gov/docs/shelves/code/ocr/1981%20Iowa%20Code.pdf",
+      "description": "Code of Iowa, 1981: text searched for wrestling, boxing and prize fights; relevant sections read",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://www.legis.iowa.gov/docs/shelves/code/ocr/1985%20Iowa%20Code.pdf",
+      "description": "Code of Iowa, 1985: text searched for wrestling, boxing and prize fights; relevant sections read",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://www.legis.iowa.gov/docs/shelves/code/ocr/1987%20Iowa%20Code.pdf",
+      "description": "Code of Iowa, 1987: text searched for wrestling, boxing and prize fights; relevant sections read",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://www.legis.iowa.gov/docs/shelves/code/ocr/1989%20Iowa%20Code.pdf",
+      "description": "Code of Iowa, 1989: text searched for wrestling, boxing and prize fights; relevant sections read",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://www.legis.iowa.gov/docs/shelves/code/ocr/1913%20Iowa%20Code%20Supplement.pdf",
+      "description": "Supplement to the Code, 1913: secs. 5038-a and 5040-a",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://www.legis.iowa.gov/docs/code/90A.pdf",
+      "description": "Iowa Code 2027, ch. 90A, with history notes listing every session chapter",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://www.legis.iowa.gov/docs/publications/AGO/1043206.pdf",
+      "description": "1911-1912 report: battle royal and fight-picture opinions",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Attorney general"
+    },
+    {
+      "ref": "https://www.legis.iowa.gov/docs/publications/AGO/1043208.pdf",
+      "description": "1915-1916 report: wrestling opinion",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Attorney general"
+    },
+    {
+      "ref": "https://www.legis.iowa.gov/docs/publications/AGO/1043211.pdf",
+      "description": "1921-1922 report: student boxing opinion",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Attorney general"
+    },
+    {
+      "ref": "https://www.legis.iowa.gov/docs/publications/AGO/1043214.pdf",
+      "description": "1927-1928 report: boxing club opinion",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Attorney general"
+    },
+    {
+      "ref": "https://www.legis.iowa.gov/docs/publications/AGO/1043215.pdf",
+      "description": "1929-1930 report: donations at boxing opinion",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Attorney general"
+    },
+    {
+      "ref": "https://www.legis.iowa.gov/docs/publications/AGO/1043234.pdf",
+      "description": "1969-1970 report: amateur boxing opinion",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Attorney general"
+    },
+    {
+      "ref": "https://www.legis.iowa.gov/docs/publications/AGO/1043236.pdf",
+      "description": "1973-1974 report: licence residence opinion",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Attorney general"
+    },
+    {
+      "ref": "https://www.legis.iowa.gov/docs/publications/AGO/1043252.pdf",
+      "description": "1961 unpublished opinions: Golden Gloves",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Attorney general"
+    },
+    {
+      "ref": "https://www.legis.iowa.gov/publications/attorneyGeneralOpinions",
+      "description": "Index of attorney general volumes; the text of the volumes from 1896 to 2004 was searched for wrestling and boxing terms",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Attorney general"
+    },
+    {
+      "ref": "https://www.legis.iowa.gov/docs/publications/LGI/63/SF326.pdf",
+      "description": "1969-1970 bill that became the 1970 act",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://www.legis.iowa.gov/docs/publications/LGI/63/SF484.pdf",
+      "description": "1969 amateur boxing bill",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://www.legis.iowa.gov/docs/publications/LGI/65/HF268.pdf",
+      "description": "1973 residence bill",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://www.legis.iowa.gov/docs/publications/IDR/797950.pdf",
+      "description": "Iowa Departmental Rules, July 1971 Supplement",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Rules"
+    },
+    {
+      "ref": "https://www.legis.iowa.gov/docs/iac/chapter/06-30-2010.875.172.rtf",
+      "description": "Professional wrestling rules, 2010 edition with history note",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Rules"
+    },
+    {
+      "ref": "https://pubs.lib.uiowa.edu/palimpsest/article/21612/galley/130011/view",
+      "description": "The Palimpsest, article on John C. Mabray's Big Store",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Mabray"
+    },
+    {
+      "ref": "https://kenzimmermanjr.com/john-mabrays-gambling-ring",
+      "description": "Ken Zimmerman Jr. on the Mabray ring, citing 1910 newspapers",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Mabray"
+    },
+    {
+      "ref": "https://legacyofwrestling.com/DesMoinesOffice.html",
+      "description": "Des Moines wrestling office history; searched, no licensing or commission reference found",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Local"
+    },
+    {
+      "ref": "https://legacyofwrestling.com/IowaTerritory.html",
+      "description": "Iowa territory history; searched, no licensing or commission reference found",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Local"
+    },
+    {
+      "ref": "https://archive.org/download/ordinancesofcity00desm/ordinancesofcity00desm_djvu.txt",
+      "description": "Ordinances of Des Moines, fiscal year ending March 31, 1909; searched, no wrestling or boxing entry found",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Local"
+    },
+    {
+      "ref": "https://boxrec.com/wiki/index.php/USA:_Iowa_Laws",
+      "description": "BoxRec page on Iowa boxing laws; refused automated access",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.law.umich.edu/special/exoneration/Pages/casedetailpre1989.aspx?caseid=256",
+      "description": "Record on a Mabray co-defendant; refused automated access",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.legis.iowa.gov/publications/search",
+      "description": "Iowa Legislature full-text search; blocked, so bills could not be searched by subject",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.legis.iowa.gov/docs/shelves/code/ocr/1939%20Iowa%20Code%20Annotations%20Volume%202.pdf",
+      "description": "1939 Code annotations; the download did not complete",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": null
+    }
+  ],
+  "notes": [
+    {
+      "section": "overview",
+      "heading": null,
+      "body": "Iowa had no state regulation of professional wrestling before 1970. Its prize-fight act of 1894 and boxing act of 1900 did not name wrestling, and the attorney general wrote in 1915 that no Iowa law prohibited wrestling matches. A 1970 act created a state commissioner of athletics with licences, a $5,000 bond and a five percent gate tax, and the labor commissioner took over the post in 1986. Wrestling was still regulated after 1990. The research did not reach city ordinances, newspapers behind subscriptions or a subject search of early bills."
+    },
+    {
+      "section": "regulators",
+      "heading": "Before 1970",
+      "body": "No state commission or commissioner for wrestling existed before 1970. The Codes of 1919, 1924, 1946 and 1966 were searched and contain no wrestling chapter; ch. 727 of the 1966 Code holds only affrays, prize fights and boxing. No act creating a State Athletic Commissioner in the 1920s was found."
+    },
+    {
+      "section": "laws",
+      "heading": "Code numbering",
+      "body": "The chapter on professional boxing and wrestling was 727A in the Codes of 1971 to 1977, 99C in 1979 to 1985 and 90A from 1987. The 1984 act in ch. 99C set an age limit for amateur boxing only."
+    },
+    {
+      "section": "laws",
+      "heading": "Sales tax",
+      "body": "The Codes of 1946 and 1966 applied the retail sales tax to admissions to places of amusement and athletic events. The words are general and do not name wrestling."
+    },
+    {
+      "section": "rules",
+      "heading": null,
+      "body": "The 2010 history note for the wrestling rules lists filings on February 9, 1971, September 5, 1986 and July 26, 2006, and none between 1971 and 1986."
+    },
+    {
+      "section": "city",
+      "heading": null,
+      "body": "No Iowa city ordinance or city commission on wrestling was found. Searches covered Des Moines, Davenport, Waterloo, Sioux City, Dubuque, Cedar Rapids, Council Bluffs and Burlington. Section 5745 of the Code of 1924 let cities regulate, license or prohibit shows and exhibitions of all kinds, so a local wrestling licence was possible. A second search of archive.org scans for city codes, licences and boxing or wrestling commissions in Des Moines, Cedar Rapids, Davenport, Waterloo and Sioux City found nothing on wrestling. The Des Moines ordinances for the fiscal year ending March 31, 1909 were searched and contain no wrestling or boxing entry in the scan text."
+    },
+    {
+      "section": "cases",
+      "heading": null,
+      "body": "Attorney general opinions of 1911, 1922, 1927, 1929, 1961 and 1970 dealt with boxing only. They held that the 1900 act needed both a prize or pay and an admission charge, and that a donation box at the door counted as an indirect charge."
+    },
+    {
+      "section": "cases",
+      "heading": null,
+      "body": "No Iowa appellate case on the regulation of professional wrestling was found. The case-law search service used requires an account, so this was not a full search."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "City ordinances and local licence fees for wrestling before 1970 remain unknown. City council records and local newspapers would settle this."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "Bills on boxing or wrestling before 1969 were not found. The legislature's search page was blocked, and the House and Senate journals were not searched."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "The names of the governor's athletics commissioners from 1970 to 1986 were not found."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "Why the 1970 act was titled as legalizing wrestling is unresolved, since no earlier Iowa ban on wrestling was found."
+    },
+    {
+      "section": "sources",
+      "heading": null,
+      "body": "Iowa session laws, Codes, attorney general reports and departmental rules were read from scans on the Iowa Legislature's website. Quotations were taken from the scan text."
+    }
+  ]
+}

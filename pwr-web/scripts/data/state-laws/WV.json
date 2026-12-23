@@ -1,0 +1,624 @@
+{
+  "state": "WV",
+  "title": "West Virginia: laws on pro wrestling, 1873 to 1983",
+  "first_year": 1873,
+  "last_year": 1983,
+  "researched_on": "2026-12-23",
+  "laws": [
+    {
+      "kind": "law",
+      "heading": "1873: Prize-fight ban",
+      "short_name": "Prize-fight ban",
+      "year_label": "1873",
+      "year_from": 1873,
+      "year_to": null,
+      "citation": "Acts 1872-73, ch. 50",
+      "title_text": "An Act to prevent prize fighting and prescribing the punishment therefor",
+      "effective_text": "In force from its passage; approved March 16, 1873",
+      "provisions": "• Offence: fighting a prize fight in the state, or acting as second to a person so fighting.\n• Penalty: felony; two to ten years in the penitentiary.\n• Wrestling: not named. The act does not define a prize fight.",
+      "source_text": "https://www.wvlegislature.gov/legisdocs/publications/acts/Acts_1872-73.pdf (primary; ch. 50, p. 114, full text read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Repealed by Acts 1883, ch. 4, section 4.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1883: Act to suppress prize fighting",
+      "short_name": "Act to suppress prize fighting",
+      "year_label": "1883",
+      "year_from": 1883,
+      "year_to": null,
+      "citation": "Acts 1883, ch. 4",
+      "title_text": "An Act to suppress prize fighting, and to repeal chapter fifty of the acts of one thousand eight hundred and seventy-two and seventy-three",
+      "effective_text": "Passed February 1, 1883; approved February 8, 1883; in effect from passage",
+      "provisions": "• Offence: fighting a prize fight, or acting as second, trainer, time-keeper, referee or umpire, or aiding or abetting one.\n• Penalty: felony; two to ten years in the penitentiary.\n• Coming into the state to fight, train or assist: misdemeanor; fine of up to $500, up to one year in the county jail, or both.\n• A justice or notary who received an affidavit that a person was about to come into the state for that purpose had to issue an arrest warrant.\n• Wrestling: not named. The act does not define a prize fight.",
+      "source_text": "https://www.wvlegislature.gov/legisdocs/publications/acts/Acts_1883.pdf (primary; ch. 4, p. 6, page image read); https://www.appalachianhistory.net/2018/06/this-boxing-match-got-prize-fighting.html (secondary; quotes the same offence as Code 1899, ch. 144, section 27a)",
+      "status": "verified",
+      "status_note": "Verified from the act itself. The secondary page could not be reopened on December 23, 2026 (403).",
+      "disagreement": null,
+      "repeal_text": "Carried into the Code as chapter 144, section 27a, which was amended and re-enacted by Acts 1901, ch. 100.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1901: Prize fight and pugilistic encounter felony",
+      "short_name": "Prize fight and pugilistic encounter felony",
+      "year_label": "1901",
+      "year_from": 1901,
+      "year_to": null,
+      "citation": "Acts 1901, ch. 100 (Senate Bill 54), amending Code ch. 144, section 27a",
+      "title_text": "An Act to amend and re-enact section 27a of chapter 144 of the Code of West Virginia, concerning offences against the person",
+      "effective_text": "Passed February 14, 1901; approved February 21, 1901; in effect 90 days from passage",
+      "provisions": "• Offence: voluntarily engaging in a prize fight or pugilistic encounter for money or other things of value, for a championship, or where an admission fee was charged directly or indirectly.\n• Definition: a voluntary fight or personal encounter \"by blows, by means of the fists or otherwise\", with or without gloves, between two men for money, a prize, a championship or a wager, or with an admission fee.\n• Penalty for contestants: felony; fine of up to $1,000 and one to ten years in the penitentiary.\n• Penalty for a second, trainer, time-keeper, referee, umpire or abettor: felony; fine of up to $500 and one to five years.\n• Penalty for coming into the state to fight or assist: misdemeanor; fine of up to $300, up to one year in jail, or both.\n• Exemption: a boxing or sparring contest in a gymnasium or athletic club, not for money or other thing of value, with no admission fee.\n• Wrestling: not named. The definition turns on blows.",
+      "source_text": "https://www.wvlegislature.gov/legisdocs/publications/acts/Acts_1901.pdf (primary; ch. 100, pp. 216-218, full text read); https://archive.org/download/actslegislature16unkngoog/actslegislature16unkngoog_djvu.txt (primary; second scan of the same act)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "The 1931 commission act repealed Code 1931, chapter 61, article 2, section 26. The text of that section was not reached, so its identity with section 27a is an inference.",
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1909: Bluefield and Huntington charter powers",
+      "short_name": "Bluefield and Huntington charter powers",
+      "year_label": "1909",
+      "year_from": 1909,
+      "year_to": null,
+      "citation": "Acts 1909, ch. 1 (Bluefield) and ch. 3 (Huntington)",
+      "title_text": null,
+      "effective_text": "Bluefield charter act passed February 26, 1909, and in effect from passage; Huntington dates not recorded",
+      "provisions": "• Both charters gave the city power \"to prohibit prize fighting, cock and dog fighting\".\n• Both also gave power to license, tax, regulate or prohibit theaters, circuses, the exhibition of showmen and shows of any kind.\n• Wrestling: not named in either charter.\n• The same prize-fighting clause appears in other charters read, including Clarksburg in 1917 (ch. 123, p. 515).",
+      "source_text": "https://www.wvlegislature.gov/legisdocs/publications/acts/Acts_1909.pdf (primary; Bluefield charter p. 8 onward and Huntington charter p. 118, clauses read); https://www.wvlegislature.gov/legisdocs/publications/acts/Acts_1917.pdf (primary; Clarksburg charter p. 515)",
+      "status": "verified_in_part",
+      "status_note": "The charter clauses were read. No ordinance made under them was found, so their use against wrestling is not shown.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1929: Charleston charter powers",
+      "short_name": "Charleston charter powers",
+      "year_label": "1929",
+      "year_from": 1929,
+      "year_to": null,
+      "citation": "Acts 1929, Municipal Charters, ch. 4",
+      "title_text": null,
+      "effective_text": "In effect from passage",
+      "provisions": "• Gave the city power \"to prohibit prize fighting and cock and dog fighting\".\n• Gave power to license, tax, regulate or prohibit theaters, moving pictures, circuses, the exhibition of showmen and shows of any kind.\n• Wrestling: not named.",
+      "source_text": "https://www.wvlegislature.gov/legisdocs/publications/acts/Acts_1929_MunicipalCharters.pdf (primary; Charleston charter, p. 165, clause read)",
+      "status": "verified_in_part",
+      "status_note": "The charter clause was read. No Charleston ordinance on wrestling was found.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1931: State Athletic Commission act",
+      "short_name": "State Athletic Commission act",
+      "year_label": "1931",
+      "year_from": 1931,
+      "year_to": null,
+      "citation": "Acts 1931, ch. 3 (House Bill 78)",
+      "title_text": "An Act establishing a state athletic commission regulating boxing, sparring and wrestling in the state of West Virginia, and repealing section twenty-six of article two of chapter sixty-one of the code of West Virginia",
+      "effective_text": "Passed February 27, 1931; in effect ninety days from passage",
+      "provisions": "• Commission: three unpaid members appointed by the Governor for three-year terms, no more than two from one party and no two from one county.\n• Control: sole direction, management and control over all boxing, wrestling and sparring matches and exhibitions given by any club, corporation or association.\n• Club licence: $500 a year, prorated, never less than $100. The applicant had to own the building or hold a lease of at least one year, and the signer had to be a resident of the state.\n• City taxes: no municipal corporation could impose a licence tax on a boxing, sparring or wrestling club.\n• Gate tax: 5 percent of gross receipts from ticket sales, with a sworn report within 24 hours.\n• Bond: $5,000, conditioned on payment of the tax.\n• Sham matches: a club giving a sham or fake wrestling match or exhibition forfeited its licence and could not get another. Contestants and organizers faced a fine of $500 to $1,000 and six months to one year in jail, and contestants were barred from licensed shows.\n• Physician: each contestant examined before entering the ring by a doctor with five years of practice in the state, who also had to attend.\n• Sunday: section 6, on boxing rounds and gloves, ends with \"no exhibition or contest shall be held on Sunday\".\n• Contestant licence: $10 a year for boxing contestants, referees and seconds. Wrestling was left out until 1933.\n• Unlicensed contests: wrestling for money, a thing of value or a championship with an admission fee, outside the act, carried a fine of $50 to $500.\n• Charity shows: allowed for the American Legion, National Guard, veterans' groups and other charities by special permit, with the 5 percent tax still due.\n• Age limits and women: no provision.",
+      "source_text": "https://code.wvlegislature.gov/signed_bills/1931/1931-RS-HB78-ENR_signed.pdf (primary; signed enrolled bill, full text read); https://www.wvlegislature.gov/legisdocs/publications/acts/Acts_1931.pdf (primary; ch. 3, pp. 10-16)",
+      "status": "verified",
+      "status_note": "Section 6 is about boxing and sparring. Whether its Sunday sentence was applied to wrestling was not established.",
+      "disagreement": null,
+      "repeal_text": "Article 5A was rewritten without wrestling by Acts 1976, ch. 20.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1933: Wrestler licence amendment",
+      "short_name": "Wrestler licence amendment",
+      "year_label": "1933",
+      "year_from": 1933,
+      "year_to": null,
+      "citation": "Acts 1933, ch. 59 (House Bill 259)",
+      "title_text": "An Act to amend and reenact section fourteen, article five-(a), chapter twenty-nine of the code of West Virginia, one thousand nine hundred thirty-one, relating to the license to be paid by contestants in any boxing or wrestling contest or exhibition held in this state",
+      "effective_text": "Passed March 1, 1933; in effect from passage",
+      "provisions": "• Extended the contestant, referee and second licence from boxing contests to \"any boxing or wrestling contest or exhibition\".\n• Fee: $1 for each exhibition or contest, or $10 for a year running July 1 to June 30.\n• Penalty: licence revoked on conviction of violating the article.",
+      "source_text": "https://code.wvlegislature.gov/signed_bills/1933/1933-RS-HB259-ENR_signed.pdf (primary; signed enrolled bill, page images read); https://www.wvlegislature.gov/legisdocs/publications/acts/Acts_1933_Vol_1.pdf (primary; ch. 59, p. 179)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Replaced by the boxing-only licence section in Acts 1976, ch. 20.",
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1934: Huntington charter powers",
+      "short_name": "Huntington charter powers",
+      "year_label": "1934",
+      "year_from": 1934,
+      "year_to": null,
+      "citation": "Acts 1933, vol. 2, ch. 161 (Senate Bill 66)",
+      "title_text": null,
+      "effective_text": "1934; in effect from passage; became law without the Governor's approval",
+      "provisions": "• Kept the city's power to prohibit prize fighting, cock and dog fighting.\n• Added power to license, tax, regulate or prohibit dance halls, walking and dancing marathons, pole sitting and other contests \"severely taxing human endurance\".\n• Wrestling: not named.",
+      "source_text": "https://www.wvlegislature.gov/legisdocs/publications/acts/Acts_1933_Vol_2.pdf (primary; ch. 161, Huntington charter, clause read)",
+      "status": "verified_in_part",
+      "status_note": "The charter clause was read. No Huntington ordinance on wrestling was found. The 1931 state act barred city licence taxes on wrestling clubs from that year.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1939: Marion County athletic field act",
+      "short_name": "Marion County athletic field act",
+      "year_label": "1939",
+      "year_from": 1939,
+      "year_to": null,
+      "citation": "Acts 1939, ch. 163",
+      "title_text": null,
+      "effective_text": "Passed March 10, 1939; in effect from passage; became law without the Governor's approval",
+      "provisions": "• Local act for South Side Park in Fairmont, owned by the Marion County board of education.\n• The Fairmont Athletic Association could schedule games and entertainments there, but not \"circuses, carnivals, prize fights or professional wrestling matches\", nor any event on the Sabbath.\n• Length: until citizens' advances of up to $25,000 were repaid, and no more than ten years.",
+      "source_text": "https://www.wvlegislature.gov/legisdocs/publications/acts/Acts_1939.pdf (primary; ch. 163, pp. 724-727, sections 1 and 2 and preamble read)",
+      "status": "verified",
+      "status_note": "The act authorized an agreement with these terms. Whether the agreement was signed was not checked.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1949: Commission receipts amendment",
+      "short_name": "Commission receipts amendment",
+      "year_label": "1949",
+      "year_from": 1949,
+      "year_to": null,
+      "citation": "Acts 1949, ch. 80 (House Bill 262)",
+      "title_text": "An Act to amend and reenact section three, article five-a, chapter twenty-nine of the code of West Virginia, one thousand nine hundred thirty-one, relating to the receipts and expenditures of monies received by the state athletic commission",
+      "effective_text": "Passed March 4, 1949; in effect ninety days from passage",
+      "provisions": "• Raised the sum the commission could keep before paying the excess to the state treasurer from $2,500 to $3,500 a year.\n• Wrestling: no change to its treatment.",
+      "source_text": "https://code.wvlegislature.gov/signed_bills/1949/1949-RS-HB262-ENR_signed.pdf (primary; signed enrolled bill, full text read); https://www.wvlegislature.gov/legisdocs/publications/acts/Acts_1949.pdf (primary; ch. 80, p. 334)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1951: Municipal amusement tax",
+      "short_name": "Municipal amusement tax",
+      "year_label": "1951",
+      "year_from": 1951,
+      "year_to": null,
+      "citation": "Acts 1951, ch. 133 (House Bill 94)",
+      "title_text": "An Act to amend article four, chapter eight of the code of West Virginia, one thousand nine hundred thirty-one, as amended, by adding thereto a new section, to be designated section thirteen-d, granting to municipalities the power and authority to provide by ordinance for the levy and collection of amusement taxes, and to provide penalties for the violation of such ordinance",
+      "effective_text": "Passed March 10, 1951; in effect July 1, 1951",
+      "provisions": "• Let every municipal corporation tax adult tickets to any public amusement or entertainment conducted for private profit.\n• Rate: up to 2 percent of the ticket price, with a fraction of a cent counted as one cent.\n• The buyer paid and the seller collected.\n• Chapter 143 of the same year covered home rule cities at the same 2 percent ceiling.\n• Wrestling: not named, but within the general words. The 1931 act barred city licence taxes on wrestling clubs and did not mention a ticket tax.",
+      "source_text": "https://code.wvlegislature.gov/signed_bills/1951/1951-RS-HB94-ENR_signed.pdf (primary; full text read); https://www.wvlegislature.gov/legisdocs/publications/acts/Acts_1951.pdf (primary; ch. 133, pp. 533-534, and ch. 143, pp. 552-553)",
+      "status": "verified",
+      "status_note": "Verified as to the text. No record of a city collecting the tax on a wrestling show was found.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "case",
+      "heading": "1969 to 1970: Bluefield wrestlers' prohibition petition",
+      "short_name": "Bluefield wrestlers' prohibition petition",
+      "year_label": "1969 to 1970",
+      "year_from": 1969,
+      "year_to": 1970,
+      "citation": "Unreported; petition for a writ of prohibition, Supreme Court of Appeals of West Virginia, dismissed January 23, 1970",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://wvliving.com/live-from-oak-hill/ (secondary; Zack Harold, WV Living, Spring 2017, read)",
+      "status": "unverified",
+      "status_note": "One secondary source. The article says the court documents could not be found and relies on newspapers and the court's daily ledger. The case names in volumes 153 and 154 of the West Virginia Reports, covering March 1969 to March 1971, show no opinion under these parties.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "In August 1969 police arrested promoter Warren Schernbach, referee Larry Swiger and eight wrestlers from WOAY-TV's Saturday Nite Wrestlin' at the Bluefield Auditorium. The charges were wrestling, refereeing and promoting without a licence. Athletic Commissioner Doug Epperly said they had not paid their commission dues. Each man posted a $280 bond. Their lawyer, W. Dale Greene, asked the Supreme Court of Appeals to prohibit the Mercer County proceedings, arguing that they were showmen and actors and not athletes. The court granted a hearing and stayed the charges. Its ledger for January 23, 1970 records a dismissal, and the article concludes that the commission dropped the matter. No ruling on whether the act reached exhibition wrestling is reported."
+    },
+    {
+      "kind": "law",
+      "heading": "1976: State Boxing Commission act",
+      "short_name": "State Boxing Commission act",
+      "year_label": "1976",
+      "year_from": 1976,
+      "year_to": null,
+      "citation": "Acts 1976, ch. 20 (House Bill 1479)",
+      "title_text": "An Act to amend and reenact article five-a, chapter twenty-nine of the code of West Virginia, one thousand nine hundred thirty-one, as amended, relating to state boxing commission",
+      "effective_text": "Passed March 12, 1976; in effect ninety days from passage",
+      "provisions": "• Renamed the State Athletic Commission the State Boxing Commission and rewrote the whole article.\n• Wrestling: the word was removed everywhere, including the control, licence, sham-match, bond, physician and penalty sections.\n• Control: \"all boxing, sparring matches and exhibitions or any form thereof\".\n• Sham rule: kept for \"boxing, sparring or exhibition\", with the same fine and jail range, now either or both.\n• Gate tax: the 5 percent tax was dropped. A ticket report was still required within 24 hours.\n• Fees: promoter $125 a year; professional contestants and referees $5; managers $3.\n• Bond: a surety bond in an amount set by the commission.\n• City taxes: the bar on local licence taxes now covered boxing and sparring only.\n• Closed-circuit and subscription telecasts of boxing: permit and ticket report required.\n• Alcohol: no intoxicating liquor in a building where boxing or sparring was being held.",
+      "source_text": "https://code.wvlegislature.gov/signed_bills/1976/1976-RS-HB1479-ENR_signed.pdf (primary; signed enrolled bill, full text read); https://www.wvlegislature.gov/legisdocs/publications/acts/Acts_1976.pdf (primary; ch. 20, pp. 136 onward)",
+      "status": "verified",
+      "status_note": "The removal of the word wrestling is verified by comparing the 1931, 1933 and 1976 texts. That this ended state control of professional wrestling is an inference. The act does not say so, and it keeps the undefined word exhibition.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1983: State Athletic Commission renamed",
+      "short_name": "State Athletic Commission renamed",
+      "year_label": "1983",
+      "year_from": 1983,
+      "year_to": null,
+      "citation": "Acts 1983, ch. 37 (Committee Substitute for House Bill 1394)",
+      "title_text": null,
+      "effective_text": "Passed March 7, 1983; in effect ninety days from passage",
+      "provisions": "• Renamed the State Boxing Commission the State Athletic Commission.\n• Control: \"all amateur and professional boxing, sparring matches and exhibitions, or any form thereof\". Professional wrestling was not restored by name.\n• Exemption: new section 25a took amateur wrestling, boxing and sparring held by a university, college or high school out of the article.\n• Rules: the commission had to follow the state's administrative procedure chapter and write separate rules for professional and amateur boxing. No wrestling rules were called for.",
+      "source_text": "https://code.wvlegislature.gov/signed_bills/1983/1983-RS-HB1394-SUB%20ENR_signed.pdf (primary; signed enrolled bill, full text read); https://www.wvlegislature.gov/legisdocs/publications/acts/Acts_1983.pdf (primary; ch. 37, pp. 210 onward)",
+      "status": "verified",
+      "status_note": "The exemption names amateur school wrestling only. No provision states whether professional wrestling counted as an exhibition under the article.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    }
+  ],
+  "regulators": [
+    {
+      "body": "State Athletic Commission",
+      "years_text": "1931 to 1976",
+      "from_year": 1931,
+      "to_year": 1976,
+      "parent_agency": null,
+      "reach": "Statewide control of wrestling, boxing and sparring. Three unpaid members appointed by the Governor.",
+      "source_text": "https://code.wvlegislature.gov/signed_bills/1931/1931-RS-HB78-ENR_signed.pdf; https://code.wvlegislature.gov/signed_bills/1976/1976-RS-HB1479-ENR_signed.pdf"
+    },
+    {
+      "body": "State Boxing Commission",
+      "years_text": "1976 to 1983",
+      "from_year": 1976,
+      "to_year": 1983,
+      "parent_agency": null,
+      "reach": "The same commission under a new name. Its statute no longer named wrestling.",
+      "source_text": "https://code.wvlegislature.gov/signed_bills/1976/1976-RS-HB1479-ENR_signed.pdf; https://code.wvlegislature.gov/signed_bills/1983/1983-RS-HB1394-SUB%20ENR_signed.pdf"
+    },
+    {
+      "body": "State Athletic Commission (renamed 1983)",
+      "years_text": "1983 onward",
+      "from_year": 1983,
+      "to_year": null,
+      "parent_agency": null,
+      "reach": "Boxing and sparring. Its statute named wrestling only to exempt amateur school matches.",
+      "source_text": "https://code.wvlegislature.gov/signed_bills/1983/1983-RS-HB1394-SUB%20ENR_signed.pdf; https://code.wvlegislature.gov/pdf/29-5A/"
+    }
+  ],
+  "sources": [
+    {
+      "ref": "https://www.wvlegislature.gov/legisdocs/publications/acts/Acts_1872-73.pdf",
+      "description": "1873 prize-fight act, ch. 50",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Acts of the Legislature (West Virginia Legislature scans)"
+    },
+    {
+      "ref": "https://www.wvlegislature.gov/legisdocs/publications/acts/Acts_1883.pdf",
+      "description": "1883 prize-fight act, ch. 4",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Acts of the Legislature (West Virginia Legislature scans)"
+    },
+    {
+      "ref": "https://www.wvlegislature.gov/legisdocs/publications/acts/Acts_1901.pdf",
+      "description": "1901 prize-fight amendment, ch. 100",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Acts of the Legislature (West Virginia Legislature scans)"
+    },
+    {
+      "ref": "https://www.wvlegislature.gov/legisdocs/publications/acts/Acts_1909.pdf",
+      "description": "Bluefield and Huntington charters",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Acts of the Legislature (West Virginia Legislature scans)"
+    },
+    {
+      "ref": "https://www.wvlegislature.gov/legisdocs/publications/acts/Acts_1917.pdf",
+      "description": "Clarksburg charter, ch. 123",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Acts of the Legislature (West Virginia Legislature scans)"
+    },
+    {
+      "ref": "https://www.wvlegislature.gov/legisdocs/publications/acts/Acts_1929_MunicipalCharters.pdf",
+      "description": "Charleston charter, ch. 4",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Acts of the Legislature (West Virginia Legislature scans)"
+    },
+    {
+      "ref": "https://www.wvlegislature.gov/legisdocs/publications/acts/Acts_1931.pdf",
+      "description": "Commission act, ch. 3",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Acts of the Legislature (West Virginia Legislature scans)"
+    },
+    {
+      "ref": "https://www.wvlegislature.gov/legisdocs/publications/acts/Acts_1933_Vol_1.pdf",
+      "description": "Wrestler licence amendment, ch. 59",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Acts of the Legislature (West Virginia Legislature scans)"
+    },
+    {
+      "ref": "https://www.wvlegislature.gov/legisdocs/publications/acts/Acts_1933_Vol_2.pdf",
+      "description": "Huntington charter, ch. 161, and House Resolution 47 of January 23, 1934",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Acts of the Legislature (West Virginia Legislature scans)"
+    },
+    {
+      "ref": "https://www.wvlegislature.gov/legisdocs/publications/acts/Acts_1939.pdf",
+      "description": "Marion County athletic field act, ch. 163",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Acts of the Legislature (West Virginia Legislature scans)"
+    },
+    {
+      "ref": "https://www.wvlegislature.gov/legisdocs/publications/acts/Acts_1949.pdf",
+      "description": "Commission receipts, ch. 80",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Acts of the Legislature (West Virginia Legislature scans)"
+    },
+    {
+      "ref": "https://www.wvlegislature.gov/legisdocs/publications/acts/Acts_1951.pdf",
+      "description": "Amusement tax acts, chs. 133 and 143",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Acts of the Legislature (West Virginia Legislature scans)"
+    },
+    {
+      "ref": "https://www.wvlegislature.gov/legisdocs/publications/acts/Acts_1976.pdf",
+      "description": "State Boxing Commission act, ch. 20",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Acts of the Legislature (West Virginia Legislature scans)"
+    },
+    {
+      "ref": "https://www.wvlegislature.gov/legisdocs/publications/acts/Acts_1983.pdf",
+      "description": "Commission renamed, ch. 37",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Acts of the Legislature (West Virginia Legislature scans)"
+    },
+    {
+      "ref": "https://code.wvlegislature.gov/signed_bills/1931/1931-RS-HB78-ENR_signed.pdf",
+      "description": "House Bill 78, 1931",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Signed enrolled bills (West Virginia Code site)"
+    },
+    {
+      "ref": "https://code.wvlegislature.gov/signed_bills/1933/1933-RS-HB259-ENR_signed.pdf",
+      "description": "House Bill 259, 1933",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Signed enrolled bills (West Virginia Code site)"
+    },
+    {
+      "ref": "https://code.wvlegislature.gov/signed_bills/1949/1949-RS-HB262-ENR_signed.pdf",
+      "description": "House Bill 262, 1949",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Signed enrolled bills (West Virginia Code site)"
+    },
+    {
+      "ref": "https://code.wvlegislature.gov/signed_bills/1951/1951-RS-HB94-ENR_signed.pdf",
+      "description": "House Bill 94, 1951",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Signed enrolled bills (West Virginia Code site)"
+    },
+    {
+      "ref": "https://code.wvlegislature.gov/signed_bills/1976/1976-RS-HB1479-ENR_signed.pdf",
+      "description": "House Bill 1479, 1976",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Signed enrolled bills (West Virginia Code site)"
+    },
+    {
+      "ref": "https://code.wvlegislature.gov/signed_bills/1983/1983-RS-HB1394-SUB%20ENR_signed.pdf",
+      "description": "House Bill 1394, 1983",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Signed enrolled bills (West Virginia Code site)"
+    },
+    {
+      "ref": "https://code.wvlegislature.gov/signed_bills/2000/2000-RS-HB4058-SUB%20ENR_signed.pdf",
+      "description": "House Bill 4058, 2000, definition of boxing",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Signed enrolled bills (West Virginia Code site)"
+    },
+    {
+      "ref": "https://code.wvlegislature.gov/29-5A-3/",
+      "description": "Current section 29-5A-3 with its bill history: 1949, 1976, 1983, 2000, 2015, 2019",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "West Virginia Code"
+    },
+    {
+      "ref": "https://code.wvlegislature.gov/pdf/29-5A/",
+      "description": "Current text of article 5A",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "West Virginia Code"
+    },
+    {
+      "ref": "https://archive.org/download/actslegislature16unkngoog/actslegislature16unkngoog_djvu.txt",
+      "description": "Second scan of the Acts of 1901",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Archive.org"
+    },
+    {
+      "ref": "https://static.case.law/w-va/153/CasesMetadata.json",
+      "description": "Case names, West Virginia Reports vol. 153, searched for the Bluefield parties",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Court reports"
+    },
+    {
+      "ref": "https://static.case.law/w-va/154/CasesMetadata.json",
+      "description": "Case names, West Virginia Reports vol. 154, searched for the Bluefield parties",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Court reports"
+    },
+    {
+      "ref": "https://athleticcommission.wv.gov/media/11771/download",
+      "description": "Commission rule 177 CSR 1, filed May 5, 2010. Covers boxing only",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Commission rules"
+    },
+    {
+      "ref": "https://wvliving.com/live-from-oak-hill/",
+      "description": "Zack Harold, Live From Oak Hill, WV Living, Spring 2017",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Secondary accounts"
+    },
+    {
+      "ref": "https://wvfolklife.lib.wvu.edu/pdf/4224LoveShirleyIntTranscript12420.pdf",
+      "description": "Shirley Love interview, January 24, 2020, West Virginia Folklife Program",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Secondary accounts"
+    },
+    {
+      "ref": "https://www.appalachianhistory.net/2018/06/this-boxing-match-got-prize-fighting.html",
+      "description": "Article on the 1899 Parkersburg fight, quoting Code 1899, ch. 144, section 27a",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Secondary accounts"
+    },
+    {
+      "ref": "https://boxrec.com/wiki/index.php/USA:_West_Virginia_Laws",
+      "description": "BoxRec page on West Virginia boxing law. Refused automated access (403)",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not reached"
+    },
+    {
+      "ref": "https://archive.wvculture.org/History/sports/prizefight03.html",
+      "description": "State archives page on the prize-fight statute. Server error (522)",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not reached"
+    },
+    {
+      "ref": "https://regulations.justia.com/states/west-virginia/agency-110/title-110/series-110-15/section-110-15-52",
+      "description": "State sales tax rule on admissions, 110 CSR 15-52. Refused automated access (403)",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not reached"
+    },
+    {
+      "ref": "https://archive.org/details/michieswestvirgi0004unse",
+      "description": "Michie's West Virginia Code Annotated, vol. 4A. Search inside the lending copy was refused (403)",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not reached"
+    },
+    {
+      "ref": "https://www.wvlegislature.gov/legisdocs/publications/acts/Acts_1921.pdf",
+      "description": "Acts of 1921, general laws. No file at this address (404)",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not reached"
+    }
+  ],
+  "notes": [
+    {
+      "section": "overview",
+      "heading": null,
+      "body": "West Virginia banned prize fighting in 1873 and again in 1883 and 1901, without naming wrestling. From 1931 the State Athletic Commission licensed and taxed professional wrestling statewide, with a 5 percent gate tax and jail terms for sham matches. A 1976 act renamed the body the State Boxing Commission and removed wrestling from its statute, and a 1983 act did not put it back. The research did not reach commission rules, minutes or reports, attorney general opinions, or city ordinances on wrestling."
+    },
+    {
+      "section": "regulators",
+      "heading": "Before 1931",
+      "body": "No act creating a state commission for wrestling or boxing before 1931 was found. The 1931 title is an act \"establishing\" the commission, and the general and charter volumes of the Acts read from 1899 to 1929 contain no wrestling provision in a word search. The 1921 general acts were not read."
+    },
+    {
+      "section": "regulators",
+      "heading": "1934 demand for reports",
+      "body": "On January 23, 1934 the House of Delegates adopted House Resolution 47. It said the commission had not made the reports its act required, and directed it to report to the Legislature and to account to the state treasurer for all money received and spent. Source: https://www.wvlegislature.gov/legisdocs/publications/acts/Acts_1933_Vol_2.pdf, pp. 608-609."
+    },
+    {
+      "section": "laws",
+      "heading": "How the amendments were checked",
+      "body": "The code site's bill history for article 5A lists only 1949, 1976 and 1983 acts before 1990, and it omits the 1933 act. A word search of the Acts volumes for 1933 through 1975 found no other act on the commission's powers or on wrestling apart from the 1939 Marion County act. The search used machine-read text, so a badly scanned page could be missed."
+    },
+    {
+      "section": "laws",
+      "heading": "Later definition of boxing",
+      "body": "House Bill 4058 of 2000 defined boxing to include any fighting event that permits striking an opponent with a closed fist, even if wrestling moves are also permitted. It is outside the period and did not name professional wrestling."
+    },
+    {
+      "section": "rules",
+      "heading": null,
+      "body": "No commission rule on wrestling from 1931 to 1976 was found. The commission rule filed in 2010 (177 CSR 1) covers boxing only."
+    },
+    {
+      "section": "rules",
+      "heading": "WOAY television wrestling",
+      "body": "WOAY-TV in Oak Hill ran live wrestling from 1954 to 1977. Its announcer, Shirley Love, said the commission told the station it would choose the referee and timekeeper. The owner refused, changed the sign to Sat. Nite Wrestlin', and had Love announce that the program was \"pre-arranged for your entertainment\". Love said there was no more trouble with the commission. The interview dates the commission's creation to 1978, which the 1931 act contradicts. The WV Living article places the dispute early in the show's run and says the issue was unpaid fees. Both accounts rest on Love. Sources: https://wvfolklife.lib.wvu.edu/pdf/4224LoveShirleyIntTranscript12420.pdf and https://wvliving.com/live-from-oak-hill/"
+    },
+    {
+      "section": "city",
+      "heading": null,
+      "body": "Searches covered Charleston, Wheeling, Huntington, Bluefield, Clarksburg and Parkersburg for ordinances, licence taxes and city commissions on wrestling. None was found. What was found is the power in city charters to prohibit prize fighting and to license or prohibit shows. From 1931 the state act barred city licence taxes on wrestling clubs."
+    },
+    {
+      "section": "bills",
+      "heading": null,
+      "body": "No failed or vetoed bill on professional wrestling was found. The House and Senate journals were not searched."
+    },
+    {
+      "section": "cases",
+      "heading": null,
+      "body": "No reported West Virginia decision on professional wrestling regulation was found. The 1969 Bluefield petition ended without a published opinion."
+    },
+    {
+      "section": "open_question",
+      "heading": "Effect of the 1976 act",
+      "body": "Did the 1976 removal of the word wrestling end state control of professional wrestling in practice, and was it a response to the 1969 Bluefield case? The act kept the words exhibitions and any form thereof. No commission statement, committee record or attorney general opinion was found."
+    },
+    {
+      "section": "open_question",
+      "heading": "Repealed code section",
+      "body": "The text of Code 1931, chapter 61, article 2, section 26, repealed by the 1931 act, was not reached. The subject suggests it was the 1901 prize-fight section renumbered."
+    },
+    {
+      "section": "open_question",
+      "heading": "Commission rules",
+      "body": "What rules did the commission make for wrestling between 1931 and 1976, including any on women, mixed bouts, age or Sunday shows? The commission's rules and biennial reports were not found online."
+    },
+    {
+      "section": "open_question",
+      "heading": "Attorney general opinions",
+      "body": "The attorney general's biennial reports for 1931 to 1976 were not reached, so opinions on wrestling may exist."
+    },
+    {
+      "section": "open_question",
+      "heading": "Newspapers and cities",
+      "body": "No newspaper evidence was found on how cities treated wrestling before 1931. Library of Congress searches limited to West Virginia returned no results, which may be a fault of the search filter."
+    },
+    {
+      "section": "open_question",
+      "heading": "State sales tax on wrestling tickets",
+      "body": "A search listing described the state sales tax rule 110 CSR 15-52 as covering admissions to wrestling events. The rule could not be opened, so its date and text are not recorded."
+    },
+    {
+      "section": "open_question",
+      "heading": "Effective date of the 1931 act",
+      "body": "A search summary of the BoxRec page gave July 1, 1931 as the date the commission act took effect. The page could not be read. The enrolled act says ninety days from passage on February 27, 1931."
+    }
+  ]
+}

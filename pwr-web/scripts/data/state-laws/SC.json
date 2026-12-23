@@ -1,0 +1,1066 @@
+{
+  "state": "SC",
+  "title": "South Carolina: laws on pro wrestling, 1893 to 2003",
+  "first_year": 1893,
+  "last_year": 2003,
+  "researched_on": "2026-12-23",
+  "laws": [
+    {
+      "kind": "law",
+      "heading": "1893: Prize-fight ban",
+      "short_name": "Prize-fight ban",
+      "year_label": "1893",
+      "year_from": 1893,
+      "year_to": null,
+      "citation": "1893, 21 Statutes at Large 397; Revised Statutes of 1893, Criminal Statutes, section 216",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Ban: unlawful to engage in prize fighting, or to be a second in a prize fight, within the state.\n• Penalty: fine up to $1,000, imprisonment up to three years, or both.\n• Wrestling: the text does not mention wrestling and does not define prize fighting.",
+      "source_text": "https://archive.org/download/revisedstatuteso02revi/revisedstatuteso02revi_djvu.txt (primary; section 216)",
+      "status": "verified_in_part",
+      "status_note": "The section was read in the Revised Statutes of 1893. The session law at 21 Statutes at Large 397 was not read; its citation comes from the code history notes.",
+      "disagreement": null,
+      "repeal_text": "Carried in the codes as Criminal Code 1902 section 251, 1912 section 338, 1922 section 324, 1942 Code section 1393-1, 1952 and 1962 Code section 5-301 and 1976 Code section 52-7-10. Replaced when Act 352 of 1984 rewrote chapter 7 of title 52.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1895: Constitution, article VIII, section 12",
+      "short_name": "Constitution, article VIII, section 12",
+      "year_label": "1895",
+      "year_from": 1895,
+      "year_to": null,
+      "citation": "South Carolina Constitution of 1895, article VIII, section 12",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Ban: \"All prize-fighting is prohibited in this State\".\n• Duty: the General Assembly must pass laws to prevent and punish prize fighting.\n• Wrestling: not mentioned.",
+      "source_text": "https://archive.org/download/codeoflawsofsout01unse/codeoflawsofsout01unse_djvu.txt (primary; constitution as printed in the 1942 Code); https://archive.org/download/codeoflawsofsout02will/codeoflawsofsout02will_djvu.txt (primary; same text in the 1902 Code)",
+      "status": "verified",
+      "status_note": "The date the section left the constitution was not found.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1896: Prize-fight ban extended to promoters",
+      "short_name": "Prize-fight ban extended to promoters",
+      "year_label": "1896",
+      "year_from": 1896,
+      "year_to": null,
+      "citation": "1896, 22 Statutes at Large 224",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Reach: covers any person, club officer or agent who aids a prize fight by offering a purse, money or other inducement, or by letting or giving the use of a house or grounds.\n• Penalty for those helpers: up to six months in prison or a fine up to $200.\n• Fighters and seconds: penalty unchanged, up to $1,000, three years, or both.",
+      "source_text": "https://archive.org/download/codeoflawsofsout02will/codeoflawsofsout02will_djvu.txt (primary; Criminal Code 1902 section 251); https://archive.org/download/codeoflawsofsout01unse/codeoflawsofsout01unse_djvu.txt (primary; section 1393-1 with history note)",
+      "status": "verified_in_part",
+      "status_note": "The text was read in the codes. The session law was not read. That the 1896 act added the clause on helpers is inferred: the clause is absent from the 1893 revision and present in the 1902 Code, whose history note cites 1896.",
+      "disagreement": "The 1922 and 1942 Codes cite page 224 of volume 22. The 1952 Code and the editor's note in the 2021 online code cite page 234.",
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1896: Sunday public sports ban",
+      "short_name": "Sunday public sports ban",
+      "year_label": "1896",
+      "year_from": 1896,
+      "year_to": null,
+      "citation": "1942 Code section 1733; 1896, 22 Statutes at Large 331",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Sunday ban: no public sports or pastimes, or other games, exercises, sports or pastimes, on the Lord's Day.\n• Examples named: bear-baiting, bull-baiting, football, horse racing, interludes and common plays, hunting, shooting and fishing. Wrestling is not named.\n• Penalty: misdemeanor; fine up to $50 or up to thirty days.",
+      "source_text": "https://archive.org/download/codeoflawsofsout01unse/codeoflawsofsout01unse_djvu.txt (primary; section 1733 with history note)",
+      "status": "verified_in_part",
+      "status_note": "The section was read in the 1942 Code. The 1896 session law was not read, and the history note also traces the section to General Statutes section 1633, so an older version existed.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1928: State admissions tax",
+      "short_name": "State admissions tax",
+      "year_label": "1928",
+      "year_from": 1928,
+      "year_to": null,
+      "citation": "Act 574 of 1928, section 11, 35 Statutes at Large 1089; 1942 Code section 2531, with amendments listed to 1940",
+      "title_text": null,
+      "effective_text": "Approved March 10, 1928; admissions section in effect May 1, 1928",
+      "provisions": "• Tax: one cent for each ten cents, or fraction, of paid admission to places of amusement.\n• Earlier tax: section 37 says this section took the place of an existing act taxing admissions, which was not read.\n• Exemptions in 1928: local or amateur stage plays, college musical and literary shows, school games, and gate admissions to fairs.\n• Exemptions by 1942: college, high school, junior American Legion and amateur textile or municipal team contests, and shows for charity where no individual profits.\n• Wrestling: not named and not exempted. A professional card sold as an amusement had no exemption in the text.\n• Bond: a 1932 act required operators of places of amusement to file a surety bond for the tax.\n• Collector: the South Carolina Tax Commission.",
+      "source_text": "https://dc.statelibrary.sc.gov/server/api/core/bitstreams/d024d0c4-0403-423a-9453-060acbe060b6/content (primary; Act 574, section 11, pages 1109 to 1111); https://archive.org/download/codeoflawsofsout02unse/codeoflawsofsout02unse_djvu.txt (primary; section 2531 with history note); https://archive.org/download/actsjoints1932/1932-PDF-Hein-sssc0275_djvu.txt (primary; Act 869 of 1932, page 1493)",
+      "status": "verified",
+      "status_note": "The tax was read in the 1928 act and the 1942 Code, and the bond act in the 1932 session laws. That the tax reached wrestling is a reading of its general words. No source read shows it being collected on a wrestling card; see the 1933 Elks act for a boxing exhibition.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1931: Boxing legalized under county boxing commissions",
+      "short_name": "Boxing legalized under county boxing commissions",
+      "year_label": "1931",
+      "year_from": 1931,
+      "year_to": null,
+      "citation": "Act 112 of 1931, 37 Statutes at Large 147; 1932 and 1942 Code sections 7152 to 7157",
+      "title_text": "AN ACT to Provide for a Boxing Commission and Regulate Boxing in Cities and Towns of This State",
+      "effective_text": "Approved March 18, 1931; in effect on approval",
+      "provisions": "• Legal status: boxing contests became lawful, up to fifteen rounds.\n• Permission: no boxing contest without permission of the county boxing commission, which controlled the contest under its own rules.\n• Members: three unpaid members per county, one named by the state senator, one by the county's House members and one by the mayor of the largest city.\n• Exceptions: the Governor named the members in Horry, Clarendon, Greenwood, Cherokee, Chester, Newberry, Spartanburg, Calhoun, Pickens, Laurens and Edgefield counties, with no appeal from their decisions.\n• Appeals elsewhere: to the senator, the House delegation and the mayor, whose decision was final.\n• Conflict of interest: members could have no financial interest in a contest.\n• Penalty: fine up to $500 or up to six months.\n• Wrestling: not mentioned. The act set no license fee, gate tax, bond or physician rule.",
+      "source_text": "https://dc.statelibrary.sc.gov/server/api/core/bitstreams/5001dd11-4eac-4192-b554-6e5f48d0c5a5/content (primary; Act 112, pages 147 and 148, page images read); https://archive.org/download/codeoflawsofsout04unse/codeoflawsofsout04unse_djvu.txt (primary; sections 7152 to 7157, pages 192 and 193); https://archive.org/download/actsjoints1932/1932-PDF-Hein-sssc0275_djvu.txt (primary; index entries for 1931, pages 147 and 148); https://archive.org/download/codeoflawsofsout01sout/codeoflawsofsout01sout_djvu.txt (primary; sections 5-302 to 5-308)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Codified as 1976 Code sections 52-7-20 and following. Replaced by Act 352 of 1984, effective July 1, 1984.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1933: Charleston Elks amusement tax exemption",
+      "short_name": "Charleston Elks amusement tax exemption",
+      "year_label": "1933",
+      "year_from": 1933,
+      "year_to": null,
+      "citation": "Act 604 of 1933, 38 Statutes at Large 1157",
+      "title_text": "AN ACT to Exempt the Charleston Lodge of Benevolent and Protective Order of Elks Number 242 from Payment of Any Amusement Taxes Now Due and Owing to the State of South Carolina",
+      "effective_text": "Approved May 22, 1933",
+      "provisions": "• Relief: excused Charleston Lodge 242 of the Elks from amusement taxes owed on a boxing exhibition promoted in August 1932.\n• Bearing on wrestling: indirect. It shows that the state amusement tax was treated as due on a ring exhibition.",
+      "source_text": "https://archive.org/download/actsjoints1933/sssc0276_djvu.txt (primary; Act 604, pages 1157 and 1158)",
+      "status": "verified",
+      "status_note": "Boxing only. The scan prints a spelling slip in the title, corrected here.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1941: Sunday athletic sports in military counties",
+      "short_name": "Sunday athletic sports in military counties",
+      "year_label": "1941",
+      "year_from": 1941,
+      "year_to": null,
+      "citation": "Act 218 of 1941, 42 Statutes at Large 306; 1942 Code section 1737-1",
+      "title_text": null,
+      "effective_text": "Approved May 23, 1941",
+      "provisions": "• Sunday opening: public athletic sports, motion pictures and concerts allowed after 2 p.m. in counties with army forts or naval or marine bases.\n• Term: two years after May 23, 1941.\n• Condition: the sport had to be lawful on other days. Wrestling is not named.",
+      "source_text": "https://dc.statelibrary.sc.gov/server/api/core/bitstreams/58b1c5bd-b182-499a-9233-3b47672cbdcb/content (primary; Act 218, pages 306 and 307); https://archive.org/download/codeoflawsofsout01unse/codeoflawsofsout01unse_djvu.txt (primary; section 1737-1)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1947 to 1968: Sunday athletic sports in larger counties and seashore resorts",
+      "short_name": "Sunday athletic sports in larger counties and seashore resorts",
+      "year_label": "1947 to 1968",
+      "year_from": 1947,
+      "year_to": 1968,
+      "citation": "Act 82 of 1947, as amended by Act 20 of 1949 and Act 368 of 1951; later 1952 and 1962 Code section 5-103",
+      "title_text": null,
+      "effective_text": "1947 act approved April 11, 1947",
+      "provisions": "• Sunday opening: public athletic sports allowed after 2 p.m. in counties with a city of more than 62,000 people and in incorporated seashore resorts, plus certain cities picked by population.\n• Closed hours: none between 7 p.m. and 9 p.m.\n• Permit: a special permit from the town or city council, or from the county governing body outside a town.\n• Penalty: fine up to $100 or up to thirty days.\n• 1963: Act 262 cut the city size from 62,000 to 42,000.\n• Wrestling: not named. The later definition of athletic sports in Act 994 of 1964 does not name it either.",
+      "source_text": "https://dc.statelibrary.sc.gov/server/api/core/bitstreams/19e90095-7134-47e4-a21f-48431ea9b631/content (primary; Act 82 of 1947, page 107); https://archive.org/download/actsjoints1949/1949_sssc0063_djvu.txt (primary; Act 20 of 1949, pages 20 to 22); https://archive.org/download/actsjoints1951/1951_sssc0065_djvu.txt (primary; Act 368 of 1951, pages 526 and 527); https://archive.org/download/actsjoints1963/sssc0077_djvu.txt (primary; Act 262 of 1963, pages 292 and 293); https://archive.org/download/codeoflawsofsout01sout/codeoflawsofsout01sout_djvu.txt (primary; section 5-103)",
+      "status": "verified",
+      "status_note": "The span ends with the last amendment read (1968), not with a repeal.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1964: Athletic sports defined for Sunday law",
+      "short_name": "Athletic sports defined for Sunday law",
+      "year_label": "1964",
+      "year_from": 1964,
+      "year_to": null,
+      "citation": "Act 994 of 1964 (H2687), 1962 Code section 5-103",
+      "title_text": "An Act To Amend Section 5-103 Of The 1962 Code, As Amended, Relating To, Among Other Things, Athletic Sports, So As To Further Define The Term \"Athletic Sports.\"",
+      "effective_text": "Approved April 17, 1964",
+      "provisions": "• Definition: athletic sports \"shall mean, but not be limited to\" football, baseball, softball, basketball, soccer, polo, hockey, motor sports, swimming, golf, tennis, ice skating, roller skating and bowling.\n• Wrestling and boxing: neither is listed. The list is open-ended, so the act does not settle whether a Sunday wrestling card was allowed.",
+      "source_text": "https://archive.org/download/actsjoints1964/sssc0078_djvu.txt (primary; Act 994, page 2239)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "opinion",
+      "heading": "1980: Toughest Man Contest opinion",
+      "short_name": "Toughest Man Contest opinion",
+      "year_label": "1980",
+      "year_from": 1980,
+      "year_to": null,
+      "citation": "1980 WL 120948 (S.C. Attorney General, October 27, 1980)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://www.scag.gov/wp-content/uploads/2015/10/10-27-The-Honorable-William-W-Wilkins-Jr-00777482xD2C78.pdf (primary; whole opinion)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "Attorney General Daniel R. McLeod told the solicitor in Greenville that a Toughest Man Contest would be prize fighting under section 52-7-10 unless a county boxing commission permitted it. The opinion says the difference between prize fighting and a boxing contest is that the latter \"has been sanctioned by a duly appointed county boxing commission\", and it cites an earlier opinion of August 18, 1953 for the same rule. Wrestling is not mentioned. The opinion shows that county commissions were the only regulators in 1980."
+    },
+    {
+      "kind": "law",
+      "heading": "1981: County boxing commissions enlarged",
+      "short_name": "County boxing commissions enlarged",
+      "year_label": "1981",
+      "year_from": 1981,
+      "year_to": null,
+      "citation": "Act 128 of 1981 (R179, H2276), section 52-7-30",
+      "title_text": null,
+      "effective_text": "Signed June 25, 1981; effective on approval",
+      "provisions": "• Members: raised from three to five, two named by the county's senators, two by its House members and one by the mayor of the largest city.\n• Reports: each commission reported every January to its legislative delegation.\n• Duty: protect the health and safety of participants in boxing matches.\n• Wrestling: not mentioned.",
+      "source_text": "https://www.scstatehouse.gov/sess104_1981-1982/bills/2276.htm (primary; full act); https://www.scstatehouse.gov/billsearch.php?billnumbers=2276&session=104&summary=B (primary; bill history)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1984: State Boxing Commission act",
+      "short_name": "State Boxing Commission act",
+      "year_label": "1984",
+      "year_from": 1984,
+      "year_to": null,
+      "citation": "Act 352 of 1984 (R399, S729), sections 52-7-10 to 52-7-330",
+      "title_text": null,
+      "effective_text": "Signed May 1, 1984; effective July 1, 1984",
+      "provisions": "• Agency: created the State Boxing Commission, seven members named by the Governor with Senate consent, one from each congressional district and a Chief Boxing Commissioner at large.\n• Reach: all boxing and sparring events. Professional wrestling was not covered. Wrestling appears only in the exemption for school and college events.\n• License: yearly license to hold or take part in an event, with fees set by regulation.\n• Permit: written permit at least ten days ahead, with medical insurance for participants and a bond equal to the purse.\n• Age: eighteen, unless the commission waived it by unanimous vote.\n• Physician: at ringside, plus a certificate for each participant.\n• Penalty: fine up to $1,000, up to two years, or both.\n• Counties: county boxing commissions kept, with power to add rules consistent with the state rules.",
+      "source_text": "https://www.scstatehouse.gov/sess105_1983-1984/bills/729.htm (primary; full act); https://www.scstatehouse.gov/billsearch.php?billnumbers=729&session=105&summary=B (primary; bill history)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Chapter rewritten by Act 427 of 1986 and repealed by Act 28 of 2003.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1985: Wrestling placed under the State Boxing Commission",
+      "short_name": "Wrestling placed under the State Boxing Commission",
+      "year_label": "1985",
+      "year_from": 1985,
+      "year_to": null,
+      "citation": "Act 134 of 1985 (R202, S130), sections 52-7-30, 52-7-140 and 52-7-310",
+      "title_text": null,
+      "effective_text": "Signed June 6, 1985; effective on approval",
+      "provisions": "• Wrestling: first act found that put professional wrestling under state control. The commission gained direction, management, control and supervision over \"all boxing, wrestling, and sparring events\".\n• Television: control reached performances shown by closed circuit television.\n• Rules: the commission had to make regulations for the health and safety of participants and spectators.\n• License and permit: the 1984 rules for an event now applied to wrestling events, including the ringside physician, insurance and purse bond.\n• Counties: repealed section 52-7-320, which had let county commissions add their own boxing rules.\n• Exempt: school and college events. Amateur Athletic Union wrestling was not exempted until 1986.",
+      "source_text": "https://www.scstatehouse.gov/sess106_1985-1986/bills/130.htm (primary; full act); https://www.scstatehouse.gov/billsearch.php?billnumbers=130&session=106&summary=B (primary; bill history)",
+      "status": "verified",
+      "status_note": "The application of the 1984 license, permit, physician and bond sections to wrestling follows from the defined word events in section 52-7-30 as amended; the 1985 act does not restate those sections.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1986: State Athletic Commission act",
+      "short_name": "State Athletic Commission act",
+      "year_label": "1986",
+      "year_from": 1986,
+      "year_to": null,
+      "citation": "Act 427 of 1986 (R471, S1017), chapter 7 of title 52",
+      "title_text": null,
+      "effective_text": "Signed May 22, 1986; effective on approval",
+      "provisions": "• Agency: renamed the State Boxing Commission the State Athletic Commission and the county bodies county athletic commissions.\n• Wrestling license: no wrestling event without a current license and compliance with the commission's permit regulations.\n• Wrestling relief: the two-week notice, insurance and purse bond rules now applied to boxing events only.\n• Physician: a ringside physician was required at boxing events only. Every participant still needed a physician's certificate before the event.\n• Age: eighteen, unless waived by unanimous vote.\n• Waiver: license applicants waived claims against commission members and officials.\n• Safety rules: the duty to protect spectators was dropped from section 52-7-30, leaving participants.\n• Overselling: selling more tickets than seats cost the promoter the license.\n• Exempt: school events and matches sanctioned by the Amateur Athletic Union or the United States Amateur Boxing Federation.\n• Penalty: fine up to $1,000, up to two years, or both.",
+      "source_text": "https://www.scstatehouse.gov/sess106_1985-1986/bills/1017.htm (primary; full act); https://www.scstatehouse.gov/billsearch.php?billnumbers=1017&session=106&summary=B (primary; bill history)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Repealed by Act 28 of 2003, section 2, effective May 15, 2003.",
+      "body": null
+    },
+    {
+      "kind": "opinion",
+      "heading": "1986: Immunity for boxing commissioners opinion",
+      "short_name": "Immunity for boxing commissioners opinion",
+      "year_label": "1986",
+      "year_from": 1986,
+      "year_to": null,
+      "citation": "S.C. Attorney General opinion to John H. Holladay, Jr., April 15, 1986",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://www.scag.gov/wp-content/uploads/2014/07/86April15Holladay-00278405xD2C78.pdf (primary; whole opinion)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "Assistant Attorney General James W. Rion advised a State Boxing Commission member on two proposed amendments to S1017 that would shield commissioners and officials from liability at wrestling and boxing events. He found no constitutional bar but listed drafting problems. He wrote that one sentence on contracts between promoters and buildings seemed aimed at a problem \"which the wrestling promoters anticipate will arise from proposed regulations\" on a promoter's responsibility for participants and spectators. The proposed section 52-7-145 is not in Act 427 as passed."
+    },
+    {
+      "kind": "rule",
+      "heading": "1986: Regulations covering wrestling approved, Document 721",
+      "short_name": "Regulations covering wrestling approved, Document 721",
+      "year_label": "1986",
+      "year_from": 1986,
+      "year_to": null,
+      "citation": "Act 556 of 1986 (R604, H3957), approving Regulation Document 721; State Register volume 10, issue 6",
+      "title_text": null,
+      "effective_text": "Resolution signed June 11, 1986",
+      "provisions": "• Approval: joint resolution approving Boxing Commission regulations on closed circuit television, kick boxing, wrestling, professional boxing and sparring.\n• Effect: the present regulation on television fees (20-13.1) lists an amendment effective June 27, 1986 in State Register volume 10, issue 6.",
+      "source_text": "https://www.scstatehouse.gov/sess106_1985-1986/bills/3957.htm (primary; joint resolution); https://www.scstatehouse.gov/billsearch.php?billnumbers=3957&session=106&summary=B (primary; bill history); https://www.scstatehouse.gov/coderegs/Chapter%2020.pdf (primary; history notes)",
+      "status": "verified_in_part",
+      "status_note": "The joint resolution was read. The 1986 text of the regulations was not found, so their wrestling terms are open.",
+      "disagreement": "The editor's note to chapter 20 says its regulations took effect May 24, 1985 unless noted otherwise, and most wrestling rules carry no earlier date note. The commission gained power over wrestling only on June 6, 1985, so the starting date of the wrestling rules is not settled.",
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1987: County athletic commissions told to enforce state rules",
+      "short_name": "County athletic commissions told to enforce state rules",
+      "year_label": "1987",
+      "year_from": 1987,
+      "year_to": null,
+      "citation": "Act 79 of 1987 (R115, S581), sections 52-7-15, 52-7-20, 52-7-25 and 52-7-310",
+      "title_text": null,
+      "effective_text": "Signed May 13, 1987; effective on approval",
+      "provisions": "• Counties: each county athletic commission had to enforce State Athletic Commission regulations and protect participants in wrestling, boxing and sparring events.\n• Pay: county members could receive per diem, mileage and subsistence if the county allowed it. The Chief Athletic Commissioner could be paid as the General Assembly provided.\n• Officers: the state commission chose its own chairman.\n• Dual service: nobody could sit on both a state and a county commission.",
+      "source_text": "https://www.scstatehouse.gov/sess107_1987-1988/bills/581.htm (primary; full act); https://www.scstatehouse.gov/billsearch.php?billnumbers=581&session=107&summary=B (primary; bill history)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "rule",
+      "heading": "1988: Regulations on conduct of wrestling events approved, Document 971",
+      "short_name": "Regulations on conduct of wrestling events approved, Document 971",
+      "year_label": "1988",
+      "year_from": 1988,
+      "year_to": null,
+      "citation": "Act 731 of 1988 (R642, S1457), approving Regulation Document 971; State Register volume 12, issue 6",
+      "title_text": null,
+      "effective_text": "Resolution signed May 29, 1988",
+      "provisions": "• Approval: joint resolution approving Athletic Commission regulations on the conduct of boxing, kickboxing, sparring and wrestling events.\n• Wrestling permit rule: regulation 20-24.9 on wrestling permits and fees lists amendments effective June 24, 1988, June 23, 1989 and June 26, 1992.",
+      "source_text": "https://www.scstatehouse.gov/sess107_1987-1988/bills/1457.htm (primary; joint resolution); https://www.scstatehouse.gov/billsearch.php?billnumbers=1457&session=107&summary=B (primary; bill history); https://www.scstatehouse.gov/coderegs/Chapter%2020.pdf (primary; history note to 20-23.9, formerly 20-24.9)",
+      "status": "verified_in_part",
+      "status_note": "The joint resolution and history notes were read. The 1988, 1989 and 1992 wording was not found.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1988: Late permits and official immunity",
+      "short_name": "Late permits and official immunity",
+      "year_label": "1988",
+      "year_from": 1988,
+      "year_to": null,
+      "citation": "Act 675 of 1988 (R801, H3669), sections 15-78-60 and 52-7-75",
+      "title_text": null,
+      "effective_text": "Signed June 27, 1988; effective on approval",
+      "provisions": "• Late permits: a promoter who knowingly missed the permit deadline could be refused, or could pay a fine of $25 to $100 for each day late.\n• Immunity: state and county athletic commission members and ringside physicians were shielded from liability for acts within their official duties.\n• Reach: the permit section applied to every promoter, wrestling included.",
+      "source_text": "https://www.scstatehouse.gov/sess107_1987-1988/bills/3669.htm (primary; full act); https://www.scstatehouse.gov/billsearch.php?billnumbers=3669&session=107&summary=B (primary; bill history)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1991: Amateur exemption and county appointments",
+      "short_name": "Amateur exemption and county appointments",
+      "year_label": "1991",
+      "year_from": 1991,
+      "year_to": null,
+      "citation": "Act 48 of 1991 (R94, H3246), sections 52-7-140 and 52-7-310",
+      "title_text": null,
+      "effective_text": "Approved April 29, 1991; effective on approval",
+      "provisions": "• Exemption: the commission could exempt boxing or wrestling matches of other amateur associations it approved.\n• Counties: the county governing body, no longer legislators and mayors, named the five county commissioners for four-year terms.\n• Dropped: the 1987 wording on enforcing state regulations is absent from the new section 52-7-310.",
+      "source_text": "https://www.scstatehouse.gov/sess109_1991-1992/bills/3246.htm (primary; full act)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "opinion",
+      "heading": "1991: Athletic Commission as a licensing agency opinion",
+      "short_name": "Athletic Commission as a licensing agency opinion",
+      "year_label": "1991",
+      "year_from": 1991,
+      "year_to": null,
+      "citation": "S.C. Attorney General opinion to Rep. Harriet Keyserling, March 27, 1991",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://www.scag.gov/wp-content/uploads/2014/01/91march27keyserling.pdf (primary; whole opinion)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "The office was asked whether the State Athletic Commission fell under a 1990-91 budget proviso that required licensing agencies to cover their costs with fees. The opinion let stand the Budget and Control Board's view that it did not. It records that in 1981 no state athletic or boxing commission existed, only county boxing commissions that licensed nobody and \"merely 'permitted' boxing contests\". It says the state commission dated from 1984 and by 1991 licensed professional boxers, kickboxers, wrestlers, referees, timekeepers, judges, promoters, managers, seconds and matchmakers. It calls professional wrestling, boxing and kickboxing professions in one sense and also \"sports, amusements or athletics\"."
+    },
+    {
+      "kind": "law",
+      "heading": "1992: State control over county commission functions",
+      "short_name": "State control over county commission functions",
+      "year_label": "1992",
+      "year_from": 1992,
+      "year_to": null,
+      "citation": "Act 439 of 1992 (R524, S1169), sections 52-7-10, 52-7-15, 52-7-20 and 52-7-310",
+      "title_text": null,
+      "effective_text": "Approved June 15, 1992; effective on approval",
+      "provisions": "• Counties: the State Athletic Commission now decided what county athletic commissions did, and could fill a county board left empty for sixty days after a request.\n• Officers: the commission elected its chairman and chief commissioner and could replace an officer by a two-thirds vote.\n• Wrestling: the ban on commissioners holding a financial interest in wrestling events was kept.",
+      "source_text": "https://www.scstatehouse.gov/sess109_1991-1992/bills/1169.htm (primary; full act and history)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1992: Athletic Regulation Division bill",
+      "short_name": "Athletic Regulation Division bill",
+      "year_label": "1992",
+      "year_from": 1992,
+      "year_to": null,
+      "citation": "H4361, 109th session, 1991-1992",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Aim: move control of boxing, wrestling and sparring from the State Athletic Commission to a new Athletic Regulation Division in the Department of Labor.\n• Commission: would have become an advisory body to the Commissioner of Labor, who would have named county commissioners.\n• Outcome: passed the House in April 1992. The last action listed is Senate second reading on June 3, 1992. The companion S1169 became Act 439 without the transfer.",
+      "source_text": "https://www.scstatehouse.gov/sess109_1991-1992/bills/4361.htm (primary; bill text and history)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1993: Civil penalty for licensees",
+      "short_name": "Civil penalty for licensees",
+      "year_label": "1993",
+      "year_from": 1993,
+      "year_to": null,
+      "citation": "Act 64 of 1993 (R123, H3375), sections 52-7-60 and 52-7-65",
+      "title_text": null,
+      "effective_text": "Approved May 13, 1993; effective on approval",
+      "provisions": "• Penalty: the chief commissioner alone could suspend a license or fine a licensee up to $500 for each violation, with each day a separate violation.\n• Appeal: to the full commission.\n• Reach: discipline extended to every licensee, which took in licensed wrestlers and referees.",
+      "source_text": "https://www.scstatehouse.gov/sess110_1993-1994/bills/3375.htm (primary; full act)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1993 to 1994: Administration under Labor, Licensing and Regulation",
+      "short_name": "Administration under Labor, Licensing and Regulation",
+      "year_label": "1993 to 1994",
+      "year_from": 1994,
+      "year_to": 1994,
+      "citation": "Act 381 of 1994 (R429, S1026); 1993 Act 181, sections 1284 to 1286",
+      "title_text": null,
+      "effective_text": "Act 181 sections effective February 1, 1994; Act 381 approved May 10, 1994",
+      "provisions": "• Agency: ended the office of Chief Athletic Commissioner. An administrator named by the Director of the Department of Labor, Licensing, and Regulation ran the commission's affairs.\n• Appeals: license and permit denials, suspensions and revocations could go to an administrative law judge.\n• Counties: a promoter could be made to pay a county commissioner who served as the state's representative at an event.\n• Wrestling: remained under the commission.",
+      "source_text": "https://www.scstatehouse.gov/sess110_1993-1994/bills/1026.htm (primary; full act and history); https://www.scstatehouse.gov/Archives/CodeofLaws2021/t52c007.php (primary; history notes, effective date of Act 181)",
+      "status": "verified_in_part",
+      "status_note": "Act 381 was read in full. Act 181 of 1993 was not read; its sections and effective date come from the code history notes.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1995: Combative sports act",
+      "short_name": "Combative sports act",
+      "year_label": "1995",
+      "year_from": 1995,
+      "year_to": null,
+      "citation": "Act 73 of 1995 (R118, S679), sections 52-7-30, 52-7-35 and 52-7-145",
+      "title_text": null,
+      "effective_text": "Became law without the Governor's signature June 13, 1995",
+      "provisions": "• Reach: commission control widened to \"all combative sports in this State\", with wrestling still named.\n• Definition: combative sports are contests where participants are disposed to fight before an audience on a platform, a pad or in a roped or marked area.\n• Ban: contests mixing combative sports, or using weapons, became a misdemeanor.",
+      "source_text": "https://www.scstatehouse.gov/sess111_1995-1996/bills/679.htm (primary; full act and history)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "rule",
+      "heading": "1996: Wrestling license fees and conduct rules, Document 1907",
+      "short_name": "Wrestling license fees and conduct rules, Document 1907",
+      "year_label": "1996",
+      "year_from": 1996,
+      "year_to": null,
+      "citation": "S.C. Code of Regulations 20-24.1 to 20-24.16; Regulation Document 1907; State Register volume 20, issue 6",
+      "title_text": null,
+      "effective_text": "Effective June 28, 1996",
+      "provisions": "• Yearly license fees: promoter $50, manager $20, referee $10, wrestler $10.\n• Bond: a promoter filed a $5,000 surety bond, and more could be required.\n• Rules of the match: those of the National Wrestling Association, the World Wrestling Federation or another body the commission approved.\n• Age: no wrestler's license under eighteen.\n• Health: a physician's certificate for a new license or yearly renewal.\n• Ring: a six-foot buffer zone between ring and spectators; no hostile contact with spectators.\n• Blood: wrestlers could not deliberately cut themselves or others or otherwise draw blood.\n• Unchanged rule: 20-24.1, Professional Wrestling Exhibitions and Entertainment. The current version, renumbered 20-23.1, says all professional wrestling performances are exhibitions and entertainment \"and are not contests\".",
+      "source_text": "https://www.scstatehouse.gov/regs/1907.DOC (primary; subchapter 24); https://www.scstatehouse.gov/coderegs/Chapter%2020.pdf (primary; 20-23.1, 20-23.10 and history notes)",
+      "status": "verified",
+      "status_note": "The document marks many wrestling rules NO CHANGES without printing them. Which of the printed conduct rules were new in 1996 and which dated from the 1980s is not shown.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1998 to 2000: Ban on media-rights fees",
+      "short_name": "Ban on media-rights fees",
+      "year_label": "1998 to 2000",
+      "year_from": 1998,
+      "year_to": 2000,
+      "citation": "Act 419 of 1998, Part II, section 34, adding section 52-7-37; extended by Act 100 of 1999, Part II, section 70",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Ban: neither the state nor a county athletic commission could tax or charge a fee on gross receipts from television, motion picture or radio rights to boxing, wrestling, kick boxing, full contact karate or sparring shows.\n• Term: set to end July 30, 1999, extended to July 30, 2000.",
+      "source_text": "https://www.scstatehouse.gov/Archives/CodeofLaws2000/t52c007.php (primary; section 52-7-37); https://www.scstatehouse.gov/sess113_1999-2000/appropriations1999/tap2.htm (primary; Act 100 of 1999, Part II, section 70)",
+      "status": "verified_in_part",
+      "status_note": "The section and the 1999 extension were read. The 1998 act was not read; the 1999 act gives its citation.",
+      "disagreement": null,
+      "repeal_text": "Expired July 30, 2000.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "2003: Commission moved to title 40 and county commissions ended",
+      "short_name": "Commission moved to title 40 and county commissions ended",
+      "year_label": "2003",
+      "year_from": 2003,
+      "year_to": null,
+      "citation": "Act 28 of 2003 (R69, S447), chapter 81 of title 40",
+      "title_text": null,
+      "effective_text": "Became law without the Governor's signature May 15, 2003; effective the same day",
+      "provisions": "• Repeal: ended chapter 7 of title 52, including county athletic commissions.\n• Agency: State Athletic Commission placed under the Department of Labor, Licensing and Regulation, with eight members.\n• Wrestling defined: events or exhibitions \"choreographed\" so that opponents struggle hand to hand to entertain spectators.\n• License: wrestlers licensed after a yearly physical examination.\n• Gate: promoters paid five percent of total admissions.",
+      "source_text": "https://www.scstatehouse.gov/sess115_2003-2004/bills/447.htm (primary; full act and history)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "rule",
+      "heading": "2015: Television and gate fees on wrestling in the current regulations",
+      "short_name": "Television and gate fees on wrestling in the current regulations",
+      "year_label": "2015",
+      "year_from": 2015,
+      "year_to": null,
+      "citation": "S.C. Code of Regulations 20-13.1, 20-13.5 and 20-23.9",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Television: ten percent of gross receipts from the lease or sale of television, moving picture or radio rights to boxing, wrestling, kick boxing or sparring shows. The commission could take less by unanimous vote.\n• Closed circuit: yearly license of $50 plus $50 for each location, or $1,000 in place of the location fees.\n• Gate: the higher of five percent of admissions or $25.\n• Dates: 20-13.1 lists amendments effective June 27, 1986, June 24, 1988 and June 26, 2015. The wrestling permit rule lists amendments in 1988, 1989, 1992, 2015 and 2025.",
+      "source_text": "https://www.scstatehouse.gov/coderegs/Chapter%2020.pdf (primary; 20-13.1 to 20-13.5 and 20-23.9)",
+      "status": "verified_in_part",
+      "status_note": "Read only in the current code of regulations. The rates in force before 2015 were not found and must not be read back to the 1980s.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    }
+  ],
+  "regulators": [
+    {
+      "body": "County boxing commissions",
+      "years_text": "1931 to 1986",
+      "from_year": 1931,
+      "to_year": 1986,
+      "parent_agency": null,
+      "reach": "Boxing only by statute, one commission per county. Three members until 1981, then five. No statute read gave them power over wrestling before 1986. From 1984 they worked beside the state commission, and their own rule-making power ended in 1985.",
+      "source_text": "https://dc.statelibrary.sc.gov/server/api/core/bitstreams/5001dd11-4eac-4192-b554-6e5f48d0c5a5/content (Act 112 of 1931); https://archive.org/download/codeoflawsofsout04unse/codeoflawsofsout04unse_djvu.txt (sections 7152 to 7157); https://www.scstatehouse.gov/sess104_1981-1982/bills/2276.htm; https://www.scstatehouse.gov/sess106_1985-1986/bills/130.htm"
+    },
+    {
+      "body": "State Boxing Commission",
+      "years_text": "1984 to 1986",
+      "from_year": 1984,
+      "to_year": 1986,
+      "parent_agency": null,
+      "reach": "Boxing and sparring from July 1, 1984. Wrestling from June 6, 1985.",
+      "source_text": "https://www.scstatehouse.gov/sess105_1983-1984/bills/729.htm; https://www.scstatehouse.gov/sess106_1985-1986/bills/130.htm"
+    },
+    {
+      "body": "State Athletic Commission",
+      "years_text": "1986 to present",
+      "from_year": 1986,
+      "to_year": null,
+      "parent_agency": "Administrator named by the Director of the Department of Labor, Licensing, and Regulation from 1994; under that department by Act 28 of 2003",
+      "reach": "Boxing, wrestling and sparring, in person or by closed circuit television. All combative sports from 1995.",
+      "source_text": "https://www.scstatehouse.gov/sess106_1985-1986/bills/1017.htm; https://www.scstatehouse.gov/sess110_1993-1994/bills/1026.htm; https://www.scstatehouse.gov/sess115_2003-2004/bills/447.htm"
+    },
+    {
+      "body": "County athletic commissions",
+      "years_text": "1986 to 2003",
+      "from_year": 1986,
+      "to_year": 2003,
+      "parent_agency": "State Athletic Commission set their functions from 1992",
+      "reach": "Five members per county. Charged from 1987 with enforcing state rules at wrestling, boxing and sparring events.",
+      "source_text": "https://www.scstatehouse.gov/sess106_1985-1986/bills/1017.htm; https://www.scstatehouse.gov/sess107_1987-1988/bills/581.htm; https://www.scstatehouse.gov/sess109_1991-1992/bills/1169.htm; https://www.scstatehouse.gov/sess115_2003-2004/bills/447.htm"
+    }
+  ],
+  "sources": [
+    {
+      "ref": "https://archive.org/download/revisedstatuteso02revi/revisedstatuteso02revi_djvu.txt",
+      "description": "Revised Statutes of South Carolina, 1893, volume 2, prize-fight section 216.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://archive.org/download/codeoflawsofsout02will/codeoflawsofsout02will_djvu.txt",
+      "description": "Code of Laws 1902, volume 2, Criminal Code section 251 and the 1895 constitution.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://archive.org/download/codeoflawsofsout02andr/codeoflawsofsout02andr_djvu.txt",
+      "description": "Code of Laws 1912, volume 2, Criminal Code section 338.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://archive.org/download/codeoflawsofsout02smwo/codeoflawsofsout02smwo_djvu.txt",
+      "description": "Code of Laws 1922, volume 2, Criminal Code section 324 with history note.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://archive.org/download/codeoflawsofsout01unse/codeoflawsofsout01unse_djvu.txt",
+      "description": "Code of Laws 1942, volume 1, sections 1393-1, 1733 and 1737-1 and the constitution.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://archive.org/download/codeoflawsofsout02unse/codeoflawsofsout02unse_djvu.txt",
+      "description": "Code of Laws 1942, volume 2, section 2531, admissions tax.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://archive.org/download/codeoflawsofsout04unse/codeoflawsofsout04unse_djvu.txt",
+      "description": "Code of Laws 1942, volume 4, sections 7152 to 7157, boxing regulations.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://archive.org/download/codeoflawsofsout01sout/codeoflawsofsout01sout_djvu.txt",
+      "description": "Code of Laws 1952, volume 1, title 5, amusements and athletic contests.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://www.scstatehouse.gov/Archives/CodeofLaws2000/t52c007.php",
+      "description": "Code of Laws 1976 through the 2000 session, title 52 chapter 7, with section 52-7-37.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://www.scstatehouse.gov/Archives/CodeofLaws2002/t52c007.php",
+      "description": "Code of Laws 1976 through the 2002 session, title 52 chapter 7, full text before repeal.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://www.scstatehouse.gov/Archives/CodeofLaws2021/t52c007.php",
+      "description": "Code of Laws 1976, 2021 archive, title 52 chapter 7, repeal and history notes for every section.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://archive.org/download/actsjoints1932/1932-PDF-Hein-sssc0275_djvu.txt",
+      "description": "Acts of 1932: Act 869 and the volume index covering 1931 boxing entries.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and bills"
+    },
+    {
+      "ref": "https://archive.org/download/actsjoints1933/sssc0276_djvu.txt",
+      "description": "Acts of 1933: Act 604, Elks boxing exhibition.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and bills"
+    },
+    {
+      "ref": "https://archive.org/download/actsjoints1949/1949_sssc0063_djvu.txt",
+      "description": "Acts of 1949: Act 20, Sunday athletic sports.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and bills"
+    },
+    {
+      "ref": "https://archive.org/download/actsjoints1951/1951_sssc0065_djvu.txt",
+      "description": "Acts of 1951: Act 368, Sunday athletic sports.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and bills"
+    },
+    {
+      "ref": "https://archive.org/download/actsjoints1963/sssc0077_djvu.txt",
+      "description": "Acts of 1963: Act 262, Sunday athletic sports.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and bills"
+    },
+    {
+      "ref": "https://archive.org/download/actsjoints1964/sssc0078_djvu.txt",
+      "description": "Acts of 1964: Act 994, athletic sports defined.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and bills"
+    },
+    {
+      "ref": "https://archive.org/download/actsjoints1968/1968-PDF-Hein-sssc0081_djvu.txt",
+      "description": "Acts of 1968: last amendment read to section 5-103, Sunday amusements.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and bills"
+    },
+    {
+      "ref": "https://www.scstatehouse.gov/sess104_1981-1982/bills/2276.htm",
+      "description": "Act 128 of 1981.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and bills"
+    },
+    {
+      "ref": "https://www.scstatehouse.gov/sess105_1983-1984/bills/729.htm",
+      "description": "Act 352 of 1984.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and bills"
+    },
+    {
+      "ref": "https://www.scstatehouse.gov/sess106_1985-1986/bills/130.htm",
+      "description": "Act 134 of 1985.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and bills"
+    },
+    {
+      "ref": "https://www.scstatehouse.gov/sess106_1985-1986/bills/1017.htm",
+      "description": "Act 427 of 1986.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and bills"
+    },
+    {
+      "ref": "https://www.scstatehouse.gov/sess106_1985-1986/bills/3957.htm",
+      "description": "Act 556 of 1986, joint resolution on Regulation Document 721.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and bills"
+    },
+    {
+      "ref": "https://www.scstatehouse.gov/sess107_1987-1988/bills/581.htm",
+      "description": "Act 79 of 1987.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and bills"
+    },
+    {
+      "ref": "https://www.scstatehouse.gov/sess107_1987-1988/bills/1457.htm",
+      "description": "Act 731 of 1988, joint resolution on Regulation Document 971.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and bills"
+    },
+    {
+      "ref": "https://www.scstatehouse.gov/sess107_1987-1988/bills/3669.htm",
+      "description": "Act 675 of 1988.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and bills"
+    },
+    {
+      "ref": "https://www.scstatehouse.gov/sess109_1991-1992/bills/3246.htm",
+      "description": "Act 48 of 1991.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and bills"
+    },
+    {
+      "ref": "https://www.scstatehouse.gov/sess109_1991-1992/bills/1169.htm",
+      "description": "Act 439 of 1992.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and bills"
+    },
+    {
+      "ref": "https://www.scstatehouse.gov/sess109_1991-1992/bills/4361.htm",
+      "description": "H4361 of 1992, not enacted.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and bills"
+    },
+    {
+      "ref": "https://www.scstatehouse.gov/sess110_1993-1994/bills/3375.htm",
+      "description": "Act 64 of 1993.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and bills"
+    },
+    {
+      "ref": "https://www.scstatehouse.gov/sess110_1993-1994/bills/1026.htm",
+      "description": "Act 381 of 1994.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and bills"
+    },
+    {
+      "ref": "https://www.scstatehouse.gov/sess111_1995-1996/bills/679.htm",
+      "description": "Act 73 of 1995.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and bills"
+    },
+    {
+      "ref": "https://www.scstatehouse.gov/sess115_2003-2004/bills/447.htm",
+      "description": "Act 28 of 2003.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and bills"
+    },
+    {
+      "ref": "https://www.scstatehouse.gov/billsearch.php?billnumbers=2276&session=104&summary=B",
+      "description": "Legislative history of bill 2276, with signing and effective dates.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and bills"
+    },
+    {
+      "ref": "https://www.scstatehouse.gov/billsearch.php?billnumbers=729&session=105&summary=B",
+      "description": "Legislative history of bill 729, with signing and effective dates.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and bills"
+    },
+    {
+      "ref": "https://www.scstatehouse.gov/billsearch.php?billnumbers=130&session=106&summary=B",
+      "description": "Legislative history of bill 130, with signing and effective dates.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and bills"
+    },
+    {
+      "ref": "https://www.scstatehouse.gov/billsearch.php?billnumbers=1017&session=106&summary=B",
+      "description": "Legislative history of bill 1017, with signing and effective dates.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and bills"
+    },
+    {
+      "ref": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3957&session=106&summary=B",
+      "description": "Legislative history of bill 3957, with signing and effective dates.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and bills"
+    },
+    {
+      "ref": "https://www.scstatehouse.gov/billsearch.php?billnumbers=581&session=107&summary=B",
+      "description": "Legislative history of bill 581, with signing and effective dates.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and bills"
+    },
+    {
+      "ref": "https://www.scstatehouse.gov/billsearch.php?billnumbers=1457&session=107&summary=B",
+      "description": "Legislative history of bill 1457, with signing and effective dates.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and bills"
+    },
+    {
+      "ref": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3669&session=107&summary=B",
+      "description": "Legislative history of bill 3669, with signing and effective dates.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and bills"
+    },
+    {
+      "ref": "https://www.scstatehouse.gov/sess113_1999-2000/appropriations1999/tap2.htm",
+      "description": "Act 100 of 1999, Part II, section 70.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and bills"
+    },
+    {
+      "ref": "https://dc.statelibrary.sc.gov/server/api/core/bitstreams/5001dd11-4eac-4192-b554-6e5f48d0c5a5/content",
+      "description": "Acts and Joint Resolutions of South Carolina, 1931 (State Library scan, item https://dc.statelibrary.sc.gov/handle/10827/61289). Act 112, county boxing commissions.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and bills"
+    },
+    {
+      "ref": "https://dc.statelibrary.sc.gov/server/api/core/bitstreams/d024d0c4-0403-423a-9453-060acbe060b6/content",
+      "description": "Acts and Joint Resolutions of South Carolina, 1928 (State Library scan). Act 574, admissions tax.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and bills"
+    },
+    {
+      "ref": "https://dc.statelibrary.sc.gov/server/api/core/bitstreams/58b1c5bd-b182-499a-9233-3b47672cbdcb/content",
+      "description": "Acts and Joint Resolutions of South Carolina, 1941 (State Library scan). Act 218, Sunday sports in military counties.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and bills"
+    },
+    {
+      "ref": "https://dc.statelibrary.sc.gov/server/api/core/bitstreams/19e90095-7134-47e4-a21f-48431ea9b631/content",
+      "description": "Acts and Joint Resolutions of South Carolina, 1947 (State Library scan). Act 82, Sunday sports.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and bills"
+    },
+    {
+      "ref": "https://www.scstatehouse.gov/coderegs/Chapter%2020.pdf",
+      "description": "Code of Regulations chapter 20, current text with history notes.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Regulations"
+    },
+    {
+      "ref": "https://www.scstatehouse.gov/regs/1907.DOC",
+      "description": "Regulation Document 1907, effective June 28, 1996.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Regulations"
+    },
+    {
+      "ref": "https://www.scstatehouse.gov/regs/4536.docx",
+      "description": "Regulation Document 4536, the 2015 rewrite of chapter 20.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Regulations"
+    },
+    {
+      "ref": "https://www.scag.gov/wp-content/uploads/2015/10/10-27-The-Honorable-William-W-Wilkins-Jr-00777482xD2C78.pdf",
+      "description": "Opinion of October 27, 1980.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Attorney general opinions"
+    },
+    {
+      "ref": "https://www.scag.gov/wp-content/uploads/2014/07/86April15Holladay-00278405xD2C78.pdf",
+      "description": "Opinion of April 15, 1986.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Attorney general opinions"
+    },
+    {
+      "ref": "https://www.scag.gov/wp-content/uploads/2014/01/91march27keyserling.pdf",
+      "description": "Opinion of March 27, 1991.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Attorney general opinions"
+    },
+    {
+      "ref": "https://scalc.net/decisions.aspx?id=52&q=4",
+      "description": "State Athletic Commission v. Gwinn, an administrative law decision of 2002 on wrestling. The site returned a server error on each try.",
+      "source_class": "not read",
+      "read_on": null,
+      "group_label": "Not read"
+    },
+    {
+      "ref": "1893, 21 Statutes at Large 397, and 1896, 22 Statutes at Large 224",
+      "description": "Session laws of the prize-fight ban. No scan found.",
+      "source_class": "not read",
+      "read_on": null,
+      "group_label": "Not read"
+    },
+    {
+      "ref": "South Carolina Attorney General opinion of August 18, 1953",
+      "description": "Opinion on boxing contests cited in the 1980 opinion. No copy found.",
+      "source_class": "not read",
+      "read_on": null,
+      "group_label": "Not read"
+    },
+    {
+      "ref": "https://babel.hathitrust.org/cgi/ls",
+      "description": "HathiTrust full-text search refused automated access (403).",
+      "source_class": "not read",
+      "read_on": null,
+      "group_label": "Not read"
+    }
+  ],
+  "notes": [
+    {
+      "section": "overview",
+      "heading": null,
+      "body": "South Carolina banned prize fighting by statute in 1893 and in its 1895 constitution, then legalized boxing under county boxing commissions in 1931. None of those texts names wrestling, and no statute read put professional wrestling under any commission before June 6, 1985. The State Boxing Commission created in 1984 received wrestling in 1985 and became the State Athletic Commission in 1986. The research did not reach the 1980s text of the wrestling regulations or any city ordinance."
+    },
+    {
+      "section": "regulators",
+      "heading": "Years without a state commission",
+      "body": "From 1931 to 1984 the only ring regulators in state law were county boxing commissions. A 1991 attorney general opinion says that in 1981 no state athletic or boxing commission existed and that the county bodies permitted boxing contests but licensed nobody."
+    },
+    {
+      "section": "laws",
+      "heading": "Wrestling absent from the older laws",
+      "body": "A text search for wrestling in scanned session laws for 1923 to 1933, 1936 to 1938, 1941, 1946 to 1951, 1953, 1957 and 1959 to 1968 found no use of the word apart from one scanning error in an index. The four 1942 Code volumes searched and volume 1 of the 1952 Code also lacked it. The scans are machine-read, so a missed word is possible."
+    },
+    {
+      "section": "laws",
+      "heading": "Wrestling rules eased in 1986",
+      "body": "Act 134 of 1985 gave wrestling the same event rules as boxing. Act 427 of 1986 loosened them: the insurance, purse bond, notice and ringside physician rules stayed for boxing, while wrestling kept the license, the physician's certificate, the age limit and a permit under commission rules."
+    },
+    {
+      "section": "rules",
+      "heading": "Exhibition wording",
+      "body": "The current regulations still call professional wrestling exhibitions and entertainment and not contests. The 1996 document lists that rule by title as unchanged, so a rule with that title existed before 1996."
+    },
+    {
+      "section": "city",
+      "heading": "City rules",
+      "body": "Four searches for ordinances or city commissions in Columbia, Charleston, Greenville and Spartanburg found none on wrestling. The 1947 Sunday act gave town and city councils power over Sunday athletic sports permits, and mayors shared in naming county boxing commissions from 1931 to 1991."
+    },
+    {
+      "section": "open_question",
+      "heading": "Regulations of the 1980s",
+      "body": "The wording of the wrestling regulations approved in 1986 and 1988 was not found. License fees, gate fees, the television fee rate and any blood rule for 1985 to 1995 are open. State Register volumes 9 to 13 should hold them."
+    },
+    {
+      "section": "open_question",
+      "heading": "County practice before 1985",
+      "body": "No source read shows whether any county boxing commission supervised wrestling in practice between 1931 and 1985. Local newspapers from Columbia, Charleston, Greenville and Spartanburg were not reached."
+    },
+    {
+      "section": "open_question",
+      "heading": "City ordinances",
+      "body": "No city ordinance on wrestling was found, and the older city codes were not available online. This is not proof that none existed."
+    },
+    {
+      "section": "open_question",
+      "heading": "Sunday wrestling",
+      "body": "No text found settles whether Sunday wrestling was legal. The Sunday sports ban named no wrestling, and the acts allowing Sunday athletic sports did not list it."
+    },
+    {
+      "section": "open_question",
+      "heading": "Unsearched session laws",
+      "body": "Session laws for 1934, 1935, 1939, 1940, 1942 to 1945, 1952, 1954 to 1956, 1958 and 1969 to 1980 were not searched. The code history notes for chapter 7 list no amendment between 1931 and 1981, so a missed change would lie outside that chapter. The South Carolina State Library (https://dc.statelibrary.sc.gov/handle/10827/61289 is the 1931 volume) holds scans of most of these years."
+    },
+    {
+      "section": "open_question",
+      "heading": "Women and mixed bouts",
+      "body": "No rule on women wrestlers or on racially mixed bouts was found in any statute read. Whether county commissions or cities had such rules is open."
+    },
+    {
+      "section": "cases",
+      "heading": "Court cases",
+      "body": "No published South Carolina appellate decision on professional wrestling was found in web searches. A 2002 administrative law decision, State Athletic Commission v. Gwinn, exists but could not be opened."
+    }
+  ]
+}

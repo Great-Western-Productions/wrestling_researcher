@@ -1,0 +1,745 @@
+{
+  "state": "MS",
+  "title": "Mississippi: laws on pro wrestling, 1882 to 1990",
+  "first_year": 1882,
+  "last_year": 1990,
+  "researched_on": "2026-12-23",
+  "laws": [
+    {
+      "kind": "law",
+      "heading": "1882: Prize-fighting act",
+      "short_name": "Prize-fighting act",
+      "year_label": "1882",
+      "year_from": 1882,
+      "year_to": null,
+      "citation": "Act approved March 7, 1882 (chapter number not read)",
+      "title_text": "An act to prevent prize-fighting in this state and for other purposes",
+      "effective_text": "Approved March 7, 1882.",
+      "provisions": "• Section 1: \"it shall be unlawful for any person to engage in prize-fighting in this state\". The offence was a misdemeanor.\n• Section 2: if death resulted, the party causing it was guilty of murder; if mayhem resulted, the punishment for mayhem applied.\n• Section 3: aiders and abettors were guilty of a misdemeanor.\n• The act did not define prize-fighting. The Supreme Court read it to cover only public fights for a prize or wager.\n• The passages quoted by the court do not mention wrestling.",
+      "source_text": "https://static.case.law/miss/67/cases/0346-01.json (primary; opinion in Sullivan v. State quoting and summarising the act); https://archive.org/download/sim_albany-law-journal_january-04-june-28-1890_41_1-26/sim_albany-law-journal_january-04-june-28-1890_41_1-26_djvu.txt (secondary; same opinion as reprinted in 1890); https://archive.org/download/19280224-Sea_Coast_Echo/19280224-Sea_Coast_Echo_djvu.txt and https://archive.org/download/19280316-Sea_Coast_Echo/19280316-Sea_Coast_Echo_djvu.txt (secondary; repeal by the 1928 bill); https://archive.org/download/mississippilawjo01whhe/mississippilawjo01whhe_djvu.txt (secondary; bar association review, pp. 29 to 30, on section 14 of the 1928 act)",
+      "status": "verified_in_part",
+      "status_note": "The title, approval date and the substance of sections 1 to 3 are verified from the Supreme Court opinion. The session law itself was not read, so the fine, any later sections and the chapter number are not recorded.",
+      "disagreement": null,
+      "repeal_text": "Newspaper reports of February and March 1928 say the boxing bill repealed the 1882 act. Section 14 of the 1928 act repealed section 1335 of the Code of 1906, the prize-fight section, and section 9 kept its substance and penalties for unlicensed matches, according to the bar association review. Neither act was read.",
+      "body": null
+    },
+    {
+      "kind": "case",
+      "heading": "1890: Sullivan v. State",
+      "short_name": "Sullivan v. State",
+      "year_label": "1890",
+      "year_from": 1890,
+      "year_to": null,
+      "citation": "Sullivan v. State, 67 Miss. 346, 7 So. 275",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://static.case.law/miss/67/cases/0346-01.json (primary; full opinion); https://archive.org/download/sim_albany-law-journal_january-04-june-28-1890_41_1-26/sim_albany-law-journal_january-04-june-28-1890_41_1-26_djvu.txt (secondary; reprint dated March 17, 1890)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": "The Mississippi Reports data file dates the case to the October 1889 term. The Albany Law Journal gives the decision date as March 17, 1890.",
+      "repeal_text": null,
+      "body": "John L. Sullivan was convicted in Marion County of prize-fighting for his fight with Jake Kilrain on July 8, 1889. The Mississippi Supreme Court reversed and quashed the prize-fighting count. It held that the 1882 act did not define the offence, so an indictment in the words of the act alone was not enough, and that the count did not charge that the two men fought each other. The court read the act as a ban on public fights that disturb the peace, and said a private contest for a prize was outside it. Sullivan was held to answer any new indictment. The opinion does not discuss wrestling."
+    },
+    {
+      "kind": "city",
+      "heading": "1907: Vicksburg prize-fight ordinance",
+      "short_name": "Vicksburg prize-fight ordinance",
+      "year_label": "1907",
+      "year_from": 1907,
+      "year_to": null,
+      "citation": "Code of 1907 of the City of Vicksburg, section 195 (criminal ordinance of May 14, 1907)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Offence: to engage in, aid, instigate or encourage a fight between two or more persons, or \"a fight commonly called a ring or prize-fight\".\n• Also covered: sending, publishing, accepting or carrying a challenge, and training or helping anyone train for such a fight.\n• Penalty: a fine of up to $100, up to one month in jail, or both.\n• The section carries the number 1335 in brackets, which matches the prize-fight section of the state Code of 1906, and cites Sullivan v. State.\n• The section does not mention wrestling.",
+      "source_text": "https://archive.org/download/codeof1907ofcity00vick/codeof1907ofcity00vick_djvu.txt (primary; section 195)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1928: Mississippi Athletic Commission act",
+      "short_name": "Mississippi Athletic Commission act",
+      "year_label": "1928",
+      "year_from": 1928,
+      "year_to": null,
+      "citation": "Laws 1928, ch. 54 (House Bill No. 306, called the Wynn bill in the press); Code 1930, sections 3643 to 3654; Code 1942, sections 8924 to 8935; Code 1972, sections 75-75-101 to 75-75-123",
+      "title_text": null,
+      "effective_text": "Approved March 27, 1928.",
+      "provisions": "• Scope: legalized boxing, sparring and wrestling matches and exhibitions held under the new Mississippi Athletic Commission.\n• Commission: three members appointed by the Governor from a list of up to 10 names submitted by a patriotic organization chartered by Congress. Each had to be a qualified voter at least 30 years old. They served without salary.\n• Staff: a secretary paid no more than $100 a month, and a general office.\n• Permits: no match with an admission charge could be held without an order from the commission.\n• Who could hold a permit: patriotic organizations chartered by Congress and their local units, colleges, universities and high schools. The body had to have existed and met regularly for one year.\n• Fees: licence fees were payable for permits. The 1928 amounts were not read.\n• Sunday: no matches on Sunday.\n• Rounds: boxing and sparring were limited to ten rounds of three minutes. The summary states no limit for wrestling.\n• Tickets: no seat could be sold for more than $2.50.\n• Contracts: every contract was deemed to include the commission's rules.\n• Unlicensed matches: at least one year in the penitentiary, or a fine of $100 to $2,000, or 30 days to six months in the county jail, or both fine and imprisonment.\n• Other violations: a fine of $100 to $500.\n• Exemption: matches in colleges, universities and high schools, which their own governing bodies supervised.\n• Prize fights: Section 14 of the 1928 act repealed section 1335 of the Code of 1906, the prize-fight section, and section 9 kept its substance and penalties for unlicensed matches, according to the bar association review.",
+      "source_text": "https://archive.org/download/mississippilawjo01whhe/mississippilawjo01whhe_djvu.txt (secondary; Mississippi State Bar Association review of 1928 legislation, heading Boxing Bill, pages 29 to 30 of the annual meeting report); https://archive.org/download/19280330-Sea_Coast_Echo/19280330-Sea_Coast_Echo_djvu.txt (secondary; signing of the bill); https://archive.org/download/19280413-Sea_Coast_Echo/19280413-Sea_Coast_Echo_djvu.txt (secondary; first commissioners); http://www.loc.gov/resource/sn84024271/1928-05-10/ed-1/?sp=4 (secondary; list of 1928 acts); https://archive.org/download/govlawmscode197216b/govlawmscode197216b_djvu.txt (primary; source notes to sections 75-75-101 to 75-75-123); https://archive.org/download/mississippiblueb1933miss/mississippiblueb1933miss_djvu.txt (primary; p. 60, commissioners)",
+      "status": "verified_in_part",
+      "status_note": "The chapter number and code sections are verified from the official code. The signing date, the commission, its three members, the $2.50 ticket limit and its control of wrestling are given by both the bar association summary and a newspaper report. The Sunday ban, the permit limits and the fine for other violations rest on the bar association summary alone. The session law itself was not read. The Library of Congress copy of the Lexington Advertiser list of acts refused access (403) on the second reading. The official register for 1933 to 1935 names the same three commissioners and cites section 3644 of the Code of 1930.",
+      "disagreement": "The bar association summary gives a limit of ten rounds for boxing and sparring. The Sea Coast Echo of March 30, 1928 gives twelve rounds.",
+      "repeal_text": null,
+      "body": "The American Legion sponsored the bill. The House passed it 76 to 45, voted to reconsider, and then upheld it 69 to 59 on February 27, 1928. The Senate passed it 22 to 15. Governor Theodore G. Bilbo signed it on Tuesday, March 27, 1928. Ministers and several organizations opposed it. The first commissioners were Robert D. Morrow, state adjutant of the American Legion, as chairman, H. Landry of Friar Point and Luther Maples of Gulfport."
+    },
+    {
+      "kind": "law",
+      "heading": "1930: Amendment to the commission pay section",
+      "short_name": "Amendment to the commission pay section",
+      "year_label": "1930",
+      "year_from": 1930,
+      "year_to": null,
+      "citation": "Laws 1930, ch. 21; Code 1930, section 3646; Code 1942, section 8927",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• The act is listed in the history of section 75-75-107, on the compensation and expenses of the commission. Its text was not read, so the change it made is not known.",
+      "source_text": "https://archive.org/download/govlawmscode197216b/govlawmscode197216b_djvu.txt (primary; source note to section 75-75-107)",
+      "status": "verified_in_part",
+      "status_note": "Only the citation and the section affected are verified.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "By 1942: Code of 1942 athletic commission chapter",
+      "short_name": "Code of 1942 athletic commission chapter",
+      "year_label": "By 1942",
+      "year_from": 1942,
+      "year_to": null,
+      "citation": "Mississippi Code 1942 Annotated, sections 8924 to 8935",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Section 8926 gave the State Athletic Commission control of all boxing, sparring and wrestling matches or exhibitions in the state.\n• Section 8935 exempted matches in colleges, universities and high schools.",
+      "source_text": "https://archive.org/download/surveyofboxingla00duff/surveyofboxingla00duff_djvu.txt (secondary; quotes the 1942 code, prints section 8926 as 8956); https://archive.org/download/govlawmscode197216b/govlawmscode197216b_djvu.txt (primary; code section numbers in the source notes)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1954: Sports bribery act with wrestling exception",
+      "short_name": "Sports bribery act with wrestling exception",
+      "year_label": "1954",
+      "year_from": 1954,
+      "year_to": null,
+      "citation": "Laws 1954, ch. 232, sections 1 to 3; Code 1942, section 2034.5; Code 1972, section 97-29-17",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• The act made it a felony to bribe a player or boxer to lose or to limit a margin of victory, or to take such a bribe.\n• Wrestling exception: wrestling matches \"shall be deemed to be shows or exhibitions and not athletic contests\", so the section does not reach them.\n• Penalty for the offences it does cover: six months in the county jail to five years in the penitentiary, a fine of $100 to $1,000, or both.",
+      "source_text": "https://archive.org/download/govlawmscode197221/govlawmscode197221_djvu.txt (primary; section 97-29-17 and its source note, volume dated 2006)",
+      "status": "verified",
+      "status_note": "Read as printed in the 2006 volume of the official code. The source note lists no act after 1954. The session law itself was not read.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1973: Commission powers amendment and special fund",
+      "short_name": "Commission powers amendment and special fund",
+      "year_label": "1973",
+      "year_from": 1973,
+      "year_to": null,
+      "citation": "Laws 1973, ch. 335, section 1 (section 75-75-105); Laws 1973, ch. 381, section 1 (section 75-75-114)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Chapter 335 amended the section on the commission's powers and fees. The change it made was not read.\n• Chapter 381 is the origin of the section that sends all commission receipts to the State Treasurer, to be held in a special fund and spent only by legislative appropriation.",
+      "source_text": "https://archive.org/download/govlawmscode197216b/govlawmscode197216b_djvu.txt (primary; sections 75-75-105 and 75-75-114 with source notes)",
+      "status": "verified_in_part",
+      "status_note": "The citations are verified. The fund rule was read in later code text, after amendments in 1984 and reenactments. The 1973 wording was not read.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1978: Bills for 15-round boxing and uncapped ticket prices",
+      "short_name": "Bills for 15-round boxing and uncapped ticket prices",
+      "year_label": "1978",
+      "year_from": 1978,
+      "year_to": null,
+      "citation": "Senate Bill No. 2349 (Yarbrough), 1978 session, and a House bill whose number was not legible",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• The Senate bill would have amended section 75-75-101 to allow 15-round boxing or sparring matches and to leave seat prices to the Mississippi Athletic Commission.\n• A House bill in the same list had the same seat-price wording.\n• The section was next amended in 1979.",
+      "source_text": "https://archive.org/download/19780112/19780112_djvu.txt (secondary; The Baptist Record, January 12, 1978, list of bills)",
+      "status": "verified_in_part",
+      "status_note": "The introduction and purpose of the Senate bill are verified from one newspaper list of bills. No record of its outcome was read. The code lists no 1978 act for this section.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1979: Amendment to the match section",
+      "short_name": "Amendment to the match section",
+      "year_label": "1979",
+      "year_from": 1979,
+      "year_to": null,
+      "citation": "Laws 1979, ch. 356; section 75-75-101",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Chapter 356 amended section 75-75-101, the section that allows boxing, sparring and wrestling matches.\n• The 1928 limits were ten rounds and a $2.50 ticket. The later code text allows 15 rounds and leaves ticket prices to the commission. The 1979 act is the likely source, because 1978 bills proposed both changes, but its text was not read.",
+      "source_text": "https://archive.org/download/govlawmscode197216b/govlawmscode197216b_djvu.txt (primary; section 75-75-101 and source note); https://archive.org/download/mississippilawjo01whhe/mississippilawjo01whhe_djvu.txt (secondary; 1928 limits); https://archive.org/download/19780112/19780112_djvu.txt (secondary; 1978 bills)",
+      "status": "verified_in_part",
+      "status_note": "The citation and the section affected are verified. The content of the 1979 change is an inference. The section was amended again in 1983 and 1986, so either of those acts could have made one of the changes.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1979 to 1983: Sunset schedule for the commission",
+      "short_name": "Sunset schedule for the commission",
+      "year_label": "1979 to 1983",
+      "year_from": 1979,
+      "year_to": 1983,
+      "citation": "Laws 1979, ch. 301, section 20 and ch. 357, section 20 (section 75-75-125); section 5-9-11",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• The Mississippi Athletic Commission was put on a list of units to begin phasing out on July 1, 1983.\n• Its statutes were to be repealed the following December 31.\n• The 1983 reenactment kept the commission in being.",
+      "source_text": "https://archive.org/download/micro_IA41152810_0025/micro_IA41152810_0025_djvu.txt (primary; section 5-9-11 reprinted in a December 1981 congressional compilation of state sunset statutes); https://archive.org/download/govlawmscode197216b/govlawmscode197216b_djvu.txt (primary; source note to repealed section 75-75-125)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Section 75-75-125 was repealed by Laws 1996, ch. 413, section 5, effective July 1, 1996.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1983: Reenactment of the commission act",
+      "short_name": "Reenactment of the commission act",
+      "year_label": "1983",
+      "year_from": 1983,
+      "year_to": null,
+      "citation": "Laws 1983, ch. 483, sections 1 to 14",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Reenacted sections 75-75-101 to 75-75-123 before the sunset repeal date.\n• Listed as amended as well as reenacted: section 101 (matches allowed), section 103 (commission), section 107 (pay) and section 111 (secretary).\n• Listed as reenacted without change: sections 109, 113, 115, 117, 119, 121 and 123. These cover inspectors, bond and accounts, contracts, the unlicensed-match penalty, fines, forms and the school exemption.\n• Section 105, on powers and fees, and section 114, on the special fund, were reenacted.",
+      "source_text": "https://archive.org/download/govlawmscode197216b/govlawmscode197216b_djvu.txt (primary; source notes to sections 75-75-101 to 75-75-125)",
+      "status": "verified_in_part",
+      "status_note": "The citation and the list of sections are verified. The wording of the four amended sections in 1983 was not read.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1984 to 1990: Fund and match section amendments",
+      "short_name": "Fund and match section amendments",
+      "year_label": "1984 to 1990",
+      "year_from": 1984,
+      "year_to": 1990,
+      "citation": "Laws 1984, ch. 488, section 280 (section 75-75-114); Laws 1986, ch. 302, section 3 (section 75-75-101)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• 1984: amended the special fund section.\n• 1986: amended the section that allows boxing, sparring and wrestling matches. The change was not read.\n• The register for 1980 to 1984 has the commission control boxing, sparring and wrestling, license patriotic organizations to conduct \"a boxing match\", and collect \"five percent of the gross receipts of every boxing match\". It does not say the fee reached wrestling.\n• The register for 1984 to 1988 has it license patriotic organizations for boxing, sparring and wrestling exhibitions and collect five percent of the gross receipts of each event.\n• About 1989 the state register said the commission licensed patriotic organizations to promote or conduct boxing, sparring and wrestling exhibitions and collected five percent of the gross receipts of each event.",
+      "source_text": "https://archive.org/download/govlawmscode197216b/govlawmscode197216b_djvu.txt (primary; source notes); https://archive.org/download/micro_IA40706932_0204/micro_IA40706932_0204_djvu.txt (primary; Mississippi Official and Statistical Register, 1988-92, entry for the commission); https://archive.org/download/micro_IA40706905_0434/micro_IA40706905_0434_djvu.txt (primary; register for 1980-84, commission entry); https://archive.org/download/micro_IA40706919_0183/micro_IA40706919_0183_djvu.txt (primary; register for 1984-88, commission entry)",
+      "status": "verified_in_part",
+      "status_note": "The citations and the register entry are verified. The text of the 1984 and 1986 changes was not read.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1991: Reenactment and powers amendment",
+      "short_name": "Reenactment and powers amendment",
+      "year_label": "1991",
+      "year_from": 1991,
+      "year_to": null,
+      "citation": "Laws 1991, ch. 517, sections 1 to 14",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Reenacted the commission act. Section 105, on powers and fees, is the one operating section listed as amended as well as reenacted.\n• The register for 1988 to 1992 gives a five percent gate fee. Later code text gives six percent, and no longer limits promoters to patriotic organizations. The act or acts that made those changes were not identified, but section 105 was amended only in 1991 and 1996 after that register.",
+      "source_text": "https://archive.org/download/govlawmscode197216b/govlawmscode197216b_djvu.txt (primary; source notes to sections 75-75-101 to 75-75-125); https://archive.org/download/micro_IA40706932_0204/micro_IA40706932_0204_djvu.txt (primary; five percent fee)",
+      "status": "verified_in_part",
+      "status_note": "The citation and the sections affected are verified. The link to the fee change is an inference.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1995 to 1996: Reenactment and end of the sunset clause",
+      "short_name": "Reenactment and end of the sunset clause",
+      "year_label": "1995 to 1996",
+      "year_from": 1995,
+      "year_to": 1996,
+      "citation": "Laws 1995, ch. 301, sections 1 to 14; Laws 1996, ch. 413, sections 1 to 5",
+      "title_text": null,
+      "effective_text": "The 1995 act was approved and took effect on February 28, 1995. The 1996 act took effect on July 1, 1996.",
+      "provisions": "• 1995 reenacted the act. 1996 amended sections 101, 103, 105 and 117 and repealed the sunset section, 75-75-125.\n• Text after 1996: the commission has \"sole direction, management, control and jurisdiction\" over all boxing, sparring and wrestling matches or exhibitions.\n• Commission: three members appointed by the Governor for six-year terms.\n• Gate fee: six percent of gross receipts of every match or exhibition.\n• Licence fee: up to $100 a year for a boxer, wrestler, referee, judge, matchmaker, promoter, manager, trainer, second, director or timekeeper.\n• Territories: the commission may not grant an exclusive territory or a monopolistic licence.\n• Attendance: a commissioner or inspector must attend every boxing, wrestling or sparring match.\n• Bond: the recorder of permits gives a $5,000 bond.\n• Unlicensed matches: at least one year in the penitentiary, a fine of $100 to $2,000, 30 days to six months in the county jail, or both fine and imprisonment.\n• Colleges, universities and high schools stay exempt.\n• The text has no Sunday ban.",
+      "source_text": "https://archive.org/download/govlawmscode197216b/govlawmscode197216b_djvu.txt (primary; sections 75-75-101 to 75-75-125, volume dated 2009)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "rule",
+      "heading": "By 2003: Commission licence fee schedule",
+      "short_name": "Commission licence fee schedule",
+      "year_label": "By 2003",
+      "year_from": 2003,
+      "year_to": null,
+      "citation": "Mississippi Athletic Commission rules, as reported in PEER Report No. 445",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Boxing or wrestling promoter: $100 a year.\n• Boxer or wrestler: $20.\n• Referee or judge: $25.\n• Matchmaker: $25.\n• Manager or trainer: $25.\n• Second: $20.\n• Timekeeper: $10.\n• Physician: $10. The report said the commission had no authority to charge physicians.",
+      "source_text": "https://peer.ms.gov/sites/default/files/peer_publications/rpt445.pdf (primary; legislative committee review, page 4 and recommendations)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "2005: Senate Bill 2793 on attendance at wrestling",
+      "short_name": "Senate Bill 2793 on attendance at wrestling",
+      "year_label": "2005",
+      "year_from": 2005,
+      "year_to": null,
+      "citation": "Senate Bill 2793, 2005 Regular Session",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Would have ended the duty of a commissioner or inspector to attend every wrestling exhibition.\n• Would have revised fines and exempted events sanctioned by USA Amateur Boxing.\n• Died in the Senate Public Health and Welfare Committee on February 1, 2005.",
+      "source_text": "https://billstatus.ls.state.ms.us/documents/2005/html/SB/2700-2799/SB2793IN.htm (primary; bill text); https://billstatus.ls.state.ms.us/2005/PDF/history/SB/SB2793.htm (primary; bill history)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "2007: House Bill 1499 on licence fees",
+      "short_name": "House Bill 1499 on licence fees",
+      "year_label": "2007",
+      "year_from": 2007,
+      "year_to": null,
+      "citation": "House Bill 1499, 2007 Regular Session",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Would have raised the annual licence fee limit from $100 to $500 for boxers, wrestlers, promoters and others.\n• Died in the House Ways and Means Committee on January 30, 2007.",
+      "source_text": "https://billstatus.ls.state.ms.us/documents/2007/html/HB/1400-1499/HB1499IN.htm (primary; bill text); https://billstatus.ls.state.ms.us/2007/PDF/history/HB/HB1499.htm (primary; bill history)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "2009: Fine schedule for rule violations",
+      "short_name": "Fine schedule for rule violations",
+      "year_label": "2009",
+      "year_from": 2009,
+      "year_to": null,
+      "citation": "Laws 2009, ch. 550, section 1; section 75-75-119",
+      "title_text": null,
+      "effective_text": "July 1, 2009.",
+      "provisions": "• Boxer or wrestler: up to $500 or up to 25 percent of the contracted purse.\n• Trainer, second or manager: up to $500 or up to 10 percent of the fighter's contracted amount.\n• Promoter or director: up to $500 or up to 25 percent of the two highest combined purses.\n• Referee, judge, timekeeper or matchmaker: up to $500 or 25 percent of contracted pay.\n• A later version lets the commission itself impose the fine, without a conviction.",
+      "source_text": "https://archive.org/download/govlawmscode197216b/govlawmscode197216b_djvu.txt (primary; section 75-75-119); https://archive.org/download/govlawmssupp16b2012/govlawmssupp16b2012_djvu.txt (primary; 2012 supplement text)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "rule",
+      "heading": "By 2013: Wrestling exhibition rules",
+      "short_name": "Wrestling exhibition rules",
+      "year_label": "By 2013",
+      "year_from": 2013,
+      "year_to": null,
+      "citation": "30 Miss. Code R. 301-5.1",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Definition: professional wrestling is \"a fixed bout of wrestling skills by 2 or more wrestlers\".\n• Licences: required for promoters, directors, wrestlers, managers, referees, timekeepers, seconds and others.\n• Age: no wrestler's licence under 18.\n• Medical: the general medical requirements are waived for exhibition wrestling.\n• Conduct: no act that creates intentional bleeding, no contact with spectators, and no foreign objects unless approved.\n• Ring: at least three ropes and a border of at least 6 feet from spectators.\n• The $500 promoter deposit does not apply to wrestling.",
+      "source_text": "https://www.boxing.ms.gov/sites/mac/files/2022-09/Rules%20%26%20Regs.pdf (primary; rules 1.1, promoter rule and 5.1; the PDF file is dated August 15, 2013); https://www.law.cornell.edu/regulations/mississippi/30-Miss-Code-R-SS-301-5-1 (primary; rule 5.1)",
+      "status": "verified",
+      "status_note": "The year comes from the date of the PDF file. The adoption date was not read.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "By 2014: Sales tax exemption for commission events",
+      "short_name": "Sales tax exemption for commission events",
+      "year_label": "By 2014",
+      "year_from": 2014,
+      "year_to": null,
+      "citation": "Section 27-65-22, Mississippi Code; source note ends with Laws 2014, ch. 528, section 1",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Admissions to events sanctioned by the Mississippi Athletic Commission in publicly owned enclosed coliseums and auditoriums are exempt from the tax on admissions.\n• The source note runs from Laws 1978, ch. 501, and lists 1989 and 1990 acts. The act that added this exemption was not identified.",
+      "source_text": "https://archive.org/download/mississippicode08stat_2/mississippicode08stat_2_djvu.txt (primary; section 27-65-22, volume dated 2017)",
+      "status": "verified",
+      "status_note": "The exemption is verified as it stood in the 2017 volume. Its starting year may be earlier than 2014.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    }
+  ],
+  "regulators": [
+    {
+      "body": "Mississippi Athletic Commission",
+      "years_text": "1928 to present",
+      "from_year": 1928,
+      "to_year": null,
+      "parent_agency": null,
+      "reach": "Statewide. All boxing, sparring and wrestling matches and exhibitions, except those in colleges, universities and high schools. Three members appointed by the Governor.",
+      "source_text": "https://archive.org/download/mississippilawjo01whhe/mississippilawjo01whhe_djvu.txt; https://archive.org/download/govlawmscode197216b/govlawmscode197216b_djvu.txt"
+    }
+  ],
+  "sources": [
+    {
+      "ref": "https://archive.org/download/govlawmscode197216b/govlawmscode197216b_djvu.txt",
+      "description": "Official Mississippi Code, volume 16B (2009), sections 75-75-101 to 75-75-125 with source notes",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/govlawmssupp16b2012/govlawmssupp16b2012_djvu.txt",
+      "description": "Official code, 2012 supplement to volume 16B, section 75-75-119",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/govlawmscode197221/govlawmscode197221_djvu.txt",
+      "description": "Official code, volume 21 (2006), section 97-29-17 on sports bribery",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/mississippicode08stat_2/mississippicode08stat_2_djvu.txt",
+      "description": "Official code, volume 8C (2017), section 27-65-22 on the admissions tax",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://static.case.law/miss/67/cases/0346-01.json",
+      "description": "Sullivan v. State, 67 Miss. 346, full opinion",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/codeof1907ofcity00vick/codeof1907ofcity00vick_djvu.txt",
+      "description": "Code of 1907 of the City of Vicksburg, section 195",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/micro_IA40706932_0204/micro_IA40706932_0204_djvu.txt",
+      "description": "Mississippi Official and Statistical Register, 1988-92, athletic commission entry",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/micro_IA41152810_0025/micro_IA41152810_0025_djvu.txt",
+      "description": "Compilation of state sunset statutes, December 1981, reprinting Mississippi section 5-9-11",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://peer.ms.gov/sites/default/files/peer_publications/rpt445.pdf",
+      "description": "PEER Report No. 445 on the Mississippi Athletic Commission, 2003",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.boxing.ms.gov/sites/mac/files/2022-09/Rules%20%26%20Regs.pdf",
+      "description": "Mississippi Athletic Commission rules and regulations, PDF dated 2013",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.law.cornell.edu/regulations/mississippi/30-Miss-Code-R-SS-301-5-1",
+      "description": "30 Miss. Code R. 301-5.1, exhibition wrestling rules",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://billstatus.ls.state.ms.us/documents/2005/html/SB/2700-2799/SB2793IN.htm",
+      "description": "Senate Bill 2793 of 2005, text",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://billstatus.ls.state.ms.us/2005/PDF/history/SB/SB2793.htm",
+      "description": "Senate Bill 2793 of 2005, history",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://billstatus.ls.state.ms.us/documents/2007/html/HB/1400-1499/HB1499IN.htm",
+      "description": "House Bill 1499 of 2007, text",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://billstatus.ls.state.ms.us/2007/PDF/history/HB/HB1499.htm",
+      "description": "House Bill 1499 of 2007, history",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/mississippilawjo01whhe/mississippilawjo01whhe_djvu.txt",
+      "description": "Mississippi State Bar Association review of 1928 legislation, bound with the Mississippi Law Journal, volume 1",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/sim_albany-law-journal_january-04-june-28-1890_41_1-26/sim_albany-law-journal_january-04-june-28-1890_41_1-26_djvu.txt",
+      "description": "Albany Law Journal, volume 41 (1890), page 304 onward, report of Sullivan v. State",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/per_st-louis-post-dispatch_st-louis-post-dispatch_1889-07-02_40_253/per_st-louis-post-dispatch_st-louis-post-dispatch_1889-07-02_40_253_djvu.txt",
+      "description": "St. Louis Post-Dispatch, July 2, 1889, Governor Lowry's proclamation against the Sullivan and Kilrain fight",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/19280224-Sea_Coast_Echo/19280224-Sea_Coast_Echo_djvu.txt",
+      "description": "The Sea Coast Echo, February 24, 1928, first House vote on the boxing bill and the repeal of the 1882 act",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/19280302-Sea_Coast_Echo/19280302-Sea_Coast_Echo_djvu.txt",
+      "description": "The Sea Coast Echo, March 2, 1928, House vote of 69 to 59 on the boxing and wrestling bill",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/19280316-Sea_Coast_Echo/19280316-Sea_Coast_Echo_djvu.txt",
+      "description": "The Sea Coast Echo, March 16, 1928, Senate vote of 22 to 15",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/19280330-Sea_Coast_Echo/19280330-Sea_Coast_Echo_djvu.txt",
+      "description": "The Sea Coast Echo, March 30, 1928, Governor Bilbo signs the bill",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/19280413-Sea_Coast_Echo/19280413-Sea_Coast_Echo_djvu.txt",
+      "description": "The Sea Coast Echo, April 13, 1928, first commissioners named",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "http://www.loc.gov/resource/sn84024271/1928-05-10/ed-1/?sp=4",
+      "description": "The Lexington Advertiser, May 10, 1928, list of measures passed in the 1928 session. Refused access (403) on the second reading",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/surveyofboxingla00duff/surveyofboxingla00duff_djvu.txt",
+      "description": "Duffy, survey of boxing laws, Mississippi entry quoting the Code of 1942",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/19780112/19780112_djvu.txt",
+      "description": "The Baptist Record, January 12, 1978, list of bills in the Legislature",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/per_atlanta-constitution_1932-04-16_64_307/per_atlanta-constitution_1932-04-16_64_307_djvu.txt",
+      "description": "Atlanta Constitution, April 16, 1932, commission suspension of Jack Dempsey",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/dailycolonist19691012/1969_10_12_djvu.txt",
+      "description": "The Daily Colonist, October 12, 1969, on a claimed Mississippi boxing licence for Muhammad Ali",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://legacyofwrestling.com/MSTerritory.html",
+      "description": "Mississippi territory history. It gives no commission rules",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://law.justia.com/codes/mississippi/2010/title-75/75/75-75-101/",
+      "description": "Justia copy of the code. The site refused automated access (403)",
+      "source_class": "not read",
+      "read_on": null,
+      "group_label": null
+    },
+    {
+      "ref": "https://babel.hathitrust.org/cgi/ls?q1=mississippi+athletic+commission+wrestling&anyall1=phrase",
+      "description": "HathiTrust full-text search. The site refused automated access (403)",
+      "source_class": "not read",
+      "read_on": null,
+      "group_label": null
+    },
+    {
+      "ref": "https://www.loc.gov/collections/chronicling-america/?q=%22athletic+commission%22+wrestling&fa=location_state:mississippi&fo=json&c=25&dl=page",
+      "description": "Chronicling America search of Mississippi papers for athletic commission and wrestling. Of six results, the 1928 Lexington page was the only one opened that concerned the Mississippi commission, and one 1912 result was not opened",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.courtlistener.com/api/rest/v4/search/",
+      "description": "CourtListener opinion search. It requires a login",
+      "source_class": "not read",
+      "read_on": null,
+      "group_label": null
+    },
+    {
+      "ref": "https://www.mshumanities.org/?p=13397",
+      "description": "Mississippi Humanities Council page on professional wrestling. The server returned an error (409)",
+      "source_class": "not read",
+      "read_on": null,
+      "group_label": null
+    },
+    {
+      "ref": "Laws of Mississippi, 1882, 1928 (ch. 54), 1930 (ch. 21), 1954 (ch. 232), 1973 (chs. 335 and 381), 1979 (ch. 356), 1983 (ch. 483), 1986 (ch. 302) and 1991 (ch. 517)",
+      "description": "Session laws. No open scan was found",
+      "source_class": "not read",
+      "read_on": null,
+      "group_label": null
+    },
+    {
+      "ref": "Mississippi Code of 1892, 1906, 1917 (Hemingway), 1930 and 1942",
+      "description": "Earlier codes. No open scan was found",
+      "source_class": "not read",
+      "read_on": null,
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/micro_IA40706905_0434/micro_IA40706905_0434_djvu.txt",
+      "description": "Mississippi Official and Statistical Register, 1980-84, athletic commission entry",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/micro_IA40706919_0183/micro_IA40706919_0183_djvu.txt",
+      "description": "Mississippi Official and Statistical Register, 1984-88, athletic commission entry",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/mississippiblueb1933miss/mississippiblueb1933miss_djvu.txt",
+      "description": "Mississippi Blue Book for the biennium from July 1, 1933, p. 60, state athletic commission members",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    }
+  ],
+  "notes": [
+    {
+      "section": "overview",
+      "heading": null,
+      "body": "Mississippi banned prize-fighting by an act of March 7, 1882. A 1928 act legalized boxing, sparring and wrestling under a Mississippi Athletic Commission, which has regulated wrestling ever since. Wrestling was never deregulated in the period to 1990: a sunset repeal set for December 31, 1983 was headed off by a 1983 reenactment. The session laws were not open online, so the 1928 terms come from a bar association summary and newspaper reports of that year and most amendments are known only from the official code's source notes."
+    },
+    {
+      "section": "overview",
+      "heading": null,
+      "body": "In 1954 the Legislature declared wrestling matches to be shows or exhibitions and not athletic contests, for the purpose of the sports bribery law. The athletic commission kept its jurisdiction over wrestling."
+    },
+    {
+      "section": "regulators",
+      "heading": null,
+      "body": "No state commission was found before 1928. The 1928 bar association review says the commission was established by the act of that year. Governor Bilbo named its first three members by April 1928. In April 1932 it suspended Jack Dempsey and fined him $300 over a boxing show at Columbus in November 1930."
+    },
+    {
+      "section": "laws",
+      "heading": null,
+      "body": "On July 1, 1889 Governor Robert Lowry issued a proclamation telling sheriffs and other peace officers to prevent the Sullivan and Kilrain fight and arrest those involved. The fight took place in Marion County on July 8, 1889."
+    },
+    {
+      "section": "rules",
+      "heading": null,
+      "body": "No commission rule book for the period to 1990 was found. The two rule entries are later and are included to show how the commission treats wrestling."
+    },
+    {
+      "section": "city",
+      "heading": null,
+      "body": "Searches for wrestling ordinances or city commissions in Jackson, Biloxi, Hattiesburg and Greenville found none. From 1928 the state commission had sole jurisdiction. The one city measure found is the Vicksburg prize-fight section of 1907."
+    },
+    {
+      "section": "cases",
+      "heading": null,
+      "body": "A text search of the Mississippi Reports, volumes 60 to 254, for athletic commission, wrestling match, professional wrestling and prize-fight found Sullivan v. State as the only opinion on the regulation of these contests. The official code prints no court decisions under sections 75-75-101 to 75-75-123. Mississippi opinions after volume 254 were not searched in full text."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "What did the 1928 act charge? The summary mentions licence fees without amounts. A five percent gate fee is documented from the state register for 1980 to 1984, which mentions it for boxing matches; the register for 1984 to 1988 applies it to every event."
+    },
+    {
+      "section": "laws",
+      "heading": null,
+      "body": "The 1928 fight over the boxing and wrestling bill was led by the American Legion for it and by ministers and citizens' committees against it. Bishop Bratton of the Episcopal diocese supported it."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "When did the 1928 Sunday ban, the $2.50 ticket cap and the limit of permits to patriotic organizations, colleges and schools end? The Sunday ban and the cap are absent from the later code text. The state registers from 1980 to 1992 still describe permits for patriotic organizations."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "What did Laws 1930, ch. 21, 1973, ch. 335, 1979, ch. 356, 1986, ch. 302 and 1991, ch. 517 change? Only their citations were read. A second search of archive.org found no scan of these session laws or of the 1928 and 1983 volumes. The code also lists a 1994 act (ch. 593, section 1) on commission pay that was not read."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "Did the commission restrict interracial or women's wrestling bouts? No rule, order or statute on either was found, and no rule book from the segregation era was reached."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "Was wrestling charged a privilege tax or amusement tax before 1978? No provision naming wrestling was found in the modern tax titles, and the older privilege tax laws were not reached."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "Did the attorney general give opinions on wrestling? Web searches found none. The opinions database was not searched."
+    }
+  ]
+}

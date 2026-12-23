@@ -1,0 +1,1082 @@
+{
+  "state": "ME",
+  "title": "Maine: laws on pro wrestling, 1873 to 2008",
+  "first_year": 1873,
+  "last_year": 2008,
+  "researched_on": "2026-12-23",
+  "laws": [
+    {
+      "kind": "law",
+      "heading": "1873: Prize-fight act",
+      "short_name": "Prize-fight act",
+      "year_label": "1873",
+      "year_from": 1873,
+      "year_to": 1976,
+      "citation": "P.L. 1873, ch. 146",
+      "title_text": "An act to prevent prize fights, and fights of game animals",
+      "effective_text": "Approved February 26, 1873",
+      "provisions": "• Offense: instigating, taking part in, or acting as umpire or judge of a prize fight or premeditated fight between two persons.\n• Penalty: county jail for 10 days to 6 months, or a fine of up to $200.\n• Prevention: a magistrate could issue a warrant on complaint before the fight.\n• Wrestling: not mentioned.",
+      "source_text": "https://lldc.mainelegislature.org/Open/Laws/1873/1873_PL_c146.pdf (primary)\nhttps://lldc.mainelegislature.org/Open/RS/RS1883/RS1883_c123.pdf (primary; codified as R.S. 1883, ch. 123, secs. 4 and 5)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Widened in 1907 and replaced by the Criminal Code, P.L. 1975, ch. 499, effective May 1, 1976.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1907: Wider fight ban with a boxing exemption",
+      "short_name": "Wider fight ban with a boxing exemption",
+      "year_label": "1907",
+      "year_from": 1907,
+      "year_to": 1976,
+      "citation": "P.L. 1907, ch. 53",
+      "title_text": "An Act to amend Section four of Chapter one hundred and twenty-four of the Revised Statutes, in relation to Prize Fights",
+      "effective_text": "Approved March 13, 1907, and effective on approval",
+      "provisions": "• Offense: furthering a fight without weapons, \"a fight commonly called a ring or prize fight,\" or engaging in \"a public or private exhibition\"; also sending challenges and training a fighter.\n• Penalty: 10 days to 6 months in jail, or a fine of up to $200.\n• Exemption: purely boxing contests of up to six 3-minute rounds with new six-ounce gloves, a weight difference of no more than 5 pounds, a physician's examination and no decision.\n• Wrestling: neither named in the ban nor exempted.",
+      "source_text": "https://lldc.mainelegislature.org/Open/Laws/1907/1907_PL_c053.pdf (primary)\nhttps://lldc.mainelegislature.org/Open/RS/RS1916/RS1916_c125.pdf (primary; R.S. 1916, ch. 125, secs. 4 to 6)\nhttps://lldc.mainelegislature.org/Open/RS/RS1964/Tit17Ch023.pdf (primary; R.S. 1964, Title 17, secs. 551 to 553)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "17 M.R.S.A. secs. 551 and 553 were repealed by P.L. 1975, ch. 499, effective May 1, 1976. Section 552 was repealed by P.L. 1965, ch. 40.",
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1925: Athletic commission bill for boxing and wrestling",
+      "short_name": "Athletic commission bill for boxing and wrestling",
+      "year_label": "1925",
+      "year_from": 1925,
+      "year_to": 1925,
+      "citation": "S.P. 347, S.D. 125; new draft S.P. 635, S.D. 302",
+      "title_text": "An Act to Create a State Athletic Commission for the Supervision and Regulation of Boxing and Wrestling",
+      "effective_text": null,
+      "provisions": "• Fate: the Senate passed the new draft to be engrossed on April 3, 1925. The House indefinitely postponed the conference report on April 10, and the Senate concurred on April 11.\n• Commission: three commissioners, with no matches on Sunday.\n• Fees: $1.50 per thousand people in the town for a promoter, $12.50 for a manager and $5 for a wrestler.\n• Bond: $1,000 from the promoter.\n• Sham rule: a \"sham or delusive\" match would cost the licence.\n• Betting: a misdemeanor.\n• Ages: 18 to compete and 16 to attend.",
+      "source_text": "https://lldc.mainelegislature.org/Open/LDs/82/082-SD-0125.pdf (primary)\nhttps://lldc.mainelegislature.org/Open/LDs/82/082-SD-0302.pdf (primary; new draft)\nhttps://lldc.mainelegislature.org/Open/LegRec/_82/Senate/LegRec_1925-04-03_SP_p0843-0865.pdf (primary)\nhttps://lldc.mainelegislature.org/Open/LegRec/_82/House/LegRec_1925-04-10_HP_p1221-1242.pdf (primary)\nhttps://lldc.mainelegislature.org/Open/LegRec/_82/Senate/LegRec_1925-04-11_SP_p1243-1255.pdf (primary)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1929: Athletic exhibitions bill",
+      "short_name": "Athletic exhibitions bill",
+      "year_label": "1929",
+      "year_from": 1929,
+      "year_to": 1929,
+      "citation": "H.P. 858, H.D. 282",
+      "title_text": "An Act in Relation to Athletic Exhibitions, Creating a Commission...",
+      "effective_text": null,
+      "provisions": "• Fate: the House accepted an ought-not-to-pass report on March 19, 1929.\n• Commission: a state athletic commission with sole jurisdiction over boxing, sparring and wrestling, except on Sunday.\n• Permits: an annual licence and a permit for each show.\n• Penalty: a fine of $1,000 to $5,000 for a show without a licence and permit, and up to six months in jail.",
+      "source_text": "https://lldc.mainelegislature.org/Open/LDs/84/084-HD-0282.pdf (primary)\nhttps://lldc.mainelegislature.org/Open/LegRec/_84/House/LegRec_1929-03-19_HP_p0489-0495.pdf (primary)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1933: Sunday Amateur Sports Law excludes wrestling",
+      "short_name": "Sunday Amateur Sports Law excludes wrestling",
+      "year_label": "1933",
+      "year_from": 1933,
+      "year_to": 2025,
+      "citation": "P.L. 1933, ch. 245; later 17 M.R.S.A. sec. 3205",
+      "title_text": "An Act Legalizing Amateur Sports and Games under Certain Conditions on Sunday",
+      "effective_text": "Approved March 31, 1933",
+      "provisions": "• Local option: a city's officers or a town meeting could allow outdoor amateur sports on Sunday from 1 p.m. to 7 p.m.\n• Wrestling: left out of the permission. The text allows amateur sport \"except boxing, horse-racing, air circuses or wrestling.\"\n• Penalty: a $5 fine and costs.\n• Background: the general Lord's Day section, R.S. 1930, ch. 135, sec. 39, fined a person up to $10 for sport or shows on Sunday.",
+      "source_text": "https://lldc.mainelegislature.org/Open/Laws/1933/1933_PL_c245.pdf (primary)\nhttps://lldc.mainelegislature.org/Open/RS/RS1930/RS1930_c135.pdf (primary; general Lord's Day section)\nhttps://lldc.mainelegislature.org/Open/RS/RS1964/Tit17Ch105.pdf (primary; 1964 codification)\nhttps://legislature.maine.gov/statutes/17/title17sec3205.pdf (primary; amendment and repeal history)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "17 M.R.S.A. sec. 3205 was repealed by P.L. 2025, ch. 43, sec. 2.",
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1933: State Athletic Commission bill",
+      "short_name": "State Athletic Commission bill",
+      "year_label": "1933",
+      "year_from": 1933,
+      "year_to": 1933,
+      "citation": "H.P. 631, L.D. 202",
+      "title_text": "An Act Establishing a State Athletic Commission",
+      "effective_text": null,
+      "provisions": "• Fate: the House accepted an ought-not-to-pass report on February 22, 1933.\n• Chairman: the chief of the state highway police.\n• Tax: 5% of gross receipts.\n• Wrestling: no more than three periods, ending when one wrestler had two falls.\n• Physician: examination within 3 hours of the match.\n• Ages: 18 to compete and 16 to attend.\n• Pay: none for a contestant who did not give an honest exhibition.\n• Sunday: no matches.",
+      "source_text": "https://lldc.mainelegislature.org/Open/LDs/86/086-LD-0202.pdf (primary)\nhttps://lldc.mainelegislature.org/Open/LegRec/_86/House/LegRec_1933-02-22_HP_p0281-0289.pdf (primary)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1939: State Boxing Commission act, boxing only",
+      "short_name": "State Boxing Commission act, boxing only",
+      "year_label": "1939",
+      "year_from": 1939,
+      "year_to": 1977,
+      "citation": "P.L. 1939, ch. 282; later 8 M.R.S.A. ch. 5",
+      "title_text": "An Act to Create a State Boxing Commission",
+      "effective_text": "Approved April 21, 1939",
+      "provisions": "• Commission: three members appointed by the governor with the advice of the council for 3-year terms.\n• Jurisdiction: all boxing contests.\n• Licence: $10 to $100 for a promoter and $3 for a boxer.\n• Tax: 3% of gross receipts.\n• Wrestling: not mentioned in the act or in the 1944, 1954 and 1964 codifications, so the state commission had no wrestling power until 1977.",
+      "source_text": "https://lldc.mainelegislature.org/Open/Laws/1939/1939_PL_c282.pdf (primary; pp. 311 to 315)\nhttps://lldc.mainelegislature.org/Open/RS/RS1944/RS1944_c078.pdf (primary; no wrestling)\nhttps://lldc.mainelegislature.org/Open/RS/RS1954/RS1954_c088.pdf (primary; no wrestling)\nhttps://lldc.mainelegislature.org/Open/RS/RS1964/Tit08Ch005.pdf (primary; no wrestling)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Wrestling was added by P.L. 1977, ch. 13. The boxing chapter itself was repealed by P.L. 1983, ch. 413.",
+      "body": null
+    },
+    {
+      "kind": "opinion",
+      "heading": "1946: Boxing Commission and city licences",
+      "short_name": "Boxing Commission and city licences",
+      "year_label": "1946",
+      "year_from": 1946,
+      "year_to": null,
+      "citation": "Opinion of the Deputy Attorney General, December 12, 1946",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://lldc.mainelegislature.org/Open/AG/Opinions/1946/ag_19461212a.pdf (primary)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "The opinion says the 1939 act gave the Boxing Commission sole control of boxing and \"impliedly repealed\" city power to license it. It concerns boxing only and does not address wrestling."
+    },
+    {
+      "kind": "bill",
+      "heading": "1955: Bill to add wrestling to the Boxing Commission",
+      "short_name": "Bill to add wrestling to the Boxing Commission",
+      "year_label": "1955",
+      "year_from": 1955,
+      "year_to": 1955,
+      "citation": "H.P. 13, L.D. 12",
+      "title_text": "An Act Creating a State Athletic Commission and Regulating Wrestling",
+      "effective_text": null,
+      "provisions": "• Fate: an ought-not-to-pass report was accepted in concurrence on February 9, 1955.\n• Licence: $10 to $100 for a promoter, $6 for a wrestler and $5 for managers, seconds and referees.\n• Tax: 3% of gross receipts.\n• Decision: the referee would give one.",
+      "source_text": "https://lldc.mainelegislature.org/Open/LDs/97/097-LD-0012.pdf (primary)\nhttps://lldc.mainelegislature.org/Open/LegRec/_97/Senate/LegRec_1955-02-09_SP_p0195-0199.pdf (primary)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1961: Second bill to add wrestling to the Boxing Commission",
+      "short_name": "Second bill to add wrestling to the Boxing Commission",
+      "year_label": "1961",
+      "year_from": 1961,
+      "year_to": 1961,
+      "citation": "S.P. 25, L.D. 50",
+      "title_text": "An Act Creating a State Athletic Commission and Regulating Wrestling",
+      "effective_text": null,
+      "provisions": "• Fate: the committee split 9 to 1 against. The Senate accepted the majority report on March 10, 1961, and the House followed.\n• Fees: $1 to $15 for participants.\n• Tax: 3% of gross receipts.\n• Penalty: a fine of $10 to $1,000 or up to one year in jail.",
+      "source_text": "https://lldc.mainelegislature.org/Open/LDs/100/100-LD-0050.pdf (primary)\nhttps://lldc.mainelegislature.org/Open/LegRec/100/Senate/LegRec_1961-03-10_SP_p0655-0662.pdf (primary)\nhttps://lldc.mainelegislature.org/Open/LegRec/100/House/LegRec_1961-03-14_HP_p0704-0731.pdf (primary)\nhttps://lldc.mainelegislature.org/Open/HFD/HFD100_1961.pdf (primary; final disposition)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1975: Bill to place wrestling under the Boxing Commission",
+      "short_name": "Bill to place wrestling under the Boxing Commission",
+      "year_label": "1975",
+      "year_from": 1975,
+      "year_to": 1975,
+      "citation": "H.P. 799, L.D. 972",
+      "title_text": "An Act Placing Professional and Exhibition Wrestling Matches and Shows under the Jurisdiction of the Maine Boxing Commission",
+      "effective_text": null,
+      "provisions": "• Fate: leave to withdraw, House April 10 and Senate April 11, 1975.\n• Licence: $10 to $100 for a promoter and $5 for a wrestler.\n• Tax: 3% of gross receipts, estimated at $11,000 a year.\n• Fiscal note: \"just 2 cities in Maine that have wrestling on a regular basis.\"",
+      "source_text": "https://lldc.mainelegislature.org/Open/LDs/107/107-LD-0972.pdf (primary)\nhttps://lldc.mainelegislature.org/Open/LegRec/107/House/LegRec_1975-04-10_HP_pB0459-0479.pdf (primary)\nhttps://lldc.mainelegislature.org/Open/LegRec/107/Senate/LegRec_1975-04-11_SP_pB0497-0506.pdf (primary)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1976: Criminal Code prize-fighting section",
+      "short_name": "Criminal Code prize-fighting section",
+      "year_label": "1976",
+      "year_from": 1976,
+      "year_to": null,
+      "citation": "P.L. 1975, ch. 499, as amended by P.L. 1975, ch. 740; 17-A M.R.S.A. sec. 515",
+      "title_text": null,
+      "effective_text": "Effective May 1, 1976. The 1975 act first set March 1, 1976, and P.L. 1975, ch. 740 moved the date.",
+      "provisions": "• Offense: unlawful prize fighting, a Class E crime.\n• Exemption: boxing licensed by the Maine State Boxing Commission, and nonprofit boxing with no admission charge.\n• Wrestling: not mentioned.\n• Later changes: a 2011 act removed the exemption for licensed boxing, and a 2023 act exempted combat sports held under Title 8, chapter 20. The section still does not mention wrestling.",
+      "source_text": "https://lldc.mainelegislature.org/Open/Laws/1975/1975_PL_c499.pdf (primary)\nhttps://legislature.maine.gov/statutes/17/title17ch23.pdf (primary; repeal of the older sections)\nhttps://lldc.mainelegislature.org/Open/Laws/1975/1975_PL_c740.pdf (primary; secs. 10 and 138, change of effective date)\nhttps://legislature.maine.gov/statutes/17-A/title17-Asec515.pdf (primary; current section and its history)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1977: Wrestling placed under the Boxing Commission",
+      "short_name": "Wrestling placed under the Boxing Commission",
+      "year_label": "1977",
+      "year_from": 1977,
+      "year_to": 1983,
+      "citation": "P.L. 1977, ch. 13; 8 M.R.S.A. secs. 131 to 140",
+      "title_text": "An Act Placing Professional Wrestling Matches, Shows and Exhibitions under the Jurisdiction of the Maine Boxing Commission",
+      "effective_text": "Effective October 24, 1977",
+      "provisions": "• Jurisdiction: sole control of all professional wrestling matches, shows and exhibitions, with rules made after a public hearing.\n• Promoter licence: $10 to $100 for one year, set by probable income.\n• Wrestler licence: $5.\n• Out-of-state copromoter licence: $10 to $100.\n• Penalty: holding or taking part in an unlicensed show was a Class D crime.\n• Tax: 3% of gross receipts to the General Fund, due by the last day of the following month, with a 25% penalty for nonpayment.\n• Physician: a signed statement that each wrestler was examined within 10 hours of the show.\n• Report: results, referee and gross receipts by registered mail within 48 hours.\n• Insurance: the commission could require accident insurance.\n• Decision: the referee could name a winner.",
+      "source_text": "https://lldc.mainelegislature.org/Open/Laws/1977/1977_PL_c013.pdf (primary; pp. 20 to 22)\nhttps://lldc.mainelegislature.org/Open/LDs/108/108-LD-0047.pdf (primary; bill L.D. 47 with fiscal note)\nhttps://lldc.mainelegislature.org/Open/LegRec/108/House/LegRec_1977-02-23_HP_p0149-0156.pdf (primary; House enactment)\nhttps://legislature.maine.gov/statutes/8/title8ch6.pdf (primary; chapter history)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Chapter 6 was repealed and replaced by P.L. 1983, ch. 413.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1977: Commission renamed Maine Athletic Commission",
+      "short_name": "Commission renamed Maine Athletic Commission",
+      "year_label": "1977",
+      "year_from": 1977,
+      "year_to": 1983,
+      "citation": "P.L. 1977, ch. 160",
+      "title_text": "An Act to Change the Name of the Maine Boxing Commission to the Maine Athletic Commission",
+      "effective_text": "Effective October 24, 1977",
+      "provisions": "• Name: Maine Athletic Commission.\n• Members: three, appointed by the Commissioner of Business Regulation.",
+      "source_text": "https://lldc.mainelegislature.org/Open/Laws/1977/1977_PL_c160.pdf (primary; p. 215)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1978: Five-member commission",
+      "short_name": "Five-member commission",
+      "year_label": "1978",
+      "year_from": 1978,
+      "year_to": 1983,
+      "citation": "P.L. 1977, ch. 682; P.L. 1977, ch. 694, secs. 149 to 150-B",
+      "title_text": null,
+      "effective_text": "Chapter 682 effective March 29, 1978; chapter 694 effective July 1, 1978",
+      "provisions": "• Members: five, with 3-year terms, familiar with boxing and wrestling and with no financial interest in either. One was a public member.\n• Rules: wrestling rules came under the Administrative Procedure Act.\n• Licences: the Administrative Court could suspend or revoke them on the commission's petition.",
+      "source_text": "https://lldc.mainelegislature.org/Open/Laws/1977/1977_PL_c682.pdf (primary; p. 3044)\nhttps://lldc.mainelegislature.org/Open/Laws/1977/1977_PL_c694.pdf (primary; pp. 3138 to 3139)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1981: Wrestling tax due on the day or bonded",
+      "short_name": "Wrestling tax due on the day or bonded",
+      "year_label": "1981",
+      "year_from": 1981,
+      "year_to": 1983,
+      "citation": "P.L. 1981, ch. 501, secs. 3 to 6",
+      "title_text": null,
+      "effective_text": "Effective September 18, 1981",
+      "provisions": "• Tax: 3% of gross receipts, handed to the commissioner present on the day of the show.\n• Bond: a $5,000 surety bond instead, with the tax then due within 15 days.\n• Penalty: 25% of the tax due.\n• Conflict of interest: members could take no pay for promoting or competing in boxing or wrestling.",
+      "source_text": "https://lldc.mainelegislature.org/Open/Laws/1981/1981_PL_c501.pdf (primary; p. 1124)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1983: Athletic Commission chapter rewritten",
+      "short_name": "Athletic Commission chapter rewritten",
+      "year_label": "1983",
+      "year_from": 1983,
+      "year_to": 1987,
+      "citation": "P.L. 1983, ch. 413; 8 M.R.S.A. secs. 141 to 155",
+      "title_text": null,
+      "effective_text": "Effective September 23, 1983",
+      "provisions": "• Scope: one chapter for boxing and professional wrestling, replacing chapters 5 and 6 of Title 8.\n• Licence: $10 to $100 for a wrestling promoter and $5 for a wrestler.\n• Out-of-state copromoter permit: $10 to $100.\n• Physician: examination within 10 hours of the show, reported within 48 hours.\n• Tax: 3% of gross receipts, paid on the day or secured by a $5,000 bond. Chapter 553, effective the same day, cut the rate to 2%.\n• Penalty: an unlicensed show was a Class E crime, lowered from Class D.\n• Decision: the referee could name a winner.",
+      "source_text": "https://lldc.mainelegislature.org/Open/Laws/1983/1983_PL_c413.pdf (primary; pp. 964 to 972)\nhttps://legislature.maine.gov/statutes/8/title8ch6-A.pdf (primary; chapter history)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Repealed by P.L. 1987, ch. 395, which moved the law to Title 32.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1983: Gate tax cut to 2% and closed-circuit licence",
+      "short_name": "Gate tax cut to 2% and closed-circuit licence",
+      "year_label": "1983",
+      "year_from": 1983,
+      "year_to": 1984,
+      "citation": "P.L. 1983, ch. 553, secs. 3 to 8",
+      "title_text": null,
+      "effective_text": "Effective September 23, 1983",
+      "provisions": "• Tax: 2% of gross receipts, down from 3%, paid to a new Athletic Commission Fund instead of the General Fund.\n• Closed-circuit TV: a $50 one-year licence to show professional wrestling.\n• Promoter fee: $50 to $100.\n• Wrestler fee: set by rule, up to $25 a year.",
+      "source_text": "https://lldc.mainelegislature.org/Open/Laws/1983/1983_PL_c553.pdf (primary; pp. 2096 to 2100)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "The tax rate was replaced by P.L. 1983, ch. 862.",
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1983: Bill on use of the word wrestling",
+      "short_name": "Bill on use of the word wrestling",
+      "year_label": "1983",
+      "year_from": 1983,
+      "year_to": 1983,
+      "citation": "H.P. 1069, L.D. 1408",
+      "title_text": "An Act Concerning Use of the Term \"Wrestling\"",
+      "effective_text": null,
+      "provisions": "• Fate: reported ought not to pass by the Legal Affairs Committee and placed in the legislative files on April 22, 1983.\n• Definitions: a \"match or contest\" meant wrestlers striving in good faith to win. A \"show or exhibition\" meant a display of skill \"without necessarily striving to win.\"\n• Advertising: a show or exhibition had to be advertised as one, and not as a match or contest.\n• Sham rule: no one could knowingly take part in a sham or collusive wrestling match, including one with a prearranged result. A breach was a Class E crime.\n• Model: the statement of fact says it followed Pennsylvania law.",
+      "source_text": "https://lldc.mainelegislature.org/Open/LDs/111/111-LD-1408.pdf (primary)\nhttps://lldc.mainelegislature.org/Open/LegRec/111/House/LegRec_1983-04-22_HP_p0625-0627.pdf (primary)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1984: 5% gate tax with a $2,500 ceiling",
+      "short_name": "5% gate tax with a $2,500 ceiling",
+      "year_label": "1984",
+      "year_from": 1984,
+      "year_to": 1988,
+      "citation": "P.L. 1983, ch. 862, sec. 29",
+      "title_text": null,
+      "effective_text": "Effective September 19, 1984, unless otherwise indicated",
+      "provisions": "• Tax: 5% of gross receipts from boxing and wrestling, up to $2,500, paid to the Athletic Commission Fund.",
+      "source_text": "https://lldc.mainelegislature.org/Open/Laws/1983/1983_PL_c862.pdf (primary; p. 4399)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "P.L. 1987, ch. 816 removed the ceiling.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1985: Insurance rules and closed-circuit tax reach wrestling",
+      "short_name": "Insurance rules and closed-circuit tax reach wrestling",
+      "year_label": "1985",
+      "year_from": 1985,
+      "year_to": 1987,
+      "citation": "P.L. 1985, ch. 303, sec. 2; P.L. 1985, ch. 389, sec. 2",
+      "title_text": null,
+      "effective_text": "Effective September 19, 1985",
+      "provisions": "• Insurance: the commission could require health and accident insurance for people competing in wrestling events.\n• Closed-circuit TV: the 5% tax, up to $2,500, applied to wrestling shown on closed-circuit television.",
+      "source_text": "https://lldc.mainelegislature.org/Open/Laws/1985/1985_PL_c303.pdf (primary)\nhttps://lldc.mainelegislature.org/Open/Laws/1985/1985_PL_c389.pdf (primary)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1987: Law moved to Title 32",
+      "short_name": "Law moved to Title 32",
+      "year_label": "1987",
+      "year_from": 1987,
+      "year_to": 2008,
+      "citation": "P.L. 1987, ch. 395; 32 M.R.S.A. secs. 13501 to 13517",
+      "title_text": null,
+      "effective_text": "Effective June 24, 1987, unless otherwise indicated",
+      "provisions": "• Commission: placed in the Department of Professional and Financial Regulation.\n• Medical: no wrestling show without an emergency medical technician present throughout.\n• Licence: $50 to $100 for a promoter, $50 for closed-circuit TV and up to $25 for a wrestler.\n• Tax: 5% of gross receipts, up to $2,500, with a $5,000 bond as the alternative to payment on the day.\n• Penalty: an unlicensed show was a Class E crime.",
+      "source_text": "https://lldc.mainelegislature.org/Open/Laws/1987/1987_PL_c395.pdf (primary; pp. 614 to 618)\nhttps://legislature.maine.gov/statutes/32/title32ch115.pdf (primary; chapter history)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Repealed by P.L. 2007, ch. 621, sec. 13.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1988: Gate tax ceiling removed",
+      "short_name": "Gate tax ceiling removed",
+      "year_label": "1988",
+      "year_from": 1988,
+      "year_to": 2000,
+      "citation": "P.L. 1987, ch. 816, Part KK, sec. 23",
+      "title_text": null,
+      "effective_text": "Emergency act, effective April 28, 1988",
+      "provisions": "• Tax: 5% of gross receipts with the $2,500 ceiling struck out.",
+      "source_text": "https://lldc.mainelegislature.org/Open/Laws/1987/1987_PL_c816.pdf (primary)\nhttps://lldc.mainelegislature.org/Open/Laws/1999/1999_PL_c685.pdf (primary; shows the 5% rate with no ceiling)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1991: Wrestlers no longer licensed",
+      "short_name": "Wrestlers no longer licensed",
+      "year_label": "1991",
+      "year_from": 1991,
+      "year_to": 2001,
+      "citation": "P.L. 1991, ch. 338",
+      "title_text": "An Act to Address Budgetary Concerns of the Maine Athletic Commission and to Deregulate Certain Aspects of the Sport of Wrestling",
+      "effective_text": "Effective June 18, 1991",
+      "provisions": "• Wrestlers: exempted from licensing. The text requires a licence for \"All persons, other than wrestlers,\" engaged in professional wrestling.\n• Fees: set by rule, up to $50 for licences other than a promoter's.\n• Bond: raised from $5,000 to $10,000.\n• Members: appointed by the governor.\n• Reason given with the bill: \"to reflect more adequately industry and event structure.\"\n• Kept: promoter licences and the gate tax.",
+      "source_text": "https://lldc.mainelegislature.org/Open/Laws/1991/1991_PL_c338.pdf (primary; pp. 347 to 348)\nhttps://lldc.mainelegislature.org/Open/LDs/115/115-LD-1007.pdf (primary; statement of fact)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "The exemption for wrestlers was struck out by P.L. 2001, ch. 166, sec. 11. The chapter was repealed by P.L. 2007, ch. 621.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "2000: Gate tax raised to 15%",
+      "short_name": "Gate tax raised to 15%",
+      "year_label": "2000",
+      "year_from": 2000,
+      "year_to": 2001,
+      "citation": "P.L. 1999, ch. 685, secs. 21 and 22",
+      "title_text": null,
+      "effective_text": "Effective August 11, 2000",
+      "provisions": "• Tax: 15% of gross receipts, up from 5%.",
+      "source_text": "https://lldc.mainelegislature.org/Open/Laws/1999/1999_PL_c685.pdf (primary; p. 1418)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Cut back to 5% by P.L. 2001, ch. 166.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "2001: Gate tax returned to 5% and wrestlers licensed again",
+      "short_name": "Gate tax returned to 5% and wrestlers licensed again",
+      "year_label": "2001",
+      "year_from": 2001,
+      "year_to": 2008,
+      "citation": "P.L. 2001, ch. 166",
+      "title_text": null,
+      "effective_text": "Emergency act, effective May 15, 2001",
+      "provisions": "• Tax: 5% of gross receipts, down from 15%.\n• Reason in the preamble: the 15% tax was reducing the number of events.\n• Wrestlers: licensed again. Section 10 added wrestlers to the people who needed a licence, and section 11 struck out the words \"other than wrestlers.\"\n• Fees: set by rule, up to $200 a year.\n• Ban: toughman and ultimate fighting matches became a Class E crime.",
+      "source_text": "https://lldc.mainelegislature.org/Open/Laws/2001/2001_PL_c166.pdf (primary; pp. 122 to 125)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Repealed with the rest of the chapter by P.L. 2007, ch. 621, sec. 13.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "2008: Commission abolished and wrestling deregulated",
+      "short_name": "Commission abolished and wrestling deregulated",
+      "year_label": "2008",
+      "year_from": 2008,
+      "year_to": null,
+      "citation": "P.L. 2007, ch. 621, sec. 13",
+      "title_text": null,
+      "effective_text": "General effective date for the session, July 18, 2008",
+      "provisions": "• Repeal: \"32 MRSA c. 115, as amended, is repealed.\" This ended the Maine Athletic Commission, wrestling licences and the gate tax.\n• After: current Title 8, chapter 20 covers mixed martial arts, Muay Thai, kickboxing and boxing. Its only mention of wrestling is as one technique in mixed martial arts.",
+      "source_text": "https://lldc.mainelegislature.org/Open/Laws/2007/2007_PL_c621.pdf (primary; p. 2033)\nhttps://legislature.maine.gov/statutes/8/title8ch20.pdf (primary; current law)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    }
+  ],
+  "regulators": [
+    {
+      "body": "Maine State Boxing Commission",
+      "years_text": "1939 to October 24, 1977",
+      "from_year": 1939,
+      "to_year": 1977,
+      "parent_agency": null,
+      "reach": "Boxing only. The act giving it wrestling and the act changing its name took effect on the same day in 1977.",
+      "source_text": "https://lldc.mainelegislature.org/Open/Laws/1939/1939_PL_c282.pdf (primary)\nhttps://lldc.mainelegislature.org/Open/Laws/1977/1977_PL_c013.pdf (primary)\nhttps://lldc.mainelegislature.org/Open/Laws/1977/1977_PL_c160.pdf (primary)"
+    },
+    {
+      "body": "Maine Athletic Commission",
+      "years_text": "October 24, 1977 to 2008",
+      "from_year": 1977,
+      "to_year": 2008,
+      "parent_agency": "Department of Business Regulation, later the Department of Professional and Financial Regulation",
+      "reach": "Boxing and professional wrestling, with kick-boxing added in 1986. Wrestlers themselves needed no licence from June 18, 1991 to May 15, 2001.",
+      "source_text": "https://lldc.mainelegislature.org/Open/Laws/1977/1977_PL_c160.pdf (primary)\nhttps://lldc.mainelegislature.org/Open/Laws/1985/1985_PL_c634.pdf (primary)\nhttps://lldc.mainelegislature.org/Open/Laws/1987/1987_PL_c395.pdf (primary)\nhttps://lldc.mainelegislature.org/Open/Laws/1991/1991_PL_c338.pdf (primary)\nhttps://lldc.mainelegislature.org/Open/Laws/2007/2007_PL_c621.pdf (primary)\nhttps://lldc.mainelegislature.org/Open/Laws/2001/2001_PL_c166.pdf (primary)"
+    }
+  ],
+  "sources": [
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/Laws/1873/1873_PL_c146.pdf",
+      "description": "1873: Prize-fight act",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/RS/RS1883/RS1883_c123.pdf",
+      "description": "1873: Prize-fight act (codified as R.S. 1883, ch. 123, secs. 4 and 5)",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/Laws/1907/1907_PL_c053.pdf",
+      "description": "1907: Wider fight ban with a boxing exemption",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/RS/RS1916/RS1916_c125.pdf",
+      "description": "1907: Wider fight ban with a boxing exemption (R.S. 1916, ch. 125, secs. 4 to 6)",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/RS/RS1964/Tit17Ch023.pdf",
+      "description": "1907: Wider fight ban with a boxing exemption (R.S. 1964, Title 17, secs. 551 to 553)",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/Laws/1933/1933_PL_c245.pdf",
+      "description": "1933: Sunday Amateur Sports Law excludes wrestling",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/RS/RS1930/RS1930_c135.pdf",
+      "description": "1933: Sunday Amateur Sports Law excludes wrestling (general Lord's Day section)",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/RS/RS1964/Tit17Ch105.pdf",
+      "description": "1933: Sunday Amateur Sports Law excludes wrestling (1964 codification)",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://legislature.maine.gov/statutes/17/title17sec3205.pdf",
+      "description": "1933: Sunday Amateur Sports Law excludes wrestling (amendment and repeal history)",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/Laws/1939/1939_PL_c282.pdf",
+      "description": "1939: State Boxing Commission act, boxing only (pp. 311 to 315)",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/RS/RS1944/RS1944_c078.pdf",
+      "description": "1939: State Boxing Commission act, boxing only (no wrestling)",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/RS/RS1954/RS1954_c088.pdf",
+      "description": "1939: State Boxing Commission act, boxing only (no wrestling)",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/RS/RS1964/Tit08Ch005.pdf",
+      "description": "1939: State Boxing Commission act, boxing only (no wrestling)",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/Laws/1975/1975_PL_c499.pdf",
+      "description": "1976: Criminal Code prize-fighting section",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://legislature.maine.gov/statutes/17/title17ch23.pdf",
+      "description": "1976: Criminal Code prize-fighting section (repeal of the older sections)",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/Laws/1977/1977_PL_c013.pdf",
+      "description": "1977: Wrestling placed under the Boxing Commission (pp. 20 to 22)",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/LDs/108/108-LD-0047.pdf",
+      "description": "1977: Wrestling placed under the Boxing Commission (bill L.D. 47 with fiscal note)",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/LegRec/108/House/LegRec_1977-02-23_HP_p0149-0156.pdf",
+      "description": "1977: Wrestling placed under the Boxing Commission (House enactment)",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Legislative record"
+    },
+    {
+      "ref": "https://legislature.maine.gov/statutes/8/title8ch6.pdf",
+      "description": "1977: Wrestling placed under the Boxing Commission (chapter history)",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/Laws/1977/1977_PL_c160.pdf",
+      "description": "1977: Commission renamed Maine Athletic Commission (p. 215)",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/Laws/1977/1977_PL_c682.pdf",
+      "description": "1978: Five-member commission (p. 3044)",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/Laws/1977/1977_PL_c694.pdf",
+      "description": "1978: Five-member commission (pp. 3138 to 3139)",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/Laws/1981/1981_PL_c501.pdf",
+      "description": "1981: Wrestling tax due on the day or bonded (p. 1124)",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/Laws/1983/1983_PL_c413.pdf",
+      "description": "1983: Athletic Commission chapter rewritten (pp. 964 to 972)",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://legislature.maine.gov/statutes/8/title8ch6-A.pdf",
+      "description": "1983: Athletic Commission chapter rewritten (chapter history)",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/Laws/1983/1983_PL_c553.pdf",
+      "description": "1983: Gate tax cut to 2% and closed-circuit licence (pp. 2096 to 2100)",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/Laws/1983/1983_PL_c862.pdf",
+      "description": "1984: 5% gate tax with a $2,500 ceiling (p. 4399)",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/Laws/1985/1985_PL_c303.pdf",
+      "description": "1985: Insurance rules and closed-circuit tax reach wrestling",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/Laws/1985/1985_PL_c389.pdf",
+      "description": "1985: Insurance rules and closed-circuit tax reach wrestling",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/Laws/1987/1987_PL_c395.pdf",
+      "description": "1987: Law moved to Title 32 (pp. 614 to 618)",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://legislature.maine.gov/statutes/32/title32ch115.pdf",
+      "description": "1987: Law moved to Title 32 (chapter history)",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/Laws/1987/1987_PL_c816.pdf",
+      "description": "1988: Gate tax ceiling removed",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/Laws/1999/1999_PL_c685.pdf",
+      "description": "1988: Gate tax ceiling removed (shows the 5% rate with no ceiling)",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/Laws/1991/1991_PL_c338.pdf",
+      "description": "1991: Wrestlers no longer licensed (pp. 347 to 348)",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/LDs/115/115-LD-1007.pdf",
+      "description": "1991: Wrestlers no longer licensed (statement of fact)",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/Laws/2001/2001_PL_c166.pdf",
+      "description": "2001: Gate tax returned to 5% and wrestlers licensed again (pp. 122 to 125)",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/Laws/2007/2007_PL_c621.pdf",
+      "description": "2008: Commission abolished and wrestling deregulated (p. 2033)",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://legislature.maine.gov/statutes/8/title8ch20.pdf",
+      "description": "2008: Commission abolished and wrestling deregulated (current law)",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/LDs/82/082-SD-0125.pdf",
+      "description": "1925: Athletic commission bill for boxing and wrestling",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/LDs/82/082-SD-0302.pdf",
+      "description": "1925: Athletic commission bill for boxing and wrestling (new draft)",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/LegRec/_82/Senate/LegRec_1925-04-03_SP_p0843-0865.pdf",
+      "description": "1925: Athletic commission bill for boxing and wrestling",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Legislative record"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/LegRec/_82/House/LegRec_1925-04-10_HP_p1221-1242.pdf",
+      "description": "1925: Athletic commission bill for boxing and wrestling",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Legislative record"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/LegRec/_82/Senate/LegRec_1925-04-11_SP_p1243-1255.pdf",
+      "description": "1925: Athletic commission bill for boxing and wrestling",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Legislative record"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/LDs/84/084-HD-0282.pdf",
+      "description": "1929: Athletic exhibitions bill",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/LegRec/_84/House/LegRec_1929-03-19_HP_p0489-0495.pdf",
+      "description": "1929: Athletic exhibitions bill",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Legislative record"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/LDs/86/086-LD-0202.pdf",
+      "description": "1933: State Athletic Commission bill",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/LegRec/_86/House/LegRec_1933-02-22_HP_p0281-0289.pdf",
+      "description": "1933: State Athletic Commission bill",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Legislative record"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/LDs/97/097-LD-0012.pdf",
+      "description": "1955: Bill to add wrestling to the Boxing Commission",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/LegRec/_97/Senate/LegRec_1955-02-09_SP_p0195-0199.pdf",
+      "description": "1955: Bill to add wrestling to the Boxing Commission",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Legislative record"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/LDs/100/100-LD-0050.pdf",
+      "description": "1961: Second bill to add wrestling to the Boxing Commission",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/LegRec/100/Senate/LegRec_1961-03-10_SP_p0655-0662.pdf",
+      "description": "1961: Second bill to add wrestling to the Boxing Commission",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Legislative record"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/LegRec/100/House/LegRec_1961-03-14_HP_p0704-0731.pdf",
+      "description": "1961: Second bill to add wrestling to the Boxing Commission",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Legislative record"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/HFD/HFD100_1961.pdf",
+      "description": "1961: Second bill to add wrestling to the Boxing Commission (final disposition)",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Legislative record"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/LDs/107/107-LD-0972.pdf",
+      "description": "1975: Bill to place wrestling under the Boxing Commission",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/LegRec/107/House/LegRec_1975-04-10_HP_pB0459-0479.pdf",
+      "description": "1975: Bill to place wrestling under the Boxing Commission",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Legislative record"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/LegRec/107/Senate/LegRec_1975-04-11_SP_pB0497-0506.pdf",
+      "description": "1975: Bill to place wrestling under the Boxing Commission",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Legislative record"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/LDs/111/111-LD-1408.pdf",
+      "description": "1983: Bill on use of the word wrestling",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/LegRec/111/House/LegRec_1983-04-22_HP_p0625-0627.pdf",
+      "description": "1983: Bill on use of the word wrestling",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Legislative record"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/AG/Opinions/1946/ag_19461212a.pdf",
+      "description": "1946: Boxing Commission and city licences",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Attorney general"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/Laws/1985/1985_PL_c634.pdf",
+      "description": "Maine Athletic Commission",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/RS/RS1964/Tit08Ch019.pdf",
+      "description": "R.S. 1964, Title 8, ch. 19, town licences for public exhibitions",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/LDs/80/080-HD-0399.pdf",
+      "description": "H.D. 399 of the 80th Legislature, town boxing commissions; no wrestling",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://boxrec.com/wiki/index.php/USA:_Maine_Laws",
+      "description": "BoxRec page on Maine boxing laws; the site refused access",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not read"
+    },
+    {
+      "ref": "https://ecode360.com/28803351",
+      "description": "A municipal boxing ordinance, town unknown; the site refused access",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not read"
+    },
+    {
+      "ref": "https://lldc.mainelegislature.org/Open/Laws/1975/1975_PL_c740.pdf",
+      "description": "1976: Criminal Code prize-fighting section (effective date moved to May 1, 1976)",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://legislature.maine.gov/statutes/17-A/title17-Asec515.pdf",
+      "description": "1976: Criminal Code prize-fighting section (current text and history)",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://archive.org/download/annualreportofre00lewi/annualreportofre00lewi_djvu.txt",
+      "description": "City of Lewiston annual report, year ending February 28, 1907: City Hall rentals for wrestling",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Lewiston"
+    },
+    {
+      "ref": "https://archive.org/download/annualreportofre1911lewi/annualreportofre1911lewi_djvu.txt",
+      "description": "City of Lewiston annual report, year ending February 1912; text search found no wrestling",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Lewiston"
+    },
+    {
+      "ref": "https://archive.org/download/annuallewcity1946/annuallewcity1946_djvu.txt",
+      "description": "City of Lewiston annual report, 1946; text search found no wrestling",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Lewiston"
+    },
+    {
+      "ref": "https://archive.org/download/annuallewcity1953/annuallewcity1953_djvu.txt",
+      "description": "City of Lewiston annual report, 1953; text search found no wrestling",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Lewiston"
+    },
+    {
+      "ref": "https://archive.org/download/charterandordin00maingoog/charterandordin00maingoog_djvu.txt",
+      "description": "Charter and ordinances of Portland, 1868; text search found no wrestling",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Portland"
+    },
+    {
+      "ref": "https://archive.org/download/charterordinance00portrich/charterordinance00portrich_djvu.txt",
+      "description": "Charter and ordinances of Portland, 1881; text search found no wrestling",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Portland"
+    },
+    {
+      "ref": "https://archive.org/download/mayorsaddress00megoog/mayorsaddress00megoog_djvu.txt",
+      "description": "City of Bangor annual reports, 1913-1914; text search found no wrestling",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bangor"
+    },
+    {
+      "ref": "https://archive.org/download/mayorsaddress01megoog/mayorsaddress01megoog_djvu.txt",
+      "description": "City of Bangor annual reports, 1914-1915; text search found no wrestling",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bangor"
+    }
+  ],
+  "notes": [
+    {
+      "section": "overview",
+      "heading": null,
+      "body": "Maine banned prize fights in 1873 but its fight laws never named wrestling. The boxing commission created in 1939 had no power over wrestling until October 24, 1977, after six earlier bills to regulate wrestling failed. Wrestlers needed no licence from June 1991 to May 2001, and the commission and its wrestling law were repealed in 2008. The research did not reach commission rules or newspapers, and only a few city reports were found."
+    },
+    {
+      "section": "regulators",
+      "heading": null,
+      "body": "No state body regulated professional wrestling before October 24, 1977 or after the 2008 repeal. The word wrestling does not appear in the 1939 act or in the 1944, 1954 and 1964 codifications of the boxing chapter."
+    },
+    {
+      "section": "laws",
+      "heading": null,
+      "body": "A general statute, R.S. 1964, Title 8, secs. 501 and 502, let municipal officers license public shows, including displays of \"personal agility, dexterity or theatrical performances.\" It does not name wrestling, and no source read shows it applied to wrestling. https://lldc.mainelegislature.org/Open/RS/RS1964/Tit08Ch019.pdf"
+    },
+    {
+      "section": "city",
+      "heading": "Lewiston City Hall, 1906 to 1907",
+      "body": "The city of Lewiston rented out its City Hall for wrestling. The annual report for the year ending February 28, 1907 lists 11 receipts of $25 for wrestling, dated November 3 to March 9, seven of them from the Lewiston Athletic and Wrestling Association by name. They are under rental of City Hall, not licences, and the report mentions no wrestling rule. https://archive.org/download/annualreportofre00lewi/annualreportofre00lewi_djvu.txt"
+    },
+    {
+      "section": "city",
+      "heading": "City searches",
+      "body": "Text searches of scanned city records on archive.org found no wrestling rule:\n• Portland: charters and ordinances of 1868 and 1881.\n• Bangor: annual reports for 1913-1914 and 1914-1915.\n• Lewiston: annual reports for the years ending in 1907 and 1912, and those of 1946 and 1953.\nThe scans are machine-read, so a misread word could be missed."
+    },
+    {
+      "section": "open_question",
+      "heading": "Commission wrestling rules",
+      "body": "No wrestling rules of the Boxing Commission or Athletic Commission were found. The acts allowed rules on officials, scoring and insurance, so any limits on women, mixed matches or age set by rule remain unknown."
+    },
+    {
+      "section": "open_question",
+      "heading": "City ordinances",
+      "body": "No wrestling ordinance or city wrestling commission was found for Portland, Bangor or Lewiston in web searches or in the few scanned city records on archive.org. No Portland code after 1881, no Bangor code, no council minutes and no Maine newspaper reports were found there, so a local licence or ban may have existed before 1977."
+    },
+    {
+      "section": "open_question",
+      "heading": "Enforcement against wrestling",
+      "body": "No source shows whether officials applied the 1873 or 1907 fight laws, or the general Sunday law, to professional wrestling."
+    },
+    {
+      "section": "open_question",
+      "heading": "Cases and opinions",
+      "body": "No attorney general opinion on wrestling and no Maine court case on wrestling was found. Boetsch v. Rockland Jaycees, 288 A.2d 102 (Me. 1972) came up in a search but could not be opened, and its subject is unknown."
+    }
+  ]
+}

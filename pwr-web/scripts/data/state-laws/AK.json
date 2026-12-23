@@ -1,0 +1,934 @@
+{
+  "state": "AK",
+  "title": "Alaska: laws on pro wrestling, 1896 to 2002",
+  "first_year": 1896,
+  "last_year": 2002,
+  "researched_on": "2026-12-23",
+  "laws": [
+    {
+      "kind": "law",
+      "heading": "1896: Federal prize-fight ban in the territories",
+      "short_name": "Federal prize-fight ban in the territories",
+      "year_label": "1896",
+      "year_from": 1896,
+      "year_to": null,
+      "citation": "Act of Feb. 7, 1896, ch. 12, 29 Stat. 5",
+      "title_text": "An Act To prohibit prize-fighting and pugilism and fights between men and animals and to provide penalties therefor, in the Territories and District of Columbia.",
+      "effective_text": "Approved February 7, 1896.",
+      "provisions": "• Offence: taking part in a \"pugilistic encounter between man and man\", or a fight between a man and an animal, for money, a championship, a wager or an admission fee.\n• Definition: \"any voluntary fight by blows by means of fists or otherwise, whether with or without gloves\".\n• Penalty: a felony, one to five years in the penitentiary.\n• Reach: any of the Territories and the District of Columbia.\n• Wrestling: not named. The definition turns on blows, and nothing read applied it to a wrestling match.",
+      "source_text": "https://www.govinfo.gov/link/statute/29/5 (primary; act read in full)\nhttps://www.akleg.gov/pdf/billfiles/SLAs/SLA%201927/HJM%2015%20SLA%201927.pdf (primary; the 1927 legislature's statement that the ban covered Alaska)",
+      "status": "verified",
+      "status_note": "The act says \"any of the Territories\". Alaska was called a District when it passed, and no ruling was found on whether it applied there before 1912.",
+      "disagreement": null,
+      "repeal_text": "Carried into the federal Criminal Code of 1909 as sections 320 and 321.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1899: District of Alaska criminal code: Sunday closing and licences",
+      "short_name": "District of Alaska criminal code: Sunday closing and licences",
+      "year_label": "1899",
+      "year_from": 1899,
+      "year_to": null,
+      "citation": "Act of Mar. 3, 1899, ch. 429, secs. 141, 460 and 461, 30 Stat. 1253",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Sunday: keeping open \"any place of amusement\" on Sunday was an offence, with a fine of $5 to $50 (sec. 141).\n• Licences: a theater paid $100 a year and a public hall $10 a year (sec. 460).\n• Penalty: doing a listed business unlicensed cost a fine equal to the licence, then double, then triple with 30 days to six months in jail (sec. 461).\n• Wrestling: not named. No prize-fight or wrestling offence was found in a search of the act's text.",
+      "source_text": "https://www.govinfo.gov/link/statute/30/1253 (primary; secs. 141, 460 and 461 read, rest of the act searched by keyword)",
+      "status": "verified",
+      "status_note": "That a wrestling card came under the Sunday or hall licence sections is a reading of the wording. No prosecution or ruling was found, and the date these sections lapsed was not traced.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1909: Federal Criminal Code sections 320 and 321",
+      "short_name": "Federal Criminal Code sections 320 and 321",
+      "year_label": "1909",
+      "year_from": 1909,
+      "year_to": null,
+      "citation": "Act of Mar. 4, 1909, ch. 321, secs. 320 and 321, 35 Stat. 1088, 1150; later 18 U.S.C. 520 and 521 (1934 ed.)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Offence and definition: the 1896 wording was kept.\n• Penalty: up to five years in prison. The one-year minimum was dropped.\n• Reach: \"only within the Territories of the United States and the District of Columbia\".\n• Wrestling: not named.",
+      "source_text": "https://www.govinfo.gov/link/statute/35/1152 (primary; secs. 320 and 321 read)\nhttps://tile.loc.gov/storage-services/service/ll/uscode/uscode1934-00101/uscode1934-001018013/uscode1934-001018013.pdf (primary; 1934 U.S. Code text and history notes read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Relaxed for boxing in Alaska and Hawaii by the act of February 8, 1929. The date of final repeal was not read.",
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1927: House Joint Memorial 15 on the federal boxing ban",
+      "short_name": "House Joint Memorial 15 on the federal boxing ban",
+      "year_label": "1927",
+      "year_from": 1927,
+      "year_to": null,
+      "citation": "H.J.M. 15, Laws of Alaska 1927, p. 211",
+      "title_text": null,
+      "effective_text": "Passed the House April 26, 1927, and the Senate April 30, 1927.",
+      "provisions": "• Request: the legislature asked Congress to repeal the federal prize-fight section \"as it relates to boxing\" so that Alaska could set its own rules.\n• Wrestling: not mentioned. The memorial describes the federal section as reaching prize fights and bull fights.",
+      "source_text": "https://www.akleg.gov/pdf/billfiles/SLAs/SLA%201927/HJM%2015%20SLA%201927.pdf (primary; read in full)",
+      "status": "verified",
+      "status_note": "A request to Congress with no legal force. Congress acted in part in February 1929.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1929: Federal act allowing boxing in Alaska and Hawaii",
+      "short_name": "Federal act allowing boxing in Alaska and Hawaii",
+      "year_label": "1929",
+      "year_from": 1929,
+      "year_to": null,
+      "citation": "Act of Feb. 8, 1929, ch. 163, 45 Stat. 1156 (H.R. 7200, Public No. 710)",
+      "title_text": "An Act To amend section 321 of the Penal Code.",
+      "effective_text": "Approved February 8, 1929.",
+      "provisions": "• Permission: the federal ban no longer reached a pugilistic encounter held under the laws of Alaska or Hawaii, on set terms.\n• Terms: gloves of at least five ounces, no Sunday bouts, no more than ten rounds of three minutes, contestants over 18, and a physician's examination one hour before.\n• Wrestling: not named.",
+      "source_text": "https://www.govinfo.gov/link/statute/45/1156 (primary; read in full)\nhttps://tile.loc.gov/storage-services/service/ll/uscode/uscode1934-00101/uscode1934-001018013/uscode1934-001018013.pdf (primary; section 521 as amended read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1929: Territorial Boxing Commission act",
+      "short_name": "Territorial Boxing Commission act",
+      "year_label": "1929",
+      "year_from": 1929,
+      "year_to": null,
+      "citation": "Laws of Alaska 1929, ch. 72 (H.B. 2), pp. 152 to 155",
+      "title_text": "Creating a Territorial Boxing Commission, defining its powers and duties, making an appropriation for carrying out the provisions of this Act, prescribing penalties and declaring an emergency.",
+      "effective_text": "On approval, May 1, 1929.",
+      "provisions": "• Commission: three male citizens over 21, appointed by the governor for three-year terms, with an office at Ketchikan and a paid secretary.\n• Reach: permits for each pugilistic encounter or boxing exhibition. The act defines the term as a \"voluntary fight by blows by means of fists\" with gloves.\n• Boxing tax: 5 percent of gross receipts, payable within 24 hours, plus permit and licence fees set by the commission.\n• Boxing rules: no Sunday bouts, contestants aged 18, examination by a commission physician within an hour of the bout.\n• Penalty: a fine of up to $500, up to one year in prison, or both.\n• Wrestling: not named anywhere in the act, and outside its definition.",
+      "source_text": "https://www.akleg.gov/pdf/billfiles/SLAs/SLA%201929/CH%2072%20SLA%201929.pdf (primary; read in full)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Repealed in 1937 by chapter 56, as chapter X of the Compiled Laws of Alaska 1933.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1937: Repeal of the territorial boxing law",
+      "short_name": "Repeal of the territorial boxing law",
+      "year_label": "1937",
+      "year_from": 1937,
+      "year_to": null,
+      "citation": "Laws of Alaska 1937, ch. 56 (H.B. 102), p. 127",
+      "title_text": "To repeal Chapter X of the Compiled Laws of Alaska 1933, relating to Boxing.",
+      "effective_text": "Approved March 11, 1937.",
+      "provisions": "• Repeal: chapter X of the Compiled Laws of Alaska 1933, on boxing, was repealed with no replacement.\n• Effect on wrestling: none by the text, since the repealed law did not name wrestling. The territory had no athletic regulator from then until 1959.",
+      "source_text": "https://www.akleg.gov/pdf/billfiles/SLAs/SLA%201937/CH%2056%20SLA%201937.pdf (primary; read in full)\nhttps://www.akleg.gov/pdf/billfiles/SLAs/SLA%201935/Index%20to%20SLA%201935.pdf (primary; index entry for the 1935 boxing commission appropriation read)",
+      "status": "verified_in_part",
+      "status_note": "Chapter X itself was not read. That it was the 1929 act is inferred from its subject. The gap to 1959 rests on the 1959 act creating a new commission and on the legislative audit of 1983, which begins the commission's history in 1959.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1959: Athletic Commission act",
+      "short_name": "Athletic Commission act",
+      "year_label": "1959",
+      "year_from": 1959,
+      "year_to": null,
+      "citation": "SLA 1959, ch. 147 (S.C.S.H.B. 175), pp. 189 to 190; later AS 05.05.010 to 05.05.040",
+      "title_text": "Creating an Athletic Commission; providing for the appointment of an Athletic Commissioner; setting forth the duties of said Commission and Commissioner; and providing for an effective date.",
+      "effective_text": "On approval, April 30, 1959.",
+      "provisions": "• Commission: four members, one from each principal election district, appointed by the governor for two-year terms within the governor's department.\n• Commissioner of Athletics: appointed by the governor for five years, with power to make rules on athletics that had \"the force and effect of law\".\n• Wrestling: each commissioner \"shall attend and supervise all boxing and wrestling events\" in his area.\n• Role: the commission itself was advisory to the Commissioner.\n• Physician: each commission member could arrange for one to attend at the promoter's or manager's expense.\n• Exempt: school, college and university athletics.\n• Licences, taxes, bonds: none in this act.",
+      "source_text": "https://www.akleg.gov/pdf/01/Bills/Final/CH%20147%20SLA%201959.pdf (primary; read in full)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Still in the Alaska Statutes when read on December 23, 2026. Amended in 1985, 1989 and 1994.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1960: Boxing and wrestling licensing act",
+      "short_name": "Boxing and wrestling licensing act",
+      "year_label": "1960",
+      "year_from": 1960,
+      "year_to": null,
+      "citation": "SLA 1960, ch. 157 (S.B. 230), pp. 242 to 245; later AS 05.10.010 to 05.10.170",
+      "title_text": "Authorizing the regulation of boxing, sparring, and wrestling contests or exhibitions; authorizing the Athletic Commission created by Ch. 147, SLA 1959, to issue and revoke licenses in accordance with rules set out in this Act; providing that licensees be bonded; setting license fees; providing penalties; and setting an effective date.",
+      "effective_text": "The day after approval. Approved April 21, 1960.",
+      "provisions": "• Reach: the Athletic Commission was to \"direct, supervise, and control all boxing contests, or sparring and wrestling matches or exhibitions\" in the state. None could be held unlicensed.\n• Promoter licence: $100 a year, open to clubs, corporations, associations and fraternal societies.\n• Bond: $1,000 in cities under 10,000 people and $2,500 in larger ones.\n• Personal licences: wrestlers, boxers, referees, seconds, trainers and examining physicians $10 a year; managers $50.\n• Tax: the bond and report sections refer to taxes on gross receipts, but the act sets no rate.\n• Reports: contestants' names within three days before the card, and ticket sales within a week after.\n• Inspectors: one had to attend if no commissioner did, for up to $7.50 a card.\n• Referee: named by the commission from its licensed referees.\n• Promoters: a wrestling or boxing promoter who shared in a wrestler's, boxer's or manager's purse lost the licence.\n• Sham matches: the penalties name a \"sham or fake boxing contest or sparring match or exhibition\". Wrestling matches are not named there, though they are named in the rest of the act.\n• Physician: contestants in bouts outside the act had to be examined within eight hours before. No examination of licensed wrestlers is required by the text.\n• Exempt from the act: events run by schools and colleges for their own students.\n• Exempt from the personal licences: strictly amateur contests, fraternal and veterans' organizations, and athletic clubs' own contests and smokers.\n• Sunday, age, women, mixed bouts: no provision.\n• Penalty: a misdemeanor.",
+      "source_text": "https://www.akleg.gov/pdf/billfiles/SLAs/SLA%201960/CH%20157%20SLA%201960.pdf (primary; read in full)\nhttps://www.akleg.gov/pdf/billfiles/All%20Versions%20of%20Bills/(1959-1960)%2001/SB0230A.pdf (primary; the governor's bill as introduced, compared in part)\nhttps://www.akleg.gov/basis/statutes.asp?media=print&secStart=05.05.010&secEnd=05.10.170 (primary; current text read for comparison)",
+      "status": "verified",
+      "status_note": "Whether the words \"or exhibition\" in the sham sections reached a wrestling exhibition was not settled in anything read.",
+      "disagreement": null,
+      "repeal_text": "Still in the Alaska Statutes when read on December 23, 2026, with the same fees. The state stopped issuing the licences in 2002.",
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1966: House Bill 483 on licence fees and amateur exemptions",
+      "short_name": "House Bill 483 on licence fees and amateur exemptions",
+      "year_label": "1966",
+      "year_from": 1966,
+      "year_to": null,
+      "citation": "CSHB 483, Fourth Legislature, second session",
+      "title_text": "An Act relating to sports contests; and providing for an effective date.",
+      "effective_text": null,
+      "provisions": "• Licences: would have added $10 licences for timekeepers and umpires. The wrestler's licence stayed at $10.\n• Exemption: would have narrowed the club smoker exemption to amateur contests held for a recognized charity.",
+      "source_text": "https://www.akleg.gov/pdf/billfiles/All%20Versions%20of%20Bills/(1965-1966)%2004/HB0483B.pdf (primary; committee substitute read in full)\nhttps://www.akleg.gov/pdf/billfiles/Committee%20Bill%20Files/1983-1984%20-%2013th%20Legislature/HFIN/HFIN13%20HB%20241.pdf (primary; 1983 reprint of AS 05.10.120, whose history note cites only the 1960 act)",
+      "status": "verified",
+      "status_note": "The bill's last action was not found. That it was not enacted is shown by the 1983 text of the section, which has neither change.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1981: Senate Bill 513 to move the commission",
+      "short_name": "Senate Bill 513 to move the commission",
+      "year_label": "1981",
+      "year_from": 1981,
+      "year_to": null,
+      "citation": "S.B. 513, Twelfth Legislature",
+      "title_text": "An Act relating to the athletic commission; and providing for an effective date.",
+      "effective_text": "Introduced April 24, 1981.",
+      "provisions": "• Transfer: would have moved the Athletic Commission from the Office of the Governor to the Department of Commerce and Economic Development.\n• Wrestling: no change to its rules.",
+      "source_text": "https://www.akleg.gov/pdf/billfiles/All%20Versions%20of%20Bills/(1981-1982)%2012/SB0513A.pdf (primary; read in full)\nhttps://www.akleg.gov/pdf/billfiles/Committee%20Bill%20Files/1981-1982%20-%2012th%20Legislature/SLAC/SLAC12%20SB%20513.pdf (primary; department letter of May 12, 1981 and committee minutes of February 8, 1982 read)\nhttps://www.akleg.gov/pdf/billfiles/All%20Versions%20of%20Bills/(1985-1986)%2014/EO0060A.pdf (primary; the 1985 order making the same change)",
+      "status": "verified",
+      "status_note": "The final vote was not found. The 1983 audit and the 1985 executive order both show the move had not been made by law.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1982: House Bill 591 sections on wrestling supervision",
+      "short_name": "House Bill 591 sections on wrestling supervision",
+      "year_label": "1982",
+      "year_from": 1982,
+      "year_to": null,
+      "citation": "CSHB 591 (Judiciary), Twelfth Legislature; enacted without these sections as SLA 1982, ch. 59",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Supervision: would have tied each commissioner's duty to attend boxing and wrestling events to the senate district the member came from.\n• Schools: would have rewritten the exemption for student wrestling and boxing.",
+      "source_text": "https://www.akleg.gov/pdf/billfiles/All%20Versions%20of%20Bills/(1981-1982)%2012/HB0591B.pdf (primary; secs. 3 to 5 read)\nhttps://www.akleg.gov/pdf/12/Bills/Final/CH%2059%20SLA%201982.pdf (primary; enacted chapter searched and its first sections read)",
+      "status": "verified",
+      "status_note": "The athletic sections appear in the committee substitute offered April 5, 1982. They are absent from the enacted chapter, a set of corrections to the statutes.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1983: House Bill 241 for a new boxing commission",
+      "short_name": "House Bill 241 for a new boxing commission",
+      "year_label": "1983",
+      "year_from": 1983,
+      "year_to": null,
+      "citation": "H.B. 241, Thirteenth Legislature",
+      "title_text": null,
+      "effective_text": "Introduced March 9, 1983. Passed the House 32 to 6 on June 21, 1983.",
+      "provisions": "• As introduced: a new Alaska Athletic Commission over combative sports, defined to include \"boxing, wrestling (including mud wrestling), kickboxing, and the martial arts\", with a 5 percent gross receipts tax on contests and telecasts and a $25 minimum.\n• Wrestling as introduced: length and format of matches left to commission rules.\n• As passed by the House: an Alaska Boxing Commission over professional boxing only. The existing athletic commission and the boxing and wrestling chapter would have been repealed, which would have ended state control of wrestling.",
+      "source_text": "https://www.akleg.gov/pdf/billfiles/All%20Versions%20of%20Bills/(1983-1984)%2013/HB0241A.pdf (primary; introduced bill read in part)\nhttps://www.akleg.gov/pdf/billfiles/All%20Versions%20of%20Bills/(1983-1984)%2013/HB0241D.pdf (primary; House version read in part)\nhttps://www.akleg.gov/pdf/billfiles/Committee%20Bill%20Files/1983-1984%20-%2013th%20Legislature/SLAC/SLAC13%20HB%20241.pdf (primary; sectional analysis of March 9, 1984 read)\nhttps://www.akleg.gov/pdf/billfiles/Committee%20Bill%20Files/Standing%20Committees/Committee%20Fiche-03447.pdf (primary; House committee memorandum of February 5, 1985 on the bill's fate)",
+      "status": "verified",
+      "status_note": "The House memorandum says the bill \"died before the Senate could take it up\". Senate committee papers of 1984 show a Senate substitute was drafted. Section 5 of the House version repeals AS 05.05.010 to 05.05.040 and AS 05.10.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1983: Senate Bill 166 on combative sports",
+      "short_name": "Senate Bill 166 on combative sports",
+      "year_label": "1983",
+      "year_from": 1983,
+      "year_to": null,
+      "citation": "S.B. 166, Thirteenth Legislature",
+      "title_text": "An Act relating to the creation of the Alaska Athletic Commission and the regulation of combative sports.",
+      "effective_text": "Introduced March 9, 1983. Died in Senate State Affairs.",
+      "provisions": "• Reach: a seven-member Alaska Athletic Commission over semiprofessional and professional combative sports, wrestling and mud wrestling included.\n• Tax: 5 percent of gross receipts from contests and telecasts, with a $25 minimum for each.\n• Promoters: loss of licence for sharing in a contestant's purse.",
+      "source_text": "https://www.akleg.gov/pdf/billfiles/All%20Versions%20of%20Bills/(1983-1984)%2013/SB0166A.pdf (primary; read in part)\nhttps://www.akleg.gov/pdf/billfiles/Committee%20Bill%20Files/Standing%20Committees/Committee%20Fiche-03031.pdf (primary; State Affairs substitute and fiscal note of May 12, 1983 read)\nhttps://www.akleg.gov/pdf/billfiles/Committee%20Bill%20Files/Standing%20Committees/Committee%20Fiche-03447.pdf (primary; House committee memorandum of February 5, 1985 read)",
+      "status": "verified",
+      "status_note": "The Senate State Affairs substitute was retitled to cover professional boxing and wrestling.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "opinion",
+      "heading": "1983: Attorney general's memorandum on athletic commission liability",
+      "short_name": "Attorney general's memorandum on athletic commission liability",
+      "year_label": "1983",
+      "year_from": 1983,
+      "year_to": null,
+      "citation": "Memorandum of the Attorney General, April 21, 1983, by William G. Mellow, Assistant Attorney General",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://www.akleg.gov/pdf/billfiles/Committee%20Bill%20Files/1983-1984%20-%2013th%20Legislature/SLAC/SLAC13%20HB%20241.pdf (primary; reprinted as Appendix J of the 1983 audit report, read in full)",
+      "status": "verified",
+      "status_note": "An advisory memorandum, not a formal published opinion. The audit also lists four questions sent to the Attorney General on August 19, 1982 about licensing with no funded commission; they were still unanswered when the audit was issued on June 20, 1983.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "The Attorney General's office advised that there was \"definite liability exposure\" in the existing athletic commission statutes and in House Bill 241, since the state can be liable to people hurt by a breach of a duty the law puts on it. The memorandum knew of one lawsuit in about seven years based on the commission's negligence, over a cancelled boxing card, resolved with no payout. Wrestling is not mentioned."
+    },
+    {
+      "kind": "law",
+      "heading": "1985: Executive Order 60 moves the commission",
+      "short_name": "Executive Order 60 moves the commission",
+      "year_label": "1985",
+      "year_from": 1985,
+      "year_to": null,
+      "citation": "Executive Order No. 60 (Governor Sheffield), amending AS 05.05.010(a) and AS 08.01.010",
+      "title_text": null,
+      "effective_text": "March 15, 1985.",
+      "provisions": "• Transfer: the Athletic Commission moved from the Office of the Governor to the Department of Commerce and Economic Development.\n• Licensing: the boxing and wrestling chapter was added to the boards under the department's central licensing law.\n• Wrestling: no change to its rules, fees or bonds.",
+      "source_text": "https://www.akleg.gov/pdf/billfiles/All%20Versions%20of%20Bills/(1985-1986)%2014/EO0060A.pdf (primary; read in full)\nhttps://www.akleg.gov/pdf/billfiles/Committee%20Bill%20Files/Standing%20Committees/Committee%20Fiche-03447.pdf (primary; House committee memorandum of February 5, 1985 read)\nhttps://www.akleg.gov/basis/statutes.asp?media=print&secStart=05.05.010&secEnd=05.10.170 (primary; current text placing the commission in the department)",
+      "status": "verified",
+      "status_note": "Governor Hammond had assigned the staff work to the department by a memorandum of July 30, 1980, which said a formal transfer needed legislative approval.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "rule",
+      "heading": "1986: Licences for wrestlers and wrestling promoters",
+      "short_name": "Licences for wrestlers and wrestling promoters",
+      "year_label": "1986",
+      "year_from": 1986,
+      "year_to": null,
+      "citation": "12 AAC 06.010, 06.020, 06.040, 06.070 and 06.080 (eff. Sept. 10, 1986, Register 99)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Licence first: no person or organization could take part in a wrestling match unlicensed.\n• Promoter: ownership or financial statement, two letters of recommendation, a full credit report, and approval by at least three commission members.\n• Wrestler: application, fee and proof of age of at least 18.\n• Upper age: applicants over 54 refused unless the commission gave special consideration to physical condition.\n• Fitness: the commission could order any wrestler examined at any time.\n• Physicians: only those licensed by the commission could examine professional wrestlers.\n• Refusal: illegal bookmaking or gambling, suspension elsewhere, or conduct harmful to boxing or wrestling.",
+      "source_text": "https://www.law.cornell.edu/regulations/alaska/12-AAC-06.010 (primary; code text and history note read)\nhttps://www.law.cornell.edu/regulations/alaska/12-AAC-06.020 (primary; read)\nhttps://www.law.cornell.edu/regulations/alaska/12-AAC-06.040 (primary; read)\nhttps://www.law.cornell.edu/regulations/alaska/12-AAC-06.070 (primary; read)\nhttps://www.law.cornell.edu/regulations/alaska/12-AAC-06.080 (primary; read)",
+      "status": "verified_in_part",
+      "status_note": "The text read is the code as amended April 29, 1991 or March 18, 1992. The 1986 wording is confirmed for section 06.080 alone, which was not amended. The 1983 audit says no licensing regulations existed before then.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "rule",
+      "heading": "1986: Wrestling matches and exhibitions distinguished",
+      "short_name": "Wrestling matches and exhibitions distinguished",
+      "year_label": "1986",
+      "year_from": 1986,
+      "year_to": null,
+      "citation": "12 AAC 06.300 (eff. Sept. 10, 1986, Register 99)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Match: promoter, wrestler and manager, trainer or second licences were \"required for a professional wrestling match\".\n• Exhibition: \"All other professional wrestling events are considered only exhibitions for entertainment and not matches\".\n• Advertising: such an event could not be advertised or announced as a match.",
+      "source_text": "https://www.law.cornell.edu/regulations/alaska/12-AAC-06.300 (primary; code text and history note read)",
+      "status": "verified",
+      "status_note": "Read with the 1960 act, which requires a licence for a wrestling exhibition as well, the rule leaves open whether an exhibition promoter still needed the $100 licence. No ruling was found.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1989: Inspector may stand in for a commissioner at wrestling",
+      "short_name": "Inspector may stand in for a commissioner at wrestling",
+      "year_label": "1989",
+      "year_from": 1989,
+      "year_to": null,
+      "citation": "SLA 1989, ch. 50, secs. 2 and 3 (SCS CSHB 148 (Jud)), amending AS 05.05.030(c) and 05.05.040",
+      "title_text": "Making corrective amendments to the Alaska Statutes as recommended by the revisor of statutes; and providing for an effective date.",
+      "effective_text": "May 27, 1989. Approved May 26, 1989.",
+      "provisions": "• Supervision: commission members had to attend all boxing and wrestling events in their area \"unless an official inspector attends the event\".\n• Physician: still at the expense of the promoter or manager.",
+      "source_text": "https://www.akleg.gov/pdf/billfiles/SLAs/SLA%201989/CH%2050%20SLA%201989.pdf (primary; secs. 2 and 3 read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "rule",
+      "heading": "1991: Medical and card rules for wrestling",
+      "short_name": "Medical and card rules for wrestling",
+      "year_label": "1991",
+      "year_from": 1991,
+      "year_to": null,
+      "citation": "12 AAC 06.310, 06.400, 06.500, 06.520, 06.530 and 06.540 (eff. Apr. 29, 1991, Register 118)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Examination: every contestant had to file proof of a complete physical at least 72 hours before the event, done no more than seven days before it.\n• Women: a female contestant had to be tested for pregnancy and could not wrestle while pregnant.\n• Ambulances: one on site at an expected crowd of 4,000 and two at 8,000.\n• Personnel: a promoter could use only licensed wrestlers, referees, seconds, timekeepers and physicians.\n• Card changes: 24 hours' notice of a new main event, and refunds on request before the first bout.\n• Timing: main event to start by 10 p.m.\n• Postponement: commission approval needed. A small advance sale was not good cause.",
+      "source_text": "https://www.law.cornell.edu/regulations/alaska/12-AAC-06.310 (primary; code text and history note read)\nhttps://www.law.cornell.edu/regulations/alaska/12-AAC-06.400 (primary; read)\nhttps://www.law.cornell.edu/regulations/alaska/12-AAC-06.500 (primary; read)\nhttps://www.law.cornell.edu/regulations/alaska/12-AAC-06.520 (primary; read)\nhttps://www.law.cornell.edu/regulations/alaska/12-AAC-06.530 (primary; read)\nhttps://www.law.cornell.edu/regulations/alaska/12-AAC-06.540 (primary; read)",
+      "status": "verified_in_part",
+      "status_note": "Section 06.310 is unamended since 1991 and is confirmed. The other sections were read as amended March 18, 1992, so their 1991 wording is not confirmed.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1994: Repeal of the commission's report on professional athletics",
+      "short_name": "Repeal of the commission's report on professional athletics",
+      "year_label": "1994",
+      "year_from": 1994,
+      "year_to": null,
+      "citation": "SLA 1994, ch. 126, sec. 35 (HCS CSSB 357 (FIN)), repealing AS 05.05.030(a)",
+      "title_text": null,
+      "effective_text": "July 1, 1994. Approved June 28, 1994.",
+      "provisions": "• Repeal: the commission no longer had to study professional and semi-professional athletics and report each year to the governor.\n• Wrestling: the duty to supervise events stayed.",
+      "source_text": "https://www.akleg.gov/pdf/18/Bills/Final/CH%20126%20SLA%201994.pdf (primary; secs. 35 and 37 read)\nhttps://www.akleg.gov/basis/statutes.asp?media=print&secStart=05.05.010&secEnd=05.10.170 (primary; current section marked repealed)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "2006: Senate Bill 311 to repeal the boxing and wrestling law",
+      "short_name": "Senate Bill 311 to repeal the boxing and wrestling law",
+      "year_label": "2006",
+      "year_from": 2006,
+      "year_to": null,
+      "citation": "S.B. 311, Twenty-Fourth Legislature",
+      "title_text": null,
+      "effective_text": "Introduced March 24, 2006.",
+      "provisions": "• Repeal: would have struck out the Athletic Commission chapter and the whole boxing and wrestling chapter.\n• Outcome: heard and held in Senate Labor and Commerce in April 2006, and still there at the end.",
+      "source_text": "https://www.akleg.gov/pdf/24/Bills/SB0311A.pdf (primary; read in full)\nhttps://www.akleg.gov/basis/Bill/Detail/24?Root=SB%20311 (primary; bill history read)\nhttps://www.akleg.gov/pdf/24/M/SL!C2006-04-111334.pdf (primary; committee minutes of April 11, 2006 read on this bill)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "2018: Senate Bill 179 and House Bill 341 to repeal the boxing and wrestling law",
+      "short_name": "Senate Bill 179 and House Bill 341 to repeal the boxing and wrestling law",
+      "year_label": "2018",
+      "year_from": 2018,
+      "year_to": null,
+      "citation": "S.B. 179 and H.B. 341, Thirtieth Legislature",
+      "title_text": null,
+      "effective_text": "S.B. 179 introduced February 9, 2018.",
+      "provisions": "• Repeal: would have struck out the Athletic Commission chapter and the whole boxing and wrestling chapter, at the governor's request.\n• Reason given: no commissioners appointed since 1997 and no licences issued since 2002.\n• Outcome: S.B. 179 stayed in Senate Labor and Commerce. H.B. 341 stopped in House Finance.",
+      "source_text": "https://www.akleg.gov/pdf/30/Bills/SB0179A.pdf (primary; read in full)\nhttps://www.akleg.gov/pdf/30/F/SB0179-1-2-020918-CED-Y.PDF (primary; fiscal note analysis read)\nhttps://www.akleg.gov/pdf/billfiles/Committee%20Bill%20Files/2017-2018%20-%2030th%20Legislature/HLAC/HB%20341.pdf (primary; sponsor papers read)\nhttps://www.akleg.gov/basis/Bill/Detail/30?Root=SB%20179 (primary; bill history read)\nhttps://www.akleg.gov/basis/Bill/Detail/30?Root=HB341 (primary; bill history read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    }
+  ],
+  "regulators": [
+    {
+      "body": "Territorial Boxing Commission",
+      "years_text": "1929 to 1937",
+      "from_year": 1929,
+      "to_year": 1937,
+      "parent_agency": null,
+      "reach": "Boxing in the Territory of Alaska, from an office at Ketchikan. Wrestling was not in its law. It had appropriations in 1931 and 1935.",
+      "source_text": "https://www.akleg.gov/pdf/billfiles/SLAs/SLA%201929/CH%2072%20SLA%201929.pdf (primary)\nhttps://www.akleg.gov/pdf/billfiles/SLAs/SLA%201931/Index%20to%20SLA%201931.pdf (primary)\nhttps://www.akleg.gov/pdf/billfiles/SLAs/SLA%201935/Index%20to%20SLA%201935.pdf (primary)\nhttps://www.akleg.gov/pdf/billfiles/SLAs/SLA%201937/CH%2056%20SLA%201937.pdf (primary)"
+    },
+    {
+      "body": "Alaska Athletic Commission (also State Athletic Commission)",
+      "years_text": "1959 to 1997",
+      "from_year": 1959,
+      "to_year": 1997,
+      "parent_agency": "Office of the Governor to 1985; then the Department of Commerce and Economic Development",
+      "reach": "Statewide, over professional boxing, sparring and wrestling. It had no operating appropriation after fiscal 1977 and the 1983 audit called it inactive. The governor's office deactivated it in 1997, though its statute was never repealed.",
+      "source_text": "https://www.akleg.gov/pdf/01/Bills/Final/CH%20147%20SLA%201959.pdf (primary)\nhttps://www.akleg.gov/pdf/billfiles/Committee%20Bill%20Files/1983-1984%20-%2013th%20Legislature/SLAC/SLAC13%20HB%20241.pdf (primary; 1983 audit)\nhttps://www.akleg.gov/pdf/billfiles/All%20Versions%20of%20Bills/(1985-1986)%2014/EO0060A.pdf (primary)\nhttps://www.akleg.gov/pdf/30/F/SB0179-1-2-020918-CED-Y.PDF (primary)"
+    },
+    {
+      "body": "Division of Occupational Licensing",
+      "years_text": "1980 to 2002",
+      "from_year": 1980,
+      "to_year": 2002,
+      "parent_agency": "Department of Commerce and Economic Development, later the Department of Commerce, Community, and Economic Development",
+      "reach": "Issued the commission's boxing and wrestling licences, first under Governor Hammond's memorandum of July 30, 1980. The department stopped licensing boxers, wrestlers and events in 2002.",
+      "source_text": "https://www.akleg.gov/pdf/billfiles/Committee%20Bill%20Files/1983-1984%20-%2013th%20Legislature/SLAC/SLAC13%20HB%20241.pdf (primary; 1983 audit)\nhttps://www.akleg.gov/pdf/billfiles/Committee%20Bill%20Files/Standing%20Committees/Committee%20Fiche-03031.pdf (primary)\nhttps://www.akleg.gov/pdf/30/F/SB0179-1-2-020918-CED-Y.PDF (primary)\nhttps://www.akleg.gov/pdf/billfiles/Committee%20Bill%20Files/2017-2018%20-%2030th%20Legislature/HLAC/HB%20341.pdf (primary)"
+    }
+  ],
+  "sources": [
+    {
+      "ref": "https://www.govinfo.gov/link/statute/29/5",
+      "description": "Statutes at Large, 1896 prize-fight act",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.govinfo.gov/link/statute/30/1253",
+      "description": "Statutes at Large, 1899 criminal code for the District of Alaska",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.govinfo.gov/link/statute/35/1152",
+      "description": "Statutes at Large, 1909 Criminal Code",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.govinfo.gov/link/statute/45/1156",
+      "description": "Statutes at Large, 1929 amendment for Hawaii and Alaska",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://tile.loc.gov/storage-services/service/ll/uscode/uscode1934-00101/uscode1934-001018013/uscode1934-001018013.pdf",
+      "description": "United States Code, 1934 edition, title 18, chapter 13",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.akleg.gov/pdf/billfiles/SLAs/SLA%201927/HJM%2015%20SLA%201927.pdf",
+      "description": "House Joint Memorial 15 of 1927",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.akleg.gov/pdf/billfiles/SLAs/SLA%201929/CH%2072%20SLA%201929.pdf",
+      "description": "SLA 1929 ch. 72",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.akleg.gov/pdf/billfiles/SLAs/SLA%201931/Index%20to%20SLA%201931.pdf",
+      "description": "Index to the 1931 session laws",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.akleg.gov/pdf/billfiles/SLAs/SLA%201935/Index%20to%20SLA%201935.pdf",
+      "description": "Index to the 1935 session laws",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.akleg.gov/pdf/billfiles/SLAs/SLA%201937/CH%2056%20SLA%201937.pdf",
+      "description": "SLA 1937 ch. 56",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.akleg.gov/pdf/01/Bills/Final/CH%20147%20SLA%201959.pdf",
+      "description": "SLA 1959 ch. 147",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.akleg.gov/pdf/billfiles/SLAs/SLA%201960/CH%20157%20SLA%201960.pdf",
+      "description": "SLA 1960 ch. 157",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.akleg.gov/pdf/billfiles/All%20Versions%20of%20Bills/(1959-1960)%2001/SB0230A.pdf",
+      "description": "Senate Bill 230 as introduced, 1960",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.akleg.gov/pdf/billfiles/All%20Versions%20of%20Bills/(1965-1966)%2004/HB0483B.pdf",
+      "description": "Committee substitute for House Bill 483, 1966",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.akleg.gov/pdf/billfiles/All%20Versions%20of%20Bills/(1981-1982)%2012/SB0513A.pdf",
+      "description": "Senate Bill 513, 1981",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.akleg.gov/pdf/billfiles/Committee%20Bill%20Files/1981-1982%20-%2012th%20Legislature/SLAC/SLAC12%20SB%20513.pdf",
+      "description": "Senate Labor and Commerce file on Senate Bill 513",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.akleg.gov/pdf/billfiles/All%20Versions%20of%20Bills/(1981-1982)%2012/HB0591B.pdf",
+      "description": "Committee substitute for House Bill 591, 1982",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.akleg.gov/pdf/12/Bills/Final/CH%2059%20SLA%201982.pdf",
+      "description": "SLA 1982 ch. 59",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.akleg.gov/pdf/billfiles/All%20Versions%20of%20Bills/(1983-1984)%2013/HB0241A.pdf",
+      "description": "House Bill 241 as introduced, 1983",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.akleg.gov/pdf/billfiles/All%20Versions%20of%20Bills/(1983-1984)%2013/HB0241D.pdf",
+      "description": "House Bill 241, Finance substitute as amended, 1983",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.akleg.gov/pdf/billfiles/All%20Versions%20of%20Bills/(1983-1984)%2013/SB0166A.pdf",
+      "description": "Senate Bill 166 as introduced, 1983",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.akleg.gov/pdf/billfiles/Committee%20Bill%20Files/1983-1984%20-%2013th%20Legislature/SLAC/SLAC13%20HB%20241.pdf",
+      "description": "Senate Labor and Commerce file on House Bill 241, with the legislative audit of the State Athletic Commission dated June 20, 1983",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.akleg.gov/pdf/billfiles/Committee%20Bill%20Files/1983-1984%20-%2013th%20Legislature/HFIN/HFIN13%20HB%20241.pdf",
+      "description": "House Finance file on House Bill 241, with a reprint of AS 05.05 and 05.10 and their history notes",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.akleg.gov/pdf/billfiles/Committee%20Bill%20Files/Standing%20Committees/Committee%20Fiche-03447.pdf",
+      "description": "House Labor and Commerce file on Executive Order 60, 1985",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.akleg.gov/pdf/billfiles/Committee%20Bill%20Files/Standing%20Committees/Committee%20Fiche-03031.pdf",
+      "description": "Senate State Affairs file on Senate Bill 166, with a department memorandum of January 1981",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.akleg.gov/pdf/billfiles/All%20Versions%20of%20Bills/(1985-1986)%2014/EO0060A.pdf",
+      "description": "Executive Order No. 60, 1985",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.akleg.gov/pdf/billfiles/SLAs/SLA%201989/CH%2050%20SLA%201989.pdf",
+      "description": "SLA 1989 ch. 50",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.akleg.gov/pdf/18/Bills/Final/CH%20126%20SLA%201994.pdf",
+      "description": "SLA 1994 ch. 126",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.akleg.gov/pdf/24/Bills/SB0311A.pdf",
+      "description": "Senate Bill 311, 2006",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.akleg.gov/basis/Bill/Detail/24?Root=SB%20311",
+      "description": "History of Senate Bill 311",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.akleg.gov/pdf/24/M/SL!C2006-04-111334.pdf",
+      "description": "Senate Labor and Commerce minutes, April 11, 2006",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.akleg.gov/pdf/30/Bills/SB0179A.pdf",
+      "description": "Senate Bill 179, 2018",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.akleg.gov/basis/Bill/Detail/30?Root=SB%20179",
+      "description": "History of Senate Bill 179",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.akleg.gov/pdf/30/F/SB0179-1-2-020918-CED-Y.PDF",
+      "description": "Fiscal note for Senate Bill 179, 2018",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.akleg.gov/pdf/billfiles/Committee%20Bill%20Files/2017-2018%20-%2030th%20Legislature/HLAC/HB%20341.pdf",
+      "description": "House Labor and Commerce file on House Bill 341, 2018",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.akleg.gov/basis/Bill/Detail/30?Root=HB341",
+      "description": "History of House Bill 341",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=05.05.010&secEnd=05.10.170",
+      "description": "Alaska Statutes AS 05.05.010 to 05.10.170, current text",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/reportofattorney1929alas/reportofattorney1929alas_djvu.txt",
+      "description": "Report of the Attorney General of the Territory, volume catalogued under 1929; machine-read text searched, no mention of boxing, wrestling or prize fights",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/reportofattorney1943alas/reportofattorney1943alas_djvu.txt",
+      "description": "Report of the Attorney General of the Territory, volume catalogued under 1943; machine-read text searched, no mention of boxing, wrestling or prize fights",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.law.cornell.edu/regulations/alaska/12-AAC-06.010",
+      "description": "Alaska Administrative Code, 12 AAC 06.010, with effective dates",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.law.cornell.edu/regulations/alaska/12-AAC-06.020",
+      "description": "Alaska Administrative Code, 12 AAC 06.020, with effective dates",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.law.cornell.edu/regulations/alaska/12-AAC-06.040",
+      "description": "Alaska Administrative Code, 12 AAC 06.040, with effective dates",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.law.cornell.edu/regulations/alaska/12-AAC-06.070",
+      "description": "Alaska Administrative Code, 12 AAC 06.070, with effective dates",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.law.cornell.edu/regulations/alaska/12-AAC-06.080",
+      "description": "Alaska Administrative Code, 12 AAC 06.080, with effective dates",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.law.cornell.edu/regulations/alaska/12-AAC-06.300",
+      "description": "Alaska Administrative Code, 12 AAC 06.300, with effective dates",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.law.cornell.edu/regulations/alaska/12-AAC-06.310",
+      "description": "Alaska Administrative Code, 12 AAC 06.310, with effective dates",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.law.cornell.edu/regulations/alaska/12-AAC-06.400",
+      "description": "Alaska Administrative Code, 12 AAC 06.400, with effective dates",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.law.cornell.edu/regulations/alaska/12-AAC-06.500",
+      "description": "Alaska Administrative Code, 12 AAC 06.500, with effective dates",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.law.cornell.edu/regulations/alaska/12-AAC-06.520",
+      "description": "Alaska Administrative Code, 12 AAC 06.520, with effective dates",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.law.cornell.edu/regulations/alaska/12-AAC-06.530",
+      "description": "Alaska Administrative Code, 12 AAC 06.530, with effective dates",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.law.cornell.edu/regulations/alaska/12-AAC-06.540",
+      "description": "Alaska Administrative Code, 12 AAC 06.540, with effective dates",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.law.cornell.edu/regulations/alaska/12-AAC-06.990",
+      "description": "Alaska Administrative Code, 12 AAC 06.990, with effective dates",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://legacyofwrestling.com/AlaskaTerritory.html",
+      "description": "Fan history of wrestling in Alaska: Anchorage cards of 1955 and 1958, Fairbanks card of July 6, 1957",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://law.justia.com/codes/alaska/title-5/chapter-10",
+      "description": "Justia's copy of AS 05.10; refused automated access (403)",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://boxrec.com/wiki/index.php/Alaska_Boxing_Commission",
+      "description": "BoxRec page said to quote a 2002 state letter on the end of licensing; blocked by a bot check",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.loc.gov/collections/chronicling-america/?q=wrestling+boxing+ordinance&fa=location_state:alaska",
+      "description": "Library of Congress newspaper search for Alaska; refused automated access (403)",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "Compiled Laws of Alaska 1933, chapter X",
+      "description": "The boxing chapter repealed in 1937; no copy of the chapter was found online",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/per_daily-alaska-empire_1950-09/per_daily-alaska-empire_1950-09-07_djvu.txt",
+      "description": "Daily Alaska Empire, Juneau, September 7, 1950; notice that a city council moved a sitting because of the wrestling match",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/per_daily-alaska-empire_1950-09/per_daily-alaska-empire_1950-09-14_djvu.txt",
+      "description": "Daily Alaska Empire, Juneau, September 14, 1950; report of the Mortensen and Lawrence match",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    }
+  ],
+  "notes": [
+    {
+      "section": "overview",
+      "heading": null,
+      "body": "Wrestling was not named in any Alaska law found before statehood. Federal prize-fight law reached the territory, and a boxing commission sat from 1929 to 1937. The state created an Athletic Commission in 1959 to supervise boxing and wrestling, and a 1960 act added licences, bonds and reports. The commission had little money or activity from 1977, was deactivated in 1997, and the state stopped licensing wrestlers in 2002, with the statutes still on the books. No city ordinance on wrestling was found, and only part of one Juneau newspaper could be searched."
+    },
+    {
+      "section": "regulators",
+      "heading": "The years with no commission",
+      "body": "No territorial or state athletic regulator was found for 1937 to 1959. Professional cards were held in that gap: a fan history lists wrestling at Anchorage in 1955 and 1958 and a Lou Thesz title match at Fairbanks on July 6, 1957. It names no licensing body."
+    },
+    {
+      "section": "regulators",
+      "heading": "What the 1983 audit found",
+      "body": "The audit of June 20, 1983 found no state record of issued licences, sanctioned fights or promoter bonds for the years the governor's office ran the commission. One commissioner kept the licence fees he collected to cover his expenses. The audit's findings and event list are about boxing; no wrestling event was found in its pages read."
+    },
+    {
+      "section": "laws",
+      "heading": "The missing tax rate",
+      "body": "The 1960 act mentions taxes and a tax on gross receipts, but neither it nor the current chapter sets a rate. Bills in 1983 would have set one."
+    },
+    {
+      "section": "laws",
+      "heading": "Commission terms",
+      "body": "The current AS 05.05.010 gives members four-year terms and one seat to each judicial district. The 1959 act had two-year terms and election districts. The act that made this change was not found; it came after the 1985 order, which still had two-year terms."
+    },
+    {
+      "section": "rules",
+      "heading": null,
+      "body": "The 1983 audit said no regulations setting licence criteria had been issued. The first wrestling regulations found took effect on September 10, 1986."
+    },
+    {
+      "section": "city",
+      "heading": null,
+      "body": "No city ordinance or city commission on wrestling was found. Five web searches were run on Anchorage, Fairbanks, Juneau, Ketchikan and Nome, and city codes of the period were not found online. A second search on archive.org found scans of the Daily Alaska Empire of Juneau for parts of 1926 to 1951, but no code or ordinance volume for Anchorage, Fairbanks or Juneau. The Empire reported a professional match in September 1950 between Clara Mortensen and Lindy Lawrence at the 20th Century Theatre, sponsored by the Juneau Volunteer Fire Department, with tickets at $1.25 and $2.00 plus tax. The issues read name no licence, permit or commission. A notice in the Douglas column of September 7 says the city council moved a sitting because of the match."
+    },
+    {
+      "section": "cases",
+      "heading": null,
+      "body": "No court opinion on wrestling law in Alaska was found in one web search. The only lawsuit seen is the unnamed boxing claim described in the 1983 Attorney General's memorandum."
+    },
+    {
+      "section": "open_question",
+      "heading": "City law before statehood",
+      "body": "Did Anchorage, Fairbanks, Juneau, Ketchikan or Nome license or tax wrestling cards, above all from 1937 to 1959? City council records and local newspapers would answer it. The Juneau paper of September 1950 was read for one wrestling card and did not say. Its other years were searched by keyword only."
+    },
+    {
+      "section": "open_question",
+      "heading": "Federal ban and wrestling",
+      "body": "Did marshals or the district court ever treat a wrestling match as a pugilistic encounter \"by means of fists or otherwise\"? No ruling was found."
+    },
+    {
+      "section": "open_question",
+      "heading": "Enforcement on wrestling",
+      "body": "Did the commission license any wrestling card from 1960 to 1997, including the national tours of the 1980s? No licence record was found."
+    },
+    {
+      "section": "open_question",
+      "heading": "Commission rules before 1986",
+      "body": "The commissioner had rule-making power from 1959. No wrestling rule from 1959 to 1986 was found, and the audit reviewed only 1975 to 1983."
+    },
+    {
+      "section": "open_question",
+      "heading": "Attorney general opinions",
+      "body": "Two territorial report volumes were searched with no result. The state's published opinions after 1959 were not searched one by one."
+    }
+  ]
+}

@@ -1,0 +1,697 @@
+{
+  "state": "TN",
+  "title": "Tennessee: laws on pro wrestling, 1905 to 2016",
+  "first_year": 1905,
+  "last_year": 2016,
+  "researched_on": "2026-12-23",
+  "laws": [
+    {
+      "kind": "case",
+      "heading": "1905: State v. Hayes",
+      "short_name": "State v. Hayes",
+      "year_label": "1905",
+      "year_from": 1905,
+      "year_to": null,
+      "citation": "State v. Hayes, 116 Tenn. 40 (1905)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://static.case.law/tenn/116/cases/0040-01.json (primary; opinion read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "The Tennessee Supreme Court struck down chapter 82 of the Acts of 1905, a gambling act titled as dealing with races, because its text reached far beyond races. In passing the court said that \"A wrestling match, a boxing match, and a prize fight are forms of popular amusement upon which wagers are placed\" and that they are not races. The case did not regulate wrestling."
+    },
+    {
+      "kind": "city",
+      "heading": "1907: Memphis privilege tax on boxing and wrestling clubs",
+      "short_name": "Memphis privilege tax on boxing and wrestling clubs",
+      "year_label": "1907",
+      "year_from": 1907,
+      "year_to": null,
+      "citation": "City of Memphis, privilege tax ordinance passed December 19, 1907, Digest of 1909, § 366, item 6",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Tax: athletic clubs or associations \"exhibiting boxing or wrestling contests\" paid $300 a year.\n• The tax could not be taken out for less than twelve months.\n• Licence: carrying on a listed business without the licence was a misdemeanor, with a fine of $1 to $50 for each offence and each day a separate offence (§ 370).\n• The ordinance taxed the clubs. No rules on the conduct of matches were found in it.",
+      "source_text": "https://archive.org/download/digestoflawsordi1909memp/digestoflawsordi1909memp_djvu.txt (primary; Digest of the Laws, Ordinances and Contracts of the City of Memphis, 1909, privilege tax ordinance §§ 366 to 370 read)",
+      "status": "verified",
+      "status_note": "The digest prints the ordinance as in force to June 30, 1909. Its footnote dates the ordinance to December 19, 1907, except as otherwise noted.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1909: Prize fighting and brutal sports ban",
+      "short_name": "Prize fighting and brutal sports ban",
+      "year_label": "1909",
+      "year_from": 1909,
+      "year_to": null,
+      "citation": "Acts 1909, ch. 155; Code 1932, §§ 11039 to 11042",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Offence: engaging in prize fighting or sparring, with or without gloves, or in \"other brutal sports or exhibitions\" where bruising, maiming or other serious bodily injury may result.\n• Exempt: football, baseball and other sports not like prize fighting or boxing.\n• Exempt: scientific boxing exhibitions by chartered athletic or gymnasium clubs with a bona fide membership, on set conditions.\n• Wrestling: not named in the text read.",
+      "source_text": "https://archive.org/download/surveyofboxingla00duff/surveyofboxingla00duff_djvu.txt (secondary; 1947 thesis quoting § 11039 of Williams' Annotated Code of Tennessee, 1934)\nhttps://archive.org/download/gov.tn.tca/release72.2020.09.01/gov.tn.tca.title.68.html (official code; history note to § 68-115-101 read)\nhttps://archive.org/download/gov.tn.tca/release72.2020.09.01/gov.tn.ag.opinions.1977-2000.odt (Op. 88-70 quoting the later version, § 39-6-1303)",
+      "status": "verified_in_part",
+      "status_note": "The text of § 11039 and the citation of §§ 11040 to 11042 to Acts 1909, ch. 155, §§ 2 to 4 are verified. That § 11039 is section 1 of the same act is inferred from the numbering. The session law was not read.",
+      "disagreement": null,
+      "repeal_text": "The club boxing sections, later T.C.A. §§ 68-115-101 to 68-115-103, were repealed by Acts 2008, ch. 1149, § 2, effective July 1, 2008. The prize fighting offence was carried forward and is now T.C.A. § 39-17-1101.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1929: Shelby County private act",
+      "short_name": "Shelby County private act",
+      "year_label": "1929",
+      "year_from": 1929,
+      "year_to": null,
+      "citation": "Private Acts 1929, ch. 875",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Created a county athletic commission for Shelby County (Memphis) to control and regulate professional athletics in the county.\n• The Tennessee Supreme Court traced the state commission's licensing section to a 1929 private act for Shelby County. That this is chapter 875 is inferred from the year, county and subject.\n• Wrestling: the summary read does not name it. Whether the act did was not found.",
+      "source_text": "https://static.case.law/sw2d/633/cases/0307-01.json (primary; Bob Arum Enterprises v. Tennessee Athletic Commission, 1982 opinion citing the act)\nhttps://www.ctas.tennessee.edu/private-acts/administration-historical-notes-43 (secondary; County Technical Assistance Service summary of chapter 875)",
+      "status": "verified_in_part",
+      "status_note": "The chapter number and purpose come from a University of Tennessee summary. The year and the Shelby County reach are also in the 1982 opinion. The text of the act was not read.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1935: Tennessee Athletic Commission act",
+      "short_name": "Tennessee Athletic Commission act",
+      "year_label": "1935",
+      "year_from": 1935,
+      "year_to": null,
+      "citation": "Public Acts 1935, ch. 130; codified as T.C.A. § 66-101 et seq., later § 62-2805",
+      "title_text": null,
+      "effective_text": "Passed and signed by Governor Hill McAlister on April 19, 1935, according to Crowbar Press.",
+      "provisions": "• Commission: created the Tennessee Athletic Commission.\n• Licence: an annual fee of $25, in lieu of all other state, county or municipal taxes.\n• Scope by 1980: \"sole direction, management, control and jurisdiction\" over all boxing, sparring and wrestling matches or exhibitions. The 1935 wording on this point was not read.\n• Sponsors: the publisher of a history of the commission says the bill was designed to give veterans' groups such as the American Legion control of boxing and wrestling shows, and that the groups turned to promoters to run them.",
+      "source_text": "https://static.case.law/sw2d/633/cases/0307-01.json (primary; opinion and appendix)\nhttps://crowbarpress.com/cbp-books/67-tac.html (secondary; publisher's summary of Dills and Teal)\nhttps://archive.org/download/micro_IA40706906_0205/micro_IA40706906_0205_djvu.txt (primary; commission created in 1935)",
+      "status": "verified_in_part",
+      "status_note": "The chapter, the creation of the commission and the $25 licence are verified from the 1982 opinion. The signing date and the veterans' sponsorship purpose rest on one secondary source. The session law was not read.",
+      "disagreement": null,
+      "repeal_text": "Ended June 30, 1980 by Public Acts 1979, ch. 28.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1947: Knox County amusement tax",
+      "short_name": "Knox County amusement tax",
+      "year_label": "1947",
+      "year_from": 1947,
+      "year_to": null,
+      "citation": "Private Acts 1947, ch. 776, amended by Private Acts 1957, ch. 413 and Private Acts 1976, ch. 286",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Tax: one cent for each twenty cents, or major fraction, of the price of admission to a place of amusement in Knox County.\n• Wrestling: the definition of admission names \"wrestling matches, prize fights\".\n• Proceeds: paid to the municipality where the event was held, or to the county outside a municipality.\n• Exempt: admissions whose whole proceeds went to religious, educational or charitable bodies, on conditions.",
+      "source_text": "https://archive.org/download/gov.tn.tca/release72.2020.09.01/gov.tn.ag.opinions.1977-2000.odt (primary; Op. 81-376, June 16, 1981, quoting §§ 1 and 3)\nhttps://static.case.law/tenn/186/cases/0114-01.json (primary; Knoxtenn Theatres v. Dance, 186 Tenn. 114)",
+      "status": "verified",
+      "status_note": "Verified from two official opinions. The private act itself was not read.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1949: Amusement tax for one population class",
+      "short_name": "Amusement tax for one population class",
+      "year_label": "1949",
+      "year_from": 1949,
+      "year_to": null,
+      "citation": "Private Acts 1949, ch. 596",
+      "title_text": null,
+      "effective_text": "Passed April 5, 1949. No tax was due until April 1, 1949, as printed.",
+      "provisions": "• Reach: counties with a 1940 population of 34,000 to 35,000. The county was not identified.\n• Tax: one cent for each twenty cents, or major fraction, of the admission price. No tax on admissions under eleven cents.\n• Wrestling: the definition of places of amusement names wrestling matches and prize fights.\n• Exempt: events whose whole proceeds went to groups such as veterans' organizations, with no share to a promoter.\n• Penalties: a fine of $25 to $1,000 for failing to collect or pay the tax, higher for later offences.",
+      "source_text": "https://www.ctas.tennessee.edu/private-acts/private-acts-1949-chapter-596 (primary text as printed by the County Technical Assistance Service; full act read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1955: Gross receipts tax added",
+      "short_name": "Gross receipts tax added",
+      "year_label": "1955",
+      "year_from": 1955,
+      "year_to": null,
+      "citation": "1955 act amending T.C.A. § 66-105, chapter number not found",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Tax: 2 percent of the gross receipts of boxing, sparring and wrestling matches, collected by the athletic commission.",
+      "source_text": "https://static.case.law/sw2d/633/cases/0307-01.json (primary; opinion)\nhttps://archive.org/download/micro_IA40706906_0205/micro_IA40706906_0205_djvu.txt (primary; department report dating the commission's gross receipts tax to 1955)",
+      "status": "verified",
+      "status_note": "The year and the rate come from the 1982 opinion. The report confirms the year and that wrestling was taxed. The session law was not read.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1957: Gross receipts tax raised to 4 percent",
+      "short_name": "Gross receipts tax raised to 4 percent",
+      "year_label": "1957",
+      "year_from": 1957,
+      "year_to": null,
+      "citation": "1957 act amending T.C.A. § 66-105, chapter number not found",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Tax: raised from 2 to 4 percent of gross receipts.\n• By 1980 the money paid to a match's sponsor was exempt from the tax.",
+      "source_text": "https://static.case.law/sw2d/633/cases/0307-01.json (primary; opinion and appendix)",
+      "status": "verified_in_part",
+      "status_note": "The year and rate come from the opinion, and the 4 percent rate from the code section it prints. The chapter number and the date of the sponsor exemption were not found.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1977: Licensing revised",
+      "short_name": "Licensing revised",
+      "year_label": "1977",
+      "year_from": 1977,
+      "year_to": null,
+      "citation": "1977 act amending T.C.A. §§ 66-104 and 66-105, chapter number not found",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Licence: $25 a year for each city a promoter worked, or $500 a year for the whole state. A single match could be licensed for $10.\n• Permit: each event needed its own permit, applied for at least one week ahead, for $1.\n• Annual licences: up to $25 each for boxers, wrestlers, referees, judges, matchmakers, promoters, managers, trainers, seconds, directors and timekeepers.\n• Officials: the commission could appoint referees and inspectors.\n• Rules: made after a public hearing, with 20 days' mailed notice to licensees.\n• Tax: 4 percent of gross receipts of every boxing, sparring or wrestling match, not counting money paid to the sponsor.",
+      "source_text": "https://static.case.law/sw2d/633/cases/0307-01.json (primary; opinion, with the full text of § 62-2805 in the appendix)\nhttps://archive.org/download/gov.tn.tca/release72.2020.09.01/gov.tn.ag.opinions.1977-2000.odt (primary; Op. 77-224, July 12, 1977, on the commission's per diem)",
+      "status": "verified_in_part",
+      "status_note": "The provisions are the text of the section as it stood in 1980 and are verified. The opinion says 1977 brought in the statewide and city licences. Which other provisions date from 1977 was not established.",
+      "disagreement": "The opinion's appendix gives the repeal date as June 20, 1980 in one sentence and June 30, 1980 in two others. The department reports and Op. 79-336 give June 30, 1980.",
+      "repeal_text": "Repealed effective June 30, 1980.",
+      "body": null
+    },
+    {
+      "kind": "opinion",
+      "heading": "1977: Commission per diem",
+      "short_name": "Commission per diem",
+      "year_label": "1977",
+      "year_from": 1977,
+      "year_to": null,
+      "citation": "Op. Tenn. Att'y Gen. 77-224 (July 12, 1977), 1977 Tenn. AG LEXIS 248",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://archive.org/download/gov.tn.tca/release72.2020.09.01/gov.tn.ag.opinions.1977-2000.odt (primary)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "A 1977 amendment to T.C.A. § 66-104 contained conflicting clauses on the pay of athletic commission members. The opinion applied the last clause: $50 a day, with a yearly ceiling of $2,000 for each member."
+    },
+    {
+      "kind": "opinion",
+      "heading": "1978: Commission membership and terms",
+      "short_name": "Commission membership and terms",
+      "year_label": "1978",
+      "year_from": 1978,
+      "year_to": null,
+      "citation": "Op. Tenn. Att'y Gen. 78-143 (March 27, 1978) and 78-214 (May 16, 1978)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://archive.org/download/gov.tn.tca/release72.2020.09.01/gov.tn.ag.opinions.1977-2000.odt (primary)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "The commission had a chairman and four associate commissioners appointed by the governor for six-year terms, with terms expiring at two-year intervals (T.C.A. § 66-102). The first opinion approved an uneven split of the five terms. The second said a new appointee filled only the rest of an unexpired term."
+    },
+    {
+      "kind": "law",
+      "heading": "1979: Athletic commission ended by sunset act",
+      "short_name": "Athletic commission ended by sunset act",
+      "year_label": "1979",
+      "year_from": 1979,
+      "year_to": null,
+      "citation": "Public Acts 1979, ch. 28",
+      "title_text": null,
+      "effective_text": "Commission ended June 30, 1980.",
+      "provisions": "• Abolished the Tennessee Athletic Commission, effective June 30, 1980.\n• Licences for wrestlers and promoters ended with it.\n• Tax: § 7 kept a gross receipts tax on professional boxing, sparring and wrestling matches, later T.C.A. § 67-4-730.\n• Reason given by the department: the commission's work was found responsive only to the industry and not needed for public health and safety.",
+      "source_text": "https://archive.org/download/gov.tn.tca/release72.2020.09.01/gov.tn.ag.opinions.1977-2000.odt (primary; Op. 79-336, July 30, 1979)\nhttps://archive.org/download/gov.tn.tca/release72.2020.09.01/gov.tn.tca.title.67.html (official code; note to § 67-4-730)\nhttps://archive.org/download/micro_IA40706906_0205/micro_IA40706906_0205_djvu.txt (primary; page 99)",
+      "status": "verified",
+      "status_note": "The session law was not read.",
+      "disagreement": null,
+      "repeal_text": "The tax section was repealed by Acts 1984, ch. 974, § 9.",
+      "body": null
+    },
+    {
+      "kind": "opinion",
+      "heading": "1979: Licences in the commission's last year",
+      "short_name": "Licences in the commission's last year",
+      "year_label": "1979",
+      "year_from": 1979,
+      "year_to": null,
+      "citation": "Op. Tenn. Att'y Gen. 79-336 (July 30, 1979), 1979 Tenn. AG LEXIS 213",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://archive.org/download/gov.tn.tca/release72.2020.09.01/gov.tn.ag.opinions.1977-2000.odt (primary)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "The opinion said the athletic commission was abolished effective June 30, 1980 by chapter 28 of the Public Acts of 1979, so licences could be prorated for less than a year. After that date licences would no longer be required, and any needed regulation would fall to the Departments of Insurance and Revenue. It noted that section 7(c) of the act might allow promoters to be registered by regulation."
+    },
+    {
+      "kind": "law",
+      "heading": "1980: Boxing regulated without wrestling",
+      "short_name": "Boxing regulated without wrestling",
+      "year_label": "1980",
+      "year_from": 1980,
+      "year_to": null,
+      "citation": "Acts 1980, ch. 727, §§ 2 to 11; Acts 1980, ch. 777, § 1",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Chapter 727 put professional matches under T.C.A. §§ 53-6851 to 53-6860.\n• The Director of Regulatory Boards, Department of Insurance, regulated boxing.\n• Wrestling: the department's report for 1981 says \"Wrestling is not regulated.\"\n• Tax: chapter 777 amended the gross receipts tax on boxing, sparring and wrestling matches, which stayed in force until 1984.",
+      "source_text": "https://archive.org/download/gov.tn.tca/release72.2020.09.01/gov.tn.tca.title.68.html (official code; note to § 68-115-201)\nhttps://archive.org/download/gov.tn.tca/release72.2020.09.01/gov.tn.tca.title.67.html (official code; note to § 67-4-730)\nhttps://archive.org/download/micro_IA40706913_0321/micro_IA40706913_0321_djvu.txt (primary; Department of Insurance report, business of 1981 and 1982, Boxing and Racing)",
+      "status": "verified_in_part",
+      "status_note": "The chapters, code sections and the end of wrestling regulation are verified. The session laws were not read, so what chapter 777 changed is not known. That the tax stayed in force to 1984 is read from the note on its repeal.",
+      "disagreement": "The code note places the 1980 act at §§ 53-6851 to 53-6860. The appendix to the 1982 Bob Arum opinion says boxing was governed from June 30, 1980 by §§ 53-6801 to 53-6803, which the code note gives as the older club boxing sections.",
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "case",
+      "heading": "1982: Bob Arum Enterprises v. Tennessee Athletic Commission",
+      "short_name": "Bob Arum Enterprises v. Tennessee Athletic Commission",
+      "year_label": "1982",
+      "year_from": 1982,
+      "year_to": null,
+      "citation": "Bob Arum Enterprises, Inc. v. Tennessee Athletic Commission, 633 S.W.2d 307 (Tenn. 1982)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://static.case.law/sw2d/633/cases/0307-01.json (primary; full opinion read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "A boxing promoter who had paid the $500 statewide licence sued to recover $21,105.80 in gross receipts tax on a heavyweight title fight in Knoxville. The promoter argued that the licence was in lieu of all other taxes. The Tennessee Supreme Court held that the licence fee and the 4 percent tax were separate and that the tax applied to every match. The opinion traces the statute from 1929 and prints the section that also governed wrestling."
+    },
+    {
+      "kind": "law",
+      "heading": "1984: Wrestling promoters registered and taxed",
+      "short_name": "Wrestling promoters registered and taxed",
+      "year_label": "1984",
+      "year_from": 1984,
+      "year_to": null,
+      "citation": "Public Acts 1984, ch. 974; T.C.A. § 68-50-201 et seq.",
+      "title_text": null,
+      "effective_text": "July 1, 1984 (department report).",
+      "provisions": "• Registration: the Commissioner of Commerce and Insurance registered wrestling promoters.\n• Tax: 4 percent of the gross receipts of professional boxing, sparring and wrestling matches (§ 68-50-211).\n• Sponsor: each match had to be \"sponsored by a patriotic organization chartered by authority of a special act of Congress of the United States.\"\n• Money paid to the sponsor was exempt from the tax.\n• Activity: 31 wrestling promoters were registered in the year ending June 30, 1986, and $68,347.20 in gross receipts tax was collected from all events.",
+      "source_text": "https://archive.org/download/gov.tn.tca/release72.2020.09.01/gov.tn.ag.opinions.1977-2000.odt (primary; Op. 84-334, December 13, 1984, quoting § 6)\nhttps://archive.org/download/micro_IA40706929_0292/micro_IA40706929_0292_djvu.txt (primary; Department of Commerce and Insurance report, business of 1986, Boxing and Racing)\nhttps://archive.org/download/gov.tn.tca/release72.2020.09.01/gov.tn.tca.title.67.html (official code; note to § 67-4-730)",
+      "status": "verified",
+      "status_note": "The session law was not read. The provisions come from the opinion and the department report.",
+      "disagreement": null,
+      "repeal_text": "The part was repealed by Acts 2008, ch. 1149, § 2, effective July 1, 2008.",
+      "body": null
+    },
+    {
+      "kind": "opinion",
+      "heading": "1984: Patriotic sponsor requirement upheld",
+      "short_name": "Patriotic sponsor requirement upheld",
+      "year_label": "1984",
+      "year_from": 1984,
+      "year_to": null,
+      "citation": "Op. Tenn. Att'y Gen. 84-334 (December 13, 1984), 1984 Tenn. AG LEXIS 10",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://archive.org/download/gov.tn.tca/release72.2020.09.01/gov.tn.ag.opinions.1977-2000.odt (primary)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "The opinion found T.C.A. § 68-50-211 constitutional. The section required professional boxing and wrestling events to have a federally chartered patriotic organization as sponsor and exempted the sponsor's money from the 4 percent tax. The opinion called this \"an unusual arrangement\" but found a rational basis for it."
+    },
+    {
+      "kind": "opinion",
+      "heading": "1988: Toughman contests",
+      "short_name": "Toughman contests",
+      "year_label": "1988",
+      "year_from": 1988,
+      "year_to": null,
+      "citation": "Op. Tenn. Att'y Gen. 88-70 (March 25, 1988), 1988 Tenn. AG LEXIS 64",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://archive.org/download/gov.tn.tca/release72.2020.09.01/gov.tn.ag.opinions.1977-2000.odt (primary)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "The opinion found toughman contests unlawful. It quotes the definition in § 68-50-201(b)(3) of a \"professional boxing, sparring, or wrestling match or exhibition\", which turned on contestants being paid and spectators being charged. The ban it quotes in subsection (a) on matches outside the act names only professional boxing or sparring, not wrestling."
+    },
+    {
+      "kind": "law",
+      "heading": "2008: Wrestling exempted from the new commission",
+      "short_name": "Wrestling exempted from the new commission",
+      "year_label": "2008",
+      "year_from": 2008,
+      "year_to": null,
+      "citation": "Acts 2008, ch. 1149; T.C.A. § 68-115-302",
+      "title_text": null,
+      "effective_text": "July 1, 2008.",
+      "provisions": "• Created a new Tennessee athletic commission for boxing and other unarmed combat.\n• Repealed the earlier part on professional matches.\n• Wrestling: the chapter does not apply to amateur wrestling, \"any professional wrestling contest or any form of wrestling for entertainment purposes.\"",
+      "source_text": "https://archive.org/download/tenn12a00unse/tenn12a00unse_djvu.txt (official code, Tennessee Code Annotated vol. 12A, 2013; § 68-115-302 and history note, page 145)\nhttps://archive.org/download/gov.tn.tca/release72.2020.09.01/gov.tn.tca.title.68.html (official code; repeal notes)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Repealed and reenacted by Acts 2015, ch. 351, effective January 1, 2016.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "2015: Wrestling exemption reenacted",
+      "short_name": "Wrestling exemption reenacted",
+      "year_label": "2015",
+      "year_from": 2015,
+      "year_to": null,
+      "citation": "Acts 2015, ch. 351; T.C.A. § 68-115-302",
+      "title_text": null,
+      "effective_text": "January 1, 2016.",
+      "provisions": "• Reenacted the athletic commission chapter as the Tennessee Athletic Commission Act of 2016.\n• Wrestling: professional wrestling and any form of wrestling for entertainment stayed outside the chapter.",
+      "source_text": "https://archive.org/download/gov.tn.tca/release72.2020.09.01/gov.tn.tca.title.68.html (official code; §§ 68-115-101 and 68-115-302 read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    }
+  ],
+  "regulators": [
+    {
+      "body": "Shelby County athletic commission",
+      "years_text": "1929 to an unknown date",
+      "from_year": 1929,
+      "to_year": null,
+      "parent_agency": "Shelby County",
+      "reach": "Professional athletics in Shelby County. Whether this covered wrestling was not confirmed.",
+      "source_text": "https://www.ctas.tennessee.edu/private-acts/administration-historical-notes-43"
+    },
+    {
+      "body": "Tennessee Athletic Commission",
+      "years_text": "1935 to June 30, 1980",
+      "from_year": 1935,
+      "to_year": 1980,
+      "parent_agency": "Department of Insurance, Division of Regulatory Boards, in the 1979 report",
+      "reach": "Boxing, sparring and wrestling statewide. Auto race track licensing from 1968.",
+      "source_text": "https://archive.org/download/micro_IA40706906_0205/micro_IA40706906_0205_djvu.txt\nhttps://static.case.law/sw2d/633/cases/0307-01.json\nhttps://archive.org/download/gov.tn.tca/release72.2020.09.01/gov.tn.ag.opinions.1977-2000.odt"
+    },
+    {
+      "body": "Director of Regulatory Boards, Department of Insurance",
+      "years_text": "1980 to 1984",
+      "from_year": 1980,
+      "to_year": 1984,
+      "parent_agency": "Department of Insurance",
+      "reach": "Boxing only. Wrestling was not regulated, though its gross receipts stayed taxable.",
+      "source_text": "https://archive.org/download/micro_IA40706913_0321/micro_IA40706913_0321_djvu.txt\nhttps://archive.org/download/gov.tn.tca/release72.2020.09.01/gov.tn.tca.title.67.html"
+    },
+    {
+      "body": "Commissioner of Commerce and Insurance",
+      "years_text": "July 1, 1984 to 2008",
+      "from_year": 1984,
+      "to_year": 2008,
+      "parent_agency": "Department of Commerce and Insurance",
+      "reach": "Registered wrestling promoters and collected the 4 percent tax on boxing, sparring and wrestling. Boxing was regulated more closely. Whether the wrestling duties lasted until 2008 was not established.",
+      "source_text": "https://archive.org/download/micro_IA40706929_0292/micro_IA40706929_0292_djvu.txt\nhttps://archive.org/download/gov.tn.tca/release72.2020.09.01/gov.tn.tca.title.68.html"
+    },
+    {
+      "body": "Tennessee Athletic Commission (new body)",
+      "years_text": "July 1, 2008 on",
+      "from_year": 2008,
+      "to_year": null,
+      "parent_agency": null,
+      "reach": "Boxing and other unarmed combat. Professional wrestling is exempt.",
+      "source_text": "https://archive.org/download/gov.tn.tca/release72.2020.09.01/gov.tn.tca.title.68.html\nhttps://archive.org/download/tenn12a00unse/tenn12a00unse_djvu.txt"
+    }
+  ],
+  "sources": [
+    {
+      "ref": "https://static.case.law/sw2d/633/cases/0307-01.json",
+      "description": "Tennessee Supreme Court, 1982. History of the athletic commission statute and the full text of § 62-2805.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Court opinions"
+    },
+    {
+      "ref": "https://static.case.law/tenn/186/cases/0114-01.json",
+      "description": "186 Tenn. 114. Knoxtenn Theatres v. Dance, 1948, on the Knox County amusement tax.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Court opinions"
+    },
+    {
+      "ref": "https://static.case.law/tenn/116/cases/0040-01.json",
+      "description": "116 Tenn. 40. State v. Hayes, 1905.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Court opinions"
+    },
+    {
+      "ref": "https://static.case.law/tenn/193/cases/0303-01.json",
+      "description": "193 Tenn. 303. Casone v. State, 1952, a boxing bribery case that describes an athletic commission inquiry into fixed bouts in Memphis in November 1950.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Court opinions"
+    },
+    {
+      "ref": "https://archive.org/download/gov.tn.tca/release72.2020.09.01/gov.tn.ag.opinions.1977-2000.odt",
+      "description": "Tennessee attorney general opinions, 1977 to 2000, bulk text.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Attorney general opinions"
+    },
+    {
+      "ref": "https://archive.org/download/gov.tn.tca/release72.2020.09.01/gov.tn.tca.title.68.html",
+      "description": "Tennessee Code Annotated title 68, 2020. Chapter 115 and its history notes.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Code"
+    },
+    {
+      "ref": "https://archive.org/download/gov.tn.tca/release72.2020.09.01/gov.tn.tca.title.67.html",
+      "description": "Tennessee Code Annotated title 67, 2020. Note to § 67-4-730.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Code"
+    },
+    {
+      "ref": "https://archive.org/download/gov.tn.tca/release72.2020.09.01/gov.tn.tca.title.39.html",
+      "description": "Tennessee Code Annotated title 39, 2020. § 39-17-1101, prize fighting.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Code"
+    },
+    {
+      "ref": "https://archive.org/download/tenn12a00unse/tenn12a00unse_djvu.txt",
+      "description": "Tennessee Code Annotated vol. 12A, 2013. The 2008 athletic commission act.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Code"
+    },
+    {
+      "ref": "https://archive.org/download/digestoflawsordi1909memp/digestoflawsordi1909memp_djvu.txt",
+      "description": "Digest of the Laws, Ordinances and Contracts of the City of Memphis, 1909.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "City and county"
+    },
+    {
+      "ref": "https://www.ctas.tennessee.edu/private-acts/private-acts-1949-chapter-596",
+      "description": "Private Acts of 1949, chapter 596, full text.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "City and county"
+    },
+    {
+      "ref": "https://www.ctas.tennessee.edu/private-acts/administration-historical-notes-43",
+      "description": "University of Tennessee County Technical Assistance Service, historical notes on Shelby County private acts. Summary of Private Acts 1929, ch. 875.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "City and county"
+    },
+    {
+      "ref": "https://archive.org/download/micro_IA40706906_0205/micro_IA40706906_0205_djvu.txt",
+      "description": "Tennessee Department of Insurance annual report, business of 1979.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Agency reports"
+    },
+    {
+      "ref": "https://archive.org/download/micro_IA40706909_0461/micro_IA40706909_0461_djvu.txt",
+      "description": "Tennessee Department of Insurance annual report, business of 1980. Licence counts for the commission's last year.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Agency reports"
+    },
+    {
+      "ref": "https://archive.org/download/micro_IA40706913_0321/micro_IA40706913_0321_djvu.txt",
+      "description": "Tennessee Department of Insurance annual report, business of 1981 and 1982.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Agency reports"
+    },
+    {
+      "ref": "https://archive.org/download/micro_IA40706929_0292/micro_IA40706929_0292_djvu.txt",
+      "description": "Tennessee Department of Commerce and Insurance annual report, business of 1986.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Agency reports"
+    },
+    {
+      "ref": "https://archive.org/download/surveyofboxingla00duff/surveyofboxingla00duff_djvu.txt",
+      "description": "Duffy, A survey of boxing laws of the forty-eight states, thesis, 1947. Quotes the 1934 Tennessee code.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Secondary"
+    },
+    {
+      "ref": "https://archive.org/download/per_st-louis-post-dispatch_1936-03-25_88_202/per_st-louis-post-dispatch_1936-03-25_88_202_djvu.txt",
+      "description": "St. Louis Post-Dispatch, March 25, 1936. Associated Press report on the suspension of Dick Shikat.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Secondary"
+    },
+    {
+      "ref": "https://crowbarpress.com/cbp-books/67-tac.html",
+      "description": "Publisher's page for Dills and Teal, Pro Wrestling and the Tennessee Athletic Commission, Volume 1: 1935-1971.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Secondary"
+    },
+    {
+      "ref": "https://pro-wrestling-time-tunnel-show.castos.com/episodes/episode-71-1976-territory-review-tennessee-territory",
+      "description": "Pro Wrestling Time Tunnel, episode 71 transcript. Tim Dills on commission records of 1976.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Secondary"
+    },
+    {
+      "ref": "https://pro-wrestling-time-tunnel-show.castos.com/episodes/episode-75-1976-territory-review-tennessee-pt2-dory-funk-1966-and-randy-hales",
+      "description": "Pro Wrestling Time Tunnel, episode 75 transcript. Tim Dills on commission tax receipts and licences of 1976.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Secondary"
+    },
+    {
+      "ref": "https://www.mentalfloss.com/sports/pro-wrestler-who-fought-segregation-1950s-memphis",
+      "description": "Article on Sputnik Monroe and segregated seating at Ellis Auditorium, Memphis.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Secondary"
+    },
+    {
+      "ref": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-0780-05-01-.26",
+      "description": "Department of Commerce and Insurance professional boxing rules, chapter 0780-5-1. Most sections were searched. Wrestling appears only as a boxing foul, in rule .15.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Rules"
+    },
+    {
+      "ref": "https://sharetngov.tnsosfiles.com/sos/acts/100/pub/PUBC0713.htm",
+      "description": "Public Acts 1998, ch. 713. The Secretary of State's file site refused automated access.",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not read"
+    },
+    {
+      "ref": "https://law.justia.com/codes/tennessee/2010/title-39/chapter-17/part-11/39-17-1101/",
+      "description": "2010 code page. The site refused automated access.",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not read"
+    },
+    {
+      "ref": "Tennessee State Library and Archives, Tennessee Athletic Commission records, two microfilm reels, 1955 to 1980",
+      "description": "Commission minutes described by Crowbar Press. Not online.",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not read"
+    },
+    {
+      "ref": "Dills and Teal, Pro Wrestling and the Tennessee Athletic Commission, Volume 1: 1935-1971, Crowbar Press",
+      "description": "Book based on the commission's minutes and files. Only the publisher's page was read.",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not read"
+    }
+  ],
+  "notes": [
+    {
+      "section": "overview",
+      "heading": null,
+      "body": "Tennessee put boxing and wrestling under a state athletic commission in 1935 and kept them there until a sunset act ended the commission on June 30, 1980. Wrestling then went unregulated but taxed until July 1984, when promoters had to register and pay a 4 percent gross receipts tax. A 2008 act exempted professional wrestling. The session laws and the commission's own minutes could not be read, so most acts are known from court opinions, attorney general opinions, code notes and agency reports."
+    },
+    {
+      "section": "regulators",
+      "heading": "Licences in the last year",
+      "body": "The 1980 department report lists licences for the commission's last year: 18 sponsors, 85 promoters, 13 bookers, 128 wrestlers and 87 boxers. The department's reports say physical examinations were required for boxing exhibitions only."
+    },
+    {
+      "section": "regulators",
+      "heading": "Revenue",
+      "body": "Revenue from athletics was $110,904.40 against spending of $26,373.00 in the year ending June 30, 1980. Tim Dills, working from the commission's records, says it collected about $79,000 in tax in 1976. That figure is secondary and unverified."
+    },
+    {
+      "section": "regulators",
+      "heading": "Shikat suspension, 1936",
+      "body": "On March 24, 1936 the commission suspended Dick Shikat, a claimant to the world heavyweight title, for missing a match in Memphis. Commission officials said the suspension would hold in all 23 states affiliated with the National Wrestling Association. The commission's president was Tom T. Shea. Source: Associated Press in the St. Louis Post-Dispatch, March 25, 1936."
+    },
+    {
+      "section": "rules",
+      "heading": null,
+      "body": "No text of the commission's wrestling rules was found. Tim Dills says its records of 1976 treated a booker as a talent agent who had to show a pool of wrestlers, and that a promoter needed a sponsor. These points are secondary and unverified. The state's later professional boxing rules, first filed December 1, 1980, mention wrestling only as a boxing foul in the sections searched."
+    },
+    {
+      "section": "city",
+      "heading": null,
+      "body": "Memphis is the one city where an ordinance on wrestling was found, the 1907 privilege tax. Searches for Nashville, Knoxville and Chattanooga ordinances and city commissions found nothing. From 1935 the state licence was in lieu of other state, county and municipal taxes."
+    },
+    {
+      "section": "city",
+      "heading": "Race and seating",
+      "body": "No law, ordinance or commission rule on mixed-race bouts or segregated seating at wrestling was found. Accounts of Sputnik Monroe in Memphis describe Black fans being confined to the balcony at Ellis Auditorium in the 1950s, but the account read cites no ordinance or rule."
+    },
+    {
+      "section": "bills",
+      "heading": null,
+      "body": "No failed or vetoed bill on wrestling was found. Legislative journals were not searched."
+    },
+    {
+      "section": "open_question",
+      "heading": "1935 act",
+      "body": "The text of Public Acts 1935, ch. 130 was not found online. It would show the first wording on wrestling, sponsors and penalties."
+    },
+    {
+      "section": "open_question",
+      "heading": "1929 Shelby County act",
+      "body": "The text of Private Acts 1929, chapter 875 was not found. It would show whether the county commission's control of professional athletics covered wrestling, and what fees it charged. When the county commission ended was not found."
+    },
+    {
+      "section": "open_question",
+      "heading": "Was there a gap before 1955?",
+      "body": "Tim Dills says the commission \"came back into play in 1955\". A 1952 court opinion shows it investigating bouts held in Memphis in November 1950. Whether it lapsed between those dates was not established."
+    },
+    {
+      "section": "open_question",
+      "heading": "Amendments to the 1935 act",
+      "body": "Chapter numbers for the 1955, 1957 and 1977 amendments were not found, and other amendments between 1935 and 1980 may be missing."
+    },
+    {
+      "section": "open_question",
+      "heading": "Wrestling between 1984 and 2008",
+      "body": "The professional matches part was amended by Acts 1982, ch. 597; 1985, ch. 384; 1986, ch. 751; 1988, ch. 784; 1989, ch. 591; 1990, ch. 1026; 1998, ch. 713; and 2003, ch. 179. None was read. Any of them could have changed the registration, sponsor or tax rules for wrestling before the 2008 exemption. The 1985 act created an advisory board for boxing."
+    },
+    {
+      "section": "open_question",
+      "heading": "Commission rules",
+      "body": "No rule on age limits, women's bouts, Sunday shows, sham matches or television income was found for wrestling. The commission's minutes at the state archives are the likeliest source."
+    }
+  ]
+}
