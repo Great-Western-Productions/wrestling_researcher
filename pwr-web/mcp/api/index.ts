@@ -14,6 +14,13 @@ import {
   promotePending,
   resolvePendingTo,
 } from "@/lib/db-ops/pending-wrestlers";
+import {
+  addStateLawNote,
+  addStateLawSource,
+  addStateRegulator,
+  setStateCoverage,
+  upsertStateLaw,
+} from "@/lib/db-ops/state-laws";
 import { insertTerritory, upsertTerritoryByCagematch } from "@/lib/db-ops/territories";
 import {
   findDuplicateCandidates,
@@ -23,6 +30,7 @@ import {
   patchWrestlerFillBlanks,
 } from "@/lib/db-ops/wrestlers";
 import { fuzzy, normalizeName } from "@/lib/dedup";
+import { getStateLawDetail, listLaws, listStateCoverage } from "@/lib/queries/state-laws";
 
 type Db = PostgresJsDatabase<typeof schema>;
 // biome-ignore lint/suspicious/noExplicitAny: the registry below holds methods with unrelated parameter lists; `unknown[]` is checked contravariantly and rejects every one of them
@@ -47,6 +55,10 @@ async function recent(db: Db, table: string, limit = 20): Promise<unknown> {
     "wrestler_territory_runs",
     "reigns",
     "titles",
+    "state_laws",
+    "state_regulators",
+    "state_law_sources",
+    "state_law_notes",
   ]);
   if (!allowed.has(table)) throw new Error(`Table not on the audit-recent allowlist: ${table}`);
   const tableSql = sql.raw(`"${table}"`);
@@ -69,6 +81,15 @@ export const REGISTRY: Record<string, Method> = {
 
   "territories.add": (db, input) => insertTerritory(db, input),
   "territories.upsertByCagematch": (db, input) => upsertTerritoryByCagematch(db, input),
+
+  "laws.states": (db) => listStateCoverage(db),
+  "laws.find": (db, filters) => listLaws(db, filters ?? {}),
+  "laws.state": (db, slug: string) => getStateLawDetail(db, slug),
+  "laws.setCoverage": (db, input) => setStateCoverage(db, input),
+  "laws.upsert": (db, input) => upsertStateLaw(db, input),
+  "laws.addRegulator": (db, input) => addStateRegulator(db, input),
+  "laws.addSource": (db, input) => addStateLawSource(db, input),
+  "laws.addNote": (db, input) => addStateLawNote(db, input),
 
   "pendingWrestlers.list": (db, opts) => listPendingWrestlers(db, opts ?? {}),
   "pendingWrestlers.resolveTo": (db, pendingId: number, wrestlerId: number) =>

@@ -1304,3 +1304,154 @@ export const v_territory_year_markets = pgView("v_territory_year_markets", {
 }).as(
   sql`SELECT r.territory_id, t.name AS territory_name, g.year, r.market_id, m.name AS market_name, m.state, m.country, m.lat, m.lon, r.tier, r.confidence FROM territory_market_runs r JOIN territories t ON t.id = r.territory_id JOIN markets m ON m.id = r.market_id CROSS JOIN LATERAL generate_series(r.from_year, COALESCE(r.to_year, EXTRACT(YEAR FROM CURRENT_DATE)::integer)) AS g(year)`,
 );
+
+// --- State laws on pro wrestling (Kaneo WBK-404) ------------------------------
+// One row per state that has been researched, then the laws, regulators,
+// sources and notes found for it. `state` is the two-letter postal code, the
+// same form markets.state and territories.headquarters_state use.
+
+export const state_law_coverage = pgTable(
+  "state_law_coverage",
+  {
+    state: text().primaryKey(),
+    name: text().notNull(),
+    slug: text().notNull(),
+    title: text(),
+    first_year: integer(),
+    last_year: integer(),
+    researched_on: date(),
+    created_at: timestamp({ withTimezone: true }).default(sql`CURRENT_TIMESTAMP`).notNull(),
+    updated_at: timestamp({ withTimezone: true }),
+  },
+  (table) => [unique("state_law_coverage_slug_key").on(table.slug)],
+);
+
+// One act, rule, city ordinance, failed bill, court case or attorney general
+// opinion. `heading` is the entry's name as researched and, with state and
+// kind, its key. Text columns hold plain text, one paragraph or bullet a line.
+export const state_laws = pgTable(
+  "state_laws",
+  {
+    id: integer().primaryKey().generatedByDefaultAsIdentity(),
+    state: text().notNull(),
+    kind: text().notNull(),
+    position: integer().notNull(),
+    heading: text().notNull(),
+    year_label: text(),
+    year_from: integer(),
+    year_to: integer(),
+    short_name: text().notNull(),
+    citation: text(),
+    title_text: text(),
+    effective_text: text(),
+    provisions: text(),
+    source_text: text(),
+    status: text(),
+    status_note: text(),
+    disagreement: text(),
+    repeal_text: text(),
+    body: text(),
+    created_at: timestamp({ withTimezone: true }).default(sql`CURRENT_TIMESTAMP`).notNull(),
+    updated_at: timestamp({ withTimezone: true }),
+  },
+  (table) => [
+    foreignKey({
+      columns: [table.state],
+      foreignColumns: [state_law_coverage.state],
+      name: "state_laws_state_fk",
+    }).onDelete("cascade"),
+    unique("state_laws_state_kind_heading_key").on(table.state, table.kind, table.heading),
+    index("idx_state_laws_state_year").using("btree", table.state.asc(), table.year_from.asc()),
+    index("idx_state_laws_year").using("btree", table.year_from.asc()),
+    check(
+      "state_laws_kind_check",
+      sql`${table.kind} IN ('law', 'rule', 'city', 'bill', 'case', 'opinion')`,
+    ),
+    check(
+      "state_laws_status_check",
+      sql`${table.status} IS NULL OR ${table.status} IN ('verified', 'verified_in_part', 'unverified')`,
+    ),
+  ],
+);
+
+// One body with power over wrestling in a state, under one name for one span.
+// years_text is the span as researched; from_year and to_year are filled only
+// where it names them.
+export const state_regulators = pgTable(
+  "state_regulators",
+  {
+    id: integer().primaryKey().generatedByDefaultAsIdentity(),
+    state: text().notNull(),
+    position: integer().notNull(),
+    body: text().notNull(),
+    years_text: text(),
+    from_year: integer(),
+    to_year: integer(),
+    parent_agency: text(),
+    reach: text(),
+    source_text: text(),
+    created_at: timestamp({ withTimezone: true }).default(sql`CURRENT_TIMESTAMP`).notNull(),
+    updated_at: timestamp({ withTimezone: true }),
+  },
+  (table) => [
+    foreignKey({
+      columns: [table.state],
+      foreignColumns: [state_law_coverage.state],
+      name: "state_regulators_state_fk",
+    }).onDelete("cascade"),
+    index("idx_state_regulators_state").using("btree", table.state.asc(), table.position.asc()),
+  ],
+);
+
+// One source consulted for a state: a URL or a named work, what it is, its
+// class (primary or secondary) and the day it was read. group_label marks
+// sources that were looked for and not reached.
+export const state_law_sources = pgTable(
+  "state_law_sources",
+  {
+    id: integer().primaryKey().generatedByDefaultAsIdentity(),
+    state: text().notNull(),
+    position: integer().notNull(),
+    ref: text().notNull(),
+    description: text(),
+    source_class: text(),
+    read_on: text(),
+    group_label: text(),
+    created_at: timestamp({ withTimezone: true }).default(sql`CURRENT_TIMESTAMP`).notNull(),
+  },
+  (table) => [
+    foreignKey({
+      columns: [table.state],
+      foreignColumns: [state_law_coverage.state],
+      name: "state_law_sources_state_fk",
+    }).onDelete("cascade"),
+    index("idx_state_law_sources_state").using("btree", table.state.asc(), table.position.asc()),
+  ],
+);
+
+// Text about a state that is not one law: the overview, open questions, and
+// remarks on regulators, rules, cities, cases and sources.
+export const state_law_notes = pgTable(
+  "state_law_notes",
+  {
+    id: integer().primaryKey().generatedByDefaultAsIdentity(),
+    state: text().notNull(),
+    section: text().notNull(),
+    position: integer().notNull(),
+    heading: text(),
+    body: text().notNull(),
+    created_at: timestamp({ withTimezone: true }).default(sql`CURRENT_TIMESTAMP`).notNull(),
+  },
+  (table) => [
+    foreignKey({
+      columns: [table.state],
+      foreignColumns: [state_law_coverage.state],
+      name: "state_law_notes_state_fk",
+    }).onDelete("cascade"),
+    index("idx_state_law_notes_state").using("btree", table.state.asc(), table.position.asc()),
+    check(
+      "state_law_notes_section_check",
+      sql`${table.section} IN ('overview', 'regulators', 'laws', 'rules', 'city', 'bills', 'cases', 'open_question', 'sources')`,
+    ),
+  ],
+);

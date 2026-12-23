@@ -81,6 +81,7 @@ Counts from 2026-11-28.
 | Factions and tag teams | `factions`, `faction_members` | 412 |
 | Championships | `titles`, `title_aliases`, `reigns`, `reign_participants` | 2 titles (WWA), 131 reigns |
 | Sources | `research_sources`, `wrestler_book_citations` | 35 sources, 0 citations |
+| State laws on pro wrestling | `state_law_coverage`, `state_laws`, `state_regulators`, `state_law_sources`, `state_law_notes` | 17 states, 479 entries (2026-12-22) |
 | Substack history newsletters | `substack_publications`, `substack_posts`, `substack_post_sources` | 695 posts |
 
 ## What is missing
@@ -158,6 +159,30 @@ roster import was rolled back (`bibliography/rollback_wwa_ingestion.py`)
 because it added every wrestler seen on a show; the replacement
 (`seed_wwa_indy_curated.py`) took only the promotion's curated all-time roster
 and left the rest for explicit sign-off.
+
+## State laws
+
+State wrestling law lives in the database and shows on the site under Laws.
+Research a state by writing rows through the `laws` namespace of the MCP
+server (`list_api` gives the signatures). Do not write a Markdown file for a
+state; the 17 files in `research/state_laws/` are the record of the first
+load and take no new work.
+
+- One `laws.upsert` per act, commission rule, city ordinance, failed bill,
+  court case or attorney general opinion. `state`, `kind` and `heading` are
+  the key, and an upsert replaces the whole entry, so send every field.
+- `heading` for an act is `<year>: <short name>`, with `year_from` set, and
+  `year_to` where the entry covers a span.
+- `status` is `verified`, `verified_in_part` or `unverified`, by the Standard
+  above. A status with a limit goes in `status_note` in words: "verified for
+  the words quoted; the session law was not read".
+- `source_text` names the page read and its class (primary or secondary).
+  Every source read or looked for also gets a `laws.addSource` row.
+- A body with power over wrestling is one `laws.addRegulator` row per name
+  per span. Open questions and overview remarks are `laws.addNote` rows.
+- Text fields take plain text, one paragraph or bullet a line, a bullet line
+  starting with "• ". No Markdown marks.
+- `laws.setCoverage` records the years covered and the research date.
 
 ## Merging
 

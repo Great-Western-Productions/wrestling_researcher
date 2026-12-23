@@ -1,5 +1,11 @@
 # State laws on pro wrestling
 
+**These files are the record of the first load.** The 17 states here were
+loaded into the database by migration `0016_state_laws_data.sql` (Kaneo
+WBK-404) and show on the site under Laws. New research on any state is
+written to the database through the MCP `laws` namespace, as the
+`pwr-research` skill describes. Do not add or edit files here.
+
 One file per state. Each file lists the laws that governed professional
 wrestling in that state from the first statute through the territorial era
 (to about 1990), with the body that enforced them.
