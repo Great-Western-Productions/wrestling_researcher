@@ -1277,3 +1277,43 @@ code {
 .facts p {
   margin: 0.25rem 0;
 }
+
+/* ============================================================
+   STATE LAWS — status tags and long text columns
+   ============================================================ */
+.tag.law-verified {
+  background: var(--ink);
+  color: #fff;
+  border-color: var(--ink);
+}
+.tag.law-verified_in_part {
+  background: var(--paper-soft);
+  color: var(--ink);
+  border-color: var(--ink);
+}
+.tag.law-unverified {
+  background: var(--paper-warm);
+  color: var(--burgundy);
+  border-color: var(--burgundy);
+}
+.law-text p {
+  margin: 0 0 0.6rem;
+}
+.law-text ul {
+  margin: 0 0 0.6rem 1.2rem;
+  padding: 0;
+  list-style: disc outside;
+}
+.law-text li {
+  margin-bottom: 0.35rem;
+}
+.law-text li.sub {
+  margin-left: 1.2rem;
+  list-style-type: circle;
+}
+.law-text a {
+  word-break: break-all;
+}
+table.laws-table td {
+  vertical-align: top;
+}
