@@ -376,6 +376,12 @@ const SECTION_KIND: Record<string, { kind: LawKind; notes: NoteSection }> = {
   "Bills that failed": { kind: "bill", notes: "bills" },
 };
 
+/** True for a vetoed, defeated or unpassed measure, by its heading or its Effective line. */
+export function isFailedProposal(law: Pick<ParsedLaw, "heading" | "effective_text">): boolean {
+  if (/\b(vetoed|defeated|rejected|failed|did not pass)\b/i.test(law.heading)) return true;
+  return /^(never in force|none found in force)\b/i.test(law.effective_text ?? "");
+}
+
 function caseKind(name: string): LawKind | null {
   if (/attorney general|\bAGO\b|opinion|Att'y Gen|\bAG \d|OK AG/i.test(name)) return "opinion";
   if (/ v\. | ex rel\.? |^In re |prosecution/i.test(name)) return "case";
@@ -638,6 +644,12 @@ export function parseStateFile(state: string, text: string): ParsedState {
     }
 
     throw new Error(`${state}: unknown section "${section.name}"`);
+  }
+
+  // A proposal that never took effect is a failed bill wherever the file put
+  // it. Several states list vetoed and defeated measures under Laws.
+  for (const law of out.laws) {
+    if (law.kind === "law" && isFailedProposal(law)) law.kind = "bill";
   }
 
   const seen = new Set<string>();

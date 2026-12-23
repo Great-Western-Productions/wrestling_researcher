@@ -137,23 +137,39 @@ describe("the 17 researched states", () => {
     expect(states).toHaveLength(files.length);
   });
 
-  it("loads one entry for every heading under Laws, counted from the files themselves", () => {
+  it("loads one entry for every heading under Laws and Bills that failed, counted from the files", () => {
     for (const s of states) {
       const file = `${s.name.toLowerCase().replace(/ /g, "_")}.md`;
       let inLaws = false;
       let headings = 0;
       for (const line of fs.readFileSync(path.join(dir, file), "utf8").split("\n")) {
-        if (line.startsWith("## ")) inLaws = line === "## Laws";
+        if (line.startsWith("## ")) inLaws = line === "## Laws" || line === "## Bills that failed";
         else if (inLaws && line.startsWith("### ")) headings++;
       }
-      expect(s.laws.filter((l) => l.kind === "law").length, s.name).toBe(headings);
+      expect(s.laws.filter((l) => l.kind === "law" || l.kind === "bill").length, s.name).toBe(
+        headings,
+      );
     }
+  });
+
+  it("files a vetoed, defeated or unpassed measure as a failed bill, wherever it sits", () => {
+    const kindOf = (state: string, heading: string) =>
+      states.find((s) => s.state === state)?.laws.find((l) => l.heading === heading)?.kind;
+    expect(kindOf("NE", "1939 and 1941: failed transfer bills")).toBe("bill");
+    expect(kindOf("NE", "1959: L.B. 687, vetoed return to the Department of Health")).toBe("bill");
+    expect(kindOf("AZ", "1912: Senate Bill 40, vetoed")).toBe("bill");
+    expect(kindOf("UT", "1988: bill to put wrestling under the commission")).toBe("bill");
+    expect(kindOf("WY", "1986 and 1988: repeal bills (failed)")).toBe("bill");
+    // Enacted, with two sections vetoed: still a law.
+    expect(kindOf("WA", "1981: State Boxing Commission and the wrestling veto")).toBe("law");
+    expect(kindOf("KS", "1921: boxing amendment (the Hasty bill)")).toBe("law");
   });
 
   it("gives every law a status and leaves no Markdown marks in any text", () => {
     for (const s of states) {
       for (const l of s.laws) {
-        if (l.kind === "law") expect(l.status, `${s.name}: ${l.heading}`).not.toBeNull();
+        if (l.kind === "law" || l.kind === "bill")
+          expect(l.status, `${s.name}: ${l.heading}`).not.toBeNull();
         for (const v of Object.values(l)) {
           if (typeof v === "string") expect(v, `${s.name}: ${l.heading}`).not.toMatch(/\*\*|^- /m);
         }
