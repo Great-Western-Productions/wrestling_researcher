@@ -1302,6 +1302,10 @@ code {
 .law-text ul {
   margin: 0 0 0.6rem 1.2rem;
   padding: 0;
+  list-style: disc outside;
+}
+.law-text li {
+  margin-bottom: 0.35rem;
 }
 .law-text li.sub {
   margin-left: 1.2rem;
