@@ -120,6 +120,13 @@
       "when": 1797120000000,
       "tag": "0016_state_laws_data",
       "breakpoints": true
+    },
+    {
+      "idx": 17,
+      "version": "7",
+      "when": 1797206400000,
+      "tag": "0017_state_laws_remaining",
+      "breakpoints": true
     }
   ]
 }

@@ -1,0 +1,828 @@
+{
+  "state": "HI",
+  "title": "Hawaii: laws on pro wrestling, 1851 to 1997",
+  "first_year": 1851,
+  "last_year": 1997,
+  "researched_on": "2026-12-23",
+  "laws": [
+    {
+      "kind": "law",
+      "heading": "1851: Public shows licensing act",
+      "short_name": "Public shows licensing act",
+      "year_label": "1851",
+      "year_from": 1851,
+      "year_to": null,
+      "citation": "Laws of 1851, p. 27",
+      "title_text": "To provide for the licensing of public shows.",
+      "effective_text": "Tenth day after publication in the Elele and Polynesian newspapers.",
+      "provisions": "• Licence: the minister of the interior could license all public shows and \"other exhibitions of any description\" with paid admission, on terms the minister set.\n• Policing: the chief of police of the town or district could regulate the show to keep order.\n• Penalty: a fine of up to $500 for promoting, advertising or assisting an unlicensed show.\n• Wrestling: not named.",
+      "source_text": "https://archive.org/download/hawaii-session-laws/1851-regular_djvu.txt (primary; act at p. 27 read in full)",
+      "status": "verified",
+      "status_note": "Wrestling is not named. That a paid wrestling card counted as a public show or exhibition is a reading of the wording; no ruling or licence record was found.",
+      "disagreement": null,
+      "repeal_text": "Carried into the Civil Code as sections 96 to 100, amended in 1864 and 1870, and replaced by the licensing act of 1896.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1870: Public show fee set at $5 a performance",
+      "short_name": "Public show fee set at $5 a performance",
+      "year_label": "1870",
+      "year_from": 1870,
+      "year_to": null,
+      "citation": "Laws of 1870, ch. 19, amending Civil Code sec. 96",
+      "title_text": "To amend Section 96, and to repeal Section 99, Civil Code.",
+      "effective_text": null,
+      "provisions": "• Licence: the minister of the interior could license any theatre, circus, hula, public show or other exhibition, not immoral, with paid admission, for up to one year.\n• Fee: not less than $5 a performance, or not less than $10 a week for a series.\n• Penalty: up to $100 or three months at hard labor, under the 1864 amendment to section 98.\n• Wrestling: not named.",
+      "source_text": "https://archive.org/download/hawaii-session-laws/1870-regular_djvu.txt (primary; ch. 19 read in full)\nhttps://archive.org/download/hawaii-session-laws/1864-65-regular_djvu.txt (primary; act of December 30, 1864 read)",
+      "status": "verified",
+      "status_note": "Wrestling is not named. That a paid wrestling card counted as a public show or exhibition is a reading of the wording; no ruling or licence record was found.",
+      "disagreement": null,
+      "repeal_text": "Listed for repeal in the licensing act of 1896.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1886: Sunday law",
+      "short_name": "Sunday law",
+      "year_label": "1886",
+      "year_from": 1886,
+      "year_to": null,
+      "citation": "Laws of 1886, act approved October 15, 1886; Penal Laws 1897, sec. 318",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Sunday: \"All public amusements, sports, shows and games on Sunday are hereby forbidden\".\n• Private recreation: lawful on Sunday only if it did not disturb the community's quiet.\n• Penalty: a fine of up to $50 or up to 30 days in prison.\n• Wrestling: not named. The ban on public sports and shows covered every kind.",
+      "source_text": "https://archive.org/download/hawaii-session-laws/1886-regular_djvu.txt (primary; sections 1 to 3 read, pp. 102 to 103)\nhttps://archive.org/download/hawaii-session-laws/1897-penal-code_djvu.txt (primary; sec. 318 read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Loosened by Act 15 of 1905. The Sunday chapter was repealed in 1949.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1896: Affray and prize-fight act",
+      "short_name": "Affray and prize-fight act",
+      "year_label": "1896",
+      "year_from": 1896,
+      "year_to": null,
+      "citation": "Laws of 1896, Act 26, approved May 12, 1896; Penal Laws 1897, sec. 312",
+      "title_text": "Relating to affrays and repealing Chapter XXXII of the Penal Code relative thereto.",
+      "effective_text": null,
+      "provisions": "• Offence: an affray was \"the fighting of two or more persons in a public place\" and included \"any prize fight or other premeditated contention, where no weapons are used\".\n• Who was liable: anyone taking part, encouraging or promoting, and any willing spectator at a prize fight or other premeditated contention.\n• Penalty: a fine of up to $500 or up to six months at hard labor.\n• Wrestling: not named. Whether a wrestling match was a premeditated contention was not settled in anything read.",
+      "source_text": "https://archive.org/download/hawaii-session-laws/1896-regular_djvu.txt (primary; Act 26 read in full, pp. 71 to 72)\nhttps://archive.org/download/hawaii-session-laws/1897-penal-code_djvu.txt (primary; sec. 312 and chapter note read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": "The title names Chapter XXXII of the Penal Code; section 2 repeals Chapter 33.",
+      "repeal_text": "The prize-fight wording was removed by Act 25 of 1929.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1896: Public show licence in the general licensing act",
+      "short_name": "Public show licence in the general licensing act",
+      "year_label": "1896",
+      "year_from": 1896,
+      "year_to": null,
+      "citation": "Laws of 1896, Act 64, secs. 90 to 93, approved June 12, 1896",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Licence: the minister, or the sheriff on each island, could license any theatre, circus, public show, lecture or exhibition with paid admission for up to one year.\n• Fee: $5 a performance, waived when all proceeds went to a school, church or charity.\n• Policing: police could attend and regulate a licensed performance.\n• Penalty: $10 to $100, or up to six months at hard labor, for promoting or taking part without a licence.\n• Wrestling: not named.",
+      "source_text": "https://archive.org/download/hawaii-session-laws/1896-regular_djvu.txt (primary; secs. 90 to 93 read, pp. 232 to 233)",
+      "status": "verified",
+      "status_note": "Wrestling is not named. That a paid wrestling card counted as a public show or exhibition is a reading of the wording; no ruling or licence record was found.",
+      "disagreement": null,
+      "repeal_text": "Amended in 1909, 1915, 1925, 1931 and 1932. The public show sections were repealed in 1982.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1905: Sunday law loosened for outdoor sports",
+      "short_name": "Sunday law loosened for outdoor sports",
+      "year_label": "1905",
+      "year_from": 1905,
+      "year_to": null,
+      "citation": "Laws of 1905, Act 15, amending Revised Laws secs. 3190 and 3191",
+      "title_text": "To amend Sections 3190 and 3191 of the Revised Laws of Hawaii, regulating the observance of Sunday, and adding a new section thereto.",
+      "effective_text": "On approval. Passed over the governor's veto: House vote March 29, 1905; Senate vote March 31, 1905.",
+      "provisions": "• Private recreation: barred on Sunday only when it amounted to a common nuisance.\n• Shows: the act was not to be read as permitting any \"show, theater, circus or entertainment on Sunday\" except aquariums, museums, zoological gardens and \"outdoor athletic sports\".\n• Effect on wrestling: not named. An indoor card stayed outside the exceptions; an outdoor match could claim the sports exception.",
+      "source_text": "https://archive.org/download/hawaii-session-laws/1905-regular-and-extra_djvu.txt (primary; act read in full, pp. 16 to 18)\nhttps://archive.org/download/hawaii-session-laws/1911-regular_djvu.txt (primary; title of the 1911 amendment read, which confirms the act number)",
+      "status": "verified",
+      "status_note": "The effect on wrestling is a reading of the text, not a ruling.",
+      "disagreement": null,
+      "repeal_text": "Sunday chapter repealed by Laws of 1949, Act 95.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1909: Public show fee cut to $1",
+      "short_name": "Public show fee cut to $1",
+      "year_label": "1909",
+      "year_from": 1909,
+      "year_to": null,
+      "citation": "Laws of 1909, Act 96, approved April 21, 1909, amending Revised Laws secs. 1402 and 1403",
+      "title_text": "To amend Sections 1402 and 1403 of Chapter 102 of the Revised Laws of Hawaii relating to public shows.",
+      "effective_text": null,
+      "provisions": "• Licence: issued by the treasurer, or by the sheriff in each county.\n• Fee: $1 a performance, down from $5. Benefit shows stayed free.\n• Wrestling: not named.",
+      "source_text": "https://archive.org/download/hawaii-session-laws/1909-regular_djvu.txt (primary; Act 96 read in full, pp. 134 to 135)",
+      "status": "verified",
+      "status_note": "Wrestling is not named. That a paid wrestling card counted as a public show or exhibition is a reading of the wording; no ruling or licence record was found.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1915: Public show fee exceptions",
+      "short_name": "Public show fee exceptions",
+      "year_label": "1915",
+      "year_from": 1915,
+      "year_to": null,
+      "citation": "Laws of 1915, Act 223, approved April 28, 1915, amending Revised Laws 1915 sec. 2077",
+      "title_text": "To amend Section 2077 of Chapter 121 of the Revised Laws of Hawaii of 1915, relating to public shows.",
+      "effective_text": null,
+      "provisions": "• Fee: $1 a performance, except that moving picture shows and theatrical performances could be charged $200 a year.\n• Wrestling: not named.",
+      "source_text": "https://archive.org/download/hawaii-session-laws/1915-regular_djvu.txt (primary; Act 223 read in full)",
+      "status": "verified",
+      "status_note": "Wrestling is not named. That a paid wrestling card counted as a public show or exhibition is a reading of the wording; no ruling or licence record was found.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1925: Fee for carnivals and tent shows",
+      "short_name": "Fee for carnivals and tent shows",
+      "year_label": "1925",
+      "year_from": 1925,
+      "year_to": null,
+      "citation": "Laws of 1925, Act 236, approved April 29, 1925; amended by Laws of 1931, Act 113",
+      "title_text": null,
+      "effective_text": "January 1, 1926.",
+      "provisions": "• General fee: $1 a performance, the rate left for shows that were not films, theatre or travelling shows.\n• Carnivals, circuses, amusement parks and itinerant shows under canvas or in a temporary structure: $15 a day, or $200 a year. The yearly option fell to $100 on July 1, 1931.\n• Wrestling: not named. A wrestling troupe with a carnival would have come under the show's own licence.",
+      "source_text": "https://archive.org/download/hawaii-session-laws/1925-regular_djvu.txt (primary; Act 236 read, pp. 280 to 281)\nhttps://archive.org/download/hawaii-session-laws/1931-regular_djvu.txt (primary; Act 113 read, pp. 103 to 104)",
+      "status": "verified",
+      "status_note": "Wrestling is not named. That a paid wrestling card counted as a public show or exhibition is a reading of the wording; no ruling or licence record was found.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1929: Affray act drops prize fights",
+      "short_name": "Affray act drops prize fights",
+      "year_label": "1929",
+      "year_from": 1929,
+      "year_to": null,
+      "citation": "Laws of 1929, Act 25, approved April 15, 1929, amending Revised Laws 1925 sec. 4374",
+      "title_text": "To amend Section 4374 of the Revised Laws of Hawaii 1925, relating to affray.",
+      "effective_text": null,
+      "provisions": "• Offence: an affray became \"the unauthorized fighting of two or more persons in a public place\".\n• Prize fights, premeditated contentions and spectators: no longer mentioned.\n• Penalty: a fine of up to $500 or up to six months in prison.\n• Wrestling: not named.",
+      "source_text": "https://archive.org/download/hawaii-session-laws/1929-regular_djvu.txt (primary; Act 25 read in full, p. 21)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "The assault and affray chapter was rewritten by Laws of 1949, Act 325, which was not read.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1929: Territorial Boxing Commission act",
+      "short_name": "Territorial Boxing Commission act",
+      "year_label": "1929",
+      "year_from": 1929,
+      "year_to": null,
+      "citation": "Laws of 1929, Act 216 (H.B. 87), approved May 1, 1929; later Hawaii Revised Statutes ch. 440",
+      "title_text": "To authorize and regulate boxing contests.",
+      "effective_text": "On approval.",
+      "provisions": "• Commission: three members appointed by the governor for three-year terms, unpaid, with an office in Honolulu.\n• Reach: \"sole direction, management, control and jurisdiction over all boxing contests or exhibitions\".\n• Definition: section 38 made a contest a \"voluntary fight by blows by means of fists with gloves\" between two men for money, a prize, a championship or a paid gate. Wrestling is not named anywhere in the act and does not fit the definition.\n• Boxing promoter: licence of $50 a year in a county or $75 in Honolulu, and a $2,000 bond.\n• Boxing gate tax: 5 percent of gross receipts, with an exemption for veterans' benefits.\n• Boxing rules: no Sunday bouts, ten rounds at most, contestants over 18, a physician's examination, no unaccompanied spectators under 16.\n• Sham boxing: loss of licence for the promoter; six months' suspension, then disqualification, for the boxer.\n• Penalty: a fine of up to $500, up to one year in prison, or both.\n• Effect on wrestling: none of these licences, taxes, bonds or rules applied to it by the text.",
+      "source_text": "https://archive.org/download/hawaii-session-laws/1929-regular_djvu.txt (primary; all 40 sections read, pp. 264 to 271)\nhttps://archive.org/download/hawaii-session-laws/1929-regular.pdf (primary; PDF p. 296 read for the approval date)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": "The printed act gives approval on May 1, 1929. A search extract of the Hawaii State Archives' description says the commission was established on May 11, 1929; that page could not be opened.",
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1931 to 1986: Boxing chapter amendments that left wrestling out",
+      "short_name": "Boxing chapter amendments that left wrestling out",
+      "year_label": "1931 to 1986",
+      "year_from": 1931,
+      "year_to": 1986,
+      "citation": "Laws of 1931, Act 9; 1933, Acts 39 and 164; 1935, Act 42; 1937, Act 213; 1945, Act 202; 1949, Act 264; 1951, Act 307; 1953, Act 165; 1959, Act 155; 1976, Act 15; 1979, Act 14; 1983, Act 241; 1986, Act 135",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Wrestling: not named in any of the acts read, nor in chapter 440 as printed in 1999 and 2017.\n• 1937: commission raised to five members, two of them from the Amateur Athletic Union delegates. In 1951 that became one AAU member.\n• 1945: members paid $10 a day, up to $50 a month.\n• 1953: gross receipts for the boxing tax extended to broadcasting, television and film rights.\n• 1959: Act 155 dropped the boxing tax. Receipts still had to be reported.\n• 1979 and 1983: jurisdiction restated as \"all professional and amateur boxing\".\n• 1983: deputy commissioners and staff placed with the director and department of commerce and consumer affairs.",
+      "source_text": "https://archive.org/download/hawaii-session-laws/1931-regular_djvu.txt (primary; Act 9 read)\nhttps://archive.org/download/hawaii-session-laws/1933-regular_djvu.txt (primary; Acts 39 and 164 read)\nhttps://archive.org/download/hawaii-session-laws/1935-regular_djvu.txt (primary; Act 42 read)\nhttps://archive.org/download/hawaii-session-laws/1937-regular_djvu.txt (primary; Act 213 read)\nhttps://archive.org/download/hawaii-session-laws/1945-regular_djvu.txt (primary; Act 202 read)\nhttps://archive.org/download/hawaii-session-laws/1951-regular_djvu.txt (primary; Act 307 read)\nhttps://archive.org/download/hawaii-session-laws/1953-regular_djvu.txt (primary; Act 165 read)\nhttps://archive.org/download/hawaii-session-laws/1959-regular_djvu.txt (primary; Act 155 read)\nhttps://data.capitol.hawaii.gov/sessions/sessionlaws/Years/SLH1979/SLH1979_Act14.pdf (primary)\nhttps://data.capitol.hawaii.gov/sessions/sessionlaws/Years/SLH1983/Volume1/SLH1983_Act241.pdf (primary; definitions and jurisdiction sections read)\nhttps://data.capitol.hawaii.gov/sessions/sessionlaws/Years/SLH1986/SLH1986_Act135.pdf (primary; searched for wrestling)\nhttps://data.capitol.hawaii.gov/sessions/session2017/HRS-Chapter-PDF's/HRS_0440.pdf (primary; history notes read)\nhttps://archive.org/download/hawaii-session-laws/1976-regular_djvu.txt (primary; Act 15 read in full)",
+      "status": "verified_in_part",
+      "status_note": "Act 264 of 1949 was not read; the regular session volume for that year is not in the archive.org set. Its effect is known only from history notes. The 1976 act was read in full: it let partnerships and corporations hold licences and does not name wrestling. The 1983 and 1986 acts were searched for wrestling and read in part. The history notes list other amending acts, among them ones of 1963, 1967, 1982 and 1984, that were not read.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1932: Public show licence at a flat $25",
+      "short_name": "Public show licence at a flat $25",
+      "year_label": "1932",
+      "year_from": 1932,
+      "year_to": null,
+      "citation": "Laws of 1932 (special session), Act 66, secs. 11 and 12, approved May 11, 1932",
+      "title_text": null,
+      "effective_text": "January 1, 1933.",
+      "provisions": "• Permanent building: $25 a year, or any shorter period, for performances or exhibitions at one fixed location. This replaced the $1 fee for each performance.\n• Carnivals, circuses and itinerant shows under canvas, film shows aside: $15 a day or $100 a year.\n• Sunday: the licence did not authorize Sunday performances unless a county or Honolulu ordinance passed under section 2182 allowed them.\n• Section 2182, as amended in 1931, let the counties allow only films and stage plays \"of an educational or biblical character\" after 6:30 p.m. on Sunday.\n• Wrestling: not named.",
+      "source_text": "https://archive.org/download/hawaii-session-laws/1932-special_djvu.txt (primary; Act 66 secs. 11 and 12 read, pp. 185 to 186)\nhttps://archive.org/download/hawaii-session-laws/1931-regular_djvu.txt (primary; Act 19 of 1931 read)",
+      "status": "verified",
+      "status_note": "Wrestling is not named. That a paid wrestling card counted as a public show or exhibition is a reading of the wording; no ruling or licence record was found.",
+      "disagreement": null,
+      "repeal_text": "The later public show sections, Hawaii Revised Statutes 445-161 to 445-165, were repealed in 1982.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1935: General excise tax on amusements",
+      "short_name": "General excise tax on amusements",
+      "year_label": "1935",
+      "year_from": 1935,
+      "year_to": null,
+      "citation": "Laws of 1935, Act 141, approved May 11, 1935; later Hawaii Revised Statutes ch. 237",
+      "title_text": "To provide for the raising of additional revenues by a tax upon the privilege of engaging in certain occupations.",
+      "effective_text": null,
+      "provisions": "• Tax: 1.25 percent of gross income on anyone running a theatre, dance hall, skating rink or \"any other place at which amusements are offered to the public\".\n• Later rates read: 1.5 percent in 1945, 2.5 percent in 1947, 4 percent in the texts printed in 1970 and 1986.\n• This was the general business tax, not a special wrestling gate tax. Wrestling: not named.",
+      "source_text": "https://archive.org/download/hawaii-session-laws/1935-regular_djvu.txt (primary; subsection D read, pp. 80 to 81)\nhttps://archive.org/download/hawaii-session-laws/1945-regular_djvu.txt (primary; Act 253 and note on Act 100 read)\nhttps://archive.org/download/hawaii-session-laws/1947-regular_djvu.txt (primary; Act 111 subsection D read)\nhttps://archive.org/download/hawaii-session-laws/1970-regular_djvu.txt (primary; Act 180 paragraph (4) read)\nhttps://archive.org/download/hawaii-session-laws/1986-regular_djvu.txt (primary; paragraph (4) read)",
+      "status": "verified",
+      "status_note": "That wrestling halls paid under this heading is a reading of the wording. The years between 1947 and 1970 in which the rate changed were not traced.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1945: Ticket resale act names wrestling",
+      "short_name": "Ticket resale act names wrestling",
+      "year_label": "1945",
+      "year_from": 1945,
+      "year_to": null,
+      "citation": "Laws of 1945, Act 39, approved April 24, 1945; Revised Laws 1945 sec. 11377.01",
+      "title_text": "To prohibit the sale of amusement tickets for more than the price printed thereon, declaring the same a misdemeanor, and fixing penalties therefor.",
+      "effective_text": "On approval.",
+      "provisions": "• Offence: selling tickets for \"wrestling or boxing matches\", ball games, theatres or any other amusement above the printed price.\n• Printed price: had to match the price shown at the box office.\n• Penalty: a fine of up to $1,000, up to one year in prison, or both. Each sale was a separate offence.\n• First mention: this is the earliest act found in the machine-read session laws that names wrestling.",
+      "source_text": "https://archive.org/download/hawaii-session-laws/1945-regular_djvu.txt (primary; Act 39 read in full, p. 288)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1947: Sports bribery act names wrestlers",
+      "short_name": "Sports bribery act names wrestlers",
+      "year_label": "1947",
+      "year_from": 1947,
+      "year_to": null,
+      "citation": "Laws of 1947, Act 186, approved May 19, 1947; Revised Laws 1945 sec. 11076",
+      "title_text": "Prohibiting actual or attempted bribery in connection with, or attempted fixing of, professional or amateur games, sports and contests, including horse racing.",
+      "effective_text": "On approval.",
+      "provisions": "• Offence: bribing a professional or amateur \"boxer or wrestler\", or other player, to lose or limit a margin of victory, and taking such a bribe.\n• Matches covered: boxing, wrestling, tennis and polo matches, ball games, horse races and any other sport.\n• Penalty: a felony, with up to five years in prison, a fine of up to $10,000, or both.\n• Staged results: the act punishes bribes. It does not mention sham or prearranged exhibitions.",
+      "source_text": "https://archive.org/download/hawaii-session-laws/1947-regular_djvu.txt (primary; Act 186 read in full, pp. 385 to 386)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "The Hawaii Penal Code of 1972 covers the same subject in its section on tampering with a publicly exhibited contest. The repeal of this section by name was not traced.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1949: Repeal of the Sunday chapter",
+      "short_name": "Repeal of the Sunday chapter",
+      "year_label": "1949",
+      "year_from": 1949,
+      "year_to": null,
+      "citation": "Laws of 1949, Act 95, repealing Revised Laws 1945 secs. 11610 to 11615",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Repeal: the whole chapter headed Sabbath Violations was repealed, which ended the territorial ban on Sunday shows.\n• Wrestling: not named.",
+      "source_text": "https://archive.org/download/hawaii-session-laws/1951-regular_djvu.txt (primary; table note to ch. 279 read)\nhttps://archive.org/download/hawaii-session-laws/1953-regular_djvu.txt (primary; table note to ch. 279 and index read)",
+      "status": "verified_in_part",
+      "status_note": "The repeal is verified from the notes printed in the 1951 and 1953 session laws. The 1949 act itself, its approval date and its effective date were not read.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1972: Penal Code: tampering with a contest",
+      "short_name": "Penal Code: tampering with a contest",
+      "year_label": "1972",
+      "year_from": 1972,
+      "year_to": null,
+      "citation": "Laws of 1972, Act 9, sec. 881, approved April 7, 1972; Hawaii Revised Statutes sec. 708-881",
+      "title_text": null,
+      "effective_text": "January 1, 1973.",
+      "provisions": "• Offence: bribing or tampering with a contestant or official in a \"publicly-exhibited contest\", professional or amateur.\n• Exemption: \"does not include an exhibition which does not purport to be and which is not represented as being such a sport, game, contest, or race\".\n• Effect on wrestling: not named. A show presented openly as an exhibition was outside the offence; one presented as a real contest was within the wording.\n• Penalty: a misdemeanor.",
+      "source_text": "https://archive.org/download/hawaii-session-laws/1972-regular_djvu.txt (primary; sec. 881 read, pp. 108 to 109, and repeal and effective date clauses read)",
+      "status": "verified_in_part",
+      "status_note": "The enacted text is verified. The code number 708-881 is inferred from the act's chapter and section numbering, and the effect on wrestling is a reading of the text.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1982: Repeal of the public show licence",
+      "short_name": "Repeal of the public show licence",
+      "year_label": "1982",
+      "year_from": 1982,
+      "year_to": null,
+      "citation": "Laws of 1982, Act 208 (H.B. 2026-82), approved June 12, 1982",
+      "title_text": "Relating to public shows.",
+      "effective_text": "On approval.",
+      "provisions": "• Repeal: Hawaii Revised Statutes sections 445-161 to 445-165, the public show sections, were struck out.\n• Effect on wrestling: this ended the last state licence found whose wording could reach a wrestling card.",
+      "source_text": "https://archive.org/download/hawaii-session-laws/1982-regular_djvu.txt (primary; Act 208 read in full, p. 393)",
+      "status": "verified",
+      "status_note": "The effect on wrestling is a reading of the text. The repealed sections were not read in the 1968 code.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1997: No rules combat ban exempts wrestling",
+      "short_name": "No rules combat ban exempts wrestling",
+      "year_label": "1997",
+      "year_from": 1997,
+      "year_to": null,
+      "citation": "Laws of 1997, Act 130 (H.B. 582), approved June 16, 1997",
+      "title_text": "Relating to combat.",
+      "effective_text": "July 1, 1997.",
+      "provisions": "• Ban: paid \"no rules combat, extreme or ultimate fighting, or similar contests\" were prohibited, with fines of up to $10,000 an offence.\n• Exemption: \"a contest involving the exclusive use of boxing, wrestling, kickboxing, or martial arts\".\n• Stated intent: not to \"regulate or prohibit legitimate boxing matches or martial arts contests, including kickboxing, boxing, and wrestling\".",
+      "source_text": "https://archive.org/download/hawaii-session-laws/1997-regular_djvu.txt (primary; Act 130 read, p. 244 on)\nhttps://data.capitol.hawaii.gov/sessions/sessionlaws/Years/SLH1997/SLH1997_Act130.pdf (primary)",
+      "status": "verified",
+      "status_note": "Later than the 1990 limit. Included because it states that wrestling stayed outside state combat sports law.",
+      "disagreement": null,
+      "repeal_text": "Act 279 of 2007 rewrote the ban when it set up mixed martial arts licensing, and kept the exemption for wrestling.",
+      "body": null
+    }
+  ],
+  "regulators": [
+    {
+      "body": "Territorial Boxing Commission of Hawaii, later the State Boxing Commission of Hawaii",
+      "years_text": "1929 to the present",
+      "from_year": 1929,
+      "to_year": null,
+      "parent_agency": "Department of Commerce and Consumer Affairs, named in the 1983 act",
+      "reach": "Boxing only. The governing chapter never named wrestling in any text read, so this body is listed to show what it did not cover.",
+      "source_text": "https://archive.org/download/hawaii-session-laws/1929-regular_djvu.txt (primary)\nhttps://data.capitol.hawaii.gov/sessions/sessionlaws/Years/SLH1983/Volume1/SLH1983_Act241.pdf (primary)\nhttps://data.capitol.hawaii.gov/sessions/session2017/HRS-Chapter-PDF's/HRS_0440.pdf (primary)"
+    },
+    {
+      "body": "Public show licensing officers: minister of the interior, then treasurer and county sheriffs",
+      "years_text": "1851 to 1982",
+      "from_year": 1851,
+      "to_year": 1982,
+      "parent_agency": null,
+      "reach": "Paid public shows and exhibitions of every kind. Wrestling is not named. The officers are those in the acts of 1851, 1896 and 1909; the officer in later years was not traced.",
+      "source_text": "https://archive.org/download/hawaii-session-laws/1851-regular_djvu.txt (primary)\nhttps://archive.org/download/hawaii-session-laws/1896-regular_djvu.txt (primary)\nhttps://archive.org/download/hawaii-session-laws/1909-regular_djvu.txt (primary)\nhttps://archive.org/download/hawaii-session-laws/1982-regular_djvu.txt (primary)"
+    }
+  ],
+  "sources": [
+    {
+      "ref": "https://archive.org/download/hawaii-session-laws/1851-regular_djvu.txt",
+      "description": "Laws of 1851, public shows act; machine-read text",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/hawaii-session-laws/1864-65-regular_djvu.txt",
+      "description": "Laws of 1864-65, amendment to Civil Code sec. 98; machine-read text",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/hawaii-session-laws/1870-regular_djvu.txt",
+      "description": "Laws of 1870, ch. 19; machine-read text",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/hawaii-session-laws/1886-regular_djvu.txt",
+      "description": "Laws of 1886, Sunday act; machine-read text",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/hawaii-session-laws/1896-regular_djvu.txt",
+      "description": "Laws of 1896, Acts 26 and 64; machine-read text",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/hawaii-session-laws/1897-penal-code_djvu.txt",
+      "description": "Penal Laws of 1897, affray and Sunday chapters; machine-read text",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/hawaii-session-laws/1903-regular_djvu.txt",
+      "description": "Laws of 1903, ch. 53 on public shows, naming tax collectors as licensors; machine-read text",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/hawaii-session-laws/1905-regular-and-extra_djvu.txt",
+      "description": "Laws of 1905, Act 15; machine-read text",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/hawaii-session-laws/1909-regular_djvu.txt",
+      "description": "Laws of 1909, Act 96; machine-read text",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/hawaii-session-laws/1911-regular_djvu.txt",
+      "description": "Laws of 1911, Sunday labor amendment; machine-read text",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/hawaii-session-laws/1915-regular_djvu.txt",
+      "description": "Laws of 1915, Acts 185 and 223; machine-read text",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/hawaii-session-laws/1925-regular_djvu.txt",
+      "description": "Laws of 1925, Act 236; machine-read text",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/hawaii-session-laws/1929-regular_djvu.txt",
+      "description": "Laws of 1929, Acts 25 and 216; machine-read text",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/hawaii-session-laws/1931-regular_djvu.txt",
+      "description": "Laws of 1931, Acts 9, 19 and 113; machine-read text",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/hawaii-session-laws/1932-special_djvu.txt",
+      "description": "Laws of 1932, Act 66; machine-read text",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/hawaii-session-laws/1933-regular_djvu.txt",
+      "description": "Laws of 1933, Acts 39 and 164; machine-read text",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/hawaii-session-laws/1935-regular_djvu.txt",
+      "description": "Laws of 1935, Acts 42 and 141; machine-read text",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/hawaii-session-laws/1937-regular_djvu.txt",
+      "description": "Laws of 1937, Act 213; machine-read text",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/hawaii-session-laws/1939-regular_djvu.txt",
+      "description": "Laws of 1939, Acts 85 and 201 on Sunday bowling and skating; machine-read text",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/hawaii-session-laws/1945-regular_djvu.txt",
+      "description": "Laws of 1945, Acts 39, 202 and 253; machine-read text",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/hawaii-session-laws/1947-regular_djvu.txt",
+      "description": "Laws of 1947, Acts 111 and 186; machine-read text",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/hawaii-session-laws/1951-regular_djvu.txt",
+      "description": "Laws of 1951, Act 307 and code tables; machine-read text",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/hawaii-session-laws/1953-regular_djvu.txt",
+      "description": "Laws of 1953, Act 165 and code tables; machine-read text",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/hawaii-session-laws/1959-regular_djvu.txt",
+      "description": "Laws of 1959, Act 155; machine-read text",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/hawaii-session-laws/1970-regular_djvu.txt",
+      "description": "Laws of 1970, Act 180, excise tax paragraph; machine-read text",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/hawaii-session-laws/1972-regular_djvu.txt",
+      "description": "Laws of 1972, Act 9, Hawaii Penal Code; machine-read text",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/hawaii-session-laws/1982-regular_djvu.txt",
+      "description": "Laws of 1982, Act 208; machine-read text",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/hawaii-session-laws/1986-regular_djvu.txt",
+      "description": "Laws of 1986, Act 59 on county licences and excise tax paragraph; machine-read text",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/hawaii-session-laws/1997-regular_djvu.txt",
+      "description": "Laws of 1997, Act 130; machine-read text",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/hawaii-session-laws/1929-regular.pdf",
+      "description": "Laws of 1929, scan used to check the approval date of Act 216",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/metadata/hawaii-session-laws",
+      "description": "File list of the session law set, used to find which volumes are missing",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://data.capitol.hawaii.gov/sessions/sessionlaws/AllIndex/All_Acts_SLH1964SS-SLH1965.pdf",
+      "description": "Acts of the 1964 special and 1965 sessions, searched for wrestling with no result",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://data.capitol.hawaii.gov/sessions/sessionlaws/Years/SLH1979/SLH1979_Act14.pdf",
+      "description": "Act 14 of 1979, commission jurisdiction",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://data.capitol.hawaii.gov/sessions/sessionlaws/Years/SLH1983/Volume1/SLH1983_Act241.pdf",
+      "description": "Act 241 of 1983, boxing chapter revision",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://data.capitol.hawaii.gov/sessions/sessionlaws/Years/SLH1986/SLH1986_Act135.pdf",
+      "description": "Act 135 of 1986, boxing commission powers, searched for wrestling",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://data.capitol.hawaii.gov/sessions/sessionlaws/Years/SLH1997/SLH1997_Act130.pdf",
+      "description": "Act 130 of 1997",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://data.capitol.hawaii.gov/sessions/sessionlaws/Years/SLH2007/SLH2007_Act279.pdf",
+      "description": "Act 279 of 2007, mixed martial arts, definition section read",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://data.capitol.hawaii.gov/sessions/session2017/HRS-Chapter-PDF's/HRS_0440.pdf",
+      "description": "Hawaii Revised Statutes ch. 440 as of 2017, with history notes",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes"
+    },
+    {
+      "ref": "https://data.capitol.hawaii.gov/hrsarchive/hrs1999/Vol10/hrs440/HRS_440.htm",
+      "description": "Chapter 440 contents, 1999",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes"
+    },
+    {
+      "ref": "https://data.capitol.hawaii.gov/hrsarchive/hrs1999/Vol10/hrs440/HRS_440-9.htm",
+      "description": "Section 440-9, jurisdiction, 1999",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes"
+    },
+    {
+      "ref": "https://files.hawaii.gov/auditor/Reports/2007/07-02.pdf",
+      "description": "State Auditor, Report 07-02, sunrise analysis on mixed martial arts; searched for wrestling and the Boxing Commission",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Agency reports"
+    },
+    {
+      "ref": "https://web.archive.org/web/2020id_/https://www.50thstatebigtimewrestling.com/history2.html",
+      "description": "Fan history of Honolulu wrestling promotion in the 1960s",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Wrestling history"
+    },
+    {
+      "ref": "https://legacyofwrestling.com/HonoluluOffice.html",
+      "description": "Al Karasick's Honolulu office",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Wrestling history"
+    },
+    {
+      "ref": "https://legacyofwrestling.com/Honolulu49.html",
+      "description": "Honolulu results for 1949",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Wrestling history"
+    },
+    {
+      "ref": "https://www.martialtalk.com/threads/df-fascinating-hi-history.82710",
+      "description": "Forum copy of a history of boxing in Hawaii, 1893 to 1929",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Boxing history"
+    },
+    {
+      "ref": "https://digitalarchives.hawaii.gov:8080/index.php/boxing-commission",
+      "description": "Hawaii State Archives, Boxing Commission description; did not load, seen only as a search extract",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Agency reports"
+    },
+    {
+      "ref": "https://www.loc.gov/collections/chronicling-america/",
+      "description": "Digitized newspapers; automated search refused (403)",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Newspapers"
+    },
+    {
+      "ref": "https://www.courtlistener.com/api/rest/v4/search/",
+      "description": "Court opinion search; needs a login",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Courts"
+    },
+    {
+      "ref": "Session Laws of Hawaii, regular sessions of 1919, 1941 and 1949",
+      "description": "Volumes absent from the archive.org set and not found on the legislature's site",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/hawaii-session-laws/1976-regular_djvu.txt",
+      "description": "Laws of 1976, Act 15, boxing licences; machine-read text",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    }
+  ],
+  "notes": [
+    {
+      "section": "overview",
+      "heading": null,
+      "body": "No Hawaii statute read put professional wrestling under a commission. The Territorial Boxing Commission, created in 1929, covered only fights by blows with gloved fists, and its chapter never named wrestling. Wrestling promoters faced general law instead: a public show licence until 1982, a Sunday ban on indoor shows until 1949, and the general excise tax. Commission minutes, county ordinances, newspapers, attorney general opinions and the 1919, 1941 and 1949 session laws could not be read."
+    },
+    {
+      "section": "regulators",
+      "heading": null,
+      "body": "The absence of a wrestling regulator rests on two things. The boxing act of 1929 and chapter 440 as printed in 1999 and 2017 limit the commission to boxing, and a text search of the available session laws from 1851 to 2004 found wrestling named only in the acts of 1945, 1947 and 1997 and in school building items."
+    },
+    {
+      "section": "laws",
+      "heading": null,
+      "body": "Act 59 of 1986 restated the power of county councils to require or drop annual business licences. Boxing was one of the subjects they could not change. Wrestling was not on that list."
+    },
+    {
+      "section": "laws",
+      "heading": null,
+      "body": "The 1903 session laws print a public show chapter that names county tax collectors as licensors. By 1909 the statute again named the treasurer and sheriffs. The 1903 chapter's fate was not traced, so it has no entry."
+    },
+    {
+      "section": "rules",
+      "heading": null,
+      "body": "No commission rule on wrestling was found. The only statutory rule-making power read was for boxing."
+    },
+    {
+      "section": "city",
+      "heading": null,
+      "body": "Four searches covering Honolulu, Hilo, Maui and Kauai found no wrestling ordinance or city wrestling commission."
+    },
+    {
+      "section": "city",
+      "heading": null,
+      "body": "One fan history says the city-owned Honolulu International Center, opened in 1964, took bids for the right to run wrestling and did not honor Ed Francis's territorial claim. Dallas Western outbid him and ran a first card there on July 28, 1964. This was venue policy, from a single secondary source, and not an ordinance."
+    },
+    {
+      "section": "bills",
+      "heading": null,
+      "body": "No failed or vetoed bill to regulate wrestling was found. House and Senate journals were not searched."
+    },
+    {
+      "section": "cases",
+      "heading": null,
+      "body": "No Hawaii opinion on wrestling was found by web search. The court opinion search service needed a login, so this is not a full search."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "Whether the Territorial Boxing Commission ever claimed or refused control of wrestling in practice. Its minutes and the Honolulu newspapers of the 1930s to 1950s would show it."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "Whether wrestling matches were prosecuted or tolerated as a premeditated contention under the 1896 affray act before 1929. A history of boxing says police rarely tried to enforce the ban in town."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "How Sunday cards were allowed before the 1949 repeal. A results list shows a card at the Civic Auditorium in Honolulu on Sunday, January 2, 1949."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "What the regular sessions of 1919, 1941 and 1949 did. The archive.org set was checked again: it has the 1949 special session but none of these three volumes. Act 264 of 1949 rewrote parts of the boxing chapter; later notes show no wrestling section, but the act was not read."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "Whether promoters actually took out public show licences for wrestling, and which office issued them after 1909."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "Whether the counties or Honolulu set their own licence, permit or police rules for wrestling. Old ordinance books were not found online."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "Whether the attorney general issued an opinion on wrestling. No searchable set of territorial opinions was found."
+    },
+    {
+      "section": "sources",
+      "heading": null,
+      "body": "The session law text is machine-read and has scanning errors, so a misread word could hide a mention of wrestling. Split and misspelled forms were searched for as well."
+    }
+  ]
+}

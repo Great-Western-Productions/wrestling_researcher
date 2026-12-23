@@ -11,11 +11,12 @@ import { closeTestDb, withTx } from "../../helpers/db";
 
 afterAll(closeTestDb);
 
-// Migration 0016 loads the 17 researched states, so these read real rows.
+// Migrations 0016 and 0017 load all 50 states, so these read real rows.
 describe("state laws loaded by migration", () => {
-  it("lists 17 states with their counts", async () => {
+  it("lists all 50 states with their counts", async () => {
     const states = await withTx((tx) => listStateCoverage(tx));
-    expect(states).toHaveLength(17);
+    expect(states).toHaveLength(50);
+    expect(states.every((s) => s.law_count > 0)).toBe(true);
     const wa = states.find((s) => s.state === "WA");
     expect(wa?.slug).toBe("washington");
     expect(wa?.law_count).toBeGreaterThan(15);
@@ -64,6 +65,8 @@ describe("state laws loaded by migration", () => {
 describe("state law writes", () => {
   it("adds a law for a new state, then replaces it on the same key", async () => {
     const result = await withTx(async (tx) => {
+      // Every state is loaded, so clear one to stand in for a new state.
+      await tx.execute(sql`DELETE FROM state_law_coverage WHERE state = 'MN'`);
       const input = {
         state: "mn",
         kind: "law" as const,

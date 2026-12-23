@@ -1,0 +1,688 @@
+{
+  "state": "WI",
+  "title": "Wisconsin: laws on pro wrestling, 1869 to 1990",
+  "first_year": 1869,
+  "last_year": 1990,
+  "researched_on": "2026-12-23",
+  "laws": [
+    {
+      "kind": "law",
+      "heading": "1869: Prize fighting penalty act",
+      "short_name": "Prize fighting penalty act",
+      "year_label": "1869",
+      "year_from": 1869,
+      "year_to": null,
+      "citation": "Wis. Laws 1869, ch. 57; later Wis. Stat. secs. 347.11 to 347.13",
+      "title_text": "An act to impose a penalty for prize fighting",
+      "effective_text": "Approved March 8, 1869; in force from its passage and publication.",
+      "provisions": "• Offence: to fight another person, by previous arrangement, for a \"prize, belt or other evidence of championship or for any other cause.\"\n• Fighter: one to five years in state prison, or a fine of $1,000 to $3,000.\n• Aid, second, surgeon or promoter present at the fight: six months to three years in prison, or a fine of $300 to $1,000.\n• Residents who left the state to fight by arrangement made in Wisconsin: the same range as an aid or second.\n• Wrestling: not named.\n• By the 1947 statutes the fighter's fine was $100 to $1,000.",
+      "source_text": "https://docs.legis.wisconsin.gov/1869/related/acts/57.pdf (primary; session law, whole chapter)\nhttps://docs.legis.wisconsin.gov/1947/statutes/statutes/347.pdf (primary; secs. 347.11 to 347.13)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Repealed by Laws 1955, ch. 696, sec. 194, effective July 1, 1956. The act's conversion table lists no successor section.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1913: State Athletic Commission act",
+      "short_name": "State Athletic Commission act",
+      "year_label": "1913",
+      "year_from": 1913,
+      "year_to": null,
+      "citation": "Wis. Laws 1913, ch. 632; Wis. Stat. sec. 1636-241",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Commission: created the State Athletic Commission, which licensed boxing and sparring.\n• Wrestling: no source read shows any wrestling power. The 1915 revision of the same section covers only boxing and sparring, and the 1923 Blue Book describes the job as \"the law regulating boxing or sparring matches and exhibitions.\"",
+      "source_text": "https://docs.legis.wisconsin.gov/1971/statutes/annotations/444.pdf (primary; history notes tracing secs. 444.03 to 444.16 to 1913 c. 632)\nhttps://docs.legis.wisconsin.gov/1915/related/acts/272.pdf (primary; the same section as amended two years later)\nhttps://archive.org/download/wisconsinblueboo1923unse/wisconsinblueboo1923unse_djvu.txt (primary; 1923 Wisconsin Blue Book, State Athletic Commission entry, p. 336)\nhttps://archive.org/download/lawrulesregulati00wisc/lawrulesregulati00wisc_djvu.txt (primary; the commission's 1919 pamphlet of the law and rules)",
+      "status": "verified_in_part",
+      "status_note": "The chapter number, the creation of the commission in 1913 and its boxing scope were read in official later sources. The commission's own 1919 pamphlet prints the section as amended through 1919, and it covers boxing and sparring only. The 1913 session law itself was not read: archive.org searches found no copy of it or of the 1913 to 1919 statutes, the legislature's archive index for 1913 stops at chapter 580 and direct addresses for chapter 632 return no file.",
+      "disagreement": null,
+      "repeal_text": "Rewritten in 1915 and 1945; the commission sections were repealed by Laws 1969, ch. 336.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1915: Athletic commission revision",
+      "short_name": "Athletic commission revision",
+      "year_label": "1915",
+      "year_from": 1915,
+      "year_to": null,
+      "citation": "Wis. Laws 1915, ch. 272 (Assembly Bill 606); Wis. Stat. sec. 1636-241",
+      "title_text": "An act to amend section 1636-241 of the statutes, relating to the athletic commission",
+      "effective_text": "Approved June 18, 1915; published June 22, 1915; effective on passage and publication.",
+      "provisions": "• Scope: \"sole direction, management and control\" of all boxing and sparring matches and exhibitions held by a club. Wrestling was not licensed.\n• Wrestling as a foul: butting, \"wrestling or illegal use of elbows shall not be allowed\" in a boxing match. This clause stayed in the boxing law through the 1990 statutes and later.\n• Club licence: $25 to $300 a year by city size, with a $2,000 bond.\n• Tax: 5 percent of gross ticket receipts from boxing or sparring.\n• Local consent: from January 1, 1916 a city of the second, third or fourth class had to consent before a boxing licence was issued there.\n• Boxing limits: no Sunday shows, no liquor, ten rounds, contestants 18 or older, a physician's examination and loss of licence for a sham match. None of these reached wrestling shows.",
+      "source_text": "https://docs.legis.wisconsin.gov/1915/related/acts/272.pdf (primary; pp. 274 to 279)\nhttps://docs.legis.wisconsin.gov/1989/statutes/statutes/444.pdf (primary; boxing chapter near 1990)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1945: Athletic commission law recodified",
+      "short_name": "Athletic commission law recodified",
+      "year_label": "1945",
+      "year_from": 1945,
+      "year_to": null,
+      "citation": "Wis. Laws 1945, ch. 401 (Senate Bill 255); Wis. Stat. ch. 169",
+      "title_text": "An act to revise section 169.01 of the statutes, relating to the state athletic commission",
+      "effective_text": "Approved July 6, 1945; published July 9, 1945.",
+      "provisions": "• Form: split the single commission section into secs. 169.01 to 169.22.\n• Scope: still \"all boxing and sparring exhibitions.\" Wrestling remained only a boxing foul.\n• Bond and tax: a $1,000 club bond and 5 percent of gross ticket receipts, both for boxing.",
+      "source_text": "https://docs.legis.wisconsin.gov/1945/related/acts/401.pdf (primary; pp. 654 onward)\nhttps://docs.legis.wisconsin.gov/1947/statutes/statutes/169.pdf (primary; resulting chapter)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "opinion",
+      "heading": "1947: Attorney general on wrestling with gloves",
+      "short_name": "Attorney general on wrestling with gloves",
+      "year_label": "1947",
+      "year_from": 1947,
+      "year_to": null,
+      "citation": "36 Op. Att'y Gen. Wis. 171 (1947)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://docs.legis.wisconsin.gov/1947/statutes/statutes/169.pdf (primary; official annotation to sec. 169.05)\nhttps://docs.legis.wisconsin.gov/1971/statutes/annotations/444.pdf (primary; the same annotation under sec. 444.02)",
+      "status": "verified_in_part",
+      "status_note": "The official statute annotations summarising the opinion were read in two editions. The opinion itself was not read, because the Department of Justice download page requires accepting terms and conditions.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "The statute annotation says a contest billed as \"wrestling with gloves\" can be a form of boxing or prize fighting, depending on whether a prize rests on the outcome. So far as it was boxing, it needed athletic commission authority under chapter 169. If the contestants had agreed beforehand to compete for a prize, belt or other evidence of championship, it also broke the prize-fight law, sec. 347.11. The annotation does not say that ordinary wrestling needed a commission licence."
+    },
+    {
+      "kind": "law",
+      "heading": "1955: Criminal code repeal of the prize-fight sections",
+      "short_name": "Criminal code repeal of the prize-fight sections",
+      "year_label": "1955",
+      "year_from": 1955,
+      "year_to": null,
+      "citation": "Wis. Laws 1955, ch. 696, sec. 194 (Assembly Bill 814)",
+      "title_text": null,
+      "effective_text": "Approved December 16, 1955; effective July 1, 1956.",
+      "provisions": "• Repealed chapter 347 of the statutes, secs. 347.01 to 347.18, which held the 1869 prize-fight offences in secs. 347.11 to 347.13.\n• Replacement: the act's table shows \"None\" for all three prize-fight sections.",
+      "source_text": "https://docs.legis.wisconsin.gov/1955/related/acts/696.pdf (primary; sec. 194, sec. 338 and the conversion table)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "rule",
+      "heading": "1956: Athletic commission rules (Ath 1 to Ath 4)",
+      "short_name": "Athletic commission rules (Ath 1 to Ath 4)",
+      "year_label": "1956",
+      "year_from": 1956,
+      "year_to": null,
+      "citation": "Wis. Admin. Code chs. Ath 1 to Ath 4, Register, March 1956, No. 3",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Scope: boxing shows, boxers, officials and amateur boxing. No rule for wrestling shows was found.\n• Wrestling: listed only as a boxing foul, \"Wrestling or roughing at the ropes\" (Ath 3).\n• Mixed bills: Ath 3.02 barred boxing contests given in connection with a theatrical performance, circus, picnic or \"any other amusements.\" The rule does not name wrestling.\n• Ath 3.03 barred battle royals, meaning matches with more than two principals in the ring, within these boxing rules.",
+      "source_text": "https://docs.legis.wisconsin.gov/code/register/1956/3b/insert/ath1.pdf (primary; Ath 1)\nhttps://docs.legis.wisconsin.gov/code/register/1956/3b/insert/ath2.pdf (primary; Ath 2)\nhttps://docs.legis.wisconsin.gov/code/register/1956/3b/insert/ath3.pdf (primary; Ath 3)\nhttps://docs.legis.wisconsin.gov/code/register/1956/3b/insert/ath4.pdf (primary; Ath 4)\nhttps://docs.legis.wisconsin.gov/document/administrativecodearchive/356/remove/Ath%203.pdf (primary; the Ath 3 text removed in Register 356)",
+      "status": "verified",
+      "status_note": "The rules were read by text search of the scans for wrestling, with Ath 1 and the opening of Ath 3 read in full. Whether the commission ever applied Ath 3.02 to a card that mixed boxing and wrestling was not found.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1961: Athletic commission reduced to three members",
+      "short_name": "Athletic commission reduced to three members",
+      "year_label": "1961",
+      "year_from": 1961,
+      "year_to": null,
+      "citation": "Wis. Laws 1961, ch. 509 (Senate Bill 372)",
+      "title_text": null,
+      "effective_text": "Approved September 21, 1961; published October 4, 1961.",
+      "provisions": "• Commission: cut from five members to three, with the chairman named by the governor.\n• Money: commission receipts went to the general fund and were appropriated back for its work.\n• Wrestling: not mentioned. Jurisdiction stayed with boxing and sparring.",
+      "source_text": "https://docs.legis.wisconsin.gov/1961/related/acts/509.pdf (primary; whole chapter)\nhttps://docs.legis.wisconsin.gov/1959/statutes/statutes/169.pdf (primary; earlier five-member text)\nhttps://docs.legis.wisconsin.gov/1961/statutes/statutes/169.pdf (primary; resulting text)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1965: Commission renamed Athletic (Boxing and Wrestling) Commission",
+      "short_name": "Commission renamed Athletic (Boxing and Wrestling) Commission",
+      "year_label": "1965",
+      "year_from": 1965,
+      "year_to": null,
+      "citation": "Wis. Laws 1965, ch. 163 (Assembly Bill 903); Wis. Stat. secs. 20.170 and 169.01",
+      "title_text": null,
+      "effective_text": "Approved July 26, 1965; published July 30, 1965.",
+      "provisions": "• Name: the general fund budget act put \"athletic (boxing and wrestling) commission\" in place of \"athletic commission\" in sec. 169.01 and in the appropriation section.\n• Power: no wrestling power came with the name. The appropriation's only program was headed \"Regulation of boxing,\" and sec. 169.05 still covered only boxing and sparring exhibitions.\n• Wrestling licence, tax, bond or safety rule: none in the act's athletic commission passages or in chapter 169 of the 1965 statutes.",
+      "source_text": "https://docs.legis.wisconsin.gov/1965/related/acts/163.pdf (primary; sec. 20.170 and the substitution clause in subsection (5) near the end)\nhttps://docs.legis.wisconsin.gov/1965/statutes/statutes/169.pdf (primary; secs. 169.01 and 169.05)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "The wrestling words were removed by Laws 1967, ch. 43.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1967: Wrestling dropped from the commission's name",
+      "short_name": "Wrestling dropped from the commission's name",
+      "year_label": "1967",
+      "year_from": 1967,
+      "year_to": null,
+      "citation": "Wis. Laws 1967, ch. 43, sec. 181 (6)",
+      "title_text": null,
+      "effective_text": "Approved June 13, 1967; the general effective date was July 1, 1967.",
+      "provisions": "• Name: \"athletic commission\" replaced \"athletic (boxing and wrestling) commission\" in sec. 169.01, and the same words were struck from sec. 20.170.\n• Power: the boxing and sparring jurisdiction did not change.",
+      "source_text": "https://docs.legis.wisconsin.gov/1967/related/acts/43.pdf (primary; sec. 20.170 and sec. 181 (6))\nhttps://docs.legis.wisconsin.gov/1967/statutes/statutes/169.pdf (primary; sec. 169.01 and its history note)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1969: Athletic Examining Board replaces the commission",
+      "short_name": "Athletic Examining Board replaces the commission",
+      "year_label": "1969",
+      "year_from": 1969,
+      "year_to": null,
+      "citation": "Wis. Laws 1969, ch. 336 (Senate Bill 353); Wis. Stat. ch. 444",
+      "title_text": null,
+      "effective_text": "Approved December 17, 1969; published January 28, 1970.",
+      "provisions": "• Agency: repealed the commission sections and gave the program to an athletic examining board.\n• Statutes: the boxing sections of chapter 169 became chapter 444.\n• Scope: \"all boxing and sparring exhibitions.\" Wrestling was not licensed.",
+      "source_text": "https://docs.legis.wisconsin.gov/1969/related/acts/336.pdf (primary; title, board duties and substitution clauses)\nhttps://docs.legis.wisconsin.gov/1969/statutes/statutes/444.pdf (primary; resulting chapter)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1979: Athletic Examining Board abolished",
+      "short_name": "Athletic Examining Board abolished",
+      "year_label": "1979",
+      "year_from": 1979,
+      "year_to": null,
+      "citation": "Wis. Laws 1979, ch. 221, secs. 2045 (1) and 2200 (45)",
+      "title_text": null,
+      "effective_text": "The transfer took effect July 1, 1980. The act was published April 29, 1980.",
+      "provisions": "• Transfer: the board's staff, property, records and rules moved to the Department of Regulation and Licensing.\n• Scope: the provision is headed \"Regulation of boxing.\" No wrestling power moved, because the board had none.",
+      "source_text": "https://docs.legis.wisconsin.gov/1979/related/acts/221.pdf (primary; secs. 2045 (1), 2200 (45) and the effective date section)\nhttps://archive.org/download/micro_IA40706929_0409/micro_IA40706929_0409_djvu.txt (primary; 1987-88 Blue Book, department history)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "2015: Assembly Bill 76, wrestling as an unarmed combat sport",
+      "short_name": "Assembly Bill 76, wrestling as an unarmed combat sport",
+      "year_label": "2015",
+      "year_from": 2015,
+      "year_to": null,
+      "citation": "2015 Assembly Bill 76",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Would have put \"unarmed combat sports\" under the state licensing rules for mixed martial arts and defined the term to include wrestling, kickboxing, karate and mixed martial arts.\n• Exempted interscholastic and intercollegiate contests and school wrestling coaches.\n• The text read does not mention professional wrestling shows.",
+      "source_text": "https://docs.legis.wisconsin.gov/2015/related/proposals/ab76 (primary; bill text and analysis)\nhttps://docs.legis.wisconsin.gov/2015/proposals/ab76 (primary; bill history)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Not enacted. The Assembly passed it on February 9, 2016 and the Senate failed to concur on April 13, 2016. The companion, Senate Bill 599, became 2015 Wisconsin Act 277 with a definition that does not name wrestling.",
+      "body": null
+    }
+  ],
+  "regulators": [
+    {
+      "body": "State Athletic Commission of Wisconsin",
+      "years_text": "1913 to 1970",
+      "from_year": 1913,
+      "to_year": 1970,
+      "parent_agency": null,
+      "reach": "Boxing and sparring only. From July 1965 to July 1967 its legal name was State Athletic (Boxing and Wrestling) Commission, with no wrestling power in the statutes.",
+      "source_text": "https://docs.legis.wisconsin.gov/1915/related/acts/272.pdf (primary)\nhttps://docs.legis.wisconsin.gov/1965/related/acts/163.pdf (primary)\nhttps://docs.legis.wisconsin.gov/1967/related/acts/43.pdf (primary)\nhttps://docs.legis.wisconsin.gov/1971/statutes/annotations/444.pdf (primary; history notes)"
+    },
+    {
+      "body": "Athletic Examining Board",
+      "years_text": "1970 to June 30, 1980",
+      "from_year": 1970,
+      "to_year": 1980,
+      "parent_agency": "Department of Regulation and Licensing",
+      "reach": "Boxing and sparring only.",
+      "source_text": "https://docs.legis.wisconsin.gov/1969/related/acts/336.pdf (primary)\nhttps://docs.legis.wisconsin.gov/1979/related/acts/221.pdf (primary)"
+    },
+    {
+      "body": "Department of Regulation and Licensing",
+      "years_text": "July 1, 1980 to after 1990",
+      "from_year": 1980,
+      "to_year": null,
+      "parent_agency": null,
+      "reach": "Boxing and sparring only as of 1990. No wrestling licence in chapter 444.",
+      "source_text": "https://docs.legis.wisconsin.gov/1979/related/acts/221.pdf (primary)\nhttps://docs.legis.wisconsin.gov/1989/statutes/statutes/444.pdf (primary)"
+    }
+  ],
+  "sources": [
+    {
+      "ref": "https://docs.legis.wisconsin.gov/1869/related/acts/57.pdf",
+      "description": "Laws 1869, ch. 57, prize fighting",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://docs.legis.wisconsin.gov/1915/related/acts/272.pdf",
+      "description": "Laws 1915, ch. 272, full commission section",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://docs.legis.wisconsin.gov/1929/related/acts/507.pdf",
+      "description": "Laws 1929, ch. 507, boxing amendments; no wrestling clause",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://docs.legis.wisconsin.gov/1945/related/acts/401.pdf",
+      "description": "Laws 1945, ch. 401, recodification as ch. 169",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://docs.legis.wisconsin.gov/1955/related/acts/696.pdf",
+      "description": "Laws 1955, ch. 696, criminal code",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://docs.legis.wisconsin.gov/1961/related/acts/509.pdf",
+      "description": "Laws 1961, ch. 509",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://docs.legis.wisconsin.gov/1965/related/acts/163.pdf",
+      "description": "Laws 1965, ch. 163, budget act that renamed the commission",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://docs.legis.wisconsin.gov/1965/related/acts/243.pdf",
+      "description": "Laws 1965, ch. 243, closed-circuit boxing telecast fee",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://docs.legis.wisconsin.gov/1967/related/acts/43.pdf",
+      "description": "Laws 1967, ch. 43, budget act that removed the wrestling words",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://docs.legis.wisconsin.gov/1969/related/acts/336.pdf",
+      "description": "Laws 1969, ch. 336, examining boards",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://docs.legis.wisconsin.gov/1979/related/acts/221.pdf",
+      "description": "Laws 1979, ch. 221, transfer to the department",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://docs.legis.wisconsin.gov/1947/statutes/statutes/169.pdf",
+      "description": "1947 statutes, ch. 169, with the attorney general annotation",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes"
+    },
+    {
+      "ref": "https://docs.legis.wisconsin.gov/1947/statutes/statutes/347.pdf",
+      "description": "1947 statutes, ch. 347, prize fighting",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes"
+    },
+    {
+      "ref": "https://docs.legis.wisconsin.gov/1957/statutes/statutes/169.pdf",
+      "description": "1957 statutes, ch. 169, read in full",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes"
+    },
+    {
+      "ref": "https://docs.legis.wisconsin.gov/1965/statutes/statutes/169.pdf",
+      "description": "1965 statutes, ch. 169, with the Boxing and Wrestling name",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes"
+    },
+    {
+      "ref": "https://docs.legis.wisconsin.gov/1967/statutes/statutes/169.pdf",
+      "description": "1967 statutes, ch. 169",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes"
+    },
+    {
+      "ref": "https://docs.legis.wisconsin.gov/1969/statutes/statutes/444.pdf",
+      "description": "1969 statutes, ch. 444",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes"
+    },
+    {
+      "ref": "https://docs.legis.wisconsin.gov/1989/statutes/statutes/444.pdf",
+      "description": "1989 statutes, ch. 444",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes"
+    },
+    {
+      "ref": "https://docs.legis.wisconsin.gov/1971/statutes/annotations/444.pdf",
+      "description": "1970 annotations to ch. 444: session law histories and attorney general digests",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes"
+    },
+    {
+      "ref": "https://docs.legis.wisconsin.gov/code/register/1956/3b/insert/ath3.pdf",
+      "description": "Administrative Code Ath 3, March 1956",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Other"
+    },
+    {
+      "ref": "https://archive.org/download/wisconsinblueboo1923unse/wisconsinblueboo1923unse_djvu.txt",
+      "description": "Wisconsin Blue Book 1923, commission entry",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Other"
+    },
+    {
+      "ref": "https://archive.org/download/bub_gb_ZbIGAQAAIAAJ/bub_gb_ZbIGAQAAIAAJ_djvu.txt",
+      "description": "Wisconsin Blue Book 1933, pp. 291 to 292: commission controls boxing; 5 percent boxing tax",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Other"
+    },
+    {
+      "ref": "https://archive.org/download/micro_IA40706929_0409/micro_IA40706929_0409_djvu.txt",
+      "description": "Wisconsin Blue Book 1987-88, Department of Regulation and Licensing",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Other"
+    },
+    {
+      "ref": "https://docs.legis.wisconsin.gov/2015/related/proposals/ab76",
+      "description": "2015 Assembly Bill 76, text and analysis",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Other"
+    },
+    {
+      "ref": "https://docs.legis.wisconsin.gov/2015/related/acts/277",
+      "description": "2015 Wisconsin Act 277, enactment page",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Other"
+    },
+    {
+      "ref": "https://docs.legis.wisconsin.gov/2023/statutes/statutes/444.pdf",
+      "description": "Chapter 444 as updated 2023-24, definition of unarmed combat sports",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes"
+    },
+    {
+      "ref": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/Ordinances/Volume-1/CH108.pdf",
+      "description": "Milwaukee Code ch. 108, public entertainment premises; text search found no wrestling entry",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Milwaukee"
+    },
+    {
+      "ref": "https://city.milwaukee.gov/ImageLibrary/Groups/ccClerk/Ordinances/Volume-1/CH105.pdf",
+      "description": "Milwaukee Code ch. 105, sec. 105-81 on ultimate or extreme fighting",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Milwaukee"
+    },
+    {
+      "ref": "https://www.milwaukee.gov/ImageLibrary/Groups/ccLicenses/Applications/ccl-pepapp1.pdf",
+      "description": "Current Milwaukee public entertainment premises licence form, with a wrestling box",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Milwaukee"
+    },
+    {
+      "ref": "https://emke.uwm.edu/entry/boxing/",
+      "description": "Encyclopedia of Milwaukee, boxing: prizefighting illegal 1869 to 1913",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Milwaukee"
+    },
+    {
+      "ref": "https://emke.uwm.edu/entry/professional-wrestling/",
+      "description": "Encyclopedia of Milwaukee, professional wrestling: names no regulator",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Milwaukee"
+    },
+    {
+      "ref": "https://widoj.sharefile.com/public/share/web-s945a5e79cad9486daec0defecee680a5",
+      "description": "Attorney General Opinions, volume 36 (1947). Download requires agreeing to terms and conditions",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Other"
+    },
+    {
+      "ref": "https://widoj.sharefile.com/public/share/web-s3c12985a33744083ae85c2f370a358ef",
+      "description": "Attorney General Opinions index digest, 1845 to 1972, part 1. On the same download service as volume 36; not opened",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Other"
+    },
+    {
+      "ref": "https://archive.org/download/lawrulesregulati00wisc/lawrulesregulati00wisc_djvu.txt",
+      "description": "State Athletic Commission, Law, Rules and Regulations for the Government of Boxing, 1919",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/reportofstateath1916wisc/reportofstateath1916wisc_djvu.txt",
+      "description": "Report of the State Athletic Commission, December 1916 to November 1918; no mention of wrestling",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Other"
+    },
+    {
+      "ref": "https://archive.org/download/appleton-post-crescent-1959-02-19/appleton-post-crescent-1959-02-19_djvu.txt",
+      "description": "Appleton Post-Crescent, February 19, 1959: commission secretary asks for a bill to put wrestling under the commission",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Other"
+    },
+    {
+      "ref": "https://archive.org/download/appleton-post-crescent-1961-06-29/appleton-post-crescent-1961-06-29_djvu.txt",
+      "description": "Appleton Post-Crescent, June 29, 1961: Senate passes bill to reorganize the commission; report does not mention wrestling",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Other"
+    },
+    {
+      "ref": "https://archive.org/download/appleton-post-crescent-1963-05-10/appleton-post-crescent-1963-05-10_djvu.txt",
+      "description": "Appleton Post-Crescent, May 10, 1963: bill to ban boxing; the part read does not mention wrestling",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Other"
+    },
+    {
+      "ref": "https://archive.org/download/appleton-post-crescent-1927-01-20/appleton-post-crescent-1927-01-20_djvu.txt",
+      "description": "Appleton Post-Crescent, January 20, 1927: wrestling promoter granted a licence in the report of a common council meeting",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Appleton"
+    },
+    {
+      "ref": "https://archive.org/download/charterofcityofm00milwrich/charterofcityofm00milwrich_djvu.txt",
+      "description": "Milwaukee city charter volume; text search found no wrestling",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Milwaukee"
+    },
+    {
+      "ref": "https://archive.org/download/chartercitymilw01wiscgoog/chartercitymilw01wiscgoog_djvu.txt",
+      "description": "Milwaukee city charter volume, second scan; text search found no wrestling",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Milwaukee"
+    },
+    {
+      "ref": "https://archive.org/download/chartergeneralor00madi/chartergeneralor00madi_djvu.txt",
+      "description": "Charter and general ordinances of Madison, 1904; text search found no wrestling",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Madison"
+    },
+    {
+      "ref": "https://archive.org/download/revisedchartero00coungoog/revisedchartero00coungoog_djvu.txt",
+      "description": "Revised charter of Kenosha, 1884; text search found no wrestling",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Kenosha"
+    },
+    {
+      "ref": "https://ecode360.com/15567446",
+      "description": "Fond du Lac city code page on show licences. The site refused access",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Fond du Lac"
+    },
+    {
+      "ref": "Wis. Laws 1913, ch. 632",
+      "description": "Act creating the commission. The legislature's online index for 1913 stops at chapter 580",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://search.library.wisc.edu/digital/AWIBlueBks",
+      "description": "University of Wisconsin digital Blue Books. A page of the site opened in this work refused automated access",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Other"
+    }
+  ],
+  "notes": [
+    {
+      "section": "overview",
+      "heading": null,
+      "body": "No statute read gave a Wisconsin state agency power over professional wrestling between 1913 and 1990. The athletic commission created in 1913, the board that followed it in 1970 and the department that took over in 1980 licensed boxing and sparring only. The commission's legal name included the words Boxing and Wrestling from July 1965 to July 1967, but its powers did not change. In February 1959 the commission's secretary asked for a bill to put wrestling exhibitions under the commission, and the statutes that followed show no such power. The original text of the 1913 act and the attorney general's opinion volumes were not read, and newspapers were searched only in part."
+    },
+    {
+      "section": "regulators",
+      "heading": null,
+      "body": "Because the boxing statutes did not reach wrestling, the club licence, bond, 5 percent gate tax, Sunday ban, age limit, physician examination and sham-match rule in chapters 169 and 444 did not apply to wrestling shows by their terms. The commission's report for December 1916 to November 1918 describes boxing clubs, fees and taxes and does not mention wrestling."
+    },
+    {
+      "section": "laws",
+      "heading": null,
+      "body": "Chapter 169 or 444 was checked by text search in every online statute edition from 1941 to 1999. Apart from the foul clause, the 1947 annotation on wrestling with gloves and the 1965 name, wrestling does not appear. A search of 319 chapters of the 1947 statutes held on the legislature's site found the word only in chapter 169. The scans are machine-read, so a misread word could be missed."
+    },
+    {
+      "section": "laws",
+      "heading": null,
+      "body": "Television: Laws 1953, ch. 628 extended the 5 percent tax to television rights, and Laws 1965, ch. 243 added a 5 percent fee on closed-circuit and subscription showings. Both applied to boxing only."
+    },
+    {
+      "section": "laws",
+      "heading": null,
+      "body": "Later law: since 2015 Wisconsin Act 277, chapter 444 has covered unarmed combat sports, defined as fighting in which the objective is \"to injure, disable, or incapacitate one's opponent.\" The definition leaves out contests whose rules prohibit striking. It does not name wrestling."
+    },
+    {
+      "section": "laws",
+      "heading": null,
+      "body": "The history notes list other amendments to the boxing law whose text was not checked in the session laws: 1923 c. 291, 1935 cc. 93, 343 and 512, and 1937 c. 133. The statutes published after them show no wrestling clause."
+    },
+    {
+      "section": "city",
+      "heading": null,
+      "body": "Milwaukee's current public entertainment premises licence form lists wrestling as a type of entertainment. When wrestling first came under a Milwaukee licence was not found."
+    },
+    {
+      "section": "city",
+      "heading": null,
+      "body": "Milwaukee Code sec. 105-81 bans ultimate or extreme fighting events that lack a state licence and mix techniques such as boxing, kicking and wrestling. A 2008 blog post dates the measure to 1996 (https://eclecticmma.blogspot.com/2008/06/mma-history-lesson-why-mma-became.html). It was aimed at mixed martial arts."
+    },
+    {
+      "section": "city",
+      "heading": "Appleton wrestling licence, 1927",
+      "body": "The Appleton Post-Crescent of January 20, 1927 reports that A. Tomasum, a wrestling promoter, was granted a licence to hold a match in Armory G on Thursday night. The item is in a report of the common council meeting held that Wednesday. It gives no fee or terms, and the ordinance behind the licence was not found. The promoter's name is read from a damaged scan."
+    },
+    {
+      "section": "city",
+      "heading": "City searches",
+      "body": "Results of the city searches:\n• Milwaukee: web searches for old codes and council proceedings found nothing on wrestling. An archive.org title search returned 97 items, with charters, building ordinances and franchise ordinances but no general ordinance code or council proceedings. Two scanned charter volumes do not contain the word.\n• Madison: a web search found nothing. The 1904 charter and general ordinances do not contain the word.\n• Green Bay and Racine: web searches found nothing, and archive.org had no old code for either.\n• Kenosha: the 1884 charter does not contain the word.\nThis does not show that no ordinance existed."
+    },
+    {
+      "section": "cases",
+      "heading": null,
+      "body": "Web searches found no Wisconsin appellate case on the regulation of professional wrestling. The CourtListener search service required a login, so no full search of Wisconsin opinions was made."
+    },
+    {
+      "section": "open_question",
+      "heading": "1913 act text",
+      "body": "Whether the original text of Laws 1913, ch. 632 named wrestling is not confirmed. Archive.org searches for the 1913 session laws and the 1913 to 1919 statutes found no copy. The scanned Wisconsin session laws that could be opened there stop at 1907. The 1915 act, the commission's 1919 pamphlet and the 1921 statutes print later versions of the section. In those, wrestling appears only as a boxing foul."
+    },
+    {
+      "section": "open_question",
+      "heading": "Why the name changed in 1965",
+      "body": "The budget acts read give no reason for adding the wrestling words in 1965 or removing them in 1967. The commission's reports and the drafting files may explain it. The commission had asked for control of wrestling in 1959, but no source read links that request to the 1965 name."
+    },
+    {
+      "section": "open_question",
+      "heading": "Attorney general opinions",
+      "body": "The Department of Justice offers the opinion volumes and an index digest for 1845 to 1972 online, but the volume 36 download page requires a person to accept terms and conditions. The 1947 opinion and any other opinion on wrestling need to be read there."
+    },
+    {
+      "section": "bills",
+      "heading": "1959 request to control wrestling",
+      "body": "Two reports in the Appleton Post-Crescent of February 19, 1959 cover a budget hearing held the day before. Fred Saddy, secretary of the State Athletic Commission, recommended a bill to put wrestling exhibitions under the commission and asked Senator Allen Busby of West Allis to introduce it. Saddy told the joint finance committee that wrestling receipts would make the commission self-supporting, because a decline in boxing had left it in the red. Saddy wanted wrestling called an exhibition, not a contest. The reports do not say a bill was introduced and give no number. The statutes published afterward show no wrestling power."
+    },
+    {
+      "section": "bills",
+      "heading": "Bill and newspaper searches",
+      "body": "Results of the bill and newspaper searches: two web searches found no Wisconsin wrestling bill before 1990. Full-text searches of newspapers on archive.org, mainly the Appleton Post-Crescent and the Wisconsin Rapids Daily Tribune, found the 1959 request. Reports of a 1961 bill to reorganize the commission and a 1963 bill to ban boxing do not mention wrestling in the parts read. Several broad queries timed out or were refused, so the search is not complete."
+    },
+    {
+      "section": "open_question",
+      "heading": "Failed bills before 1990",
+      "body": "Whether Senator Busby introduced the 1959 bill the commission asked for was not found. The Wisconsin legislative journals and bill indexes were not searched."
+    },
+    {
+      "section": "open_question",
+      "heading": "City control before 1990",
+      "body": "No old general ordinance code or council proceedings for Milwaukee, Green Bay or Racine were found online, so city licence fees, police orders and local bans on wrestling shows are unknown."
+    }
+  ]
+}

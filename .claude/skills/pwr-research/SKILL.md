@@ -81,7 +81,7 @@ Counts from 2026-11-28.
 | Factions and tag teams | `factions`, `faction_members` | 412 |
 | Championships | `titles`, `title_aliases`, `reigns`, `reign_participants` | 2 titles (WWA), 131 reigns |
 | Sources | `research_sources`, `wrestler_book_citations` | 35 sources, 0 citations |
-| State laws on pro wrestling | `state_law_coverage`, `state_laws`, `state_regulators`, `state_law_sources`, `state_law_notes` | 17 states, 479 entries (2026-12-22) |
+| State laws on pro wrestling | `state_law_coverage`, `state_laws`, `state_regulators`, `state_law_sources`, `state_law_notes` | 50 states, 1,417 entries (2026-12-23) |
 | Substack history newsletters | `substack_publications`, `substack_posts`, `substack_post_sources` | 695 posts |
 
 ## What is missing

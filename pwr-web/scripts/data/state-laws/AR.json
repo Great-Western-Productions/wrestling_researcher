@@ -1,0 +1,952 @@
+{
+  "state": "AR",
+  "title": "Arkansas: laws on pro wrestling, 1891 to 2025",
+  "first_year": 1891,
+  "last_year": 2025,
+  "researched_on": "2026-12-23",
+  "laws": [
+    {
+      "kind": "law",
+      "heading": "1891: Prize fight ban",
+      "short_name": "Prize fight ban",
+      "year_label": "1891",
+      "year_from": 1891,
+      "year_to": null,
+      "citation": "Act of March 31, 1891 (Senate Bill 100); amended by the act of April 13, 1893",
+      "title_text": "An act to punish and prevent prizefighting in the state of Arkansas",
+      "effective_text": "Approved March 31, 1891.",
+      "provisions": "• Scope: it made prize fighting an offence with or without gloves. No source read says it named wrestling.\n• Penalty: a felony, with one to three years in prison according to April 1891 newspaper summaries.\n• House fight: the House passed it with an amendment making the offence a misdemeanor, then gave the amendment up in conference.",
+      "source_text": "https://static.case.law/ark/61/cases/0226-01.json (primary; opinion read, quotes the title and history)\nhttps://archive.org/download/per_columbia-banner_1891-04/per_columbia-banner_1891-04-09_djvu.txt (secondary; issue of April 9, 1891)\nhttps://archive.org/download/per_osceola-times_1891-04/per_osceola-times_1891-04-18_djvu.txt (secondary; issue of April 18, 1891)\nhttps://archive.org/download/per_russellville-democrat_1891-03/per_russellville-democrat_1891-03-19_djvu.txt (secondary; House vote, issue of March 19, 1891)\nhttps://archive.org/download/per_union-labor-bulletin_1927-04/per_union-labor-bulletin_1927-04-22_djvu.txt (secondary; Gazette report as reprinted, issue of April 22, 1927)",
+      "status": "verified_in_part",
+      "status_note": "The title, date, felony grade and glove wording come from the 1895 Supreme Court opinion. The prison term comes from newspapers. The act itself was not read.",
+      "disagreement": "The State Archives blog says the legislature outlawed prize fighting in 1912. The 1895 opinion shows the ban dates from 1891.",
+      "repeal_text": "Penalty section replaced April 13, 1893. The ban was still being applied in 1920. No repeal was read. In April 1927 the Arkansas Gazette, as reprinted, said the statute prohibiting the sport had been replaced by the new boxing law, which became Act 131 of 1927. Whether that act repealed the ban in terms is not known.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1893: Prize fight penalty amendment",
+      "short_name": "Prize fight penalty amendment",
+      "year_label": "1893",
+      "year_from": 1893,
+      "year_to": null,
+      "citation": "Act of April 13, 1893 (House Bill 222), amending § 2 of the act of March 31, 1891; Sandels & Hill's Digest §§ 1842-1843; Kirby's Digest §§ 1983-1984",
+      "title_text": "An act to amend section 2 of 'An act to punish and prevent prizefighting in the state of Arkansas,' approved March 31st, 1891",
+      "effective_text": "Approved April 13, 1893.",
+      "provisions": "• Grade: prize fighting became a misdemeanor instead of a felony.\n• Penalty: a fine of $1,000 to $2,500.\n• Reach, as quoted by the Supreme Court in 1920: it was unlawful to fight a prize fight \"either with or without gloves\", to act as second or referee, or otherwise to take part.\n• Wrestling: the parts quoted by the court do not name it.",
+      "source_text": "https://static.case.law/ark/61/cases/0226-01.json (primary; opinion read)\nhttps://static.case.law/ark/145/cases/0232-01.json (primary; quotes the digest sections and the fine)\nhttps://archive.org/download/per_daily-texarkana-democrat_1893-04/per_daily-texarkana-democrat_1893-04-08_djvu.txt (secondary; issue of April 8, 1893)\nhttps://archive.org/download/per_union-labor-bulletin_1927-04/per_union-labor-bulletin_1927-04-22_djvu.txt (secondary; Gazette report as reprinted, issue of April 22, 1927)",
+      "status": "verified",
+      "status_note": "Read in two Supreme Court opinions that quote it. The session law itself was not read.",
+      "disagreement": "The Daily Texarkana Democrat of April 17, 1893 prints the minimum fine as $100; its April 8 issue and the 1920 opinion give $1,000.",
+      "repeal_text": "It was still applied in 1920. No repeal was read. In April 1927 the Arkansas Gazette, as reprinted, said the statute prohibiting the sport had been replaced by the new boxing law, which became Act 131 of 1927. Whether that act repealed the ban in terms is not known.",
+      "body": null
+    },
+    {
+      "kind": "case",
+      "heading": "1895: State v. Corbett",
+      "short_name": "State v. Corbett",
+      "year_label": "1895",
+      "year_from": 1895,
+      "year_to": null,
+      "citation": "State v. Corbett, 61 Ark. 226 (1895)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://static.case.law/ark/61/cases/0226-01.json (primary; opinion read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "James J. Corbett was arrested in Garland County in October 1895 to stop his planned fight with Robert Fitzsimmons. Chancellor Leland Leatherman freed him, holding the prize fight law void because the House had not taken a yea and nay vote when it dropped its amendment in 1891. On November 2, 1895 the Supreme Court held both the 1891 and 1893 acts valid, quashed the writ and sent Corbett back to the sheriff. The opinion does not mention wrestling."
+    },
+    {
+      "kind": "case",
+      "heading": "1895: State v. Corbett and Fitzsimmons (injunction)",
+      "short_name": "State v. Corbett and Fitzsimmons (injunction)",
+      "year_label": "1895",
+      "year_from": 1895,
+      "year_to": null,
+      "citation": "State ex rel. Attorney General v. Corbett, Fitzsimmons, et al., Martin's Chancery Decisions 366, as described in Meyer v. Seifert, 216 Ark. 293 (1949)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://static.case.law/ark/216/cases/0293-01.json (primary; 1949 opinion describing the decree)",
+      "status": "verified_in_part",
+      "status_note": "The decree is known from the 1949 opinion, which gives no date for it. The year is taken from the 1895 case over the same fight. The report itself was not read.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "Chancellor Martin enjoined the Corbett and Fitzsimmons fight at Hot Springs. The 1949 court cited it as an example of equity stopping a crime where property interests were threatened, such as ticket money paid for an illegal event. The passage does not mention wrestling."
+    },
+    {
+      "kind": "city",
+      "heading": "1912: Little Rock prize fight ordinance",
+      "short_name": "Little Rock prize fight ordinance",
+      "year_label": "1912",
+      "year_from": 1912,
+      "year_to": null,
+      "citation": "Little Rock City Council, April 8, 1912; ordinance number not found",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Scope: the council banned boxing in the city, according to the State Archives. Mayor Charles Taylor said no prize fight \"under that name or other name\" would be permitted.\n• State action: Governor George Donaghey had bouts at the Rose City Athletic Club stopped on May 31, 1912, and came with a National Guard officer and law enforcement officials.\n• Outcome: a judge dismissed the charges in June and the club held another show on June 10.\n• Wrestling: no source read says the ordinance covered it.",
+      "source_text": "https://arkansasstatearchives.blogspot.com/2020/06/historical-fight-hits-boxing-in-arkansas.html (secondary; State Archives article read)\nhttps://archive.org/download/per_pine-bluff-daily-graphic_1912-06/per_pine-bluff-daily-graphic_1912-06-01_djvu.txt (secondary; report of the raid, issue of June 1, 1912)",
+      "status": "verified_in_part",
+      "status_note": "The raid is in two sources. The ordinance rests on the State Archives article alone and its text was not read.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "case",
+      "heading": "1916: Fort Smith Light & Traction Co. v. Hendrickson",
+      "short_name": "Fort Smith Light & Traction Co. v. Hendrickson",
+      "year_label": "1916",
+      "year_from": 1916,
+      "year_to": null,
+      "citation": "Fort Smith Light & Traction Co. v. Hendrickson, 126 Ark. 377 (1916)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://static.case.law/ark/126/cases/0377-01.json (primary; passages on prize fighting read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "In an injury suit the company argued that the plaintiff's boxing income could not count because Kirby's Digest § 1983 outlawed prize fighting. The Supreme Court said that boxing instruction and training people who want to practise boxing were not prohibited by the statutes. Wrestling was not at issue."
+    },
+    {
+      "kind": "case",
+      "heading": "1920: Magness v. Isgrig",
+      "short_name": "Magness v. Isgrig",
+      "year_label": "1920",
+      "year_from": 1920,
+      "year_to": null,
+      "citation": "Magness v. Isgrig, 145 Ark. 232 (1920)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://static.case.law/ark/145/cases/0232-01.json (primary; opinion read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "A school superintendent sued for libel after he was accused of refereeing a prize fight near Newport in 1916. The Supreme Court read the ban as covering a \"pugilistic encounter or boxing match conducted for a prize or wager\", whether public or private, and whether the prize went to a fighter, a promoter or a bettor. It held the charge true. The definition speaks of boxing and says nothing of wrestling."
+    },
+    {
+      "kind": "bill",
+      "heading": "1923: State boxing commission bill",
+      "short_name": "State boxing commission bill",
+      "year_label": "1923",
+      "year_from": 1923,
+      "year_to": null,
+      "citation": "Senate bill, 1923 session; number not found",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Commission: the secretary of state, the state auditor and the commissioner of labor, for a term printed as 28 years.\n• Staff: a secretary at $2,800 a year and four deputies paid by the day.\n• Wrestling: the report does not mention it.\n• Outcome: it evidently did not become law. This is inferred from the absence of a boxing act in the printed 1923 synopsis and from the 1927 act that legalized boxing.",
+      "source_text": "https://archive.org/download/per_union-labor-bulletin_1923-02/per_union-labor-bulletin_1923-02-09_djvu.txt (secondary; issue of February 9, 1923)\nhttps://arkansasstatearchives.blogspot.com/2020/06/historical-fight-hits-boxing-in-arkansas.html (secondary; State Archives article read)\nhttps://archive.org/download/per_calico-rock-progress_1923-06/per_calico-rock-progress_1923-06-15_djvu.txt (secondary; synopsis of 1923 general laws, issue of June 15, 1923)\nhttps://archive.org/download/per_union-labor-bulletin_1927-04/per_union-labor-bulletin_1927-04-22_djvu.txt (secondary; issue of April 22, 1927)",
+      "status": "verified_in_part",
+      "status_note": "The introduction and terms come from one newspaper, and the salary figure is read from poor OCR. No final vote was found. The synopsis of the 1923 general laws printed in June 1923 newspapers shows no boxing act in the scan text searched; those scans are imperfect.",
+      "disagreement": "The State Archives blog says the legislature legalized boxing under a state commission in 1923. Against that, the synopsis of 1923 laws shows no such act, a 1927 newspaper report calls boxing an outlawed sport until that year's act, and the Arkansas Code traces the commission only to Act 131 of 1927.",
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1925: State athletic commission bill",
+      "short_name": "State athletic commission bill",
+      "year_label": "1925",
+      "year_from": 1925,
+      "year_to": null,
+      "citation": "House bill by Representative Parker, 1925 session; number not found",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Commission: a state athletic commission made up of constitutional state officers.\n• Wrestling: named. The commission was to control boxing and wrestling matches in the state.\n• Outcome: not found. The commission in the code dates from 1927.",
+      "source_text": "https://archive.org/download/per_el-dorado-daily-news_1925-03/per_el-dorado-daily-news_1925-03-06_djvu.txt (secondary; issue of March 6, 1925)",
+      "status": "verified_in_part",
+      "status_note": "One newspaper reports the introduction. The bill text and its later history were not found.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1927: State Athletic Commission act",
+      "short_name": "State Athletic Commission act",
+      "year_label": "1927",
+      "year_from": 1927,
+      "year_to": null,
+      "citation": "Acts 1927, No. 131; Pope's Digest §§ 12061-12068; Ark. Stat. 1947 §§ 84-2901 to 84-2909; now Ark. Code title 17, chapter 22",
+      "title_text": null,
+      "effective_text": "Approved March 9, 1927, in force on passage under its emergency clause (§ 9).",
+      "provisions": "• Scope: the printed synopsis of 1927 laws says the act legalized boxing and sparring exhibitions, provided for a commission and fixed a penalty.\n• Sponsor: matches had to be held under a patriotic organization chartered by special act of Congress \"and none other\", as quoted in a June 1927 newspaper.\n• Fees in July 1927: $1 for each bout permit, $5 for a fighter's licence and 5 percent of the gross receipts of all fights, according to one newspaper.\n• Sunday: no fights on Sunday, according to the Arkansas Gazette as reprinted.\n• Amateurs: a 1947 survey quotes Pope's Digest § 12068 as exempting boxing or sparring exhibitions in which all contestants were amateurs.\n• Commission: the code traces the State Athletic Commission, its chair, secretary and rule power to §§ 2, 3 and 5; licences to § 4; refusal and revocation to § 7; the offence of acting without a licence to § 8.\n• Wrestling: not named in the synopsis or in the passages quoted in 1927. It was added by Act 27 of 1929.",
+      "source_text": "https://archive.org/download/govlawarcode201017a/govlawarcode201017a_djvu.txt (primary; official code 2010, §§ 17-22-201 to 17-22-305, history and effective date notes read)\nhttps://archive.org/download/per_mountain-echo_1927-02/per_mountain-echo_1927-02-24_djvu.txt (secondary; bill report, issue of February 24, 1927)\nhttps://www.dfa.arkansas.gov/wp-content/uploads/0209_athletic_commission1997.pdf (primary; agency commentary on the statute and Act 131)\nhttps://archive.org/download/per_paris-express_1927-06/per_paris-express_1927-06-23_djvu.txt (secondary; printed synopsis of Act 131, issue of June 23, 1927)\nhttps://archive.org/download/per_courier-index_1927-06/per_courier-index_1927-06-02_djvu.txt (secondary; quotes the sponsor clause, issue of June 2, 1927)\nhttps://archive.org/download/per_union-labor-bulletin_1927-04/per_union-labor-bulletin_1927-04-22_djvu.txt (secondary; Sunday bar, issue of April 22, 1927)\nhttps://archive.org/download/per_batesville-guard_1927-07/per_batesville-guard_1927-07-29_djvu.txt (secondary; fees, issue of July 29, 1927)\nhttps://archive.org/download/surveyofboxingla00duff/surveyofboxingla00duff_djvu.txt (secondary; 1947 survey quoting Pope's Digest § 12068)",
+      "status": "verified_in_part",
+      "status_note": "The act number, date, emergency clause and section history are from the official code. The scope rests on the printed synopsis and separate 1927 newspaper reports. The fees and the Sunday bar each rest on one newspaper. The full act was not read.",
+      "disagreement": "The code note gives approval on March 9, 1927 with an emergency clause. A June 2, 1927 newspaper says the law would become effective on June 9.",
+      "repeal_text": "Amended 1929 (wrestling added), 1965, 1985, 1987, 1989, 1991, 1993, 1999 and later. Professional wrestling was exempted in 2019.",
+      "body": null
+    },
+    {
+      "kind": "opinion",
+      "heading": "1927: Attorney General on boxing sponsors",
+      "short_name": "Attorney General on boxing sponsors",
+      "year_label": "1927",
+      "year_from": 1927,
+      "year_to": null,
+      "citation": "Arkansas Attorney General H. W. Applegate, opinion to Hugh W. Wicker, state adjutant of the American Legion, 1927, as reported June 2, 1927",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://archive.org/download/per_courier-index_1927-06/per_courier-index_1927-06-02_djvu.txt (secondary; issue of June 2, 1927)",
+      "status": "verified_in_part",
+      "status_note": "Known from one newspaper report. The opinion itself was not read.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "The attorney general read the 1927 boxing law to let only patriotic organizations chartered by special act of Congress hold boxing matches. The newspaper listed the American Legion and the Boy Scouts of America among those that qualified. The report does not mention wrestling."
+    },
+    {
+      "kind": "law",
+      "heading": "1929: Wrestling added to the commission law",
+      "short_name": "Wrestling added to the commission law",
+      "year_label": "1929",
+      "year_from": 1929,
+      "year_to": null,
+      "citation": "Acts 1929, No. 27, § 1; Pope's Digest §§ 12064, 12068",
+      "title_text": null,
+      "effective_text": "Approved February 19, 1929, in force on passage (§ 2).",
+      "provisions": "• Wrestling: the printed synopsis says the act authorized and regulated wrestling matches and exhibitions and placed them under Act 131 of 1927 and the State Athletic Commission.\n• Sections changed: the licence section (§ 4) and the unlicensed activity section (§ 8) of the 1927 act, according to the code history.",
+      "source_text": "https://archive.org/download/govlawarcode201017a/govlawarcode201017a_djvu.txt (primary; history notes to §§ 17-22-302 and 17-22-303 and effective date note read)\nhttps://archive.org/download/per_dermott-news_1929-06/per_dermott-news_1929-06-27_djvu.txt (secondary; printed synopsis of Act 27, issue of June 27, 1929)",
+      "status": "verified_in_part",
+      "status_note": "The number, date and sections are from the official code. The content is from a synopsis printed in several newspapers, which counts as one source. The act itself was not read.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "rule",
+      "heading": "1938: Commission control of Little Rock and Hope wrestling",
+      "short_name": "Commission control of Little Rock and Hope wrestling",
+      "year_label": "1938 to 1939",
+      "year_from": 1938,
+      "year_to": 1939,
+      "citation": "State Athletic Commission actions, 1938 and 1939; no printed rules found",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Purses: in June 1938 a Hope promoter said the state commission would hold back Lefty Williams's purse to make him wrestle cleanly. In February 1939 secretary Bill Burns held both purses after a no contest.\n• Titles: the commission seized Leroy McGuirk's belt in October 1938 while the National Wrestling Association ruled on a disputed match.\n• Licences: on January 27, 1939 it revoked promoter Leslie Wolfe's licence and the wrestling and boxing permit of the M.M. Eberts Post of the American Legion. Both were restored the next day.\n• Contracts: Burns said the Post's permit was annulled because its contract with Wolfe had not been given to the commission for approval.\n• Referees: Burns told Wolfe to hire two referees for free-for-all bouts.\n• Women: a women's title match was held at Little Rock on October 25, 1938. No ban on women was found.",
+      "source_text": "https://legacyofwrestling.com/LittleRock38.html (secondary; 1938 results and Arkansas Gazette extracts read)\nhttps://legacyofwrestling.com/LittleRock39.html (secondary; 1939 results and Arkansas Gazette extracts read)\nhttps://archive.org/download/hope-star-1938-06-30/hope-star-1938-06-30_djvu.txt (secondary; Hope wrestling card)",
+      "status": "verified_in_part",
+      "status_note": "Commission control of wrestling purses is in two independent sources. The other actions rest on one site that quotes the Arkansas Gazette.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1961: Bond act",
+      "short_name": "Bond act",
+      "year_label": "1961",
+      "year_from": 1961,
+      "year_to": null,
+      "citation": "Acts 1961, No. 450, § 1; Ark. Stat. 1947 § 84-2910; later Ark. Code § 17-22-304",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Bond: an applicant for a licence to hold boxing, sparring or wrestling matches or exhibitions had to file a $500 corporate surety bond with the commission.\n• Purpose: it secured payment of all taxes and other charges due the state and its political subdivisions.",
+      "source_text": "https://www.arkleg.state.ar.us/Acts/FTPDocument?path=%2FACTS%2F1999%2FPublic%2F&file=1085.pdf&ddBienniumSession=1999%2FR (primary; § 7 prints the earlier wording with the 1999 changes)\nhttps://archive.org/download/govlawarcode201017a/govlawarcode201017a_djvu.txt (primary; history note to § 17-22-304 read)",
+      "status": "verified_in_part",
+      "status_note": "The code history shows no change to this section between 1961 and 1999, so the wording amended in 1999 is taken as the 1961 rule. The 1961 act itself was not read.",
+      "disagreement": null,
+      "repeal_text": "Raised to $1,000 and extended to promoters by Acts 1999, No. 1085.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1963: Uniform licensing board procedure act",
+      "short_name": "Uniform licensing board procedure act",
+      "year_label": "1963",
+      "year_from": 1963,
+      "year_to": null,
+      "citation": "Acts 1963, No. 103, § 1, quoted in Corbin v. Special School District, 250 Ark. 357 (1971)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• It set uniform administrative procedures and appeals for occupational and professional licensing boards.\n• It named the Arkansas Athletic Commission among the boards covered.",
+      "source_text": "https://static.case.law/ark/250/cases/0357-01.json (primary; opinion quoting the act read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Repealed by Act 434 of 1967, according to the 1971 opinion.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1965: Secretary of State sponsorship act",
+      "short_name": "Secretary of State sponsorship act",
+      "year_label": "1965",
+      "year_from": 1965,
+      "year_to": null,
+      "citation": "Acts 1965, No. 463, §§ 1-2; Ark. Stat. 1947 §§ 84-2911, 84-2912",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Sponsor of last resort: as § 1 stood after 1987, the Secretary of State could be licensed to hold wrestling, boxing, sparring, karate or judo where no patriotic organization or civic club had or wanted a licence.\n• Money: sponsor receipts went to the state treasury.\n• Section 2 is part of the history of the licence section.",
+      "source_text": "https://www.arkleg.state.ar.us/Acts/FTPDocument?path=%2FACTS%2F1987%2FPublic%2F&file=659.pdf&ddBienniumSession=1987%2FR (primary; § 4 restates § 1 of the 1965 act as amended)\nhttps://archive.org/download/govlawarcode201017a/govlawarcode201017a_djvu.txt (primary; history notes to §§ 17-22-301 and 17-22-302 read)",
+      "status": "verified_in_part",
+      "status_note": "The citation is verified. The content is known only from the 1987 restatement, so the 1965 wording may have differed.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1985: Commission revision act",
+      "short_name": "Commission revision act",
+      "year_label": "1985",
+      "year_from": 1985,
+      "year_to": null,
+      "citation": "Acts 1985, No. 970, §§ 1-5",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• It amended the sections on the commission, secretary, authority, authorized matches and licences (§§ 1 to 4).\n• Immunity: members and employees were not personally liable for official acts except for gross misconduct (§ 5).",
+      "source_text": "https://archive.org/download/govlawarcode201017a/govlawarcode201017a_djvu.txt (primary; § 17-22-205 and history notes to §§ 17-22-201 to 17-22-302 read)",
+      "status": "verified_in_part",
+      "status_note": "Section 5 is read in the code, which shows no later amendment. The changes made by §§ 1 to 4 are not known, because the act was not read.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1987: Open sponsorship act",
+      "short_name": "Open sponsorship act",
+      "year_label": "1987",
+      "year_from": 1987,
+      "year_to": null,
+      "citation": "Acts 1987, No. 659 (House Bill 1563)",
+      "title_text": "An Act to amend various sections of the law relating to the Arkansas Athletic Commission to provide that all qualified organizations and clubs desiring to be licensed to sponsor athletic events regulated by the Commission shall be licensed by the Commission (opening words)",
+      "effective_text": "Approved April 6, 1987.",
+      "provisions": "• Scope: matches and exhibitions of wrestling, boxing, sparring, karate or judo held for purses or with an admission charge.\n• Sponsor: every show had to be held under a patriotic organization chartered by Congress, a chartered civic club or the Secretary of State.\n• No limits: the commission could not limit the number of sponsors, nor the number of wrestling organizations or federations promoting in the state.\n• Fee: 5 percent of gross admission receipts for each main exhibition, at most $100.\n• Age: no licence to a unit made up of persons under 21.\n• Memorial: receipts of the Secretary of State as sponsor went to a State Capitol Grounds Memorial Fund for a law enforcement memorial.",
+      "source_text": "https://www.arkleg.state.ar.us/Acts/FTPDocument?path=%2FACTS%2F1987%2FPublic%2F&file=659.pdf&ddBienniumSession=1987%2FR (primary; whole act read)",
+      "status": "verified",
+      "status_note": "Section 4 sends the Secretary of State's receipts to general revenues and § 5 sends them to the memorial fund. The act contains both.",
+      "disagreement": null,
+      "repeal_text": "Amended 1989 and 1993. The Secretary of State's role was removed by Acts 1999, No. 1085.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1989: Non-profit sponsor act",
+      "short_name": "Non-profit sponsor act",
+      "year_label": "1989",
+      "year_from": 1989,
+      "year_to": null,
+      "citation": "Acts 1989, No. 596 (House Bill 1637)",
+      "title_text": "An Act to amend Arkansas Code Title 17, Chapter 19, Subchapter 3, to permit non-profit corporations to sponsor athletic events regulated by the Arkansas Athletic Commission; and for other purposes",
+      "effective_text": "Approved March 15, 1989, in force on approval under its emergency clause.",
+      "provisions": "• Sponsor: non-profit corporations joined patriotic organizations, civic clubs and the Secretary of State as lawful sponsors.\n• Wrestling: the bar on limiting the number of wrestling organizations or federations was kept.",
+      "source_text": "https://www.arkleg.state.ar.us/Acts/FTPDocument?path=%2FACTS%2F1989%2FPublic%2F&file=596.pdf&ddBienniumSession=1989%2FR (primary; whole act read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "opinion",
+      "heading": "1989: Attorney General on non-profit sponsors",
+      "short_name": "Attorney General on non-profit sponsors",
+      "year_label": "1989",
+      "year_from": 1989,
+      "year_to": null,
+      "citation": "Arkansas Attorney General opinion to Lawrence E. Fisher, Chairman, Arkansas Athletic Commission, September 21, 1989 (number not shown on the page read)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://cetient.com/case/3264551/opinion-no (primary text on a third-party site; read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "On Act 596 of 1989, the opinion said a non-profit corporation meant one formed under the Arkansas Nonprofit Corporation Act. The order in which sponsors were listed gave none a preference. The commission could still look into the nature of a non-profit sponsor, and any denial or revocation depended on the facts. The chairman had asked about criminal ties and private profit. The opinion does not name wrestling."
+    },
+    {
+      "kind": "law",
+      "heading": "1991: Commission membership act",
+      "short_name": "Commission membership act",
+      "year_label": "1991",
+      "year_from": 1991,
+      "year_to": null,
+      "citation": "Acts 1991, No. 1188 (Senate Bill 618)",
+      "title_text": "An Act to amend Chapter 19 of Title 17 of the Arkansas Code pertaining to the regulation of wrestling, boxing and similar sports exhibitions; and for other purposes",
+      "effective_text": "Approved April 10, 1991.",
+      "provisions": "• Commission: seven members aged 25 or more, appointed by the Governor for two years.\n• Seats: four from state executive committees of patriotic organizations, and one each for physical education, sports promotion and consumers.\n• One member had to belong to a minority race and one had to be a senior citizen.",
+      "source_text": "https://www.arkleg.state.ar.us/Acts/FTPDocument?path=%2FACTS%2F1991%2FPublic%2F&file=1188.pdf&ddBienniumSession=1991%2FR (primary; whole act read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "opinion",
+      "heading": "1992: Attorney General on civic club sponsors",
+      "short_name": "Attorney General on civic club sponsors",
+      "year_label": "1992",
+      "year_from": 1992,
+      "year_to": null,
+      "citation": "Arkansas Attorney General opinion to Don Cox, Chairman, Arkansas Athletic Commission, January 16, 1992 (number not shown on the page read)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://cetient.com/case/3265957/opinion-no (primary text on a third-party site; read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "The opinion said a licensed sponsor could hold events anywhere in the state, because the statutes set no limit on place. A civic club had to be chartered, meaning it had a governing document filed with or approved by the state. No Arkansas statute or reported decision defined a civic club, so the opinion offered definitions used by courts elsewhere as a guide. It does not name wrestling."
+    },
+    {
+      "kind": "law",
+      "heading": "1993: Licence and penalty act",
+      "short_name": "Licence and penalty act",
+      "year_label": "1993",
+      "year_from": 1993,
+      "year_to": null,
+      "citation": "Acts 1993, No. 1277 (House Bill 1404)",
+      "title_text": "An Act to amend Arkansas Code 17-19-204, 17-19-302, 17-19-303, and 17-19-305 concerning the powers and duties of the State Athletic Commission; and for other purposes",
+      "effective_text": "Approved April 21, 1993.",
+      "provisions": "• Licences: yearly licences, ending June 30, for boxers, wrestlers, managers, matchmakers, promoters, referees, physicians and timekeepers. The commission set the fees.\n• Sponsor fee: 5 percent of gross admission receipts, at most $200 for each exhibition.\n• Penalty: wrestling or promoting without a licence was a misdemeanor with a fine of $1,000 to $2,500.\n• Exemption: events in which all contestants were amateurs.\n• The bar on limiting the number of wrestling organizations was kept.",
+      "source_text": "https://www.arkleg.state.ar.us/Acts/FTPDocument?path=%2FACTS%2F1993%2FPublic%2F&file=1277.pdf&ddBienniumSession=1993%2FR (primary; whole act read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1999: Athletic commission rewrite",
+      "short_name": "Athletic commission rewrite",
+      "year_label": "1999",
+      "year_from": 1999,
+      "year_to": null,
+      "citation": "Acts 1999, No. 1085 (House Bill 1650)",
+      "title_text": null,
+      "effective_text": "April 5, 1999, under its emergency clause.",
+      "provisions": "• Control: the commission had sole jurisdiction over professional and semi-professional boxing, kick boxing, wrestling and martial arts.\n• Wording: a match was contested in good faith to win. An exhibition was a display without necessarily striving to win. Both were covered.\n• Sponsor: a patriotic organization, civic club or non-profit corporation was still required, and it could not also be the promoter. The Secretary of State was dropped.\n• Fee: 5 percent of gross admission receipts, at least $50.\n• Bond: $1,000 each for sponsor and promoter.\n• Penalty: a civil penalty of up to $1,000 for each violation, besides the criminal fine.",
+      "source_text": "https://www.arkleg.state.ar.us/Acts/FTPDocument?path=%2FACTS%2F1999%2FPublic%2F&file=1085.pdf&ddBienniumSession=1999%2FR (primary; act read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Rewritten by Acts 2009, No. 781, which deleted the subsections on sponsoring organizations.",
+      "body": null
+    },
+    {
+      "kind": "rule",
+      "heading": "2006: Revised Rules and Regulations",
+      "short_name": "Revised Rules and Regulations",
+      "year_label": "2006",
+      "year_from": 2006,
+      "year_to": null,
+      "citation": "022.00.05 Ark. Code R. 001, dated February 8, 2006",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Fouls: strangle hold, scratching, gouging, biting, the clenched fist, pulling hair, kicking, profane language and disobeying the referee.\n• Falls: both shoulders pinned for the referee's silent count of three. Matches were one fall or best of three, with a two-hour limit unless the commission allowed more.\n• Out of the ring: a count of ten at the ropes and twenty seconds after a fall to the floor.\n• Health: no wrestler with trachoma or any contagious disease. A commission physician could stop a professional wrestling match.\n• Age: no licence to a participant under 18.\n• Fees: wrestler $30, promoter $100, sponsor $50, referee $25, plus 5 percent of gross receipts.\n• Boxing rules applied to wrestling where they fitted.",
+      "source_text": "https://www.law.cornell.edu/regulations/arkansas/022-00-05-Ark-Code-R-001 (primary; general, licence and wrestling parts read)",
+      "status": "verified",
+      "status_note": "The date is the one printed on the page. How much of the wrestling part was carried over from older rules is not known.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "2017: Small wrestling show exemptions",
+      "short_name": "Small wrestling show exemptions",
+      "year_label": "2017",
+      "year_from": 2017,
+      "year_to": null,
+      "citation": "Acts 2017, No. 860 (House Bill 2165)",
+      "title_text": null,
+      "effective_text": "Approved April 3, 2017.",
+      "provisions": "• Shows under 1,500 spectators: commission rules on surety bonds, ambulances and ringside physicians did not apply to professional wrestling.\n• Inspection: one a year for such promoters, costing at most $100, unless there was a formal complaint.\n• Charity shows: could be exempt from commission policies, fees and forms on ten days' notice if at least 20 percent of ticket fees went to the charity.",
+      "source_text": "https://www.arkleg.state.ar.us/Acts/FTPDocument?path=%2FACTS%2F2017R%2FPublic%2F&file=860.pdf&ddBienniumSession=2017%2F2017R (primary; act read)\nhttps://archive.org/download/arkansascode17stat/arkansascode17stat_djvu.txt (primary; § 17-22-204 as amended read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Replaced by the full exemption in Acts 2019, No. 923.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "2019: Professional wrestling exemption",
+      "short_name": "Professional wrestling exemption",
+      "year_label": "2019",
+      "year_from": 2019,
+      "year_to": null,
+      "citation": "Acts 2019, No. 923 (House Bill 1907)",
+      "title_text": null,
+      "effective_text": "Approved April 11, 2019.",
+      "provisions": "• Combative sports no longer included professional wrestling.\n• The act states that the commission \"shall have no authority over professional wrestling events\".",
+      "source_text": "https://www.arkleg.state.ar.us/Acts/FTPDocument?path=%2FACTS%2F2019R%2FPublic%2F&file=923.pdf&ddBienniumSession=2019%2F2019R (primary; act read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Partly reversed by Acts 2025, No. 947.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "2025: Large wrestling show act",
+      "short_name": "Large wrestling show act",
+      "year_label": "2025",
+      "year_from": 2025,
+      "year_to": null,
+      "citation": "Acts 2025, No. 947 (House Bill 1952)",
+      "title_text": null,
+      "effective_text": "Approved April 21, 2025.",
+      "provisions": "• Professional wrestling events with 1,500 or more attendees are governed by the commission.",
+      "source_text": "https://www.arkleg.state.ar.us/Acts/FTPDocument?path=%2FACTS%2F2025R%2FPublic%2F&file=947.pdf&ddBienniumSession=2025%2F2025R (primary; wrestling sections read)\nhttps://labor.arkansas.gov/wp-content/uploads/Public-Notice-ASAC-Wrestling-Rule.pdf (primary; 2026 notice of rulemaking under the act)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    }
+  ],
+  "regulators": [
+    {
+      "body": "Local prosecutors, sheriffs and courts, under the prize fight ban",
+      "years_text": "1891 to 1927",
+      "from_year": 1891,
+      "to_year": 1927,
+      "parent_agency": null,
+      "reach": "Prize fights. No state body over wrestling was found for these years.",
+      "source_text": "https://static.case.law/ark/61/cases/0226-01.json\nhttps://static.case.law/ark/145/cases/0232-01.json"
+    },
+    {
+      "body": "State Athletic Commission (also called the Arkansas Athletic Commission)",
+      "years_text": "1927 to the present",
+      "from_year": 1927,
+      "to_year": null,
+      "parent_agency": "Independent through the period to 1990 as far as the sources show; moved to the Department of Health on July 1, 2013 and later within the Department of Labor and Licensing",
+      "reach": "Boxing from 1927. Professional wrestling from February 1929 until 2019. Wrestling events of 1,500 or more attendees again from 2025.",
+      "source_text": "https://archive.org/download/govlawarcode201017a/govlawarcode201017a_djvu.txt\nhttps://archive.org/download/arkansascode17stat/arkansascode17stat_djvu.txt\nhttps://legacyofwrestling.com/LittleRock38.html\nhttps://www.arkleg.state.ar.us/Acts/FTPDocument?path=%2FACTS%2F2019R%2FPublic%2F&file=923.pdf&ddBienniumSession=2019%2F2019R\nhttps://www.arkleg.state.ar.us/Acts/FTPDocument?path=%2FACTS%2F2025R%2FPublic%2F&file=947.pdf&ddBienniumSession=2025%2F2025R\nhttps://archive.org/download/per_dermott-news_1929-06/per_dermott-news_1929-06-27_djvu.txt"
+    }
+  ],
+  "sources": [
+    {
+      "ref": "https://archive.org/download/govlawarcode201017a/govlawarcode201017a_djvu.txt",
+      "description": "Arkansas Code Annotated, volume 17A, 2010. Title 17, chapter 22 with history, effective date and amendment notes.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "State code"
+    },
+    {
+      "ref": "https://archive.org/download/arkansascode17stat/arkansascode17stat_djvu.txt",
+      "description": "Arkansas Code Annotated, volume 17A, 2018. Chapter 22 after the 2013 and 2017 amendments.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "State code"
+    },
+    {
+      "ref": "https://www.arkleg.state.ar.us/Acts/FTPDocument?path=%2FACTS%2F1987%2FPublic%2F&file=659.pdf&ddBienniumSession=1987%2FR",
+      "description": "Official text of Act 659 of 1987.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session acts"
+    },
+    {
+      "ref": "https://www.arkleg.state.ar.us/Acts/FTPDocument?path=%2FACTS%2F1989%2FPublic%2F&file=596.pdf&ddBienniumSession=1989%2FR",
+      "description": "Official text of Act 596 of 1989.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session acts"
+    },
+    {
+      "ref": "https://www.arkleg.state.ar.us/Acts/FTPDocument?path=%2FACTS%2F1991%2FPublic%2F&file=1188.pdf&ddBienniumSession=1991%2FR",
+      "description": "Official text of Act 1188 of 1991.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session acts"
+    },
+    {
+      "ref": "https://www.arkleg.state.ar.us/Acts/FTPDocument?path=%2FACTS%2F1993%2FPublic%2F&file=1277.pdf&ddBienniumSession=1993%2FR",
+      "description": "Official text of Act 1277 of 1993.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session acts"
+    },
+    {
+      "ref": "https://www.arkleg.state.ar.us/Acts/FTPDocument?path=%2FACTS%2F1999%2FPublic%2F&file=1085.pdf&ddBienniumSession=1999%2FR",
+      "description": "Official text of Act 1085 of 1999.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session acts"
+    },
+    {
+      "ref": "https://www.arkleg.state.ar.us/Acts/FTPDocument?path=%2FACTS%2F2017R%2FPublic%2F&file=860.pdf&ddBienniumSession=2017%2F2017R",
+      "description": "Official text of Act 860 of 2017.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session acts"
+    },
+    {
+      "ref": "https://www.arkleg.state.ar.us/Acts/FTPDocument?path=%2FACTS%2F2019R%2FPublic%2F&file=923.pdf&ddBienniumSession=2019%2F2019R",
+      "description": "Official text of Act 923 of 2019.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session acts"
+    },
+    {
+      "ref": "https://www.arkleg.state.ar.us/Acts/FTPDocument?path=%2FACTS%2F2025R%2FPublic%2F&file=947.pdf&ddBienniumSession=2025%2F2025R",
+      "description": "Official text of Act 947 of 2025.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session acts"
+    },
+    {
+      "ref": "https://static.case.law/ark/61/cases/0226-01.json",
+      "description": "State v. Corbett, 1895.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Court opinions"
+    },
+    {
+      "ref": "https://static.case.law/ark/126/cases/0377-01.json",
+      "description": "Fort Smith Light & Traction Co. v. Hendrickson, 1916.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Court opinions"
+    },
+    {
+      "ref": "https://static.case.law/ark/145/cases/0232-01.json",
+      "description": "Magness v. Isgrig, 1920. Quotes the prize fight statute.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Court opinions"
+    },
+    {
+      "ref": "https://static.case.law/ark/216/cases/0293-01.json",
+      "description": "Meyer v. Seifert, 1949. Describes the injunction against the Corbett and Fitzsimmons fight.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Court opinions"
+    },
+    {
+      "ref": "https://static.case.law/ark/250/cases/0357-01.json",
+      "description": "Corbin v. Special School District, 1971. Quotes Act 103 of 1963.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Court opinions"
+    },
+    {
+      "ref": "https://static.case.law/ark/182/cases/1050-01.json",
+      "description": "Jones v. Little Rock Boys' Club, 1931. Nuisance suit; testimony mentions wrestling matches at the club.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Court opinions"
+    },
+    {
+      "ref": "https://static.case.law/ark/248/cases/0992-01.json",
+      "description": "Henson v. State, 1970. Theft during a wrestling show at the Fort Smith sports arena in September 1969.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Court opinions"
+    },
+    {
+      "ref": "https://cetient.com/case/3264551/opinion-no",
+      "description": "Attorney General opinion of September 21, 1989 on non-profit sponsors.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Attorney General opinions"
+    },
+    {
+      "ref": "https://cetient.com/case/3265957/opinion-no",
+      "description": "Attorney General opinion of January 16, 1992 on sponsors and civic clubs.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Attorney General opinions"
+    },
+    {
+      "ref": "https://www.law.cornell.edu/regulations/arkansas/022-00-05-Ark-Code-R-001",
+      "description": "State Athletic Commission rules dated February 8, 2006.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Agency records"
+    },
+    {
+      "ref": "https://www.dfa.arkansas.gov/wp-content/uploads/0209_athletic_commission1997.pdf",
+      "description": "State budget manual for 1997 to 1999. Commission commentary on the sponsor system, fees and proposed changes.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Agency records"
+    },
+    {
+      "ref": "https://labor.arkansas.gov/wp-content/uploads/Public-Notice-ASAC-Wrestling-Rule.pdf",
+      "description": "April 2026 notice of rulemaking on wrestling events of 1,500 or more.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Agency records"
+    },
+    {
+      "ref": "https://archive.org/download/per_russellville-democrat_1891-03/per_russellville-democrat_1891-03-19_djvu.txt",
+      "description": "Russellville Democrat, March 19, 1891. House passage of Senate Bill 100.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Newspapers"
+    },
+    {
+      "ref": "https://archive.org/download/per_columbia-banner_1891-04/per_columbia-banner_1891-04-09_djvu.txt",
+      "description": "Columbia Banner, April 9, 1891. Summary of the 1891 act.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Newspapers"
+    },
+    {
+      "ref": "https://archive.org/download/per_osceola-times_1891-04/per_osceola-times_1891-04-18_djvu.txt",
+      "description": "Osceola Times, April 18, 1891. Summary of the 1891 act.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Newspapers"
+    },
+    {
+      "ref": "https://archive.org/download/per_daily-texarkana-democrat_1893-04/per_daily-texarkana-democrat_1893-04-08_djvu.txt",
+      "description": "Daily Texarkana Democrat, April 8, 1893. House Bill 222.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Newspapers"
+    },
+    {
+      "ref": "https://archive.org/download/per_daily-texarkana-democrat_1893-04/per_daily-texarkana-democrat_1893-04-17_djvu.txt",
+      "description": "Daily Texarkana Democrat, April 17, 1893. Session summary.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Newspapers"
+    },
+    {
+      "ref": "https://archive.org/download/per_pine-bluff-daily-graphic_1912-04/per_pine-bluff-daily-graphic_1912-04-17_djvu.txt",
+      "description": "Pine Bluff Daily Graphic, April 17, 1912. Governor orders a Fort Smith fight stopped.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Newspapers"
+    },
+    {
+      "ref": "https://archive.org/download/per_pine-bluff-daily-graphic_1912-06/per_pine-bluff-daily-graphic_1912-06-01_djvu.txt",
+      "description": "Pine Bluff Daily Graphic, June 1, 1912. Rose City Athletic Club raid.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Newspapers"
+    },
+    {
+      "ref": "https://archive.org/download/per_union-labor-bulletin_1923-02/per_union-labor-bulletin_1923-02-09_djvu.txt",
+      "description": "Union Labor Bulletin, February 9, 1923. Boxing commission bill.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Newspapers"
+    },
+    {
+      "ref": "https://archive.org/download/per_mountain-echo_1927-02/per_mountain-echo_1927-02-24_djvu.txt",
+      "description": "Mountain Echo, February 24, 1927. House committee report on the boxing bill.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Newspapers"
+    },
+    {
+      "ref": "https://archive.org/download/per_calico-rock-progress_1923-06/per_calico-rock-progress_1923-06-15_djvu.txt",
+      "description": "Calico Rock Progress, June 15, 1923. Synopsis of 1923 general laws; no boxing act found in it.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Newspapers"
+    },
+    {
+      "ref": "https://archive.org/download/per_el-dorado-daily-news_1925-03/per_el-dorado-daily-news_1925-03-06_djvu.txt",
+      "description": "El Dorado Daily News, March 6, 1925. Parker bill on boxing and wrestling.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Newspapers"
+    },
+    {
+      "ref": "https://archive.org/download/per_union-labor-bulletin_1927-04/per_union-labor-bulletin_1927-04-22_djvu.txt",
+      "description": "Union Labor Bulletin, April 22, 1927. Reprints comment on the new boxing law.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Newspapers"
+    },
+    {
+      "ref": "https://archive.org/download/per_courier-index_1927-06/per_courier-index_1927-06-02_djvu.txt",
+      "description": "Courier-Index, June 2, 1927. Sponsor clause and attorney general's opinion.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Newspapers"
+    },
+    {
+      "ref": "https://archive.org/download/per_paris-express_1927-06/per_paris-express_1927-06-23_djvu.txt",
+      "description": "Paris Express, June 23, 1927. Printed synopsis of Act 131.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Newspapers"
+    },
+    {
+      "ref": "https://archive.org/download/per_batesville-guard_1927-07/per_batesville-guard_1927-07-29_djvu.txt",
+      "description": "Batesville Guard, July 29, 1927. Permit and licence fees.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Newspapers"
+    },
+    {
+      "ref": "https://archive.org/download/per_dermott-news_1929-06/per_dermott-news_1929-06-27_djvu.txt",
+      "description": "Dermott News, June 27, 1929. Printed synopsis of Act 27.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Newspapers"
+    },
+    {
+      "ref": "https://archive.org/download/hope-star-1938-06-30/hope-star-1938-06-30_djvu.txt",
+      "description": "Hope Star, June 30, 1938. Purse held by the state commission.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Newspapers"
+    },
+    {
+      "ref": "https://archive.org/download/hope-star-1939-02-03/hope-star-1939-02-03_djvu.txt",
+      "description": "Hope Star, February 3, 1939. Governor Bailey names a new athletic commission.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Newspapers"
+    },
+    {
+      "ref": "https://archive.org/download/hope-star-1954-04-07/hope-star-1954-04-07_djvu.txt",
+      "description": "Hope Star, April 7, 1954. New commission secretary; duties described.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Newspapers"
+    },
+    {
+      "ref": "https://arkansasstatearchives.blogspot.com/2020/06/historical-fight-hits-boxing-in-arkansas.html",
+      "description": "Arkansas State Archives article on the 1912 Little Rock boxing dispute.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Histories"
+    },
+    {
+      "ref": "https://legacyofwrestling.com/LittleRock38.html",
+      "description": "Little Rock wrestling results for 1938 with Arkansas Gazette extracts, by Tim Hornbaker.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Histories"
+    },
+    {
+      "ref": "https://legacyofwrestling.com/LittleRock39.html",
+      "description": "Little Rock wrestling results for 1939 with Arkansas Gazette extracts, by Tim Hornbaker.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Histories"
+    },
+    {
+      "ref": "https://archive.org/download/surveyofboxingla00duff/surveyofboxingla00duff_djvu.txt",
+      "description": "W. F. Duffy, survey of state boxing laws as applied to high schools, 1947. Quotes Pope's Digest § 12068.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Histories"
+    },
+    {
+      "ref": "Acts of Arkansas 1891, 1893, 1927 (No. 131), 1929 (No. 27), 1961 (No. 450), 1965 (No. 463) and 1985 (No. 970)",
+      "description": "Session laws. No open scan was found. The legislature's site returned no document for 1927 No. 131 or 1985 No. 970.",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not read"
+    },
+    {
+      "ref": "Pope's Digest §§ 12061-12068 and Arkansas Statutes 1947 §§ 84-2901 to 84-2913",
+      "description": "Earlier codes that print the commission law. No open scan was found.",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not read"
+    },
+    {
+      "ref": "https://boxrec.com/wiki/index.php/USA:_Arkansas_Laws",
+      "description": "BoxRec page on Arkansas boxing law. The site refused automated access.",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not read"
+    },
+    {
+      "ref": "https://www.pressreader.com/usa/arkansas-democrat-gazette/20230206/281848647756110",
+      "description": "Democrat-Gazette look back at February 1923. The site refused access. A search summary says it reports a Senate vote on a prize fight bill.",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not read"
+    },
+    {
+      "ref": "https://law.justia.com/codes/arkansas/title-17/subtitle-2/chapter-22/subchapter-1/section-17-22-101",
+      "description": "Current code. The site refused automated access; archive.org code volumes were used.",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not read"
+    }
+  ],
+  "notes": [
+    {
+      "section": "overview",
+      "heading": null,
+      "body": "Arkansas banned prize fighting in 1891, and no source read shows that the ban reached wrestling. Act 131 of 1927 legalized boxing and created the State Athletic Commission. Act 27 of 1929 put wrestling under the same commission, which was policing wrestling purses, licences and title disputes by 1938. Shows had to be held under a sponsor such as an American Legion post, a system that lasted past 1990 and was opened to civic clubs and non-profit corporations. The session laws of 1891 to 1985 could not be read, so the early text is known only from code notes, court opinions, newspapers and later acts."
+    },
+    {
+      "section": "regulators",
+      "heading": "Members in 1939",
+      "body": "Governor Bailey named a new commission on February 2, 1939, after the terms of the old board had run out in 1937. The five men were W. H. Arnold Jr., Carl Buchanan, Marvin Bankston, Tom Biggs and S. L. Burkett. Source: Hope Star, February 3, 1939."
+    },
+    {
+      "section": "regulators",
+      "heading": "Secretaries",
+      "body": "Bill Burns was secretary in 1938 and early 1939 and John F. Cantrell followed him by March 1939. Robert Pierce Taylor of Little Rock succeeded the late Joe Biddle in April 1954, when the Hope Star said the commission supervised professional boxing and wrestling in Arkansas."
+    },
+    {
+      "section": "regulators",
+      "heading": "The sponsor system in practice",
+      "body": "For 1997 to 1999 the commission told the state budget office that it licensed a non-profit sponsor to collect fees, supervise the event and report sales. It took 5 percent of the gate up to $200, had no power to fine and collected nothing on pay-per-view. Licences and fees brought in $4,201 in the year to June 30, 1994."
+    },
+    {
+      "section": "laws",
+      "heading": "Amendments",
+      "body": "The code history for the chapter lists acts of 1927, 1929, 1961, 1965, 1985, 1987, 1989, 1991, 1993, 1997, 1999, 2001, 2009, 2013 and 2017. The acts up to 1993, plus 1999, 2017, 2019 and 2025, have entries here. Act 250 of 1997 dealt with member expenses, and the acts of 2001, 2009 and 2013 are later changes outside the period."
+    },
+    {
+      "section": "city",
+      "heading": "City rules",
+      "body": "Searches covered ordinances or city commissions on wrestling in Little Rock, Fort Smith, Hot Springs, Pine Bluff, Texarkana and Hope. None was found. North Little Rock's and Little Rock's business tax documents found online do not name wrestling."
+    },
+    {
+      "section": "cases",
+      "heading": "Extent of the case search",
+      "body": "Every volume of the Arkansas Reports from 55 to 310 and of the Arkansas Appellate Reports from 1 to 39 was searched for wrestling, athletic commission and prize fight. No decision on the regulation of professional wrestling was found."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "How far did the 1923 boxing commission bill get? The State Archives says boxing was legalized in 1923, but the synopsis of that year's laws shows no boxing act and the 1927 press treats boxing as illegal until then. The Senate and House journals were not read."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "What is the full wording of Act 27 of 1929, and what did Act 970 of 1985 change? The 1929 act is known from a one-sentence synopsis. For 1985 only the sections touched and the immunity section were found. The legislature's site has neither act."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "What fees and penalties applied to wrestling between 1929 and 1987? For boxing in July 1927 one newspaper gives $1 for each bout permit, $5 for a fighter's licence and 5 percent of the gross. No wrestling figures and no penalty amounts were found."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "Did Act 131 of 1927 repeal the prize fight ban of 1891 and 1893 in terms? A 1927 newspaper says the old statute was replaced, but the repeal wording was not read."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "What rules on wrestling did the commission use before 1990? No rule book older than the 2006 text was found, nor any television tax or ban on women or mixed bouts. A Sunday bar was reported for boxing in 1927; whether it reached wrestling in 1929 is not known."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "Did any Arkansas city license or tax wrestling before 1927? City codes and council records of the period were not found online."
+    }
+  ]
+}

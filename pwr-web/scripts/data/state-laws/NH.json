@@ -1,0 +1,1121 @@
+{
+  "state": "NH",
+  "title": "New Hampshire: laws on pro wrestling, 1878 to 1990",
+  "first_year": 1878,
+  "last_year": 1990,
+  "researched_on": "2026-12-23",
+  "laws": [
+    {
+      "kind": "law",
+      "heading": "1878: Fighting by appointment",
+      "short_name": "Fighting by appointment",
+      "year_label": "1878",
+      "year_from": 1878,
+      "year_to": null,
+      "citation": "General Laws 1878, c. 282, ss. 22 and 23",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Offence: to meet another person and engage in a fight \"by previous appointment or arrangement\".\n• Penalty: up to one year in prison, or a fine of up to $1,000.\n• Leaving the state: a resident who left New Hampshire to fight under an engagement made in the state faced the same penalty.\n• Wrestling: not mentioned.",
+      "source_text": "https://archive.org/download/generallawsstat00wigggoog/generallawsstat00wigggoog_djvu.txt (primary; sections 22 and 23 and the index entry for fighting read)",
+      "status": "verified_in_part",
+      "status_note": "The text was read as printed in the General Laws of 1878. The act that first made the offence, and the date it was repealed, were not found.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1919: Local show licence law",
+      "short_name": "Local show licence law",
+      "year_label": "1919",
+      "year_from": 1919,
+      "year_to": null,
+      "citation": "Laws 1919, c. 150, p. 219; now RSA 286:2 to 286:4",
+      "title_text": "An Act in amendment of chapter 114, sections 2 and 3 of the Public Statutes, relating to parades on public streets",
+      "effective_text": "Approved March 28, 1919; in force on passage",
+      "provisions": "• Licence: no theatrical performance, street parade or open-air meeting without a licence from the selectmen of the town, or from the licensing board of a city.\n• City boards: a city could create a licensing board of the head of police, the mayor and one other person.\n• Fee: up to $300 a day, and up to $50 for a licence to exhibit in a hall.\n• Showmen: a separate and older section, now RSA 286:1, bars a showman or other person from exhibiting feats of agility or any \"other show\" for pay, or promoting a public competition, without a licence. The 1919 act did not change it.\n• Wrestling: not named in either.",
+      "source_text": "https://archive.org/download/lawsofstateofnew1919newh/lawsofstateofnew1919newh_djvu.txt (primary; page 219, full act read) ; https://gc.nh.gov/rsa/html/XXIV/286/286-mrg.htm (primary; sections 1 to 5 and their history notes read)",
+      "status": "verified",
+      "status_note": "This is a general show licence law. That a wrestling card came under it is a reading of the wording; no source read applies it to one. The code notes trace the showman section to the Revised Statutes, c. 125, and that older text was not read.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "case",
+      "heading": "1921: Koutsabelis v. Pappas",
+      "short_name": "Koutsabelis v. Pappas",
+      "year_label": "1921",
+      "year_from": 1921,
+      "year_to": null,
+      "citation": "Koutsabelis v. Pappas, 80 N.H. 67 (1921)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://static.case.law/nh/80/cases/0067-01.json (primary; full opinion read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "The plaintiff sued in the Manchester municipal court to recover a $70 bet with the defendant on a wrestling match and won. The Supreme Court overruled the defendant's exceptions, holding that Public Statutes, c. 270, s. 17 let a person recover money lost by gambling. The opinion says nothing about whether the match itself was lawful."
+    },
+    {
+      "kind": "law",
+      "heading": "1929: State Athletic Commission act",
+      "short_name": "State Athletic Commission act",
+      "year_label": "1929",
+      "year_from": 1929,
+      "year_to": null,
+      "citation": "Laws 1929, c. 132",
+      "title_text": "An Act in Relation to Athletic Exhibitions, Creating a State Athletic Commission, Prescribing Its Powers and Duties and Providing Penalties for Violating the Provisions Thereof",
+      "effective_text": "Approved April 18, 1929; in force on passage",
+      "provisions": "• Wrestling: not mentioned. The act covered boxing bouts only.\n• Commission: three members appointed by the governor and council for three years, with a $5,000 bond from the chairman-secretary.\n• Local approval: no licence for bouts until the town voted for them or the city passed an ordinance.\n• Licences: promoters $25 a year; boxers $10; managers and referees $15; seconds and timekeepers $5.\n• Tax: 3 percent of paid admissions after federal taxes, with a report due within 72 hours.\n• Sharing: the balance of the athletic fund over $500 went each year to the cities and towns where the money was collected.\n• Safety: a physician's examination within five hours of the bout, minimum age 18 for professional bouts, ten rounds at most.\n• Good faith: the referee could declare a purse forfeited if a contestant was not competing in good faith.",
+      "source_text": "https://archive.org/download/lawsofstateofnew1929newh/lawsofstateofnew1929newh_djvu.txt (primary; pages 153 to 157, full act read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Sections 9 onward were replaced by Laws 1937, c. 179. The commission's chapter was replaced by Laws 1981, c. 457.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1931: Lord's Day local option act",
+      "short_name": "Lord's Day local option act",
+      "year_label": "1931",
+      "year_from": 1931,
+      "year_to": null,
+      "citation": "Laws 1931, c. 155",
+      "title_text": "An Act Relating to Observance of the Lord's Day",
+      "effective_text": "Approved May 6, 1931; in force on passage",
+      "provisions": "• Local option: towns and cities could permit games, sports and exhibitions on Sunday if the voters approved the by-law or ordinance.\n• Prize fights: no local measure could permit them \"at any time on the Lord's Day\".\n• Paid sports: games, sports or exhibitions of physical skill with an admission charge could not start before one o'clock in the afternoon.\n• Wrestling: not named.",
+      "source_text": "https://archive.org/download/lawsofstateofnew1931newh/lawsofstateofnew1931newh_djvu.txt (primary; pages 176 and 177, full act read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "The prize fight clause was kept in RSA 578:5 as restated by Laws 1969, c. 306, and Laws 1971, c. 528. A later repeal was not traced.",
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1931: Concord Lord's Day ordinance",
+      "short_name": "Concord Lord's Day ordinance",
+      "year_label": "1931",
+      "year_from": 1931,
+      "year_to": null,
+      "citation": "City of Concord, ordinance passed October 13, 1931, ss. 1 and 2",
+      "title_text": "An Ordinance relating to observance of the Lord's Day",
+      "effective_text": "To take effect on approval by the voters at the city election of November 3, 1931",
+      "provisions": "• Free sports: Sunday games and exhibitions of physical skill were allowed, \"except public dancing, horse racing, prize fighting, wrestling, pool, billiards, and bowling\".\n• Paid sports: allowed after one o'clock in the afternoon with a licence from the Licensing Board, with the same exceptions, wrestling included.",
+      "source_text": "https://archive.org/download/annualreportofre1931conc/annualreportofre1931conc_djvu.txt (primary; pages 4 and 5 and the ballot resolution of October 1931 read)",
+      "status": "verified_in_part",
+      "status_note": "The ordinance text was read. The result of the vote on each section was not found, so its coming into force is not confirmed.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1931: Rochester Lord's Day ordinance",
+      "short_name": "Rochester Lord's Day ordinance",
+      "year_label": "1931",
+      "year_from": 1931,
+      "year_to": null,
+      "citation": "City of Rochester, Revised Ordinances, c. XIII, ss. 10 and 11, passed November 4, 1931",
+      "title_text": "Amendment to Ordinance Relating to Sunday Observance",
+      "effective_text": "Accepted by the voters December 1, 1931",
+      "provisions": "• Free sports: Sunday games and exhibitions of physical skill were allowed, except a list that includes prize fighting and wrestling.\n• Paid sports: allowed after one o'clock in the afternoon with a licence from the Licensing Board, with the same exceptions, wrestling included.\n• Penalty: a fine of up to $20.\n• Later changes: amendments passed June 3, 1941 and October 1, 1946 took bowling off the list and kept wrestling on it.",
+      "source_text": "https://archive.org/download/annualreportofre1931roch/annualreportofre1931roch_djvu.txt (primary; pages 24 to 26, full ordinance read) ; https://archive.org/download/annualreportofre1941roch/annualreportofre1941roch_djvu.txt (primary; 1941 amendment read) ; https://archive.org/download/annualreportofre1946roch/annualreportofre1946roch_djvu.txt (primary; pages 19 and 20, 1946 amendment and voter approval read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1931: Franklin Lord's Day ordinance",
+      "short_name": "Franklin Lord's Day ordinance",
+      "year_label": "1931",
+      "year_from": 1931,
+      "year_to": null,
+      "citation": "City of Franklin, ordinance passed November 2, 1931; Revised Ordinances of 1932, c. 22",
+      "title_text": "Sunday Enabling Ordinance",
+      "effective_text": "Adopted by the voters November 24, 1931",
+      "provisions": "• Ban: unlawful to engage in \"public dancing, horse-racing, boxing, prize fighting, wrestling, pool, billiards or bowling\" on Sunday.\n• Other sports: allowed, but not before one o'clock in the afternoon if admission was charged.\n• Penalty: up to $10 for each offence.\n• Regulating ordinance: a companion ordinance of 1932 says nothing in it permits boxing or wrestling on Sunday.",
+      "source_text": "https://archive.org/download/annualreportoffr1933fran/annualreportoffr1933fran_djvu.txt (primary; Revised Ordinances of 1932, pages 19 and 20, read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1931: Keene Lord's Day ordinance",
+      "short_name": "Keene Lord's Day ordinance",
+      "year_label": "1931",
+      "year_from": 1931,
+      "year_to": null,
+      "citation": "City of Keene, ordinance passed November 5, 1931",
+      "title_text": "An Ordinance relating to the Lord's Day",
+      "effective_text": "To take effect on approval by the voters at the next regular city election",
+      "provisions": "• Ban: unlawful to engage in \"public dancing, horse racing, boxing, prize fighting, wrestling, pool, billiards, or bowling\" on Sunday.\n• Other sports: allowed, but not before one o'clock in the afternoon if admission was charged.\n• Penalty: up to $10 for each offence.",
+      "source_text": "https://archive.org/download/reportofsuperint1931keen/reportofsuperint1931keen_djvu.txt (primary; pages 92 and 93, full ordinance read)",
+      "status": "verified_in_part",
+      "status_note": "The ordinance text was read. The result of the vote was not found, so its coming into force is not confirmed.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1932: Somersworth Lord's Day ordinance",
+      "short_name": "Somersworth Lord's Day ordinance",
+      "year_label": "1932",
+      "year_from": 1932,
+      "year_to": null,
+      "citation": "City of Somersworth, ordinance passed February 2, 1932",
+      "title_text": null,
+      "effective_text": "To take effect on approval by the voters at the next regular city election",
+      "provisions": "• Ban: unlawful to engage in public dancing, horse racing, boxing, prize fighting, wrestling, pool, billiards or bowling on Sunday.\n• Other sports: allowed under rules set by the city council.\n• Penalty: up to $10 for each offence.",
+      "source_text": "https://archive.org/download/annualreportsome00some_50/annualreportsome00some_50_djvu.txt (primary; pages 27 and 28, full ordinance read) ; https://archive.org/download/annualreportsome00some_53/annualreportsome00some_53_djvu.txt (primary; ballot question of March 9, 1937 read)",
+      "status": "verified_in_part",
+      "status_note": "The ordinance text was read. The result of the vote was not found. In March 1937 the city voted on amending section 1 of its Sunday ordinance, which suggests that it had come into force. That is an inference, and the text of the amendment was not found.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1933: Boxing permits and fees act",
+      "short_name": "Boxing permits and fees act",
+      "year_label": "1933",
+      "year_from": 1933,
+      "year_to": null,
+      "citation": "Laws 1933, c. 146",
+      "title_text": "An Act Relating to Permits and Fees for Boxing Bouts",
+      "effective_text": "Approved June 8, 1933; in force on passage",
+      "provisions": "• Wrestling: not mentioned.\n• Permits: annual permits ran one year from issue, and a temporary permit covered one appearance.\n• Temporary fees: $5 for a main bout or all star boxer, $3 semi-final, $2 preliminary.",
+      "source_text": "https://archive.org/download/lawsofstateofnew1933newh/lawsofstateofnew1933newh_djvu.txt (primary; page 202, full act read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Replaced by Laws 1937, c. 179.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1937: Athletic exhibitions act",
+      "short_name": "Athletic exhibitions act",
+      "year_label": "1937",
+      "year_from": 1937,
+      "year_to": null,
+      "citation": "Laws 1937, c. 179",
+      "title_text": "An Act Relative to Athletic Exhibitions",
+      "effective_text": "Approved August 4, 1937; in force on passage",
+      "provisions": "• Wrestling added: no boxing or wrestling bout could be held \"without the sanction of the athletic commission\".\n• Local approval: a town vote or a city ordinance was needed before a promoter could be licensed there.\n• Permits for one show: promoter $3; boxer or wrestler $3 for a main bout or all star exhibition, $2 semi-final, $1 preliminary; manager $2; second and timekeeper $1.\n• Annual licences: promoter $25, boxer $7, manager and referee $10, second and timekeeper $5. No annual fee for a wrestler is listed.\n• Later fees: after one year the commission could set permit fees with the approval of the governor and council.\n• Tax: 3 percent of paid admissions after federal taxes, with a report within 72 hours.\n• Physician: wrestlers had to be examined within five hours of the bout, and the physician had to attend throughout.\n• Age: 18 or over for professional bouts.\n• Time limit: no wrestling bout over 90 minutes.\n• Good faith: the referee could forfeit the purse of a contestant not competing in good faith.\n• Promoters: no financial interest in a wrestler competing on their premises, and no payment before the services were given.\n• Amateurs: bouts with paid admission were covered, except those run by a school, college or university.\n• Powers: inspectors, subpoenas and oaths.",
+      "source_text": "https://archive.org/download/lawsofstateofnew1937newh/lawsofstateofnew1937newh_djvu.txt (primary; pages 397 to 401, full act read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": "In 1981 Senator Stephen told the Senate that wrestling had been regulated since 1936. The act that added wrestling is dated 1937.",
+      "repeal_text": "Codified as Revised Laws, c. 172. The wrestling references in sections 11, 17 to 20 and 23 of that chapter were removed by Laws 1947, c. 164.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1941: Boxing and wrestling act",
+      "short_name": "Boxing and wrestling act",
+      "year_label": "1941",
+      "year_from": 1941,
+      "year_to": null,
+      "citation": "Laws 1941, c. 185",
+      "title_text": "An Act Relating to Boxing and Wrestling",
+      "effective_text": "Approved June 13, 1941; in force on passage",
+      "provisions": "• Fees: the commission, with the approval of the governor and council, could set yearly fees for one-show permits and annual licences. Wrestlers are named in both lists.\n• Time limits: boxing bouts rose to 15 rounds. The 90 minute limit on a wrestling bout was kept.\n• Amateur card: 25 cents, valid one year, for a boxer or wrestler.\n• Pay: the two members other than the chairman-secretary received $5 a day.",
+      "source_text": "https://archive.org/download/lawsofstateofnew1941newh/lawsofstateofnew1941newh_djvu.txt (primary; pages 279 and 280, full act read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1943: Rochester boxing and wrestling ordinance",
+      "short_name": "Rochester boxing and wrestling ordinance",
+      "year_label": "1943",
+      "year_from": 1943,
+      "year_to": null,
+      "citation": "City of Rochester, General Ordinances, c. XVI, s. 2A, passed June 1, 1943",
+      "title_text": "Amendment to the Ordinances Relative to Boxing and Wrestling Exhibitions",
+      "effective_text": "Passed June 1, 1943",
+      "provisions": "• Permission: boxing and wrestling exhibitions or bouts were allowed under a licence from the State Athletic Commission and a permit from the city Licensing Board.\n• Place: no permit until a majority of the city council had approved the place.\n• Revocation: the city council could suspend or revoke after a hearing.",
+      "source_text": "https://archive.org/download/annualreportofre1943roch/annualreportofre1943roch_djvu.txt (primary; pages 12 and 13, full ordinance read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1947: Wrestling as entertainment act",
+      "short_name": "Wrestling as entertainment act",
+      "year_label": "1947",
+      "year_from": 1947,
+      "year_to": null,
+      "citation": "Laws 1947, c. 164",
+      "title_text": "An Act Relating to Wrestling",
+      "effective_text": "Approved May 28, 1947; in force on passage",
+      "provisions": "• Supervision removed: all references to wrestling were struck from sections 11, 17, 18, 19, 20 and 23 of Revised Laws, c. 172, taking wrestling out of the commission's supervision \"except insofar as permits, licenses, taxes and reports are concerned\".\n• Sections struck: code history notes match sections 17 to 20 and 23 to the physician's examination, minimum age, time limit, amateur bouts and promoter's financial interest rules.\n• New rule power: the commission could adopt rules to control wrestling exhibitions with the approval of the governor and council.\n• Exhibition wording: those rules had to rest on the basis \"that wrestling is not a competitive sport, but is entertainment only\".\n• Kept: licences, permits, the admissions tax and the 72 hour report. The local approval section was not among those amended.",
+      "source_text": "https://archive.org/download/lawsofstateofnew1947newh/lawsofstateofnew1947newh_djvu.txt (primary; page 194, full act read) ; https://archive.org/download/journalofsenateo1947newh/journalofsenateo1947newh_djvu.txt (primary; Senate committee amendment, pages 311 and 312, read) ; https://archive.org/download/vol-1947-journal-of-the-house-of-representatives-of-the-state-of-new-hampshire-a/Vol%201947%20Journal%20of%20the%20House%20of%20Representatives%20of%20the%20State%20of%20New%20Hampshire%20at%20their%20Session%20January_djvu.txt (primary; entries on House Bill 418 read)",
+      "status": "verified",
+      "status_note": "The act cites section numbers only. The subject of each section comes from the history notes in the 2007 copy of RSA chapter 285, not from a reading of Revised Laws, c. 172.",
+      "disagreement": null,
+      "repeal_text": "RSA chapter 285 was replaced by Laws 1981, c. 457. The entertainment wording is not in the 2007 copy of the chapter.",
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1948: Laconia boxing and wrestling ordinance",
+      "short_name": "Laconia boxing and wrestling ordinance",
+      "year_label": "1948",
+      "year_from": 1948,
+      "year_to": null,
+      "citation": "City of Laconia, ordinance approved February 24, 1948",
+      "title_text": "An Ordinance regulating the holding of boxing and wrestling bouts or exhibitions within the City of Laconia",
+      "effective_text": "Passed and approved February 24, 1948; in force on passage",
+      "provisions": "• Licence: no boxing or wrestling bout or exhibition without a licence from the city Licensing Commission, good only for the date and place named.\n• Application: the applicant had to show that state law and the rules of the State Athletic Commission had been met.\n• Fee: $1.50 for each licence.\n• Police: up to four officers appointed for the event at the sponsor's cost.\n• Exempt: schools, colleges and universities.",
+      "source_text": "https://archive.org/download/annualreportoftr1949laco/annualreportoftr1949laco_djvu.txt (primary; ordinance section after page 71, full ordinance read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1950: Transfer to the Department of State",
+      "short_name": "Transfer to the Department of State",
+      "year_label": "1950",
+      "year_from": 1950,
+      "year_to": null,
+      "citation": "Laws 1950 (special session), c. 5, part 4, ss. 2 and 3, and part 24, s. 11",
+      "title_text": "An Act Providing for a Reorganization of the State Government",
+      "effective_text": "Approved May 17, 1950; in force June 30, 1950, except where the act says otherwise",
+      "provisions": "• Transfer: the athletic commission was moved to the department of state as \"a separate organizational entity\" with its powers unchanged.\n• Records: the chairman-secretary had to file information on licensing rules with the secretary of state.\n• Bond: the chairman-secretary's separate bond was repealed.\n• Wrestling: not mentioned.",
+      "source_text": "https://archive.org/download/lawsofstateofnew1951newh/lawsofstateofnew1951newh_djvu.txt (primary; the title and pages 12, 13, 77 and 84 of the volume for 1950 and 1951 read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1959: Admissions tax increase",
+      "short_name": "Admissions tax increase",
+      "year_label": "1959",
+      "year_from": 1959,
+      "year_to": null,
+      "citation": "Laws 1959, c. 41",
+      "title_text": "An Act Increasing Tax on Admission for Boxing and Wrestling and Relative to Use of Funds",
+      "effective_text": "Approved April 8, 1959; in force June 7, 1959",
+      "provisions": "• Tax: raised from 3 to 5 percent of paid admissions after federal taxes, for boxing and wrestling (RSA 285:18).\n• Fund: the balance kept before money was shared with cities and towns rose from $500 to $1,000 (RSA 285:7).\n• Reason: a senator said the bill was filed at the request of the State Athletic Commission and that the tax had raised $700 the year before.",
+      "source_text": "https://archive.org/download/lawsofstateofnew1959newh/lawsofstateofnew1959newh_djvu.txt (primary; pages 47 and 48, full act read) ; https://archive.org/download/journalofsenateo5859newh/journalofsenateo5859newh_djvu.txt (primary; debate on House Bill 82, page 267, read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1967: Professional boxing ban bill",
+      "short_name": "Professional boxing ban bill",
+      "year_label": "1967",
+      "year_from": 1967,
+      "year_to": null,
+      "citation": "1967 House Bill 466",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Subject: to prohibit professional boxing bouts.\n• Wrestling: not in the title. The bill text was not read.\n• Outcome: reported inexpedient to legislate, and the House agreed.",
+      "source_text": "https://archive.org/download/journalofhouseof66671newh/journalofhouseof66671newh_djvu.txt (primary; introduction and committee report, about pages 431 and 561, read)",
+      "status": "verified_in_part",
+      "status_note": "The title and outcome were read, not the bill text.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1969: State boxing commission bill",
+      "short_name": "State boxing commission bill",
+      "year_label": "1969",
+      "year_from": 1969,
+      "year_to": null,
+      "citation": "1969 House Bill 675",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Subject: to establish a state boxing commission.\n• Wrestling: not in the title. The bill text was not read.\n• Outcome: indefinitely postponed by the House, 178 to 104.",
+      "source_text": "https://archive.org/download/journalofhouseof19692newh/journalofhouseof19692newh_djvu.txt (primary; House vote, about page 1155, read)",
+      "status": "verified_in_part",
+      "status_note": "The title and vote were read, not the bill text.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1975: Athletic commission role bill",
+      "short_name": "Athletic commission role bill",
+      "year_label": "1975",
+      "year_from": 1975,
+      "year_to": null,
+      "citation": "1975 Senate Bill 323",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Subject: expanding the role of the athletic commission. The index describes it as encouragement of sporting events.\n• Wrestling: not mentioned in the journal.\n• Outcome: sent to interim study by the House.",
+      "source_text": "https://archive.org/download/journalofhouseof19752newh/journalofhouseof19752newh_djvu.txt (primary; committee report and bill index read)",
+      "status": "verified_in_part",
+      "status_note": "The title, index line and outcome were read, not the bill text.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1977: Second athletic commission role bill",
+      "short_name": "Second athletic commission role bill",
+      "year_label": "1977",
+      "year_from": 1977,
+      "year_to": null,
+      "citation": "1977 House Bill 339",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Subject: expanding the role of the athletic commission.\n• Wrestling: not mentioned in the journal.\n• Outcome: inexpedient to legislate by a unanimous committee vote.",
+      "source_text": "https://archive.org/download/journalofhouseof19771newh/journalofhouseof19771newh_djvu.txt (primary; page 213 read) ; https://archive.org/download/journalofhouseof19772newh/journalofhouseof19772newh_djvu.txt (primary; bill index read)",
+      "status": "verified_in_part",
+      "status_note": "The title and outcome were read, not the bill text.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1979: Athletic commission jurisdiction bill",
+      "short_name": "Athletic commission jurisdiction bill",
+      "year_label": "1979",
+      "year_from": 1979,
+      "year_to": null,
+      "citation": "1979 House Bill of Intent 2018",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Subject: the index says \"jurisdiction and size expanded\".\n• Wrestling: not mentioned in the journal.\n• Outcome: sent to interim study.",
+      "source_text": "https://archive.org/download/journalofhouseof19791newh/journalofhouseof19791newh_djvu.txt (primary; committee report, pages 359 and 360, read) ; https://archive.org/download/journalofhouseof19792newh/journalofhouseof19792newh_djvu.txt (primary; index read)",
+      "status": "verified_in_part",
+      "status_note": "The title, index line and outcome were read, not the bill text.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1981: Boxing and Wrestling Commission act",
+      "short_name": "Boxing and Wrestling Commission act",
+      "year_label": "1981",
+      "year_from": 1981,
+      "year_to": null,
+      "citation": "Laws 1981, c. 457 (Senate Bill 120)",
+      "title_text": "Establishing a boxing and wrestling commission and appropriating the funds remaining in the athletic fund to the commission",
+      "effective_text": "In force July 1, 1981",
+      "provisions": "• Commission: the boxing and wrestling commission replaced the State Athletic Commission, with three members appointed by the governor and council.\n• Reach: the commission oversees \"boxing bouts and wrestling competitions in the state\".\n• Promoters: a permit for each day of competition, a surety bond if the commission asks for one, state residence, and no financial interest in a competitor.\n• Licences: contestants, managers, referees, seconds and timekeepers, valid for one year.\n• Tax: 5 percent of paid admissions after federal taxes, by certified check, with a report within 72 hours.\n• Age: 18 or over for a professional wrestling competition.\n• Local approval: a town vote or a city ordinance before a permit could be issued.\n• Rules: conduct of competitions, licence fees, bonds and insurance, adopted under RSA 541-A.",
+      "source_text": "http://web.archive.org/web/20070619054011/http://www.gencourt.state.nh.us/rsa/html/XXIV/285/285-mrg.htm (primary; chapter 285 as it stood in 2007, with section history notes, read) ; https://gc.nh.gov/rsa/html/XXIV/285/285-mrg.htm (primary; history notes read) ; https://archive.org/download/journalofsenateo19811newh/journalofsenateo19811newh_djvu.txt (primary; debates of April 21 and May 7, 1981 read) ; https://archive.org/download/journalofsenateo19812newh/journalofsenateo19812newh_djvu.txt (primary; concurrence on page 1429 and the bill index read)",
+      "status": "verified_in_part",
+      "status_note": "The session law was not found online. The provisions come from sections that the 2007 code credits to the 1981 act with no later amendment. The title is the one printed in the Senate bill index. The Manchester news profile could not be reopened on the second reading (403).",
+      "disagreement": "A Manchester news profile of long-time commissioner Bobby Stephen says 1980 legislation added professional wrestling and changed the name. The code dates the change to 1981. Earlier acts show the athletic commission licensed and taxed wrestling from 1937.",
+      "repeal_text": "Still in force as RSA chapter 285, as amended.",
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1981: Athletic commission sunset bill",
+      "short_name": "Athletic commission sunset bill",
+      "year_label": "1981",
+      "year_from": 1981,
+      "year_to": null,
+      "citation": "1981 Senate Bill 405 (House Bill 145)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• House Bill 145: a senator said it \"did away with the athletic commission\".\n• Senate amendment: a full new chapter 285 creating a boxing and wrestling commission. The sponsor said it matched the bill then stalled in the House.\n• Entertainment wording: section 285:10 said wrestling \"is not a competitive sport, but is entertainment only\", except school and college events.\n• Safety rules: the physician's examination and minimum age sections named boxing only.\n• Outcome: killed in conference as inexpedient to legislate. Senate Bill 120 became law instead.",
+      "source_text": "https://archive.org/download/journalofsenateo19812newh/journalofsenateo19812newh_djvu.txt (primary; pages 1288 to 1293, conference report and bill index read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1985: Boxing ban bill",
+      "short_name": "Boxing ban bill",
+      "year_label": "1985",
+      "year_from": 1985,
+      "year_to": null,
+      "citation": "1985 House Bill 741",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Subject: prohibiting boxing in New Hampshire.\n• Wrestling: not in the title. The bill text was not read.\n• Outcome: reported inexpedient to legislate, 20 to 0. The index marks it killed.",
+      "source_text": "https://archive.org/download/journalofhouseof1985newh/journalofhouseof1985newh_djvu.txt (primary; committee report and bill index read)",
+      "status": "verified_in_part",
+      "status_note": "The title and outcome were read, not the bill text.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1985: Department of regulated enterprises bill",
+      "short_name": "Department of regulated enterprises bill",
+      "year_label": "1985",
+      "year_from": 1985,
+      "year_to": null,
+      "citation": "1985 House Bill 752",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Subject: the index says the boxing and wrestling commission would be abolished, its duties moved to a department of regulated enterprises and its tax work moved to revenue administration.\n• Outcome: sent to interim study, 17 to 0.",
+      "source_text": "https://archive.org/download/journalofhouseof1985newh/journalofhouseof1985newh_djvu.txt (primary; committee report, about page 395, and subject index read)",
+      "status": "verified_in_part",
+      "status_note": "The index line and outcome were read, not the bill text.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1987: Commission sunset renewal",
+      "short_name": "Commission sunset renewal",
+      "year_label": "1987",
+      "year_from": 1987,
+      "year_to": null,
+      "citation": "Laws 1987, c. 257 (House Bill 163)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Renewal: the boxing and wrestling commission was renewed under the sunset law.\n• End date: the amendment read in the Senate set termination at July 1, 1993, subject to RSA 17-G.\n• House version: a one year renewal, extended to 1993 only if the commission filed rules by July 1, 1988. The committee wanted \"to induce the Boxing and Wrestling Commission to promulgate rules\".",
+      "source_text": "https://archive.org/download/journalofhouseof1987newh/journalofhouseof1987newh_djvu.txt (primary; committee report and amendment, page 352, concurrence and bill index read) ; https://archive.org/download/journalofsenateo19872newh/journalofsenateo19872newh_djvu.txt (primary; pages 1139 and 1140 and bill index read)",
+      "status": "verified_in_part",
+      "status_note": "The amendments and journal votes were read. The House agreed to the Senate version and the index gives chapter 257. The printed chapter was not read.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "rule",
+      "heading": "1988: First filed commission rules",
+      "short_name": "First filed commission rules",
+      "year_label": "1988",
+      "year_from": 1988,
+      "year_to": null,
+      "citation": "N.H. Admin. Rules, Box 100 to 600, Document 4420",
+      "title_text": null,
+      "effective_text": "In force May 24, 1988",
+      "provisions": "• Subject: the filing index describes them as rules \"governing the boxing and wrestling professions\".\n• Content: not found.",
+      "source_text": "https://gc.nh.gov/rules/filing_history/sourcebox.html (primary; filing history read)",
+      "status": "verified_in_part",
+      "status_note": "The filing, dates and expiry were read in the state's index. The text of the 1988 rules was not found.",
+      "disagreement": null,
+      "repeal_text": "Expired May 24, 1994. New rules were filed as Documents 6256 and 6257, in force May 25, 1996.",
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1989: Closed circuit wrestling tax bills",
+      "short_name": "Closed circuit wrestling tax bills",
+      "year_label": "1989",
+      "year_from": 1989,
+      "year_to": null,
+      "citation": "1989 House Bill 403 and Senate Bill 102",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Tax: 5 percent of paid admissions to closed circuit televised boxing and wrestling matches.\n• House view: the committee feared court challenges if home cable television were exempted.\n• Outcome: both were reported inexpedient to legislate and did not pass.",
+      "source_text": "https://archive.org/download/journalofhouseof1989newh/journalofhouseof1989newh_djvu.txt (primary; committee report, page 279, and bill index read) ; https://archive.org/download/journalofsenateo1989newh/journalofsenateo1989newh_djvu.txt (primary; pages 63 and 64 read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "By 2002: Portsmouth boxing and wrestling licence",
+      "short_name": "Portsmouth boxing and wrestling licence",
+      "year_label": "By 2002",
+      "year_from": 2002,
+      "year_to": null,
+      "citation": "Portsmouth City Ordinances, c. 6, art. V, ss. 6.501 to 6.503",
+      "title_text": null,
+      "effective_text": "Date uncertain. The chapter prints an adoption date of January 17, 1983 after the article, but labels it Article IV",
+      "provisions": "• Licence: no boxing or wrestling match with paid admission without a licence from the City License Officer, endorsed by the Chief of Police.\n• Form: the licence states the days on which the match may take place.\n• Penalty: a fine of $1 to $100 for each offence.",
+      "source_text": "https://files.portsmouthnh.gov/cityclerk/Chapter6.pdf (primary; article V, page 11, read)",
+      "status": "verified_in_part",
+      "status_note": "The present city text was read. The date is doubtful: the note printed after Article V reads \"Article IV Adopted 1/17/83\", and the contents page of the chapter puts the same date beside Article IV, on coin operated amusement devices. The only date tied to this article is the change to its fee clause on March 18, 2002. The first fee was not found.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    }
+  ],
+  "regulators": [
+    {
+      "body": "State Athletic Commission",
+      "years_text": "1929 to 1981",
+      "from_year": 1929,
+      "to_year": 1981,
+      "parent_agency": "Department of State from 1950",
+      "reach": "Boxing from 1929. Boxing and wrestling from 1937. From 1947 its hold on wrestling was limited to permits, licences, taxes, reports and rules that treated wrestling as entertainment.",
+      "source_text": "https://archive.org/download/lawsofstateofnew1929newh/lawsofstateofnew1929newh_djvu.txt ; https://archive.org/download/lawsofstateofnew1937newh/lawsofstateofnew1937newh_djvu.txt ; https://archive.org/download/lawsofstateofnew1947newh/lawsofstateofnew1947newh_djvu.txt ; https://archive.org/download/lawsofstateofnew1951newh/lawsofstateofnew1951newh_djvu.txt"
+    },
+    {
+      "body": "Boxing and Wrestling Commission",
+      "years_text": "1981 to the present",
+      "from_year": 1981,
+      "to_year": null,
+      "parent_agency": "Listed within the Department of State in 1980s bills; administered by the Office of Professional Licensure and Certification from September 1, 2023",
+      "reach": "Boxing bouts and wrestling competitions; all fighting sports, professional wrestling included, under the 2008 definition.",
+      "source_text": "http://web.archive.org/web/20070619054011/http://www.gencourt.state.nh.us/rsa/html/XXIV/285/285-mrg.htm ; https://gc.nh.gov/rsa/html/XXIV/285/285-mrg.htm ; https://archive.org/download/journalofhouseof1985newh/journalofhouseof1985newh_djvu.txt"
+    },
+    {
+      "body": "Town meetings and city governments",
+      "years_text": "1937 to the present",
+      "from_year": 1937,
+      "to_year": null,
+      "parent_agency": null,
+      "reach": "No licence or permit for wrestling in a town or city until the town votes for it or the city passes an ordinance.",
+      "source_text": "https://archive.org/download/lawsofstateofnew1937newh/lawsofstateofnew1937newh_djvu.txt ; https://gc.nh.gov/rsa/html/XXIV/285/285-mrg.htm"
+    }
+  ],
+  "sources": [
+    {
+      "ref": "https://archive.org/download/lawsofstateofnew1929newh/lawsofstateofnew1929newh_djvu.txt",
+      "description": "Laws 1929, c. 132",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/lawsofstateofnew1931newh/lawsofstateofnew1931newh_djvu.txt",
+      "description": "Laws 1931, c. 155",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/lawsofstateofnew1933newh/lawsofstateofnew1933newh_djvu.txt",
+      "description": "Laws 1933, c. 146",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/lawsofstateofnew1937newh/lawsofstateofnew1937newh_djvu.txt",
+      "description": "Laws 1937, c. 179",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/lawsofstateofnew1941newh/lawsofstateofnew1941newh_djvu.txt",
+      "description": "Laws 1941, c. 185",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/lawsofstateofnew1947newh/lawsofstateofnew1947newh_djvu.txt",
+      "description": "Laws 1947, c. 164; also c. 127, a sports bribery act that names boxing and not wrestling",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/lawsofstateofnew1951newh/lawsofstateofnew1951newh_djvu.txt",
+      "description": "Laws of the 1950 special session, c. 5",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/lawsofstateofnew1959newh/lawsofstateofnew1959newh_djvu.txt",
+      "description": "Laws 1959, c. 41",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/lawsofstateofnew1969newh/lawsofstateofnew1969newh_djvu.txt",
+      "description": "Laws 1969, c. 306, and athletic commission budget lines",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/lawsofstateofnew7071newh/lawsofstateofnew7071newh_djvu.txt",
+      "description": "Laws 1971, c. 528",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/generallawsstat00wigggoog/generallawsstat00wigggoog_djvu.txt",
+      "description": "General Laws of New Hampshire, 1878",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "http://web.archive.org/web/20070619054011/http://www.gencourt.state.nh.us/rsa/html/XXIV/285/285-mrg.htm",
+      "description": "RSA chapter 285 as archived June 19, 2007, with history notes",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://gc.nh.gov/rsa/html/XXIV/285/285-mrg.htm",
+      "description": "RSA chapter 285, present text",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://gc.nh.gov/rsa/html/XXIV/286/286-mrg.htm",
+      "description": "RSA chapter 286, show licences",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://gc.nh.gov/rules/filing_history/sourcebox.html",
+      "description": "Filing history of the commission's rules",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Rules"
+    },
+    {
+      "ref": "https://archive.org/download/journalofsenateo1947newh/journalofsenateo1947newh_djvu.txt",
+      "description": "Senate journal 1947",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Legislative journals"
+    },
+    {
+      "ref": "https://archive.org/download/vol-1947-journal-of-the-house-of-representatives-of-the-state-of-new-hampshire-a/Vol%201947%20Journal%20of%20the%20House%20of%20Representatives%20of%20the%20State%20of%20New%20Hampshire%20at%20their%20Session%20January_djvu.txt",
+      "description": "House journal 1947",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Legislative journals"
+    },
+    {
+      "ref": "https://archive.org/download/journalofsenateo5859newh/journalofsenateo5859newh_djvu.txt",
+      "description": "Senate journal 1959",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Legislative journals"
+    },
+    {
+      "ref": "https://archive.org/download/journalofhouseof66671newh/journalofhouseof66671newh_djvu.txt",
+      "description": "House journal 1967",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Legislative journals"
+    },
+    {
+      "ref": "https://archive.org/download/journalofhouseof19692newh/journalofhouseof19692newh_djvu.txt",
+      "description": "House journal 1969",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Legislative journals"
+    },
+    {
+      "ref": "https://archive.org/download/journalofhouseof19752newh/journalofhouseof19752newh_djvu.txt",
+      "description": "House journal 1975",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Legislative journals"
+    },
+    {
+      "ref": "https://archive.org/download/journalofhouseof19771newh/journalofhouseof19771newh_djvu.txt",
+      "description": "House journal 1977, volume 1",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Legislative journals"
+    },
+    {
+      "ref": "https://archive.org/download/journalofhouseof19772newh/journalofhouseof19772newh_djvu.txt",
+      "description": "House journal 1977, volume 2",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Legislative journals"
+    },
+    {
+      "ref": "https://archive.org/download/journalofhouseof19791newh/journalofhouseof19791newh_djvu.txt",
+      "description": "House journal 1979, volume 1",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Legislative journals"
+    },
+    {
+      "ref": "https://archive.org/download/journalofhouseof19792newh/journalofhouseof19792newh_djvu.txt",
+      "description": "House journal 1979, volume 2",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Legislative journals"
+    },
+    {
+      "ref": "https://archive.org/download/journalofsenateo19811newh/journalofsenateo19811newh_djvu.txt",
+      "description": "Senate journal 1981, volume 1",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Legislative journals"
+    },
+    {
+      "ref": "https://archive.org/download/journalofsenateo19812newh/journalofsenateo19812newh_djvu.txt",
+      "description": "Senate journal 1981, volume 2",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Legislative journals"
+    },
+    {
+      "ref": "https://archive.org/download/journalofhouseof1985newh/journalofhouseof1985newh_djvu.txt",
+      "description": "House journal 1985",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Legislative journals"
+    },
+    {
+      "ref": "https://archive.org/download/journalofhouseof1987newh/journalofhouseof1987newh_djvu.txt",
+      "description": "House journal 1987",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Legislative journals"
+    },
+    {
+      "ref": "https://archive.org/download/journalofsenateo19872newh/journalofsenateo19872newh_djvu.txt",
+      "description": "Senate journal 1987, volume 2",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Legislative journals"
+    },
+    {
+      "ref": "https://archive.org/download/journalofhouseof1989newh/journalofhouseof1989newh_djvu.txt",
+      "description": "House journal 1989",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Legislative journals"
+    },
+    {
+      "ref": "https://archive.org/download/journalofsenateo1989newh/journalofsenateo1989newh_djvu.txt",
+      "description": "Senate journal 1989",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Legislative journals"
+    },
+    {
+      "ref": "https://archive.org/download/annualreportofre1931conc/annualreportofre1931conc_djvu.txt",
+      "description": "City of Concord annual report for 1931, with ordinances",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Cities"
+    },
+    {
+      "ref": "https://files.portsmouthnh.gov/cityclerk/Chapter6.pdf",
+      "description": "Portsmouth City Ordinances, chapter 6",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Cities"
+    },
+    {
+      "ref": "https://archive.org/download/annualreportsome00some_49/annualreportsome00some_49_djvu.txt",
+      "description": "Somersworth annual report with a 1930 ordinance licensing shows and boxing exhibitions; wrestling not named",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Cities"
+    },
+    {
+      "ref": "https://archive.org/download/reportofreceipts1920nash/reportofreceipts1920nash_djvu.txt",
+      "description": "Nashua report for 1920 with the repeal of a boxing exhibition ordinance; wrestling not named",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Cities"
+    },
+    {
+      "ref": "https://archive.org/download/annualcityreport1941berl/annualcityreport1941berl_djvu.txt",
+      "description": "Berlin city report for 1941, showing $51.34 received from the athletic commission",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Cities"
+    },
+    {
+      "ref": "https://archive.org/download/reportofreceipts1941nash/reportofreceipts1941nash_djvu.txt",
+      "description": "Nashua report for 1941, showing $54.92 received from the athletic commission",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Cities"
+    },
+    {
+      "ref": "https://static.case.law/nh/80/cases/0067-01.json",
+      "description": "Koutsabelis v. Pappas, 80 N.H. 67",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Cases"
+    },
+    {
+      "ref": "https://manchester.inklink.news/?p=138790",
+      "description": "News profile of commissioner Bobby Stephen; refused access (403) on the second reading",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Press"
+    },
+    {
+      "ref": "https://ecode360.com/32272502",
+      "description": "Rochester code page on boxing and wrestling exhibitions; the site refused access (403). Search results describe a 1995 adoption",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Cities"
+    },
+    {
+      "ref": "https://ecode360.com/8729591",
+      "description": "Nashua code page; search results describe an article on boxing and wrestling. The site refused automated access",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Cities"
+    },
+    {
+      "ref": "https://law.justia.com/codes/new-hampshire/2010/titlexxiv/chapter285",
+      "description": "Copy of the 2010 code; the site refused automated access",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://archive.org/download/lawsofstateofnew1919newh/lawsofstateofnew1919newh_djvu.txt",
+      "description": "Laws 1919, c. 150",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/annualreportofre1931roch/annualreportofre1931roch_djvu.txt",
+      "description": "Rochester annual report for 1931, with the Sunday ordinance",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Cities"
+    },
+    {
+      "ref": "https://archive.org/download/annualreportofre1941roch/annualreportofre1941roch_djvu.txt",
+      "description": "Rochester annual report for 1941, with a Sunday sports amendment",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Cities"
+    },
+    {
+      "ref": "https://archive.org/download/annualreportofre1943roch/annualreportofre1943roch_djvu.txt",
+      "description": "Rochester annual report for 1943, with the boxing and wrestling ordinance",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Cities"
+    },
+    {
+      "ref": "https://archive.org/download/annualreportofre1946roch/annualreportofre1946roch_djvu.txt",
+      "description": "Rochester annual report for 1946, with a Sunday sports amendment",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Cities"
+    },
+    {
+      "ref": "https://archive.org/download/annualreportoffr1933fran/annualreportoffr1933fran_djvu.txt",
+      "description": "Franklin annual report with the Revised Ordinances of 1932",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Cities"
+    },
+    {
+      "ref": "https://archive.org/download/reportofsuperint1931keen/reportofsuperint1931keen_djvu.txt",
+      "description": "Keene annual report for 1931, with the Sunday ordinance",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Cities"
+    },
+    {
+      "ref": "https://archive.org/download/reportofsuperint1933keen/reportofsuperint1933keen_djvu.txt",
+      "description": "Keene annual report for 1933, with the City Hall rent resolution",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Cities"
+    },
+    {
+      "ref": "https://archive.org/download/annualreportsome00some_50/annualreportsome00some_50_djvu.txt",
+      "description": "Somersworth annual report for the year ending February 28, 1932",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Cities"
+    },
+    {
+      "ref": "https://archive.org/download/annualreportsome00some_53/annualreportsome00some_53_djvu.txt",
+      "description": "Somersworth annual report for the year ending February 28, 1938, with the March 1937 ballot",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Cities"
+    },
+    {
+      "ref": "https://archive.org/download/annualreportsome00some_61/annualreportsome00some_61_djvu.txt",
+      "description": "Somersworth annual report for 1954; lists an amendment on boxing and wrestling by title",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Cities"
+    },
+    {
+      "ref": "https://archive.org/download/annualreportoftr1934laco/annualreportoftr1934laco_djvu.txt",
+      "description": "Laconia annual report issued in 1934, licence receipts",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Cities"
+    },
+    {
+      "ref": "https://archive.org/download/annualreportoftr1935laco/annualreportoftr1935laco_djvu.txt",
+      "description": "Laconia annual report issued in 1935, licence receipts",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Cities"
+    },
+    {
+      "ref": "https://archive.org/download/annualreportoftr1949laco/annualreportoftr1949laco_djvu.txt",
+      "description": "Laconia annual report for the year ending February 15, 1949, with the boxing and wrestling ordinance",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Cities"
+    },
+    {
+      "ref": "https://archive.org/download/reportofreceipts1929nash/reportofreceipts1929nash_djvu.txt",
+      "description": "Nashua report for 1929, with the boxing ordinance",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Cities"
+    },
+    {
+      "ref": "https://archive.org/download/reportofreceipts1952nash/reportofreceipts1952nash_djvu.txt",
+      "description": "Nashua report for 1952, recreation section",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Cities"
+    },
+    {
+      "ref": "https://archive.org/download/reportofreceipts1953nash/reportofreceipts1953nash_djvu.txt",
+      "description": "Nashua report for 1953, recreation section",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Cities"
+    },
+    {
+      "ref": "https://archive.org/download/reportofreceipts1954nash/reportofreceipts1954nash_djvu.txt",
+      "description": "Nashua report for 1954, recreation section",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Cities"
+    },
+    {
+      "ref": "https://archive.org/download/reportofreceipts1955nash/reportofreceipts1955nash_djvu.txt",
+      "description": "Nashua report for 1955, recreation section",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Cities"
+    },
+    {
+      "ref": "https://archive.org/download/annualreportofre1932conc/annualreportofre1932conc_djvu.txt",
+      "description": "Concord annual report for 1932; searched, no vote result",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Cities"
+    }
+  ],
+  "notes": [
+    {
+      "section": "overview",
+      "heading": null,
+      "body": "New Hampshire created a State Athletic Commission for boxing in 1929 and put wrestling under it in 1937, with licences, a 3 percent tax, medical checks and local approval. In 1947 the legislature removed most of that supervision and told the commission to treat wrestling as entertainment, while keeping licences and the tax. A Boxing and Wrestling Commission replaced it in 1981 and still exists, so wrestling was never deregulated in the period covered. Several cities banned Sunday wrestling in 1931 and 1932, and Rochester and Laconia later passed their own permit rules. The research could not reach the 1981 session law, the text of the commission's early rules, or newspapers."
+    },
+    {
+      "section": "regulators",
+      "heading": null,
+      "body": "No state body regulated wrestling before 1937. The 1929 act names boxing only, and a word search of the scanned session laws on archive.org found no wrestling act before 1937. The scans begin in 1872 and some years are missing or have poor text."
+    },
+    {
+      "section": "laws",
+      "heading": "Bribery in sport",
+      "body": "A 1947 act on bribery in sport (Laws 1947, c. 127) names boxers and several other athletes, and any participant in a professional or amateur game or sport. It does not name wrestlers."
+    },
+    {
+      "section": "laws",
+      "heading": "After 1990",
+      "body": "The 2008 amendments (Laws 2008, c. 261) put professional wrestling inside a definition of fighting sports. The present code keeps the 5 percent tax, the physician and the minimum age of 18 for that whole group."
+    },
+    {
+      "section": "cases",
+      "heading": null,
+      "body": "A word search of the New Hampshire Reports, volumes 78 to 134, on static.case.law found no opinion on the regulation of wrestling. Koutsabelis v. Pappas is the only opinion found that turns on a wrestling match. Web searches found no attorney general opinion on wrestling."
+    },
+    {
+      "section": "city",
+      "heading": "Shared tax money",
+      "body": "City reports show the state sharing athletic fund money with cities. Concord received $81.05 in the 1931 report, Nashua $54.92 in 1941, and Berlin $12.40, $51.34 and $35.80 in its reports for 1940, 1941 and 1943. The 1931 money predates the state's wrestling law. The later reports do not split boxing from wrestling."
+    },
+    {
+      "section": "city",
+      "heading": "Manchester",
+      "body": "No Manchester ordinance on wrestling was found in web searches or in the Manchester annual reports searched, which date from 1908 to 1948 with gaps."
+    },
+    {
+      "section": "city",
+      "heading": "Nashua",
+      "body": "No Nashua wrestling ordinance was found in the city reports searched, which run from 1900 to 1977 with gaps. An ordinance approved October 9, 1929 allowed boxing bouts under the 1929 state act and does not name wrestling. The reports for 1953, 1954 and 1955 show wrestling at Holman Stadium, reserved through the city, and those for 1952 and 1955 name James Lagios as the promoter."
+    },
+    {
+      "section": "city",
+      "heading": "Halls and local fees",
+      "body": "Keene set a rent of $30 a night, licence fee included, for boxing and wrestling in its City Hall on November 2, 1933. Laconia's report issued in 1934 lists $2 for a wrestling exhibition, and the one issued in 1935 lists $12 from an athletic club for wrestling. Both came before the state licensed wrestling. Somersworth amended an ordinance on boxing bouts and wrestling exhibitions on January 25, 1954; only its title was found."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "The printed text of Laws 1981, c. 457 was not found. The 2007 code shows no entertainment clause, but whether the act as passed had one is not confirmed. It is also not confirmed whether the 1981 physician rule covered wrestlers, because that section was amended in 1995. A second search of archive.org found no New Hampshire session law volume later than 1971."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "The commission's wrestling rules under the 1937 and 1947 acts were not found, nor was the text of the 1988 rules."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "The first enactment and the repeal date of the ban on fighting by appointment were not found."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "The result of Concord's vote of November 3, 1931 on its Sunday ordinance was not found. The city reports for 1931 to 1934 do not give it, and a word search of later Concord reports on archive.org found no amendment. The votes on the similar Keene and Somersworth ordinances were not found either."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "City ordinances that authorized wrestling after 1937 were found for Rochester (1943) and Laconia (1948), but not for Manchester, Nashua, Concord or other cities. State law required one before a promoter could be licensed. The scanned city reports have gaps and do not print every ordinance."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "Session law volumes after 1971 were not found online. No amendment to chapter 285 from 1972 to 1980 appears in the 2007 code history notes read, but repealed sections would not show there."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "The later history of the Sunday law after 1971 was not traced."
+    }
+  ]
+}

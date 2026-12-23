@@ -1,0 +1,1258 @@
+{
+  "state": "NC",
+  "title": "North Carolina: laws on pro wrestling, 1895 to 2001",
+  "first_year": 1895,
+  "last_year": 2001,
+  "researched_on": "2026-12-23",
+  "laws": [
+    {
+      "kind": "law",
+      "heading": "1895: Prize fight ban",
+      "short_name": "Prize fight ban",
+      "year_label": "1895",
+      "year_from": 1895,
+      "year_to": null,
+      "citation": "1895 N.C. Public Laws ch. 28; later Revisal s. 3707, C.S. 4412, G.S. 14-271",
+      "title_text": "An act to prevent prize fighting in the State of North Carolina.",
+      "effective_text": "In force from ratification, 13 February 1895",
+      "provisions": "• Offence: a prize fight, sparring match, or glove or fist contest for money, a prize or a stake. Betting on, aiding or promoting one is also an offence.\n• Penalty: a fine of not less than $500, or one to five years in prison or jail, or both.\n• Enforcement: the governor uses civil and military power to stop a fight on the affidavits of two responsible citizens.\n• Wrestling: not named.",
+      "source_text": "https://archive.org/download/publiclawsresolu1895nort/publiclawsresolu1895nort_djvu.txt (primary; ch. 28 read)\nhttps://archive.org/download/generalstatuteso01nort_29/generalstatuteso01nort_29_djvu.txt (primary; G.S. 14-271 with its history and local modification notes, 1943 code)\nhttps://archive.org/download/sessionlawsre199394nort/sessionlawsre199394nort_djvu.txt (primary; 1994 Extra Session ch. 14 s. 72, repeal)\nhttps://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_14.html (primary; repeal note for ss. 14-270 to 14-271)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": "The statute does not name wrestling. An attorney general's opinion of 15 November 1954 describes G.S. 14-271 as prohibiting prize fighting and wrestling for a valuable stake. Local acts of 1927 and later also exempted wrestling as if the ban might reach it.",
+      "repeal_text": "Repealed by the 1994 Extra Session, ch. 14 s. 72(14). Many counties and cities had local exceptions before then.",
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1923 to 1933: Boxing-only commissions and exceptions",
+      "short_name": "Boxing-only commissions and exceptions",
+      "year_label": "1923 to 1933",
+      "year_from": 1923,
+      "year_to": 1933,
+      "citation": "1923 Private Laws ch. 137, and the local acts listed under provisions",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Pattern: each act lawfully allows boxing in one place as an exception to the 1895 ban, usually under a commission of three unpaid citizens. None of the original texts names wrestling.\n• 1923 and 1924: Wilmington (Private 1923 ch. 137, 8 rounds, no decision), New Hanover (Public-Local Extra 1924 ch. 135), Rowan (Public-Local Extra 1924 ch. 27), Charlotte (Private Extra 1924 ch. 5), Raleigh (Private Extra 1924 ch. 10), Greensboro, Thomasville and Lexington (Private Extra 1924 ch. 22).\n• 1925 and 1927: Robeson American Legion (Public-Local 1925 ch. 270), Kinston (Private 1925 ch. 94), Fayetteville (Private 1927 ch. 145), Raeford (Private 1927 ch. 199).\n• 1929: Wilson (Private ch. 59), Rocky Mount (Private ch. 70), Louisburg (Private ch. 115), Asheville (Private ch. 156).\n• 1931: Burlington (Private ch. 68), High Point (Private ch. 71), Greenville (Private ch. 123), Gastonia (Private ch. 142), Carteret, with no Sunday bouts (Public-Local ch. 157), Wayne and Goldsboro (Public-Local ch. 444).\n• 1933: Belmont (Private ch. 52), Cabarrus (Public-Local ch. 438).\n• Source of authority: local acts of the General Assembly.",
+      "source_text": "https://archive.org/download/publiclocallawsp1923nort/publiclocallawsp1923nort_djvu.txt (primary; boxing acts of that session read)\nhttps://archive.org/download/publiclocallawsp1924nort/publiclocallawsp1924nort_djvu.txt (primary; boxing acts of that session read)\nhttps://archive.org/download/publiclocallawsp1925nort/publiclocallawsp1925nort_djvu.txt (primary; boxing acts of that session read)\nhttps://archive.org/download/publiclocallawsp1927nort/publiclocallawsp1927nort_djvu.txt (primary; boxing acts of that session read)\nhttps://archive.org/download/publiclocallawsp1929nort/publiclocallawsp1929nort_djvu.txt (primary; boxing acts of that session read)\nhttps://archive.org/download/publiclocallawsp1931nort/publiclocallawsp1931nort_djvu.txt (primary; boxing acts of that session read)\nhttps://archive.org/download/publiclocallawsp1933nort/publiclocallawsp1933nort_djvu.txt (primary; boxing acts of that session read)\nhttps://archive.org/download/publiclocalpriva1900nort/publiclocalpriva1900nort_djvu.txt (primary; index of local and private acts, 1900 to 1945, used as the finding list)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "Wrestling was later added by separate acts for Asheville (1931), Greensboro (1935), Charlotte and High Point (1937), New Hanover (1945) and Fayetteville (1957)."
+    },
+    {
+      "kind": "law",
+      "heading": "1925: Revenue Act tax on boxing and wrestling matches",
+      "short_name": "Revenue Act tax on boxing and wrestling matches",
+      "year_label": "1925",
+      "year_from": 1925,
+      "year_to": null,
+      "citation": "1925 N.C. Public Laws ch. 101, s. 55a",
+      "title_text": "Boxing or wrestling matches",
+      "effective_text": null,
+      "provisions": "• Tax: on each exhibition, for each room, hall, tent or other place used, $12.50 in towns under 10,000 people and $25 in towns of 10,000 or more.\n• Reach: owed whether or not the hall holds its own licence.\n• Liability: the owner of the hall is responsible for the tax.",
+      "source_text": "https://archive.org/download/publiclawsresolu1925nort/publiclawsresolu1925nort_djvu.txt (primary; s. 55a read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "No boxing or wrestling section was found in the 1927 Revenue Act (ch. 80) or the 1929 and 1931 volumes by text search.",
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1927: Durham Boxing and Wrestling Commission",
+      "short_name": "Durham Boxing and Wrestling Commission",
+      "year_label": "1927",
+      "year_from": 1927,
+      "year_to": null,
+      "citation": "1927 N.C. Public-Local Laws ch. 265",
+      "title_text": null,
+      "effective_text": "Ratified 2 March 1927",
+      "provisions": "• Commission: three citizens named by the county commissioners, for the city and county of Durham.\n• Boxing: up to 12 rounds. Wrestling: any match is lawful under the commission's rules.\n• Consent: the commission's written consent is needed before a match, and it can stop a match at any time.\n• Penalty: a misdemeanor, with a fine of up to $500 or up to six months.\n• Source of authority: a local act of the General Assembly.",
+      "source_text": "https://archive.org/download/publiclocallawsp1927nort/publiclocallawsp1927nort_djvu.txt (primary; ch. 265 read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "No repeal found. Amended by 1953 ch. 800.",
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1927: Vance County American Legion bouts",
+      "short_name": "Vance County American Legion bouts",
+      "year_label": "1927",
+      "year_from": 1927,
+      "year_to": null,
+      "citation": "1927 N.C. Public-Local Laws ch. 497",
+      "title_text": null,
+      "effective_text": "Ratified 7 March 1927",
+      "provisions": "• Permission: American Legion posts may stage boxing or wrestling bouts for their own benefit, as an exception to C.S. 4412.\n• Supervision: by the officers of the post.\n• Betting: not allowed.\n• Source of authority: a local act of the General Assembly.",
+      "source_text": "https://archive.org/download/publiclocallawsp1927nort/publiclocallawsp1927nort_djvu.txt (primary; ch. 497 read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1929: Forsyth County and Winston-Salem commission",
+      "short_name": "Forsyth County and Winston-Salem commission",
+      "year_label": "1929",
+      "year_from": 1929,
+      "year_to": null,
+      "citation": "1929 N.C. Public-Local Laws ch. 396, amended by ch. 494",
+      "title_text": null,
+      "effective_text": "Ratified 15 March 1929",
+      "provisions": "• Commission: three citizens appointed by the mayor of Winston-Salem.\n• Bouts: boxing or wrestling exhibitions of up to 15 rounds are lawful.\n• Consent: the commission's written consent is needed before a match, and it can stop a match at any time.\n• Penalty: a misdemeanor, with a fine of up to $500 or up to six months.\n• Amendment: ch. 494 of 19 March 1929 tied the members' term to the mayor's.\n• Source of authority: a local act of the General Assembly.",
+      "source_text": "https://archive.org/download/publiclocallawsp1929nort/publiclocallawsp1929nort_djvu.txt (primary; chs. 396 and 494 read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "No repeal found. A city Sports Commission took powers over boxing and wrestling in 1975.",
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1929: Warsaw Boxing and Wrestling Commission",
+      "short_name": "Warsaw Boxing and Wrestling Commission",
+      "year_label": "1929",
+      "year_from": 1929,
+      "year_to": null,
+      "citation": "1929 N.C. Private Laws ch. 118",
+      "title_text": "An act to create a boxing and wrestling commission for the town of Warsaw.",
+      "effective_text": "In force from ratification in March 1929",
+      "provisions": "• Commission: three citizens, unpaid, for two-year terms. E. D. Williams, D. H. Bridgers and H. H. Hines were the first members, and the mayor appoints from 1931.\n• Boxing: up to 12 rounds. Wrestling: any match is lawful under the commission's rules.\n• Sunday: no exhibitions or matches.\n• Consent: the commission's written consent is needed before a match, and it can stop a match at any time.\n• Penalty: a misdemeanor, with a fine of not less than $500 or up to six months.\n• Source of authority: a local act of the General Assembly.",
+      "source_text": "https://archive.org/download/publiclocallawsp1929nort/publiclocallawsp1929nort_djvu.txt (primary; ch. 118 read)",
+      "status": "verified",
+      "status_note": "The day of ratification is illegible in the scan text.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1931: Asheville wrestling amendment",
+      "short_name": "Asheville wrestling amendment",
+      "year_label": "1931",
+      "year_from": 1931,
+      "year_to": null,
+      "citation": "1931 N.C. Private Laws ch. 35, amending 1929 Private Laws ch. 156",
+      "title_text": null,
+      "effective_text": "Ratified 2 March 1931",
+      "provisions": "• Change: adds wrestling to the title and powers of the Asheville Boxing Commission, created in 1929 for boxing only.\n• Wrestling: lawful with the commission's written consent.\n• Penalty: under the 1929 act, a fine of $100 to $500 or 30 days to six months.\n• Source of authority: a local act of the General Assembly.",
+      "source_text": "https://archive.org/download/publiclocallawsp1931nort/publiclocallawsp1931nort_djvu.txt (primary; ch. 35 read)\nhttps://archive.org/download/publiclocallawsp1929nort/publiclocallawsp1929nort_djvu.txt (primary; 1929 Private ch. 156 read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Extended to Buncombe County by 1961 ch. 90. Repealed by 1981 ch. 71.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1933: Revenue Act tax on athletic contests",
+      "short_name": "Revenue Act tax on athletic contests",
+      "year_label": "1933",
+      "year_from": 1933,
+      "year_to": null,
+      "citation": "1933 N.C. Public Laws ch. 445, s. 105",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Reach: athletic contests of all kinds with admission over 25 cents, school contests included. Wrestling and boxing contests are named.\n• Licence: $5 a year for each location.\n• Gross receipts tax: at the retail sales tax rate in Article V, Schedule E.\n• Local tax: counties none, cities up to half of the base tax.",
+      "source_text": "https://archive.org/download/publiclawsresolu1933nort/publiclawsresolu1933nort_djvu.txt (primary; s. 105 read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Re-enacted with changes in 1935, 1937 and 1939.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1935 to 1939: Revenue Acts raising the admission threshold",
+      "short_name": "Revenue Acts raising the admission threshold",
+      "year_label": "1935 to 1939",
+      "year_from": 1935,
+      "year_to": 1939,
+      "citation": "1935 N.C. Public Laws ch. 371, s. 105(b); 1937 Public Laws ch. 127, s. 105(b); 1939 Public Laws ch. 158, s. 105(b)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Reach: athletic contests, wrestling and boxing named, with admission over 50 cents instead of 25. The 1937 text adds dances.\n• Licence: $5 a year for each location.\n• Gross receipts tax: at the retail sales tax rate.",
+      "source_text": "https://archive.org/download/publiclawsresolu1935nort/publiclawsresolu1935nort_djvu.txt (primary; s. 105(b) read)\nhttps://archive.org/download/publiclawsresolu1936nort/publiclawsresolu1936nort_djvu.txt (primary; 1937 act, s. 105(b) read)\nhttps://archive.org/download/publiclawsresolu193839nor/publiclawsresolu193839nor_djvu.txt (primary; 1939 act, s. 105(b) read)\nhttps://archive.org/download/1937supplementto1937nort/1937supplementto1937nort_djvu.txt (primary; code text of the section read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Recast by 1947 ch. 501 as G.S. 105-37.1.",
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1935: Greensboro wrestling amendment",
+      "short_name": "Greensboro wrestling amendment",
+      "year_label": "1935",
+      "year_from": 1935,
+      "year_to": null,
+      "citation": "1935 N.C. Private Laws ch. 73, amending 1924 Extra Session Private Laws ch. 22",
+      "title_text": null,
+      "effective_text": "Ratified 18 March 1935",
+      "provisions": "• Change: the Greensboro commission may make rules for wrestling matches or exhibitions, and wrestling needs its written consent.\n• Fee: up to 5 percent of gross receipts for each boxing or wrestling match, paid to the city treasurer and spent with city council approval.\n• Source of authority: a local act of the General Assembly.",
+      "source_text": "https://archive.org/download/publiclocallawsp1935nort/publiclocallawsp1935nort_djvu.txt (primary; ch. 73 read)\nhttps://archive.org/download/publiclocallawsp1924nort/publiclocallawsp1924nort_djvu.txt (primary; 1924 ch. 22 read)\nhttps://archive.org/download/sessionlawsresol1959nort/sessionlawsresol1959nort_djvu.txt (primary; 1959 ch. 1137 ss. 4.01 and 7(a) read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "The 1959 city charter (ch. 1137 s. 7(a)) repealed the 1924 act for Greensboro. Section 4.01(b) left commissions for the council to create, combine or abolish. 1981 ch. 62 then made prizefights lawful in the city and does not mention wrestling.",
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1935: High Point park matches",
+      "short_name": "High Point park matches",
+      "year_label": "1935",
+      "year_from": 1935,
+      "year_to": null,
+      "citation": "1935 N.C. Private Laws ch. 83",
+      "title_text": null,
+      "effective_text": "Ratified 21 March 1935",
+      "provisions": "• Rule: boxing and wrestling matches within half a mile of the Municipal Park in Jamestown Township need permits from the city council and the parks commission.\n• Penalty: a misdemeanor.\n• Source of authority: a local act of the General Assembly.",
+      "source_text": "https://archive.org/download/publiclocallawsp1935nort/publiclocallawsp1935nort_djvu.txt (primary; ch. 83 read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1937: Monroe park ban on matches",
+      "short_name": "Monroe park ban on matches",
+      "year_label": "1937",
+      "year_from": 1937,
+      "year_to": null,
+      "citation": "1937 N.C. Public-Local Laws ch. 60",
+      "title_text": "An act relative to Monroe Municipal Park and police jurisdiction of Monroe police officers.",
+      "effective_text": "Ratified 11 February 1937",
+      "provisions": "• Rule: no boxing or wrestling matches, among other amusements, within half a mile of the Monroe Municipal Park.\n• Penalty: a misdemeanor, with a fine of $50 or imprisonment, or both. Each day is a separate offence.\n• Source of authority: a local act of the General Assembly.",
+      "source_text": "https://archive.org/download/publiclocallawse1937nort/publiclocallawse1937nort_djvu.txt (primary; ch. 60 read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1937: High Point Boxing and Wrestling Commission",
+      "short_name": "High Point Boxing and Wrestling Commission",
+      "year_label": "1937",
+      "year_from": 1937,
+      "year_to": null,
+      "citation": "1937 N.C. Public-Local Laws ch. 107",
+      "title_text": null,
+      "effective_text": "Ratified 22 February 1937",
+      "provisions": "• Commission: three citizens appointed by the city's governing body, for staggered three-year terms.\n• Consent: the commission's written consent is needed before a match, and it can stop a match at any time.\n• Penalty: a misdemeanor, with a fine of up to $500 or up to six months.\n• Source of authority: a local act of the General Assembly.",
+      "source_text": "https://archive.org/download/publiclocallawse1937nort/publiclocallawse1937nort_djvu.txt (primary; ch. 107 read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "No repeal found.",
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1937: Charlotte Boxing and Wrestling Commission",
+      "short_name": "Charlotte Boxing and Wrestling Commission",
+      "year_label": "1937",
+      "year_from": 1937,
+      "year_to": null,
+      "citation": "1937 N.C. Public-Local Laws ch. 172; re-enacted in the city charter, 1939 Public-Local Laws ch. 366 s. 58",
+      "title_text": null,
+      "effective_text": "Ratified 1 March 1937",
+      "provisions": "• Commission: three citizens appointed by the mayor.\n• Boxing: up to 12 rounds.\n• Consent: professional sparring or wrestling needs the commission's written consent.\n• Penalty: a fine of up to $50 or 10 days to one month.\n• Change: replaces the 1924 Charlotte Boxing Commission act, which named boxing only.\n• Source of authority: a local act of the General Assembly.",
+      "source_text": "https://archive.org/download/publiclocallawse1937nort/publiclocallawse1937nort_djvu.txt (primary; ch. 172 read)\nhttps://archive.org/download/publiclocallawsp3839nort/publiclocallawsp3839nort_djvu.txt (primary; 1939 ch. 366 s. 58 read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Ch. 172 was repealed by 1957 ch. 466, which kept and amended the 1939 charter section.",
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1945: New Hanover County and Wilmington commission",
+      "short_name": "New Hanover County and Wilmington commission",
+      "year_label": "1945",
+      "year_from": 1945,
+      "year_to": null,
+      "citation": "1945 N.C. Session Laws ch. 921",
+      "title_text": null,
+      "effective_text": "Ratified 19 March 1945",
+      "provisions": "• Commission: three citizens appointed by the mayor of Wilmington and the county board chairman, with first terms of two, four and six years.\n• Boxing: up to 12 rounds.\n• Wrestling: matches of up to three falls. The commission may limit the number of matches on a card.\n• Consent: the commission's written consent is needed before a match, and it can stop a match at any time.\n• Penalty: a fine of up to $500 or up to six months.\n• Change: repeals the 1923 and 1924 boxing-only acts.\n• Source of authority: a local act of the General Assembly.",
+      "source_text": "https://archive.org/download/sessionlawsresol1945nort/sessionlawsresol1945nort_djvu.txt (primary; ch. 921 read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "No repeal found.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1947: Amusement tax, G.S. 105-37.1",
+      "short_name": "Amusement tax, G.S. 105-37.1",
+      "year_label": "1947",
+      "year_from": 1947,
+      "year_to": null,
+      "citation": "1947 N.C. Session Laws ch. 501, s. 2(b)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Reach: any dance or athletic contest of any kind with admission over 50 cents, except high school and elementary school contests. Wrestling is no longer named.\n• Licence: $5 for each location.\n• Gross receipts tax: on admission charges over 50 cents, at the retail sales tax rate.\n• Local tax: counties none, cities up to half of the base tax.",
+      "source_text": "https://archive.org/download/sessionlawsresol1947nort/sessionlawsresol1947nort_djvu.txt (primary; s. 2(b) read)\nhttps://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_105/GS_105-37.1.html (primary; repeal note read)\nhttps://archive.org/download/sessionlawsresol02nort/sessionlawsresol02nort_djvu.txt (primary; Session Law 1999-337 s. 14 read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Repealed by Session Law 2013-316 s. 5(a), effective 1 January 2014. Session Law 1999-337 rewrote the section, whose text by then set the rate at 3 percent of gross receipts.",
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1947: Charlotte commission income to charity",
+      "short_name": "Charlotte commission income to charity",
+      "year_label": "1947",
+      "year_from": 1947,
+      "year_to": null,
+      "citation": "1947 N.C. Session Laws ch. 865",
+      "title_text": null,
+      "effective_text": "Ratified 4 April 1947",
+      "provisions": "• Income: the commission pays at least 80 percent of the preceding year's gross income to charities sponsored by the Charlotte Observer and the Charlotte News.\n• Timing: payment is due each December.\n• Source of authority: a local act of the General Assembly.",
+      "source_text": "https://archive.org/download/sessionlawsresol1947nort/sessionlawsresol1947nort_djvu.txt (primary; ch. 865 read)",
+      "status": "verified_in_part",
+      "status_note": "The act and its purpose were read. The percentage is garbled in the scan text (80 9p) and is read here as 80 percent.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1949: Cherokee County Boxing and Wrestling Commission",
+      "short_name": "Cherokee County Boxing and Wrestling Commission",
+      "year_label": "1949",
+      "year_from": 1949,
+      "year_to": null,
+      "citation": "1949 N.C. Session Laws ch. 279",
+      "title_text": null,
+      "effective_text": "Ratified 10 March 1949",
+      "provisions": "• Commission: Frank Forsythe, James Bryson Jr. and Thomas C. Day for six, four and two years. The General Assembly names successors.\n• Boxing: up to 12 rounds, with or without a decision.\n• Sponsors: every show must be for the benefit and under the auspices of a fraternal, civic, charitable or educational group.\n• Admission: the commission regulates charges and may use them for its expenses.\n• Police: the sheriff or police chief provides officers.\n• Penalty: a misdemeanor, punished in the court's discretion.\n• Source of authority: a local act of the General Assembly.",
+      "source_text": "https://archive.org/download/sessionlawsresol1949nort/sessionlawsresol1949nort_djvu.txt (primary; ch. 279 read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "No repeal found.",
+      "body": null
+    },
+    {
+      "kind": "opinion",
+      "heading": "1952: Gastonia Boxing Commission funds",
+      "short_name": "Gastonia Boxing Commission funds",
+      "year_label": "1952",
+      "year_from": 1952,
+      "year_to": null,
+      "citation": "N.C. Attorney General opinion, 22 July 1952, Biennial Report 1952 to 1954, p. 169",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://archive.org/download/biennialre1952attrny1954/biennialre1952attrny1954_djvu.txt (primary; p. 169 read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "The Gastonia Boxing Commission, created by 1931 Private Laws ch. 142, is an agency of the city. Its surplus funds go to the city's general fund. The opinion concerns a boxing commission and shows the legal standing of the local commissions."
+    },
+    {
+      "kind": "city",
+      "heading": "1953: Durham match fee",
+      "short_name": "Durham match fee",
+      "year_label": "1953",
+      "year_from": 1953,
+      "year_to": null,
+      "citation": "1953 N.C. Session Laws ch. 800, amending 1927 Public-Local Laws ch. 265",
+      "title_text": null,
+      "effective_text": "Ratified 14 April 1953",
+      "provisions": "• Fee: up to 5 percent of gross receipts less taxes for each boxing or wrestling match, paid to the county treasurer for recreation, charity or public use.\n• Pay: members and a clerk may be paid.\n• Past commissions already charged were ratified.\n• Related act: 1953 ch. 1287 exempted Durham County from the prize fight ban.\n• Source of authority: a local act of the General Assembly.",
+      "source_text": "https://archive.org/download/sessionlawsresol1953nort/sessionlawsresol1953nort_djvu.txt (primary; chs. 800 and 1287 read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "No repeal found.",
+      "body": null
+    },
+    {
+      "kind": "opinion",
+      "heading": "1954: Golden Gloves and the prize fight ban",
+      "short_name": "Golden Gloves and the prize fight ban",
+      "year_label": "1954",
+      "year_from": 1954,
+      "year_to": null,
+      "citation": "N.C. Attorney General opinion, 15 November 1954, Biennial Report 1954 to 1956, vol. 33, pp. 141-142",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://archive.org/download/biennialrep1954attrny1956/biennialrep1954attrny1956_djvu.txt (primary; pp. 141-142 read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": "The words of G.S. 14-271 as read in the 1943 code do not include wrestling.",
+      "repeal_text": null,
+      "body": "G.S. 14-271 does not apply to Golden Gloves amateur bouts. The opinion describes the section as \"prohibiting prize fighting and wrestling for a valuable stake or consideration\". An opinion of 10 November 1954 on the same pages says prize fights and sparring for money are an offence."
+    },
+    {
+      "kind": "city",
+      "heading": "1955: Wake County Boxing Commission",
+      "short_name": "Wake County Boxing Commission",
+      "year_label": "1955",
+      "year_from": 1955,
+      "year_to": null,
+      "citation": "1955 N.C. Session Laws ch. 1183",
+      "title_text": null,
+      "effective_text": "Ratified 23 May 1955",
+      "provisions": "• Commission: three citizens appointed by the mayor of Raleigh and the county chairman. First terms run two, four and six years, then six.\n• Boxing: up to 15 rounds.\n• Wrestling: s. 2 1/2 gives full power to supervise and regulate all wrestling matches or exhibitions in the county.\n• Penalty: a fine of up to $500 or up to six months.\n• Source of authority: a local act of the General Assembly.",
+      "source_text": "https://www.ncleg.gov/EnactedLegislation/SessionLaws/HTML/1955-1956/SL1955-1183.html (primary; whole act read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "No repeal found.",
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1957: Charlotte commission revised",
+      "short_name": "Charlotte commission revised",
+      "year_label": "1957",
+      "year_from": 1957,
+      "year_to": null,
+      "citation": "1957 N.C. Session Laws ch. 466",
+      "title_text": null,
+      "effective_text": "Ratified 26 April 1957",
+      "provisions": "• Boxing: limit raised to 15 rounds.\n• Change: amends section 58(1) of the 1939 city charter and repeals the 1937 act.\n• Source of authority: a local act of the General Assembly.",
+      "source_text": "https://www.ncleg.gov/EnactedLegislation/SessionLaws/HTML/1957-1958/SL1957-466.html (primary; whole act read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Carried into the 1965 charter.",
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1957: Cumberland County and Fayetteville commission",
+      "short_name": "Cumberland County and Fayetteville commission",
+      "year_label": "1957",
+      "year_from": 1957,
+      "year_to": null,
+      "citation": "1957 N.C. Session Laws ch. 1090",
+      "title_text": null,
+      "effective_text": "Ratified 5 June 1957",
+      "provisions": "• Commission: the county and the city each name one member and those two choose a third, all unpaid and for two-year terms.\n• Boxing: up to 12 rounds.\n• Consent: the commission's written consent is needed before a match, and it can stop a match at any time.\n• Penalty: a fine of up to $50 or 10 days to one month.\n• Charter: 1979 ch. 557 ss. 8.12 to 8.14 repeats these terms in the Fayetteville charter.\n• Source of authority: a local act of the General Assembly.",
+      "source_text": "https://www.ncleg.gov/EnactedLegislation/SessionLaws/HTML/1957-1958/SL1957-1090.html (primary; whole act read)\nhttps://archive.org/download/sessionlawsresol00nort/sessionlawsresol00nort_djvu.txt (primary; 1979 ch. 557 ss. 8.12 to 8.14 read)\nhttps://www.ncleg.gov/EnactedLegislation/SessionLaws/PDF/1987-1988/SL1987-59.pdf (primary; whole act read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "The Fayetteville commission was repealed by 1987 ch. 59, 9 April 1987.",
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1961: Asheville commission extended to Buncombe County",
+      "short_name": "Asheville commission extended to Buncombe County",
+      "year_label": "1961",
+      "year_from": 1961,
+      "year_to": null,
+      "citation": "1961 N.C. Session Laws ch. 90",
+      "title_text": null,
+      "effective_text": "Ratified 23 March 1961",
+      "provisions": "• Reach: the Asheville commission's control of boxing and wrestling exhibitions extends to Buncombe County.\n• Source of authority: a local act of the General Assembly.",
+      "source_text": "https://www.ncleg.gov/EnactedLegislation/SessionLaws/HTML/1961-1962/SL1961-90.html (primary; whole act read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "The Asheville commission was abolished by 1981 ch. 71.",
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1963: Rocky Mount charter power",
+      "short_name": "Rocky Mount charter power",
+      "year_label": "1963",
+      "year_from": 1963,
+      "year_to": null,
+      "citation": "1963 N.C. Session Laws ch. 938",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Power: the city may regulate or prohibit boxing and wrestling matches or exhibitions.\n• Source of authority: a local act of the General Assembly.",
+      "source_text": "https://archive.org/download/sessionlawsresol1963nort/sessionlawsresol1963nort_djvu.txt (primary; clause (bb) read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1965: Charlotte charter commission",
+      "short_name": "Charlotte charter commission",
+      "year_label": "1965",
+      "year_from": 1965,
+      "year_to": null,
+      "citation": "1965 N.C. Session Laws ch. 713, ss. 5.61 to 5.64",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Commission: continues in the city charter. Members can be removed by a two-thirds council vote.\n• Fee: up to 5 percent of gross ticket proceeds for each boxing or wrestling exhibition.\n• Surplus: goes to the Charlotte Park and Recreation Commission.\n• Penalty: a fine of up to $500 or 10 days to one month.\n• Source of authority: a local act of the General Assembly.",
+      "source_text": "https://archive.org/download/sessionlaws196365nort/sessionlaws196365nort_djvu.txt (primary; ss. 5.61 to 5.64 read)\nhttps://www.ncleg.gov/EnactedLegislation/SessionLaws/HTML/1999-2000/SL2000-26.html (primary; text searched, s. 4(a) read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "End date not found. The 2000 charter (Session Law 2000-26) repealed ss. 1 and 2 of ch. 713 and does not mention boxing.",
+      "body": null
+    },
+    {
+      "kind": "case",
+      "heading": "1965: Pierce v. Murnick",
+      "short_name": "Pierce v. Murnick",
+      "year_label": "1965",
+      "year_from": 1965,
+      "year_to": null,
+      "citation": "265 N.C. 707, 145 S.E.2d 11 (24 November 1965)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://static.case.law/nc/265/cases/0707-01.json (primary; whole opinion read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "A ringside spectator was hurt when a wrestler was thrown from the ring, and sued promoter Joe Murnick. The court held that a promoter owes reasonable care and is not an insurer of spectators' safety. It found no negligence shown and found the plaintiff contributorily negligent. Judgment for the promoter was affirmed."
+    },
+    {
+      "kind": "bill",
+      "heading": "1974: Durham consolidated charter",
+      "short_name": "Durham consolidated charter",
+      "year_label": "1974",
+      "year_from": 1974,
+      "year_to": null,
+      "citation": "1973 N.C. Session Laws (1974 session) ch. 989, ss. 6-11 to 6-15",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Proposal: a merged city and county government would keep the boxing and wrestling commission, with five members and a 5 percent fee.\n• Condition: the charter needed the voters' approval.",
+      "source_text": "https://archive.org/download/sessionlawsresol1974nort/sessionlawsresol1974nort_djvu.txt (primary; ss. 6-11 to 6-15 read)",
+      "status": "verified_in_part",
+      "status_note": "The charter text was read. The result, a defeat at the referendum of 10 September 1974, comes only from a web search summary of Durham County Library and UNC School of Government pages that could not be opened.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "The General Assembly passed the act, but the charter was reported defeated by the voters and so did not take effect."
+    },
+    {
+      "kind": "city",
+      "heading": "1975: Asheville Boxing and Wrestling Commission act",
+      "short_name": "Asheville Boxing and Wrestling Commission act",
+      "year_label": "1975",
+      "year_from": 1975,
+      "year_to": null,
+      "citation": "1975 N.C. Session Laws ch. 876",
+      "title_text": null,
+      "effective_text": "Ratified 26 June 1975",
+      "provisions": "• Commission: three members appointed by the city for four-year terms, paid $25 an event, with sole jurisdiction over all boxing, sparring and wrestling.\n• Licences: $10 a year for boxers, wrestlers, managers and referees, $5 for physicians, timekeepers, announcers and seconds, and $25 for promoters. Applicants need good moral character and no felony.\n• Fee: 5 percent of gross from tickets and from radio, television, closed-circuit or film rights, with a report within 24 hours.\n• Bond: $500 from each promoter. Civic Center proceeds are held until fees are certified.\n• Sham matches: the commission makes rules on any sham or fake boxing, sparring or wrestling match.\n• Other rules: ticket prices, wagers, bribes, alcohol, the physical fitness of participants, and live or delayed broadcasts.\n• Exempt: school matches from the act, and veterans', civic, fraternal and charitable groups from the fee and penalty.\n• Penalty: a fine of up to $50 or up to 30 days.\n• Source of authority: a local act of the General Assembly.",
+      "source_text": "https://www.ncleg.gov/EnactedLegislation/SessionLaws/HTML/1975-1976/SL1975-876.html (primary; whole act read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Repealed by 1981 ch. 71.",
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1975: Winston-Salem Sports Commission",
+      "short_name": "Winston-Salem Sports Commission",
+      "year_label": "1975",
+      "year_from": 1975,
+      "year_to": null,
+      "citation": "1975 N.C. Session Laws ch. 37",
+      "title_text": null,
+      "effective_text": "Ratified 7 March 1975",
+      "provisions": "• Commission: the aldermen may create a body of seven citizens nominated by the mayor and appointed by the aldermen for four-year terms (three of the first seven for two years), with no substantial pecuniary interest.\n• Powers: whatever power over boxing and wrestling the aldermen confer. It may also promote professional sports, wrestling included.\n• Amendment: 1979 ch. 265 added amateur sports.\n• Source of authority: a local act of the General Assembly.",
+      "source_text": "https://www.ncleg.gov/EnactedLegislation/SessionLaws/PDF/1993-1994/SL1993-46.pdf (primary; whole act read)\nhttps://www.ncleg.gov/EnactedLegislation/SessionLaws/HTML/1975-1976/SL1975-37.html (primary; whole act read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Repealed by 1993 ch. 46, 18 May 1993.",
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1981: Asheville commission abolished",
+      "short_name": "Asheville commission abolished",
+      "year_label": "1981",
+      "year_from": 1981,
+      "year_to": null,
+      "citation": "1981 N.C. Session Laws ch. 71",
+      "title_text": null,
+      "effective_text": "In force from ratification, 6 March 1981",
+      "provisions": "• Repeal: ends the Asheville Boxing and Wrestling Commission and repeals 1929 Private ch. 156, 1931 Private ch. 35 and 1975 ch. 876.\n• Exemption: the city is exempted from the prize fight ban in G.S. 14-271.\n• Source of authority: a local act of the General Assembly.",
+      "source_text": "https://www.ncleg.gov/EnactedLegislation/SessionLaws/HTML/1981-1982/SL1981-71.html (primary; whole act read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1987: Fayetteville commission repealed",
+      "short_name": "Fayetteville commission repealed",
+      "year_label": "1987",
+      "year_from": 1987,
+      "year_to": null,
+      "citation": "1987 N.C. Session Laws ch. 59",
+      "title_text": null,
+      "effective_text": "9 April 1987",
+      "provisions": "• Repeal: ends the Fayetteville Boxing and Wrestling Commission.\n• Source of authority: a local act of the General Assembly.",
+      "source_text": "https://www.ncleg.gov/EnactedLegislation/SessionLaws/PDF/1987-1988/SL1987-59.pdf (primary; whole act read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1995: State Boxing Commission act",
+      "short_name": "State Boxing Commission act",
+      "year_label": "1995",
+      "year_from": 1995,
+      "year_to": null,
+      "citation": "N.C. Session Law 1995-499; G.S. 143-650 and following",
+      "title_text": "An act to create a North Carolina Boxing Commission",
+      "effective_text": "1 January 1996",
+      "provisions": "• Commission: five voting and two advisory members in the Department of the Secretary of State, regulating boxing and kickboxing.\n• Wrestling: outside its powers. G.S. 143-653 bans ultimate warrior matches and says the ban does not preclude professional wrestling.\n• Later text: Session Law 1997-504 and the current section keep the wrestling exclusion.",
+      "source_text": "https://www.ncleg.gov/EnactedLegislation/SessionLaws/HTML/1995-1996/SL1995-499.html (primary; whole act read)\nhttps://www.ncleg.gov/EnactedLegislation/SessionLaws/HTML/1997-1998/SL1997-504.html (primary; whole act read)\nhttps://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_143/Article_68.html (primary; current article read)\nhttps://www.ncleg.gov/Files/Library/studies/1995/st10710.pdf (primary; legislative assessment report read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Session Law 1997-504 set an expiry of 1 August 1998. Later acts continued the article.",
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "2001: House Bill 374, wrestling under the State Boxing Commission",
+      "short_name": "House Bill 374, wrestling under the State Boxing Commission",
+      "year_label": "2001",
+      "year_from": 2001,
+      "year_to": null,
+      "citation": "2001 N.C. House Bill 374",
+      "title_text": "An act to grant the State Boxing Commission the authority to regulate wrestling and mixed martial arts events, to amend the laws regulating boxing, and to allow the Commission to increase certain fees.",
+      "effective_text": null,
+      "provisions": "• Proposal: gives the State Boxing Commission authority over wrestling and mixed martial arts, with contestants and events covered.\n• Wrestling match: defined as full contact wrestling techniques where a fee is charged or a purse or prize is awarded.\n• Outcome: committee substitutes reported on 26 March and 17 April 2001, sent to the House Rules committee on 18 April, and postponed indefinitely on 3 October 2002.",
+      "source_text": "https://www.ncleg.gov/BillLookUp/2001/H374 (primary; history read)\nhttps://www.ncleg.gov/Sessions/2001/Bills/House/PDF/H374v1.pdf (primary; definitions read)\nhttps://www.ncleg.gov/Sessions/2001/Bills/House/PDF/H374v3.pdf (primary; definitions read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    }
+  ],
+  "regulators": [
+    {
+      "body": "Durham Boxing and Wrestling Commission",
+      "years_text": "1927 to present",
+      "from_year": 1927,
+      "to_year": null,
+      "parent_agency": "Durham County",
+      "reach": "Boxing and wrestling in the city and county of Durham. The county still lists the body, which met in 2013, 2014 and 2019.",
+      "source_text": "https://archive.org/download/publiclocallawsp1927nort/publiclocallawsp1927nort_djvu.txt (primary; ch. 265 read)\nhttps://dconc.gov/county-departments/departments-a-e/board-of-commissioners/boards-and-commissions-minutes/boxing-and-wrestling-commission (primary; page read)"
+    },
+    {
+      "body": "Forsyth County boxing and wrestling commission",
+      "years_text": "From 1929, end not found",
+      "from_year": 1929,
+      "to_year": null,
+      "parent_agency": "Mayor of Winston-Salem",
+      "reach": "Boxing and wrestling in Forsyth County.",
+      "source_text": "https://archive.org/download/publiclocallawsp1929nort/publiclocallawsp1929nort_djvu.txt (primary; chs. 396 and 494 read)"
+    },
+    {
+      "body": "Warsaw Boxing and Wrestling Commission",
+      "years_text": "From 1929, end not found",
+      "from_year": 1929,
+      "to_year": null,
+      "parent_agency": "Town of Warsaw",
+      "reach": "Boxing and wrestling in the town.",
+      "source_text": "https://archive.org/download/publiclocallawsp1929nort/publiclocallawsp1929nort_djvu.txt (primary; ch. 118 read)"
+    },
+    {
+      "body": "Asheville Boxing and Wrestling Commission",
+      "years_text": "1929 to 1981, wrestling from 1931",
+      "from_year": 1929,
+      "to_year": 1981,
+      "parent_agency": "City of Asheville",
+      "reach": "Boxing from 1929, wrestling from 1931, and Buncombe County from 1961.",
+      "source_text": "https://archive.org/download/publiclocallawsp1931nort/publiclocallawsp1931nort_djvu.txt (primary; ch. 35 read)\nhttps://archive.org/download/publiclocallawsp1929nort/publiclocallawsp1929nort_djvu.txt (primary; 1929 Private ch. 156 read)\nhttps://www.ncleg.gov/EnactedLegislation/SessionLaws/HTML/1981-1982/SL1981-71.html (primary; whole act read)"
+    },
+    {
+      "body": "Greensboro Boxing Commission",
+      "years_text": "From 1924, wrestling from 1935, end not found",
+      "from_year": 1924,
+      "to_year": null,
+      "parent_agency": "City of Greensboro",
+      "reach": "Boxing from 1924 and wrestling from 1935. Its founding act was repealed for Greensboro in 1959, when the charter left commissions to the city council.",
+      "source_text": "https://archive.org/download/publiclocallawsp1935nort/publiclocallawsp1935nort_djvu.txt (primary; ch. 73 read)\nhttps://archive.org/download/publiclocallawsp1924nort/publiclocallawsp1924nort_djvu.txt (primary; 1924 ch. 22 read)\nhttps://archive.org/download/sessionlawsresol1959nort/sessionlawsresol1959nort_djvu.txt (primary; 1959 ch. 1137 ss. 4.01 and 7(a) read)"
+    },
+    {
+      "body": "High Point Boxing and Wrestling Commission",
+      "years_text": "From 1937, end not found",
+      "from_year": 1937,
+      "to_year": null,
+      "parent_agency": "City of High Point",
+      "reach": "Boxing and wrestling in the city.",
+      "source_text": "https://archive.org/download/publiclocallawse1937nort/publiclocallawse1937nort_djvu.txt (primary; ch. 107 read)"
+    },
+    {
+      "body": "Charlotte Boxing and Wrestling Commission",
+      "years_text": "From 1924, wrestling from 1937, still in the 1965 charter",
+      "from_year": 1924,
+      "to_year": null,
+      "parent_agency": "City of Charlotte",
+      "reach": "Boxing by statute from 1924 and wrestling by statute from 1937. A secondary account has it regulating wrestling in 1934.",
+      "source_text": "https://archive.org/download/publiclocallawse1937nort/publiclocallawse1937nort_djvu.txt (primary; ch. 172 read)\nhttps://archive.org/download/publiclocallawsp3839nort/publiclocallawsp3839nort_djvu.txt (primary; 1939 ch. 366 s. 58 read)\nhttps://archive.org/download/sessionlaws196365nort/sessionlaws196365nort_djvu.txt (primary; ss. 5.61 to 5.64 read)\nhttps://www.ncleg.gov/EnactedLegislation/SessionLaws/HTML/1999-2000/SL2000-26.html (primary; text searched, s. 4(a) read)\nhttps://legacyofwrestling.com/Crockett.html (secondary; commission passages read)"
+    },
+    {
+      "body": "New Hanover County Boxing and Wrestling Commission",
+      "years_text": "From 1945, end not found",
+      "from_year": 1945,
+      "to_year": null,
+      "parent_agency": "City of Wilmington and New Hanover County",
+      "reach": "Boxing and wrestling in the county.",
+      "source_text": "https://archive.org/download/sessionlawsresol1945nort/sessionlawsresol1945nort_djvu.txt (primary; ch. 921 read)"
+    },
+    {
+      "body": "Cherokee County Boxing and Wrestling Commission",
+      "years_text": "From 1949, end not found",
+      "from_year": 1949,
+      "to_year": null,
+      "parent_agency": "General Assembly appointees",
+      "reach": "Boxing and wrestling in the county.",
+      "source_text": "https://archive.org/download/sessionlawsresol1949nort/sessionlawsresol1949nort_djvu.txt (primary; ch. 279 read)"
+    },
+    {
+      "body": "Wake County Boxing Commission",
+      "years_text": "From 1955, end not found",
+      "from_year": 1955,
+      "to_year": null,
+      "parent_agency": "City of Raleigh and Wake County",
+      "reach": "Boxing and all wrestling matches or exhibitions in the county.",
+      "source_text": "https://www.ncleg.gov/EnactedLegislation/SessionLaws/HTML/1955-1956/SL1955-1183.html (primary; whole act read)"
+    },
+    {
+      "body": "Cumberland County and Fayetteville Boxing and Wrestling Commission",
+      "years_text": "1957 to 1987",
+      "from_year": 1957,
+      "to_year": 1987,
+      "parent_agency": "City of Fayetteville and Cumberland County",
+      "reach": "Boxing and wrestling. The 1987 repeal names the Fayetteville commission.",
+      "source_text": "https://www.ncleg.gov/EnactedLegislation/SessionLaws/HTML/1957-1958/SL1957-1090.html (primary; whole act read)\nhttps://archive.org/download/sessionlawsresol00nort/sessionlawsresol00nort_djvu.txt (primary; 1979 ch. 557 ss. 8.12 to 8.14 read)\nhttps://www.ncleg.gov/EnactedLegislation/SessionLaws/PDF/1987-1988/SL1987-59.pdf (primary; whole act read)"
+    },
+    {
+      "body": "Winston-Salem Sports Commission",
+      "years_text": "1975 to 1993",
+      "from_year": 1975,
+      "to_year": 1993,
+      "parent_agency": "City of Winston-Salem",
+      "reach": "Powers over boxing and wrestling as conferred by the aldermen. The years are those of the enabling act.",
+      "source_text": "https://www.ncleg.gov/EnactedLegislation/SessionLaws/PDF/1993-1994/SL1993-46.pdf (primary; whole act read)\nhttps://www.ncleg.gov/EnactedLegislation/SessionLaws/HTML/1975-1976/SL1975-37.html (primary; whole act read)"
+    },
+    {
+      "body": "North Carolina State Boxing Commission",
+      "years_text": "From 1996",
+      "from_year": 1996,
+      "to_year": null,
+      "parent_agency": "Department of the Secretary of State at its creation",
+      "reach": "Boxing and kickboxing. Professional wrestling is outside its powers.",
+      "source_text": "https://www.ncleg.gov/EnactedLegislation/SessionLaws/HTML/1995-1996/SL1995-499.html (primary; whole act read)\nhttps://www.ncleg.gov/EnactedLegislation/SessionLaws/HTML/1997-1998/SL1997-504.html (primary; whole act read)\nhttps://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_143/Article_68.html (primary; current article read)\nhttps://www.ncleg.gov/Files/Library/studies/1995/st10710.pdf (primary; legislative assessment report read)"
+    }
+  ],
+  "sources": [
+    {
+      "ref": "https://archive.org/download/publiclawsresolu1895nort/publiclawsresolu1895nort_djvu.txt",
+      "description": "Session law volume, full text. Used for: Prize fight ban",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://archive.org/download/generalstatuteso01nort_29/generalstatuteso01nort_29_djvu.txt",
+      "description": "General Statutes of 1943, full text. Used for: Prize fight ban",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://archive.org/download/sessionlawsre199394nort/sessionlawsre199394nort_djvu.txt",
+      "description": "Session law volume, full text. Used for: Prize fight ban",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByChapter/Chapter_14.html",
+      "description": "North Carolina General Assembly page or file. Used for: Prize fight ban",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://archive.org/download/publiclocallawsp1923nort/publiclocallawsp1923nort_djvu.txt",
+      "description": "Session law volume, full text. Used for: Boxing-only commissions and exceptions",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://archive.org/download/publiclocallawsp1924nort/publiclocallawsp1924nort_djvu.txt",
+      "description": "Session law volume, full text. Used for: Boxing-only commissions and exceptions; Greensboro wrestling amendment; Greensboro Boxing Commission",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://archive.org/download/publiclocallawsp1925nort/publiclocallawsp1925nort_djvu.txt",
+      "description": "Session law volume, full text. Used for: Boxing-only commissions and exceptions",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://archive.org/download/publiclocallawsp1927nort/publiclocallawsp1927nort_djvu.txt",
+      "description": "Session law volume, full text. Used for: Boxing-only commissions and exceptions; Durham Boxing and Wrestling Commission; Vance County American Legion bouts",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://archive.org/download/publiclocallawsp1929nort/publiclocallawsp1929nort_djvu.txt",
+      "description": "Session law volume, full text. Used for: Boxing-only commissions and exceptions; Forsyth County and Winston-Salem commission; Warsaw Boxing and Wrestling Commission; Asheville wrestling amendment; and others",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://archive.org/download/publiclocallawsp1931nort/publiclocallawsp1931nort_djvu.txt",
+      "description": "Session law volume, full text. Used for: Boxing-only commissions and exceptions; Asheville wrestling amendment; Asheville Boxing and Wrestling Commission",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://archive.org/download/publiclocallawsp1933nort/publiclocallawsp1933nort_djvu.txt",
+      "description": "Session law volume, full text. Used for: Boxing-only commissions and exceptions",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://archive.org/download/publiclocalpriva1900nort/publiclocalpriva1900nort_djvu.txt",
+      "description": "Index of local and private acts, 1900 to 1945. Used for: Boxing-only commissions and exceptions",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://archive.org/download/publiclawsresolu1925nort/publiclawsresolu1925nort_djvu.txt",
+      "description": "Session law volume, full text. Used for: Revenue Act tax on boxing and wrestling matches",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://archive.org/download/publiclawsresolu1933nort/publiclawsresolu1933nort_djvu.txt",
+      "description": "Session law volume, full text. Used for: Revenue Act tax on athletic contests",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://archive.org/download/publiclawsresolu1935nort/publiclawsresolu1935nort_djvu.txt",
+      "description": "Session law volume, full text. Used for: Revenue Acts raising the admission threshold",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://archive.org/download/publiclawsresolu1936nort/publiclawsresolu1936nort_djvu.txt",
+      "description": "Session law volume, full text. Used for: Revenue Acts raising the admission threshold",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://archive.org/download/publiclawsresolu193839nor/publiclawsresolu193839nor_djvu.txt",
+      "description": "Session law volume, full text. Used for: Revenue Acts raising the admission threshold",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://archive.org/download/1937supplementto1937nort/1937supplementto1937nort_djvu.txt",
+      "description": "1937 supplement to the 1935 Code, full text. Used for: Revenue Acts raising the admission threshold",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://archive.org/download/publiclocallawsp1935nort/publiclocallawsp1935nort_djvu.txt",
+      "description": "Session law volume, full text. Used for: Greensboro wrestling amendment; High Point park matches; Greensboro Boxing Commission",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://archive.org/download/sessionlawsresol1959nort/sessionlawsresol1959nort_djvu.txt",
+      "description": "Session law volume, full text. Used for: Greensboro wrestling amendment; Greensboro Boxing Commission",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://archive.org/download/publiclocallawse1937nort/publiclocallawse1937nort_djvu.txt",
+      "description": "Session law volume, full text. Used for: Monroe park ban on matches; High Point Boxing and Wrestling Commission; Charlotte Boxing and Wrestling Commission",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://archive.org/download/publiclocallawsp3839nort/publiclocallawsp3839nort_djvu.txt",
+      "description": "Session law volume, full text. Used for: Charlotte Boxing and Wrestling Commission",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://archive.org/download/sessionlawsresol1945nort/sessionlawsresol1945nort_djvu.txt",
+      "description": "Session law volume, full text. Used for: New Hanover County and Wilmington commission; New Hanover County Boxing and Wrestling Commission",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://archive.org/download/sessionlawsresol1947nort/sessionlawsresol1947nort_djvu.txt",
+      "description": "Session law volume, full text. Used for: Amusement tax, G.S. 105-37.1; Charlotte commission income to charity",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_105/GS_105-37.1.html",
+      "description": "North Carolina General Assembly page or file. Used for: Amusement tax, G.S. 105-37.1",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://archive.org/download/sessionlawsresol02nort/sessionlawsresol02nort_djvu.txt",
+      "description": "Session law volume, full text. Used for: Amusement tax, G.S. 105-37.1",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://archive.org/download/sessionlawsresol1949nort/sessionlawsresol1949nort_djvu.txt",
+      "description": "Session law volume, full text. Used for: Cherokee County Boxing and Wrestling Commission",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://archive.org/download/biennialre1952attrny1954/biennialre1952attrny1954_djvu.txt",
+      "description": "Attorney General biennial report, full text. Used for: Gastonia Boxing Commission funds",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Cases and opinions"
+    },
+    {
+      "ref": "https://archive.org/download/sessionlawsresol1953nort/sessionlawsresol1953nort_djvu.txt",
+      "description": "Session law volume, full text. Used for: Durham match fee",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://archive.org/download/biennialrep1954attrny1956/biennialrep1954attrny1956_djvu.txt",
+      "description": "Attorney General biennial report, full text. Used for: Golden Gloves and the prize fight ban",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Cases and opinions"
+    },
+    {
+      "ref": "https://www.ncleg.gov/EnactedLegislation/SessionLaws/HTML/1955-1956/SL1955-1183.html",
+      "description": "North Carolina General Assembly page or file. Used for: Wake County Boxing Commission",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://www.ncleg.gov/EnactedLegislation/SessionLaws/HTML/1957-1958/SL1957-466.html",
+      "description": "North Carolina General Assembly page or file. Used for: Charlotte commission revised",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://www.ncleg.gov/EnactedLegislation/SessionLaws/HTML/1957-1958/SL1957-1090.html",
+      "description": "North Carolina General Assembly page or file. Used for: Cumberland County and Fayetteville commission; Cumberland County and Fayetteville Boxing and Wrestling Commission",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://archive.org/download/sessionlawsresol00nort/sessionlawsresol00nort_djvu.txt",
+      "description": "Session law volume, full text. Used for: Cumberland County and Fayetteville commission; Cumberland County and Fayetteville Boxing and Wrestling Commission",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://www.ncleg.gov/EnactedLegislation/SessionLaws/PDF/1987-1988/SL1987-59.pdf",
+      "description": "North Carolina General Assembly page or file. Used for: Cumberland County and Fayetteville commission; Fayetteville commission repealed; Cumberland County and Fayetteville Boxing and Wrestling Commission",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://www.ncleg.gov/EnactedLegislation/SessionLaws/HTML/1961-1962/SL1961-90.html",
+      "description": "North Carolina General Assembly page or file. Used for: Asheville commission extended to Buncombe County",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://archive.org/download/sessionlawsresol1963nort/sessionlawsresol1963nort_djvu.txt",
+      "description": "Session law volume, full text. Used for: Rocky Mount charter power",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://archive.org/download/sessionlaws196365nort/sessionlaws196365nort_djvu.txt",
+      "description": "Session law volume, full text. Used for: Charlotte charter commission; Charlotte Boxing and Wrestling Commission",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://www.ncleg.gov/EnactedLegislation/SessionLaws/HTML/1999-2000/SL2000-26.html",
+      "description": "North Carolina General Assembly page or file. Used for: Charlotte charter commission; Charlotte Boxing and Wrestling Commission",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://static.case.law/nc/265/cases/0707-01.json",
+      "description": "Opinion of the Supreme Court of North Carolina. Used for: Pierce v. Murnick",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Cases and opinions"
+    },
+    {
+      "ref": "https://archive.org/download/sessionlawsresol1974nort/sessionlawsresol1974nort_djvu.txt",
+      "description": "Session law volume, full text. Used for: Durham consolidated charter",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://www.ncleg.gov/EnactedLegislation/SessionLaws/HTML/1975-1976/SL1975-876.html",
+      "description": "North Carolina General Assembly page or file. Used for: Asheville Boxing and Wrestling Commission act",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://www.ncleg.gov/EnactedLegislation/SessionLaws/PDF/1993-1994/SL1993-46.pdf",
+      "description": "North Carolina General Assembly page or file. Used for: Winston-Salem Sports Commission",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://www.ncleg.gov/EnactedLegislation/SessionLaws/HTML/1975-1976/SL1975-37.html",
+      "description": "North Carolina General Assembly page or file. Used for: Winston-Salem Sports Commission",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://www.ncleg.gov/EnactedLegislation/SessionLaws/HTML/1981-1982/SL1981-71.html",
+      "description": "North Carolina General Assembly page or file. Used for: Asheville commission abolished; Asheville Boxing and Wrestling Commission",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://www.ncleg.gov/EnactedLegislation/SessionLaws/HTML/1995-1996/SL1995-499.html",
+      "description": "North Carolina General Assembly page or file. Used for: State Boxing Commission act; North Carolina State Boxing Commission",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://www.ncleg.gov/EnactedLegislation/SessionLaws/HTML/1997-1998/SL1997-504.html",
+      "description": "North Carolina General Assembly page or file. Used for: State Boxing Commission act; North Carolina State Boxing Commission",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_143/Article_68.html",
+      "description": "North Carolina General Assembly page or file. Used for: State Boxing Commission act; North Carolina State Boxing Commission",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://www.ncleg.gov/Files/Library/studies/1995/st10710.pdf",
+      "description": "North Carolina General Assembly page or file. Used for: State Boxing Commission act; North Carolina State Boxing Commission",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://www.ncleg.gov/BillLookUp/2001/H374",
+      "description": "North Carolina General Assembly page or file. Used for: House Bill 374, wrestling under the State Boxing Commission",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://www.ncleg.gov/Sessions/2001/Bills/House/PDF/H374v1.pdf",
+      "description": "North Carolina General Assembly page or file. Used for: House Bill 374, wrestling under the State Boxing Commission",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://www.ncleg.gov/Sessions/2001/Bills/House/PDF/H374v3.pdf",
+      "description": "North Carolina General Assembly page or file. Used for: House Bill 374, wrestling under the State Boxing Commission",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://dconc.gov/county-departments/departments-a-e/board-of-commissioners/boards-and-commissions-minutes/boxing-and-wrestling-commission",
+      "description": "Durham County commission page, with minutes from 2013, 2014 and 2019. Used for: Durham Boxing and Wrestling Commission",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://legacyofwrestling.com/Crockett.html",
+      "description": "Article on promoter Jim Crockett with Charlotte commission history. Used for: Charlotte Boxing and Wrestling Commission",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Secondary"
+    },
+    {
+      "ref": "North Carolina Digital Collections, State Library and State Archives (digital.ncdcr.gov)",
+      "description": "North Carolina Digital Collections refused automated access. The same session law volumes were read at archive.org.",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not read"
+    },
+    {
+      "ref": "HathiTrust full-text search (babel.hathitrust.org)",
+      "description": "HathiTrust full-text search refused automated access (403).",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not read"
+    },
+    {
+      "ref": "Justia copy of Pierce v. Murnick, 265 N.C. 707",
+      "description": "Refused automated access (403). The opinion was read at static.case.law.",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not read"
+    },
+    {
+      "ref": "https://waltermagazine.com/?p=39936",
+      "description": "Magazine history of wrestling in Raleigh. Refused automated access (403).",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not read"
+    },
+    {
+      "ref": "https://www.sog.unc.edu/resource-series/durham-and-durham-county-i-1971-1974",
+      "description": "UNC School of Government page on the 1974 Durham consolidation vote. Refused automated access (403), seen in search results only.",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not read"
+    }
+  ],
+  "notes": [
+    {
+      "section": "overview",
+      "heading": null,
+      "body": "North Carolina had no state body for boxing or wrestling before 1996, and the State Boxing Commission that began then never covered professional wrestling. From 1923 the legislature allowed bouts place by place, as exceptions to the 1895 prize fight ban, and about a dozen local commissions gained power over wrestling between 1927 and 1975. State control of wrestling otherwise came through revenue act taxes on matches and admissions. The commissions' own rulebooks, minutes from the wrestling era and city ordinances could not be found online."
+    },
+    {
+      "section": "regulators",
+      "heading": null,
+      "body": "The absence of a state commission rests on the 1995 act that created one, a 1995 legislative report saying no state laws or regulations then governed boxing, and the run of local acts from 1923. No act creating a 1980s state commission was found."
+    },
+    {
+      "section": "laws",
+      "heading": null,
+      "body": "Local acts of the legislature that created or changed one city's or county's commission are filed as city entries. Statewide acts are filed as laws."
+    },
+    {
+      "section": "city",
+      "heading": null,
+      "body": "Searches for municipal ordinances and commission rules covering Charlotte, Greensboro, Raleigh, Asheville, Winston-Salem, High Point, Fayetteville and Wilmington found none. The local control found is in acts of the General Assembly."
+    },
+    {
+      "section": "city",
+      "heading": "Charlotte in 1934",
+      "body": "A secondary account at legacyofwrestling.com says the Charlotte Boxing Commission refused a wrestling show by promoter Irish Horan in spring 1934. Horan obtained a restraining order and argued that the commission had no legal authority over wrestling. The commission then sanctioned the show. The 1924 act in force named only boxing, and the 1937 act added wrestling."
+    },
+    {
+      "section": "cases",
+      "heading": null,
+      "body": "Pierce v. Murnick (1965) is the only appellate opinion on professional wrestling found."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "The North Carolina Athletic Commission that blacklisted Irish Horan on 28 May 1934, with C. W. Stockard of Greensboro as president, appears only in a secondary account. No statute creating it was found. It may have been a voluntary body."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "No written rules of any local commission were found, so rules on women wrestlers, mixed bouts, holds or physicians are unknown outside the Asheville act of 1975."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "The end dates of the commissions for Forsyth County, Warsaw, Greensboro, High Point, Charlotte, New Hanover, Cherokee and Wake were not found."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "The act or date that ended the 1925 wrestling match tax was not read. A text search of the 1927, 1929 and 1931 volumes found no such section."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "The dates of the changes in the G.S. 105-37.1 tax rate between 1947 and 1999 were not traced."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "The result of the 1974 Durham charter vote was seen in search results only and needs a direct source."
+    },
+    {
+      "section": "city",
+      "heading": "Prize fight ban in five counties",
+      "body": "A 1929 local act (Public-Local Laws ch. 466, ratified 16 March 1929) made it a misdemeanor to run a prize fight, pool room or billiard room for gain in Cherokee, Clay, Graham, Macon and Swain counties. It does not name wrestling. Source: https://archive.org/download/publiclocallawsp1929nort/publiclocallawsp1929nort_djvu.txt"
+    }
+  ]
+}

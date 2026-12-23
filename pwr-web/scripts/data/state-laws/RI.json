@@ -1,0 +1,984 @@
+{
+  "state": "RI",
+  "title": "Rhode Island: laws on pro wrestling, 1858 to 2016",
+  "first_year": 1858,
+  "last_year": 2016,
+  "researched_on": "2026-12-23",
+  "laws": [
+    {
+      "kind": "law",
+      "heading": "1858: Prize fight ban",
+      "short_name": "Prize fight ban",
+      "year_label": "1858",
+      "year_from": 1858,
+      "year_to": null,
+      "citation": "Public Laws, January session 1858, ch. 269, §§ 4 to 7; later G.L. 1896, ch. 277, §§ 12 to 15; G.L. 1938, ch. 606, §§ 12 to 15; now R.I. Gen. Laws §§ 11-12-6 to 11-12-9",
+      "title_text": "An act in amendment of and in addition to Title XXX, chapter 218, of the Revised Statutes, \"Of offences against public policy\"",
+      "effective_text": null,
+      "provisions": "• Offence: meeting another person \"by previous appointment or arrangement\" and engaging in a fight.\n• Fighters: prison for not more than ten years, or a fine of not more than $5,000.\n• Aids, seconds, surgeons and promoters: prison for not more than five years, or a fine of not more than $1,000.\n• Leaving the state to fight by appointment: prison for not more than five years, or a fine of not more than $5,000.\n• Arrest: sheriffs, town sergeants, constables and city marshals had to arrest violators on view.\n• Wrestling: not named in the act.",
+      "source_text": "https://archive.org/download/publiclawsstate00anthgoog/publiclawsstate00anthgoog_djvu.txt (primary; ch. 269 read) ; https://archive.org/download/generalstatutes00statgoog/generalstatutes00statgoog_djvu.txt (primary; 1872 re-enactment, §§ 12 to 15 read) ; https://webserver.rilegislature.gov/Statutes/TITLE11/11-12/11-12-6.htm (primary; current text and history note read)",
+      "status": "verified",
+      "status_note": "No source read applies the ban to a wrestling match. The state supreme court treated the later boxing chapter as an exception to it in 1956.",
+      "disagreement": null,
+      "repeal_text": "Not repealed. Still in the code as chapter 11-12.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1859: Town licence for wrestling matches",
+      "short_name": "Town licence for wrestling matches",
+      "year_label": "1859",
+      "year_from": 1859,
+      "year_to": null,
+      "citation": "Public Laws, January session 1859, ch. 307; re-enacted G.S. 1872, ch. 80",
+      "title_text": "An act in amendment of chapter 79 of the Revised Statutes \"Of shows and exhibitions\"",
+      "effective_text": null,
+      "provisions": "• Licence: no person could, publicly or for pay, \"conduct, engage in, or promote any wrestling, boxing, or sparring match or exhibition\" without a licence from the town council.\n• Term: a licence could run for up to one year, on conditions set by the council.\n• Fee: between $1 and $100 for any single exhibition or performance, split equally between the town and the state.\n• Policing: the council could post constables at the licensee's expense.\n• Penalty: $200 for each offence, and $50 for a person who knowingly allowed a violation on premises they controlled.",
+      "source_text": "https://archive.org/download/publiclawsstate00anthgoog/publiclawsstate00anthgoog_djvu.txt (primary; ch. 307 read) ; https://archive.org/download/generalstatutes00statgoog/generalstatutes00statgoog_djvu.txt (primary; ch. 80 read)",
+      "status": "verified",
+      "status_note": "This is the earliest Rhode Island act found that names wrestling.",
+      "disagreement": null,
+      "repeal_text": "The act repealed chapter 79 of the Revised Statutes. The licence rule itself survives, amended, as R.I. Gen. Laws § 5-22-4.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1885: One-year licences ended",
+      "short_name": "One-year licences ended",
+      "year_label": "1885",
+      "year_from": 1885,
+      "year_to": null,
+      "citation": "Public Laws, January session 1885, ch. 505; G.L. 1896, ch. 103, §§ 1 and 2; G.L. 1909, ch. 124",
+      "title_text": null,
+      "effective_text": "Passed April 24, 1885, according to the 1909 opinion.",
+      "provisions": "• Licence: a town council licence stayed compulsory for wrestling, boxing and sparring matches or exhibitions.\n• Term: the words allowing licences \"for such term not exceeding one year\" were struck out, so each performance needed its own licence.\n• Fee in the 1896 text: $1 to $100 for each performance, with religious and charitable societies excepted.\n• Sunday in the 1896 text: no licence could authorize a show or exhibition on the first day of the week.",
+      "source_text": "https://static.case.law/ri/30/cases/0208-01.json (primary; opinion quoting G.L. 1896, ch. 103, §§ 1 and 2, and describing the 1885 change) ; https://archive.org/download/indextoprinteda00statgoog/indextoprinteda00statgoog_djvu.txt (primary; index entry for wrestling licences, January 1885, p. 168)",
+      "status": "verified_in_part",
+      "status_note": "The 1885 change and the 1896 text were read as quoted by the state supreme court. The 1885 act itself was not read, and the source of the Sunday clause was not traced. The printed index also lists a January 1877 act forbidding Sunday shows, which was not read.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1896: Children barred from wrestling for show",
+      "short_name": "Children barred from wrestling for show",
+      "year_label": "1896",
+      "year_from": 1896,
+      "year_to": null,
+      "citation": "G.L. 1896, ch. 115, § 4; G.L. 1909, ch. 139, § 4; now R.I. Gen. Laws § 11-9-1",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Offence: a person with custody or control of a child under 16 could not use, employ or let out the child as a gymnast, wrestler, contortionist or acrobat, among other show trades.\n• Exceptions in the 1909 text: church, school and society events, or written consent of the mayor or town council president.\n• Penalty in the 1909 text: prison for not more than one year, a fine of not more than $250, or both, and loss of the right to custody.",
+      "source_text": "https://archive.org/download/codificationrho00islagoog/codificationrho00islagoog_djvu.txt (primary; G.L. 1909, ch. 139, § 4, reprinted in the 1922 codification of laws relating to children) ; https://webserver.rilegislature.gov/Statutes/TITLE11/11-9/11-9-1.htm (primary; current text and history note read)",
+      "status": "verified_in_part",
+      "status_note": "The 1909 text was read in the 1922 reprint. The 1896 origin comes from the code history note, and the 1896 wording was not read, so the year wrestling entered the section is not confirmed.",
+      "disagreement": null,
+      "repeal_text": "Not repealed. Still in the code, with later amendments.",
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1909: North Providence athletic club licence",
+      "short_name": "North Providence athletic club licence",
+      "year_label": "1909",
+      "year_from": 1909,
+      "year_to": null,
+      "citation": "Town council of North Providence, licence voted August 1909",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Licence: one-year permission for the Standard Athletic Association to hold dances and athletic exhibitions \"to consist of wrestling, boxing, fencing, etc.\"\n• Fee: $50, paid November 17, 1909.\n• Outcome: the state supreme court held on December 28, 1909, that the council had no power to grant a one-year licence.",
+      "source_text": "https://static.case.law/ri/30/cases/0208-01.json (primary; opinion quoting the licence)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": "The opinion gives August 2, 1909, as the date of the council vote and August 22, 1909, as the date on the licence.",
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "case",
+      "heading": "1909: Standard Athletic Club v. Cushing",
+      "short_name": "Standard Athletic Club v. Cushing",
+      "year_label": "1909",
+      "year_from": 1909,
+      "year_to": null,
+      "citation": "30 R.I. 208, 74 A. 719 (1909)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://static.case.law/ri/30/cases/0208-01.json (primary; full opinion read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "A club with a one-year North Providence licence for wrestling, boxing and other exhibitions sued to stop the town from interfering with its boxing shows. The Supreme Court of Rhode Island, on December 28, 1909, held that a town council could license only a definite, single performance after the 1885 amendment. At most the $50 licence covered one event, which had already taken place. The dismissal of the club's suit was affirmed. The opinion quotes the statute that required a town licence for any wrestling, boxing or sparring match."
+    },
+    {
+      "kind": "city",
+      "heading": "1913: Governor orders North Providence bouts stopped",
+      "short_name": "Governor orders North Providence bouts stopped",
+      "year_label": "1913",
+      "year_from": 1913,
+      "year_to": null,
+      "citation": "Message of Governor Pothier to the North Providence town council president, reported February 6, 1913",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Order: the governor told the council president that deputies had been instructed to stop boxing exhibitions that were \"a disgrace to civilization.\"\n• Cause: a bout in North Providence that ended in a fight between the referee and a second.\n• Wrestling: not mentioned in the report.",
+      "source_text": "https://www.loc.gov/resource/sn82014086/1913-02-07/ed-1/?sp=3 (primary; Norwich Bulletin, February 7, 1913, p. 3, read in the page text)",
+      "status": "verified_in_part",
+      "status_note": "One contemporary newspaper report was read. The governor's message was not found, and no source shows the order reached wrestling. The newspaper page could not be reopened when this entry was rechecked on December 23, 2026, because the site refused access, so the quotation was not checked a second time.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1919: Sunday athletic games act",
+      "short_name": "Sunday athletic games act",
+      "year_label": "1919",
+      "year_from": 1919,
+      "year_to": null,
+      "citation": "P.L. 1919, ch. 1724; P.L. 1928, ch. 1154; now R.I. Gen. Laws §§ 41-6-1 to 41-6-7",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Sunday games: cities and towns may allow amateur games and license professional games on Sunday.\n• Wrestling: the definition of athletic game says it does not include \"boxing, sparring, or wrestling matches\", so the Sunday licence is closed to them.",
+      "source_text": "https://webserver.rilegislature.gov/Statutes/TITLE41/41-6/41-6-1.htm (primary; current text and history note read) ; https://archive.org/download/gov.ri.code/release70.2021.11/gov.ri.code.title.41.odt (primary; chapter 41-6 with annotations)",
+      "status": "verified_in_part",
+      "status_note": "The current text and its history note were read. Neither the 1919 act nor the 1928 amendment was read, so it is not confirmed which of them excluded wrestling.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1926: State boxing and wrestling act",
+      "short_name": "State boxing and wrestling act",
+      "year_label": "1926",
+      "year_from": 1926,
+      "year_to": null,
+      "citation": "P.L. 1926, ch. 772; later G.L. 1938, ch. 16; G.L. 1956, §§ 41-5-1 to 41-5-24",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Scope: the first state licensing act found for boxing. Section 19 is the source of the section that applies the chapter to wrestling.\n• Subjects of the sections, from code history notes: match licences, Sunday and penalties (§ 3); a separate licence for each match and local approval (§ 4); surety bond (§ 5); licences for participants and officials (§ 6); referee, judges and officials' fees (§ 7); physician (§ 8); rounds and gloves (§ 9); minimum age (§ 10); tax on admissions (§ 11); crowding and building safety (§ 12); suspension (§ 13); promoter's interest in contestants (§ 14); betting (§ 15); witnesses (§ 16); injunctions (§ 17); rules and annual report (§ 18).\n• Rounds and gloves: the section that descends from § 9 is excluded from wrestling in the current code.\n• Unlicensed match, current text of the section: a fine of not more than $100, prison for not more than three months, or both.",
+      "source_text": "https://archive.org/download/gov.ri.code/release70.2021.11/gov.ri.code.title.41.odt (primary; chapter 41-5 with history notes and annotations read) ; https://webserver.rilegislature.gov/Statutes/TITLE41/41-5/41-5-21.htm (primary; read) ; https://webserver.rilegislature.gov/Statutes/TITLE41/41-5/41-5-4.htm (primary; read)",
+      "status": "verified_in_part",
+      "status_note": "The existence of the act, its section numbers and their subjects come from the history notes of the official code. The 1926 text was not found online, so its wording, licence fees, tax rate, age limit and commission clause are not confirmed.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1927: Amendment of the wrestling section",
+      "short_name": "Amendment of the wrestling section",
+      "year_label": "1927",
+      "year_from": 1927,
+      "year_to": null,
+      "citation": "P.L. 1927, ch. 963, § 1",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Subject: amended § 19 of the 1926 act, the source of both the wrestling section (now § 41-5-21) and the appropriations section (now § 41-5-24).",
+      "source_text": "https://webserver.rilegislature.gov/Statutes/TITLE41/41-5/41-5-21.htm (primary; history note read) ; https://webserver.rilegislature.gov/Statutes/TITLE41/41-5/41-5-24.htm (primary; history note read)",
+      "status": "verified_in_part",
+      "status_note": "The citation is confirmed by two code history notes. The text was not found, so what changed for wrestling is not known.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1939: Department of Business Regulation",
+      "short_name": "Department of Business Regulation",
+      "year_label": "1939",
+      "year_from": 1939,
+      "year_to": null,
+      "citation": "P.L. 1939, ch. 660, §§ 65, 120, 126 to 130",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Agency: the act is the source of the Department of Business Regulation, which held the boxing licence power by the 1940 act.\n• Appeals: created a racing and athletics hearing board of three members appointed by the governor, not more than two from one party in the current text.\n• Right of appeal in the current text: any person aggrieved by a licensing decision may appeal within seven days.",
+      "source_text": "https://webserver.rilegislature.gov/Statutes/TITLE41/41-2/41-2-1.htm (primary; history note and current text read) ; https://archive.org/download/gov.ri.code/release70.2021.11/gov.ri.code.title.41.odt (primary; chapter 41-2 with history notes) ; https://archive.org/download/gov.ri.code/release70.2021.11/gov.ri.code.title.42.odt (primary; history notes of chapter 42-14)",
+      "status": "verified_in_part",
+      "status_note": "Read through the code sections and history notes that descend from the act. The 1939 text was not read.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1940: Amateur exemption",
+      "short_name": "Amateur exemption",
+      "year_label": "1940",
+      "year_from": 1940,
+      "year_to": null,
+      "citation": "P.L. 1940, ch. 886, § 1, amending G.L. 1938, ch. 16, § 4",
+      "title_text": "An act in amendment of chapter 16 of the General Laws entitled \"The Division of Athletics\"",
+      "effective_text": null,
+      "provisions": "• Licence: no boxing or sparring match for a prize or with an admission charge without a licence from the Department of Business Regulation.\n• Exemption: amateur bouts run by a recognized school or by a religious or charitable youth body. An amateur prize could not exceed $25 in value.\n• Sunday: no boxing or sparring match, exempt or not, could take place on Sunday.\n• Wrestling: not named in the section read. The chapter reached wrestling through its own application section.",
+      "source_text": "https://archive.org/download/surveyofboxingla00duff/surveyofboxingla00duff_djvu.txt (secondary; 1947 thesis reprinting the act, Rhode Island pages read) ; https://static.case.law/ri/84/cases/0076-01.json (primary; opinion quoting part of § 4 as amended by ch. 886)",
+      "status": "verified_in_part",
+      "status_note": "Part of the section was read as quoted in the 1956 opinion. The amateur exemption was read in the 1947 reprint and in the current § 41-5-1. How the Sunday ban was applied to wrestling in 1940 is not stated.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1945: Admissions tax amendment",
+      "short_name": "Admissions tax amendment",
+      "year_label": "1945",
+      "year_from": 1945,
+      "year_to": null,
+      "citation": "P.L. 1945, ch. 1541, § 1, amending G.L. 1938, ch. 16, § 12",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Subject: amended the section taxing admissions to boxing and wrestling.\n• Current text of the section: 5 percent of gross receipts from tickets and admission fees at professional matches, with a sworn report due within 72 hours.",
+      "source_text": "https://webserver.rilegislature.gov/Statutes/TITLE41/41-5/41-5-15.htm (primary; history note and current text read)",
+      "status": "verified_in_part",
+      "status_note": "The citation comes from the history note and the 5 percent rate from the current text. The 1945 text was not read, so the rate before the 1984 amendment is not known.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1946: Commission takes over athletics",
+      "short_name": "Commission takes over athletics",
+      "year_label": "1946",
+      "year_from": 1946,
+      "year_to": null,
+      "citation": "P.L. 1946, ch. 1746",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Agency: moved boxing and wrestling licensing from the Division of Athletics to the state racing and athletics commission.\n• Method: in the athletics chapter the word \"division\" was to be read as \"commission\".",
+      "source_text": "https://static.case.law/ri/84/cases/0076-01.json (primary; opinion describing the act) ; https://archive.org/download/gov.ri.code/release70.2021.11/gov.ri.code.title.41.odt (primary; history notes of chapters 41-1 and 41-5)",
+      "status": "verified_in_part",
+      "status_note": "The transfer is stated in the 1956 opinion. The act itself was not read.",
+      "disagreement": "The 1956 opinion calls the agency the Racing and Athletics Commission. The code provision that replaced it calls it the commission on horse racing and athletics.",
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "case",
+      "heading": "1956: Zannelli v. Di Sandro",
+      "short_name": "Zannelli v. Di Sandro",
+      "year_label": "1956",
+      "year_from": 1956,
+      "year_to": null,
+      "citation": "84 R.I. 76, 121 A.2d 652 (1956)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://static.case.law/ri/84/cases/0076-01.json (primary; full opinion read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "The racing and athletics commission refused boxer Ralph Zannelli a 1954 licence on medical grounds, and the hearing board agreed. The Supreme Court of Rhode Island upheld the refusal on April 2, 1956. It read the athletics chapter as an exception to the ban on fights by appointment, to be strictly construed, and held that a licence is a privilege. The commission could investigate any applicant, promoter or performer. The case concerns boxing and does not mention wrestling, but the same chapter governed wrestling licences."
+    },
+    {
+      "kind": "city",
+      "heading": "1969: Pawtucket entertainment licence",
+      "short_name": "Pawtucket entertainment licence",
+      "year_label": "1969",
+      "year_from": 1969,
+      "year_to": null,
+      "citation": "Pawtucket city code, chapter 193, Entertainment",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Scope, from search results only: the definition of a show or exhibition appears to include a wrestling, boxing or sparring match or exhibition.\n• Licence, from search results only: a city council licence appears to be required for public shows.",
+      "source_text": "https://ecode360.com/8130410 (not read; the site refused access) ; https://ecode360.com/8130432 (not read; the site refused access)",
+      "status": "unverified",
+      "status_note": "Known only from search engine summaries. The search result for the first page gives an approval date of December 11, 1969, and chapter number 1235. The code pages were not read, and the date wrestling was added is not known.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1984: Boxing and wrestling safety act",
+      "short_name": "Boxing and wrestling safety act",
+      "year_label": "1984",
+      "year_from": 1984,
+      "year_to": null,
+      "citation": "P.L. 1984, ch. 399",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Wrestling section: amended § 41-5-21, which applies the chapter to wrestling.\n• Application: list of performers, records, receipts estimate and contract summaries (§ 41-5-3.1).\n• Ring: licence only to a person who owns or controls the ring equipment (§ 41-5-3.2).\n• Insurance: public liability cover in an amount set by the regulator (§ 41-5-3.3).\n• Advertising: none before the licence or approval (§ 41-5-3.4).\n• Inspection of the building and equipment (§ 41-5-3.5).\n• Closed-circuit television: a state permit required (§ 41-5-3.7).\n• Performers: licence at least 24 hours before the event, with a physician's report (§ 41-5-7.1).\n• Tax section amended: 5 percent of gross receipts in the current text (§ 41-5-15).",
+      "source_text": "https://archive.org/download/gov.ri.code/release70.2021.11/gov.ri.code.title.41.odt (primary; current sections and their history notes read) ; https://webserver.rilegislature.gov/Statutes/TITLE41/41-5/41-5-21.htm (primary; read) ; https://webserver.rilegislature.gov/Statutes/TITLE41/41-5/41-5-15.htm (primary; read)",
+      "status": "verified_in_part",
+      "status_note": "The new sections and the amended sections are identified by code history notes. Details come from the current text, which has since been amended. The 1984 act itself was not found online. The sections say boxer or boxing, and reach wrestling through § 41-5-21.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "rule",
+      "heading": "1985: Regulation 7, Wrestling",
+      "short_name": "Regulation 7, Wrestling",
+      "year_label": "1985",
+      "year_from": 1985,
+      "year_to": null,
+      "citation": "Department of Business Regulation, Racing and Athletics Regulation 7; now 230-RICR-30-30-5",
+      "title_text": null,
+      "effective_text": "May 31, 1985; amended March 22, 1987, October 21, 1996, April 2, 1997, and April 22, 1997; refiled December 19, 2001.",
+      "provisions": "• Contest and exhibition: in a contest the competitors \"strive in good faith to win\". In an exhibition they show their skills \"without necessarily striving to win\".\n• Licences: promoter, wrestlers, referee, judges, timekeepers, managers, trainers, seconds and medical staff. Matchmakers and announcers only register.\n• Event application: 30 days ahead, with bond and local approval.\n• Age: no wrestler under 18, and a hearing for any wrestler over 35.\n• Barred: matches against animals and matches between men and women.\n• Conduct: disqualification for profanity or arguing with the referee.\n• Medical: a physician, an ambulance and two paramedics.\n• Time: no start after 8:30 p.m., and 30 minutes at most for each match.\n• Television: a licence for closed-circuit and pay-per-view showings.\n• Seating: reserved seats only.\n• Waiver: the division may waive any rule.",
+      "source_text": "https://risos-apa-production-public.s3.amazonaws.com/DBR/DBR_867_.pdf (primary; full regulation as refiled December 19, 2001, read) ; https://risos-apa-production-public.s3.amazonaws.com/DBR/REG_12172_20211220110229.pdf (primary; current text effective January 4, 2022, read)",
+      "status": "verified_in_part",
+      "status_note": "The text read is the 2001 refiling, which prints the original date and four amendments. The 1985 and 1987 texts were not found, so it is not confirmed which clauses date from before 1990. The HIV test clause cites a law that gained its HIV wording in 1996.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "opinion",
+      "heading": "1985: Closed-circuit shows taxed",
+      "short_name": "Closed-circuit shows taxed",
+      "year_label": "1985",
+      "year_from": 1985,
+      "year_to": null,
+      "citation": "Attorney General opinion, April 16, 1985, 1985 R.I. AG LEXIS 4",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://archive.org/download/gov.ri.code/release70.2021.11/gov.ri.ag.1975.2000.odt (primary; opinion text read in the public archive of state law releases)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "Attorney General Arlene Violet told Edwin Goodwin of the Commission on Horse Racing and Athletics that closed-circuit television shows of boxing and wrestling matches were subject to the admissions tax in § 41-5-15. The opinion treats the closed-circuit permit in § 41-5-3.7 as a licence and says the statute was meant to tax all boxing and wrestling events not expressly exempted. It concedes that the words \"holding or conducting\" support a contrary argument."
+    },
+    {
+      "kind": "law",
+      "heading": "1986: Sunday section amended",
+      "short_name": "Sunday section amended",
+      "year_label": "1986 to 1989",
+      "year_from": 1986,
+      "year_to": 1989,
+      "citation": "P.L. 1986, ch. 10; P.L. 1987, chs. 1, 75 and 560; P.L. 1988, ch. 140; P.L. 1989, ch. 458",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Subject: six acts in four years amended § 41-5-2, the Sunday ban.\n• Result, in force by 1996: boxing stayed barred on Sunday apart from dated exceptions, but the state \"may upon application grant licenses for wrestling matches to take place on Sunday.\"",
+      "source_text": "https://webserver.rilegislature.gov/Statutes/TITLE41/41-5/41-5-2.htm (primary; history note read) ; http://webserver.rilegislature.gov/PublicLaws96/law96103.htm (primary; shows the section as it stood before July 1996)",
+      "status": "verified_in_part",
+      "status_note": "The wrestling sentence is unmarked in the 1996 act, so it was already law. None of the six acts was read, so the one that opened Sunday to wrestling is not identified.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1987: Commission replaced by a division",
+      "short_name": "Commission replaced by a division",
+      "year_label": "1987",
+      "year_from": 1987,
+      "year_to": null,
+      "citation": "P.L. 1987, ch. 118, art. 25",
+      "title_text": null,
+      "effective_text": "June 22, 1987, for the repeal of the old chapter.",
+      "provisions": "• Repeal: ended the old chapter 41-1 on the racing and athletics commission.\n• Successor: a division of racing and athletics in the Department of Business Regulation, now named the division of gaming and athletics licensing.\n• Continuity: the division is declared a continuation of the former commission on horse racing and athletics.\n• Appeals: decisions go to the racing and athletics hearing board.",
+      "source_text": "https://archive.org/download/gov.ri.code/release70.2021.11/gov.ri.code.title.41.odt (primary; chapter 41-1, history notes and repeal annotation read) ; https://webserver.rilegislature.gov/Statutes/TITLE41/41-1/41-1-3.htm (primary; read)",
+      "status": "verified_in_part",
+      "status_note": "The effective date and the repeal come from the code annotation. The act was read only through the current sections, which carry the 2016 agency name. The 1996 session law confirms the name division of racing and athletics.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1987: Drug tests, health insurance and age 18",
+      "short_name": "Drug tests, health insurance and age 18",
+      "year_label": "1987",
+      "year_from": 1987,
+      "year_to": null,
+      "citation": "P.L. 1987, ch. 94",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Age: amended the minimum age section, which now bars contestants under 18.\n• Tests: added drug testing of contestants (§ 41-5-11.1).\n• Insurance: added health insurance for contestants (§ 41-5-11.2).\n• Corners: added a limit on corner persons (§ 41-5-12.1).",
+      "source_text": "https://archive.org/download/gov.ri.code/release70.2021.11/gov.ri.code.title.41.odt (primary; sections and history notes read) ; http://webserver.rilegislature.gov/PublicLaws96/law96240.htm (primary; shows the drug testing section before the 1996 change)",
+      "status": "verified_in_part",
+      "status_note": "Read through history notes and later text. The 1987 act was not read. The 1956 opinion already refers to an age of eighteen for a boxer's licence.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1991: Study commission on boxing and wrestling",
+      "short_name": "Study commission on boxing and wrestling",
+      "year_label": "1991",
+      "year_from": 1991,
+      "year_to": null,
+      "citation": "P.L. 1991, ch. 399, § 1; formerly §§ 42-118-1 to 42-118-3, now chapter 41-5.1",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Body: a commission on professional boxing and wrestling with five members.\n• Appointment in the current text: three by the speaker of the house, one by the president of the senate and one by the governor.\n• Duty: to study professional boxing and wrestling and make recommendations to the state licensing division.\n• Power: advice only. It grants no licences.",
+      "source_text": "https://webserver.rilegislature.gov/Statutes/TITLE41/41-5.1/41-5.1-1.htm (primary; read) ; https://webserver.rilegislature.gov/Statutes/TITLE41/41-5.1/41-5.1-2.htm (primary; read)",
+      "status": "verified_in_part",
+      "status_note": "The current text was read. The 1991 text was not, and later acts changed the sections.",
+      "disagreement": null,
+      "repeal_text": "The section on records and reports, § 41-5.1-3, was repealed in 2015. The commission itself remains in the code.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1996: One Sunday boxing date",
+      "short_name": "One Sunday boxing date",
+      "year_label": "1996",
+      "year_from": 1996,
+      "year_to": null,
+      "citation": "P.L. 1996, ch. 103",
+      "title_text": "An act relating to boxing and wrestling -- Sunday boxing",
+      "effective_text": "July 25, 1996, without the governor's signature.",
+      "provisions": "• Boxing: allowed one Sunday boxing match, on August 11, 1996.\n• Wrestling: kept the existing sentence under which the division of racing and athletics could license Sunday wrestling.",
+      "source_text": "http://webserver.rilegislature.gov/PublicLaws96/law96103.htm (primary; full act read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Section 41-5-2 was repealed in 2003.",
+      "body": null
+    },
+    {
+      "kind": "opinion",
+      "heading": "1996: Ultimate Fighting Championship needs a licence",
+      "short_name": "Ultimate Fighting Championship needs a licence",
+      "year_label": "1996",
+      "year_from": 1996,
+      "year_to": null,
+      "citation": "Attorney General opinion No. 96-02, May 23, 1996, 1996 R.I. AG LEXIS 2",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://archive.org/download/gov.ri.code/release70.2021.11/gov.ri.ag.1975.2000.odt (primary; opinion text read in the public archive of state law releases)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "Attorney General Jeffrey B. Pine advised the Department of Business Regulation that Ultimate Fighting Championship XI could not take place in Rhode Island without a state licence. The opinion says the event \"clearly involves\" both boxing and wrestling and so falls under §§ 41-5-1 and 41-5-21. It lists the state's powers to refuse a match licence, require a bond, revoke a licence and seek an injunction."
+    },
+    {
+      "kind": "law",
+      "heading": "2003: Sunday section repealed",
+      "short_name": "Sunday section repealed",
+      "year_label": "2003",
+      "year_from": 2003,
+      "year_to": null,
+      "citation": "P.L. 2003, ch. 313 and ch. 399",
+      "title_text": "An act relating to boxing and wrestling",
+      "effective_text": "On passage. Chapter 313 is marked enacted July 17, 2003.",
+      "provisions": "• Repeal: removed § 41-5-2, which barred Sunday boxing and let the division license Sunday wrestling.",
+      "source_text": "http://webserver.rilegislature.gov/PublicLaws/law03/law03313.htm (primary; full act read) ; http://webserver.rilegislature.gov/PublicLaws/law03/law03399.htm (primary; full act read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": "The code history note gives July 17, 2003, as the effective date of both acts. The legislature's copy of chapter 399 is marked enacted August 6, 2003.",
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "2007: Waiver for pre-determined wrestling",
+      "short_name": "Waiver for pre-determined wrestling",
+      "year_label": "2007",
+      "year_from": 2007,
+      "year_to": null,
+      "citation": "P.L. 2007, ch. 388 and ch. 439",
+      "title_text": "An act relating to sports, racing and athletics - boxing and wrestling",
+      "effective_text": "On passage. Chapter 388 is marked enacted July 6, 2007.",
+      "provisions": "• Waiver: the division of racing and athletics may waive the chapter \"in the case of wrestling as a form of pre-determined entertainment.\"\n• Effect: the division may choose to waive. The act does not repeal the licence, bond, physician or tax sections for wrestling.\n• Kickboxing: the wrestling section already covered kickboxing at this date.",
+      "source_text": "http://webserver.rilegislature.gov/PublicLaws/law07/law07388.htm (primary; ch. 388, § 41-5-21 read, new words underlined) ; http://webserver.rilegislature.gov/PublicLaws/law07/law07439.htm (primary; ch. 439, waiver sentence read) ; https://webserver.rilegislature.gov/Statutes/TITLE41/41-5/41-5-21.htm (primary; read)",
+      "status": "verified",
+      "status_note": "Chapter 439 is listed beside chapter 388 in the history note. Its text was read for the same waiver sentence, which it contains.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "2015: Kickboxing taken out of the wrestling section",
+      "short_name": "Kickboxing taken out of the wrestling section",
+      "year_label": "2015 to 2016",
+      "year_from": 2015,
+      "year_to": 2016,
+      "citation": "P.L. 2015, ch. 141, art. 20, §§ 21 and 22; P.L. 2016, ch. 528, § 5",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• 2015: struck kickboxing from § 41-5-21, which again covers wrestling only.\n• 2016: the regulator appears as the division of gaming and athletics licensing.\n• Waiver: the 2007 power to waive the chapter for pre-determined wrestling was kept.",
+      "source_text": "http://webserver.rilegislature.gov/PublicLaws/law15/law15141-20.htm (primary; § 21 read) ; https://webserver.rilegislature.gov/Statutes/TITLE41/41-5/41-5-21.htm (primary; current text and history note read)",
+      "status": "verified_in_part",
+      "status_note": "The 2015 section was read. The 2016 act was read only through the current code.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    }
+  ],
+  "regulators": [
+    {
+      "body": "Town and city councils and local licensing boards",
+      "years_text": "1859 to present",
+      "from_year": 1859,
+      "to_year": null,
+      "parent_agency": null,
+      "reach": "Licences for wrestling, boxing and sparring matches. The only licensing authority found before 1926. State licences have also needed local approval in the current § 41-5-5.",
+      "source_text": "https://archive.org/download/publiclawsstate00anthgoog/publiclawsstate00anthgoog_djvu.txt (primary; ch. 307) ; https://webserver.rilegislature.gov/Statutes/TITLE5/5-22/5-22-4.htm (primary; current text) ; https://webserver.rilegislature.gov/Statutes/TITLE41/41-5/41-5-5.htm (primary; current text)"
+    },
+    {
+      "body": "State agency under the 1926 act, name and form not confirmed",
+      "years_text": "1926 to about 1938",
+      "from_year": 1926,
+      "to_year": null,
+      "parent_agency": null,
+      "reach": "Boxing and wrestling licences under P.L. 1926, ch. 772. The text naming the agency was not found.",
+      "source_text": "https://archive.org/download/gov.ri.code/release70.2021.11/gov.ri.code.title.41.odt (primary; history notes of chapter 41-5)"
+    },
+    {
+      "body": "Division of Athletics",
+      "years_text": "by 1938 to 1946",
+      "from_year": 1938,
+      "to_year": 1946,
+      "parent_agency": "Department of Business Regulation by 1940",
+      "reach": "Boxing and wrestling licences under G.L. 1938, ch. 16. The starting year is the date of the code that names it, not a confirmed creation date.",
+      "source_text": "https://static.case.law/ri/84/cases/0076-01.json (primary; names the former Division of Athletics) ; https://archive.org/download/surveyofboxingla00duff/surveyofboxingla00duff_djvu.txt (secondary; reprints the title of the 1940 act)"
+    },
+    {
+      "body": "Commission on Horse Racing and Athletics",
+      "years_text": "1946 to 1987",
+      "from_year": 1946,
+      "to_year": 1987,
+      "parent_agency": null,
+      "reach": "Boxing and wrestling as well as horse racing. Also called the Racing and Athletics Commission. History notes trace its chapter to racing laws of 1934.",
+      "source_text": "https://static.case.law/ri/84/cases/0076-01.json (primary) ; https://archive.org/download/gov.ri.code/release70.2021.11/gov.ri.code.title.41.odt (primary; chapter 41-1 repeal note)"
+    },
+    {
+      "body": "Racing and Athletics Hearing Board",
+      "years_text": "1939 to present",
+      "from_year": 1939,
+      "to_year": null,
+      "parent_agency": "Executive department",
+      "reach": "Appeals from licensing decisions, including boxing and wrestling licences.",
+      "source_text": "https://webserver.rilegislature.gov/Statutes/TITLE41/41-2/41-2-1.htm (primary; text and history note)"
+    },
+    {
+      "body": "Division of Racing and Athletics, now Division of Gaming and Athletics Licensing",
+      "years_text": "1987 to present",
+      "from_year": 1987,
+      "to_year": null,
+      "parent_agency": "Department of Business Regulation",
+      "reach": "Boxing and wrestling licences, rules, inspections and tax reports. May waive the chapter for pre-determined wrestling since 2007.",
+      "source_text": "https://webserver.rilegislature.gov/Statutes/TITLE41/41-1/41-1-1.htm (primary) ; https://webserver.rilegislature.gov/Statutes/TITLE41/41-1/41-1-3.htm (primary) ; http://webserver.rilegislature.gov/PublicLaws/law07/law07388.htm (primary)"
+    },
+    {
+      "body": "Commission on Professional Boxing and Wrestling",
+      "years_text": "1991 to present",
+      "from_year": 1991,
+      "to_year": null,
+      "parent_agency": null,
+      "reach": "Study and advice only.",
+      "source_text": "https://webserver.rilegislature.gov/Statutes/TITLE41/41-5.1/41-5.1-2.htm (primary)"
+    }
+  ],
+  "sources": [
+    {
+      "ref": "https://archive.org/download/publiclawsstate00anthgoog/publiclawsstate00anthgoog_djvu.txt",
+      "description": "Public laws, May 1857 to January 1859. Chapters 269 and 307 read.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and codes"
+    },
+    {
+      "ref": "https://archive.org/download/generalstatutes00statgoog/generalstatutes00statgoog_djvu.txt",
+      "description": "General Statutes of 1872. Chapter 80 and the fighting sections read.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and codes"
+    },
+    {
+      "ref": "https://archive.org/download/indextoprinteda00statgoog/indextoprinteda00statgoog_djvu.txt",
+      "description": "Index to the printed acts and resolves. Entries for wrestling, shows and Sunday read.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and codes"
+    },
+    {
+      "ref": "https://archive.org/download/codificationrho00islagoog/codificationrho00islagoog_djvu.txt",
+      "description": "Codification of Rhode Island laws relating to children, 1922. Reprints G.L. 1909, ch. 139.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and codes"
+    },
+    {
+      "ref": "https://archive.org/download/gov.ri.code/release70.2021.11/gov.ri.code.title.41.odt",
+      "description": "Title 41 of the code, 2021 release with history notes and annotations. Chapters 1, 2, 5, 5.1 and 6 read.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and codes"
+    },
+    {
+      "ref": "https://archive.org/download/gov.ri.code/release70.2021.11/gov.ri.code.title.42.odt",
+      "description": "Title 42 of the code. History notes on the Department of Business Regulation and the former chapter 42-118 read.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and codes"
+    },
+    {
+      "ref": "https://webserver.rilegislature.gov/Statutes/TITLE41/41-5/41-5-2.htm",
+      "description": "Official code, § 41-5-2: repealed Sunday section, history note.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and codes"
+    },
+    {
+      "ref": "https://webserver.rilegislature.gov/Statutes/TITLE41/41-5/41-5-4.htm",
+      "description": "Official code, § 41-5-4: penalty.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and codes"
+    },
+    {
+      "ref": "https://webserver.rilegislature.gov/Statutes/TITLE41/41-5/41-5-5.htm",
+      "description": "Official code, § 41-5-5: separate licence and local approval.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and codes"
+    },
+    {
+      "ref": "https://webserver.rilegislature.gov/Statutes/TITLE41/41-5/41-5-15.htm",
+      "description": "Official code, § 41-5-15: admissions tax.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and codes"
+    },
+    {
+      "ref": "https://webserver.rilegislature.gov/Statutes/TITLE41/41-5/41-5-21.htm",
+      "description": "Official code, § 41-5-21: application to wrestling.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and codes"
+    },
+    {
+      "ref": "https://webserver.rilegislature.gov/Statutes/TITLE41/41-5/41-5-24.htm",
+      "description": "Official code, § 41-5-24: appropriations.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and codes"
+    },
+    {
+      "ref": "https://webserver.rilegislature.gov/Statutes/TITLE41/41-1/41-1-1.htm",
+      "description": "Official code, § 41-1-1: licensing division.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and codes"
+    },
+    {
+      "ref": "https://webserver.rilegislature.gov/Statutes/TITLE41/41-1/41-1-3.htm",
+      "description": "Official code, § 41-1-3: continuity from the former commission.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and codes"
+    },
+    {
+      "ref": "https://webserver.rilegislature.gov/Statutes/TITLE41/41-2/41-2-1.htm",
+      "description": "Official code, § 41-2-1: hearing board.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and codes"
+    },
+    {
+      "ref": "https://webserver.rilegislature.gov/Statutes/TITLE41/41-5.1/41-5.1-1.htm",
+      "description": "Official code, § 41-5.1-1: study commission.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and codes"
+    },
+    {
+      "ref": "https://webserver.rilegislature.gov/Statutes/TITLE41/41-5.1/41-5.1-2.htm",
+      "description": "Official code, § 41-5.1-2: duties of the study commission.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and codes"
+    },
+    {
+      "ref": "https://webserver.rilegislature.gov/Statutes/TITLE41/41-6/41-6-1.htm",
+      "description": "Official code, § 41-6-1: Sunday games definitions.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and codes"
+    },
+    {
+      "ref": "https://webserver.rilegislature.gov/Statutes/TITLE5/5-22/5-22-4.htm",
+      "description": "Official code, § 5-22-4: town or city licence.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and codes"
+    },
+    {
+      "ref": "https://webserver.rilegislature.gov/Statutes/TITLE11/11-9/11-9-1.htm",
+      "description": "Official code, § 11-9-1: children in shows.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and codes"
+    },
+    {
+      "ref": "https://webserver.rilegislature.gov/Statutes/TITLE11/11-12/11-12-6.htm",
+      "description": "Official code, § 11-12-6: fighting by appointment.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and codes"
+    },
+    {
+      "ref": "http://webserver.rilegislature.gov/PublicLaws96/law96103.htm",
+      "description": "P.L. 1996, ch. 103. Full act.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and codes"
+    },
+    {
+      "ref": "http://webserver.rilegislature.gov/PublicLaws96/law96240.htm",
+      "description": "P.L. 1996, ch. 240. Drug and HIV testing.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and codes"
+    },
+    {
+      "ref": "http://webserver.rilegislature.gov/PublicLaws/law03/law03313.htm",
+      "description": "P.L. 2003, ch. 313. Full act.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and codes"
+    },
+    {
+      "ref": "http://webserver.rilegislature.gov/PublicLaws/law03/law03399.htm",
+      "description": "P.L. 2003, ch. 399. Full act.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and codes"
+    },
+    {
+      "ref": "http://webserver.rilegislature.gov/PublicLaws/law07/law07388.htm",
+      "description": "P.L. 2007, ch. 388. Section 41-5-21 read.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and codes"
+    },
+    {
+      "ref": "http://webserver.rilegislature.gov/PublicLaws/law15/law15141-20.htm",
+      "description": "P.L. 2015, ch. 141, art. 20. Section 21 read.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws and codes"
+    },
+    {
+      "ref": "https://risos-apa-production-public.s3.amazonaws.com/DBR/DBR_867_.pdf",
+      "description": "Racing and Athletics Regulation 7, Wrestling, refiled December 19, 2001.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Rules"
+    },
+    {
+      "ref": "https://risos-apa-production-public.s3.amazonaws.com/DBR/REG_12172_20211220110229.pdf",
+      "description": "230-RICR-30-30-5, Wrestling, current text.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Rules"
+    },
+    {
+      "ref": "https://rules.sos.ri.gov/Regulations/part/230-30-30-5",
+      "description": "Rule page with the filing history of the wrestling regulation.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Rules"
+    },
+    {
+      "ref": "https://static.case.law/ri/30/cases/0208-01.json",
+      "description": "Standard Athletic Club v. Cushing, 30 R.I. 208 (1909).",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Cases and opinions"
+    },
+    {
+      "ref": "https://static.case.law/ri/84/cases/0076-01.json",
+      "description": "Zannelli v. Di Sandro, 84 R.I. 76 (1956).",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Cases and opinions"
+    },
+    {
+      "ref": "https://archive.org/download/gov.ri.code/release70.2021.11/gov.ri.ag.1975.2000.odt",
+      "description": "Attorney General opinions, 1975 to 2000. Opinions of April 16, 1985, and May 23, 1996, read. Searched in full for wrestling.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Cases and opinions"
+    },
+    {
+      "ref": "https://www.loc.gov/resource/sn82014086/1913-02-07/ed-1/?sp=3",
+      "description": "Norwich Bulletin, February 7, 1913, p. 3.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Newspapers and secondary"
+    },
+    {
+      "ref": "https://archive.org/download/surveyofboxingla00duff/surveyofboxingla00duff_djvu.txt",
+      "description": "William F. Duffy, A Survey of Boxing Laws of the Forty-Eight States as Applied to High Schools, Boston University, 1947. Rhode Island pages read.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Newspapers and secondary"
+    },
+    {
+      "ref": "https://legacyofwrestling.com/Providence29.html",
+      "description": "Providence wrestling results for 1929, by Tim Hornbaker. No legal content.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Newspapers and secondary"
+    },
+    {
+      "ref": "https://boxrec.com/wiki/index.php/USA:_Rhode_Island_Laws",
+      "description": "BoxRec page on Rhode Island boxing laws. Refused access (403).",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not read"
+    },
+    {
+      "ref": "https://ecode360.com/8130410",
+      "description": "Pawtucket city code. Refused access (403).",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not read"
+    },
+    {
+      "ref": "https://ecode360.com/8130432",
+      "description": "Pawtucket city code. Refused access (403).",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not read"
+    },
+    {
+      "ref": "https://law.justia.com/codes/rhode-island/2009/title-41/chapter-41-5/41-5-21/",
+      "description": "2009 code text. Refused access (403).",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not read"
+    },
+    {
+      "ref": "https://www.courtlistener.com/api/rest/v4/search/",
+      "description": "Court opinion search. Needs a login.",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not read"
+    },
+    {
+      "ref": "https://babel.hathitrust.org/cgi/ls",
+      "description": "HathiTrust full-text search. Refused access (403).",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not read"
+    },
+    {
+      "ref": "https://static.case.law/ri/",
+      "description": "Rhode Island Reports volume files. A full-text search of all volumes was refused (403) after the two opinions had been read.",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not read"
+    },
+    {
+      "ref": "https://catalog.sos.ri.gov/repositories/2/resources/340",
+      "description": "State Archives catalogue of 1950 to 2001 regulations. Returned no readable page.",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not read"
+    },
+    {
+      "ref": "Public Laws of Rhode Island, 1926, ch. 772, and 1927, ch. 963",
+      "description": "No online scan found.",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not read"
+    },
+    {
+      "ref": "Public Laws of Rhode Island, 1984, ch. 399",
+      "description": "No online copy found.",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not read"
+    }
+  ],
+  "notes": [
+    {
+      "section": "overview",
+      "heading": null,
+      "body": "Rhode Island has named wrestling in a licensing law since 1859, when a town council licence became compulsory for any public or paid wrestling, boxing or sparring match. State control began with the 1926 boxing act, and its chapter still applies to wrestling the licence, bond, physician and tax sections written for boxing. The state agency changed from a Division of Athletics to a racing and athletics commission in 1946 and to a division of the Department of Business Regulation in 1987. The research could not reach the text of the 1926, 1927 or 1984 acts, and found no Rhode Island newspaper archive open to search."
+    },
+    {
+      "section": "laws",
+      "heading": null,
+      "body": "No repeal of state control over wrestling was found for the period to 1990 or after it. The nearest to deregulation is the 2007 act, which lets the regulator waive the chapter for pre-determined wrestling."
+    },
+    {
+      "section": "regulators",
+      "heading": null,
+      "body": "No state athletic agency was found before 1926. The 1859, 1872 and 1896 texts leave wrestling licences to town councils, and the 1909 supreme court opinion describes no state licence."
+    },
+    {
+      "section": "rules",
+      "heading": null,
+      "body": "The state wrestling regulation prints an original effective date of May 31, 1985. No earlier commission rules on wrestling were found."
+    },
+    {
+      "section": "city",
+      "heading": null,
+      "body": "Four web searches for ordinances in Providence, Pawtucket, Woonsocket, Cranston, Central Falls and Newport found one lead, the Pawtucket entertainment code, which could not be opened. A 1911 volume of East Providence ordinances was searched and has no mention of wrestling, boxing or sparring. No city wrestling commission was found."
+    },
+    {
+      "section": "bills",
+      "heading": null,
+      "body": "No failed or vetoed bill on wrestling was found. Legislative journals were not searched."
+    },
+    {
+      "section": "cases",
+      "heading": null,
+      "body": "No Rhode Island case about a wrestling promoter licence was found apart from the 1909 opinion. A full-text search of the state reports was not possible."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "What did P.L. 1926, ch. 772 say? The wording, the licence fees, the tax rate, the age limit and the agency it named are not confirmed. Searches of archive.org titles and full text and of the web found no copy of the 1926 public laws."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "What did P.L. 1927, ch. 963 change in the section that applies the act to wrestling? A second search found no copy of the 1927 public laws."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "Which agency licensed wrestling between 1926 and 1938, and when was the Division of Athletics created?"
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "What was the admissions tax on wrestling before 1984? Only the current 5 percent rate was read."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "Which act between 1986 and 1989 first allowed Sunday wrestling, and was the older Sunday ban enforced against wrestling?"
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "What did P.L. 1984, ch. 399 change in the wrestling section?"
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "Which clauses of the wrestling regulation, including the bars on mixed matches and matches with animals, date from 1985 or 1987?"
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "Did Providence have its own wrestling ordinance or fee? No text was found."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "Has the regulator used the 2007 waiver for professional wrestling? No waiver document was found."
+    }
+  ]
+}

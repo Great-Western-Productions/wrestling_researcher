@@ -1,0 +1,1426 @@
+{
+  "state": "MA",
+  "title": "Massachusetts: laws on pro wrestling, 1849 to 2017",
+  "first_year": 1849,
+  "last_year": 2017,
+  "researched_on": "2026-12-23",
+  "laws": [
+    {
+      "kind": "law",
+      "heading": "1849: Prize-fighting act",
+      "short_name": "Prize-fighting act",
+      "year_label": "1849",
+      "year_from": 1849,
+      "year_to": null,
+      "citation": "St. 1849, c. 49",
+      "title_text": "An Act to prevent Prize-Fighting",
+      "effective_text": "Approved March 22, 1849",
+      "provisions": "• Offence: to \"meet another person and engage in a fight\" by previous appointment or arrangement.\n• Penalty for fighters: up to ten years in the State Prison, or a fine of up to $5,000.\n• Aids, seconds, surgeons and promoters: up to five years in the State Prison, or up to three years in the county jail and a fine of up to $1,000.\n• Residents who arranged a fight in the state and left it to fight: up to five years, or a fine of up to $5,000.\n• Wrestling: not mentioned.",
+      "source_text": "https://archives.lib.state.ma.us/entities/archivalmaterial/e3d2387a-9357-4cc7-a996-d897febb56dc (primary; full text read) ; https://archive.org/download/actsresolvespass184951mass/actsresolvespass184951mass_djvu.txt (primary; the same text in the annual volume, read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "The offences of fighting by arrangement and of aiding a fight are still printed as G.L. c. 265, sections 9 and 10, with an exception for matches held under c. 147.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1896: Boxing match ban",
+      "short_name": "Boxing match ban",
+      "year_label": "1896",
+      "year_from": 1896,
+      "year_to": null,
+      "citation": "St. 1896, c. 422",
+      "title_text": "An Act relative to boxing matches",
+      "effective_text": "Approved May 21, 1896",
+      "provisions": "• Offence: to engage in, give or promote a public boxing match or sparring exhibition, or a private one for which the contestants were paid or promised reward.\n• Penalty: a fine of up to $200, up to three months in the house of correction, or both.\n• Wrestling: not mentioned.",
+      "source_text": "https://archives.lib.state.ma.us/entities/archivalmaterial/be3b7727-cbec-4b22-9567-b52f229f6ded (primary; full text read) ; https://archive.org/download/actsresolvespass1896mass/actsresolvespass1896mass_djvu.txt (primary; the same text in the annual volume, read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1908: Attleborough wrestling licences",
+      "short_name": "Attleborough wrestling licences",
+      "year_label": "1908",
+      "year_from": 1908,
+      "year_to": null,
+      "citation": "Town of Attleborough, annual reports for 1908 and 1914",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Licence income: the 1908 report lists \"Licenses for wrestling bouts\" at $13.00.\n• Later: the 1914 report lists $6.00 for a wrestling bout licence.",
+      "source_text": "https://archives.lib.state.ma.us/entities/archivalmaterial/f93db19e-3f4d-426b-a312-ac32224f0d74 (primary; receipts lines read) ; https://archives.lib.state.ma.us/entities/archivalmaterial/f73a5c0c-9151-440c-a852-7da5cb058d34 (primary; receipts line read)",
+      "status": "verified",
+      "status_note": "The by-law or fee schedule behind the licences was not read. The reports for 1909 to 1913 also contain the words \"wrestling bouts\" according to the archive search, but were not opened. The state archive refused access when this entry was rechecked on December 23, 2026, so its pages could not be reopened. The entry was compared with copies saved on the first reading.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1916: Massachusetts athletic commission bill",
+      "short_name": "Massachusetts athletic commission bill",
+      "year_label": "1916",
+      "year_from": 1916,
+      "year_to": null,
+      "citation": "1916 House Bill 301",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Commission: a state athletic commission with jurisdiction over boxing, sparring and wrestling matches and over bicycle, horse and harness racing.\n• Licence: no match except under the commission's authority. Clubs would file a $5,000 bond.\n• Sham matches: a club giving or taking part in a sham or fake boxing, sparring or wrestling match would forfeit its licence. A contestant in one would be suspended for a first offence and disqualified for a second.",
+      "source_text": "https://archives.lib.state.ma.us/entities/archivalmaterial/b26bbaa5-6988-4bbe-bca3-9822b05f39ea (primary; full text read)",
+      "status": "verified_in_part",
+      "status_note": "The text of each bill was read. No journal entry on its final outcome was read. That it did not become law is inferred: no act with wrestling in its title was found among the archive's session chapters, and the later statutes read contain no such provision. The state archive refused access when this entry was rechecked on December 23, 2026, so its pages could not be reopened. The entry was compared with copies saved on the first reading.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1920: State Boxing Commission act",
+      "short_name": "State Boxing Commission act",
+      "year_label": "1920",
+      "year_from": 1920,
+      "year_to": null,
+      "citation": "St. 1920, c. 619",
+      "title_text": "An Act to establish a state boxing commission to serve in the department of public safety",
+      "effective_text": "Approved June 4, 1920. In force in each city or town on local acceptance.",
+      "provisions": "• Commission: three members in the Department of Public Safety, chaired by the commissioner of public safety.\n• Reach: \"boxing or sparring\" matches and exhibitions only. Wrestling is not mentioned in any of the 22 sections.\n• Boxing licence: a fee of $25 to $800 set by the population of the city or town, and a $5,000 bond.\n• Boxing tax: 5 per cent of gross receipts from tickets or admission fees.\n• Sunday: no boxing or sparring match.\n• Age: boxers at least 18. Nobody under 16 admitted.\n• Local choice: the act took effect only in a city or town that accepted it.",
+      "source_text": "https://archives.lib.state.ma.us/entities/archivalmaterial/9bafd2cd-9c66-4801-841a-2369e793cba4 (primary; full text read) ; https://archive.org/download/actsresolvespass1920mass/actsresolvespass1920mass_djvu.txt (primary; the same text in the annual volume, read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Carried into G.L. c. 22, section 12 and c. 147, sections 32 to 51. Rewritten by St. 2009, c. 169.",
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1924: Boxing and wrestling commission bill",
+      "short_name": "Boxing and wrestling commission bill",
+      "year_label": "1924",
+      "year_from": 1924,
+      "year_to": null,
+      "citation": "1924 House Bill 619",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Commission: the State Boxing Commission would regulate wrestling and be renamed the state boxing and wrestling commission.\n• Rules: the boxing provisions of the General Laws would apply to wrestling so far as applicable.\n• Petitioner: Coleman E. Kelly of Boston.",
+      "source_text": "https://archives.lib.state.ma.us/entities/archivalmaterial/0f4bd239-5fe5-48f7-b578-606df3920804 (primary; full text read)",
+      "status": "verified_in_part",
+      "status_note": "The text of each bill was read. No journal entry on its final outcome was read. That it did not become law is inferred: no act with wrestling in its title was found among the archive's session chapters, and the later statutes read contain no such provision. The state archive refused access when this entry was rechecked on December 23, 2026, so its pages could not be reopened. The entry was compared with copies saved on the first reading.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1926: Sunday and holiday wrestling ban bill",
+      "short_name": "Sunday and holiday wrestling ban bill",
+      "year_label": "1926",
+      "year_from": 1926,
+      "year_to": null,
+      "citation": "1926 House Bill 951",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Ban: no boxing exhibition or wrestling bout in any city or town on Sunday, Christmas Day, Memorial Day or Good Friday.",
+      "source_text": "https://archives.lib.state.ma.us/entities/archivalmaterial/4caf9681-52a5-4448-b804-8e7f52c14607 (primary; full text read)",
+      "status": "verified_in_part",
+      "status_note": "The text of each bill was read. No journal entry on its final outcome was read. That it did not become law is inferred: no act with wrestling in its title was found among the archive's session chapters, and the later statutes read contain no such provision. The state archive refused access when this entry was rechecked on December 23, 2026, so its pages could not be reopened. The entry was compared with copies saved on the first reading.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1929: Casson wrestling bill",
+      "short_name": "Casson wrestling bill",
+      "year_label": "1929",
+      "year_from": 1929,
+      "year_to": null,
+      "citation": "Bill number not found",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Commission: the State Boxing Commission would have authority over professional wrestling.\n• Reason given: police and fire officials were often needed at wrestling events, so promoters should pay the state as boxing promoters did.",
+      "source_text": "https://legacyofwrestling.com/Boston29.html (secondary; entry for June 11, 1929 read)",
+      "status": "unverified",
+      "status_note": "One secondary source. The bill was not found in the state library archive. Casson filed a similar bill for the 1930 session, which was read.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1930: Bills to put wrestling under the boxing commission",
+      "short_name": "Bills to put wrestling under the boxing commission",
+      "year_label": "1930",
+      "year_from": 1930,
+      "year_to": null,
+      "citation": "1930 House Bill 109; 1930 House Bill 828",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• House 109 (Abraham B. Casson): the boxing sections, G.L. c. 147, sections 32 to 47, would apply to wrestling, wrestlers and wrestling matches and exhibitions so far as applicable.\n• House 828 (William P. Hickey): the same wording, with a third appointive commission member and a chairman chosen by the members.",
+      "source_text": "https://archives.lib.state.ma.us/entities/archivalmaterial/83b3ff11-0c72-4d00-af06-8c9889faf01f ; https://archives.lib.state.ma.us/entities/archivalmaterial/42d6f9cc-a5ac-44e8-975d-abca1280261a (primary; full text read)",
+      "status": "verified_in_part",
+      "status_note": "The text of each bill was read. No journal entry on its final outcome was read. That it did not become law is inferred: no act with wrestling in its title was found among the archive's session chapters, and the later statutes read contain no such provision. The 1930 session instead ordered a study by Resolves 1930, c. 43. The state archive refused access when this entry was rechecked on December 23, 2026, so its pages could not be reopened. The entry was compared with copies saved on the first reading.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1930: Special commission on boxing and wrestling",
+      "short_name": "Special commission on boxing and wrestling",
+      "year_label": "1930",
+      "year_from": 1930,
+      "year_to": null,
+      "citation": "Resolves 1930, c. 43",
+      "title_text": "Resolve providing for an investigation by a special commission relative to professional boxing and wrestling",
+      "effective_text": "Approved May 19, 1930",
+      "provisions": "• Study: an unpaid commission of one senator, three representatives and three appointees of the governor.\n• Task on wrestling: to report on \"the advisability of placing professional wrestling under state regulation\" and whether to copy the boxing law.\n• Money: up to $3,000.\n• Wrestling: this is a study order. It placed no duty on wrestlers or promoters.",
+      "source_text": "https://archives.lib.state.ma.us/entities/archivalmaterial/56cb7a91-1da5-42f4-b6fc-d22d21ad5254 (primary; full text read) ; https://archive.org/download/actsresolvespass1930mass/actsresolvespass1930mass_djvu.txt (primary; the same text in the annual volume, read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1931: Bill to bill wrestling as exhibitions only",
+      "short_name": "Bill to bill wrestling as exhibitions only",
+      "year_label": "1931",
+      "year_from": 1931,
+      "year_to": null,
+      "citation": "1931 House Bill 1375, Appendix Q",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Local licence: no city or town would license a professional wrestling contest, bout or match \"except as a wrestling exhibition\".\n• Advertising: none could be advertised or conducted except as a wrestling exhibition.\n• Penalty: a fine of up to $500 for each offence.\n• Commission finding: state regulation of wrestling \"would not be in the public interest\" at that time. The report called championship heavyweight wrestling \"a theatrical exhibition of acrobatics by skilled athletes\".\n• Dissent: Representative William F. Thomas asked for a State Commission on Wrestling and a tax of at least 5 per cent of gross receipts.\n• Law before 1931: the report says \"Wrestling has never been under legal ban in Massachusetts\".",
+      "source_text": "https://archives.lib.state.ma.us/entities/archivalmaterial/400e429b-e302-4192-9f10-8c6f3070c3bb (primary; full text read)",
+      "status": "verified_in_part",
+      "status_note": "The wrestling chapter, the minority statement and Appendix Q of the report were read. The text of each bill was read. No journal entry on its final outcome was read. That it did not become law is inferred: no act with wrestling in its title was found among the archive's session chapters, and the later statutes read contain no such provision. The state archive refused access when this entry was rechecked on December 23, 2026, so its pages could not be reopened. The entry was compared with copies saved on the first reading.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1932: Wrestling licence and commission bills",
+      "short_name": "Wrestling licence and commission bills",
+      "year_label": "1932",
+      "year_from": 1932,
+      "year_to": null,
+      "citation": "1932 Senate Bill 202; 1932 House Bill 684; 1932 House Bill 685; 1932 House Bill 804; 1932 House Bill 994",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Senate 202: a State Boxing Commission licence for wrestling matches and a tax of 5 per cent of gross receipts.\n• House 684 and 685: the boxing sections would apply to wrestling. House 685 added two deputies to enforce them.\n• House 804: an extra commission member for wrestling, a $25 licence for each participant, $25 a year for referees, $10 a year for timekeepers and a 5 per cent tax.\n• House 994: a commission on athletic sports over boxing, wrestling, hockey and baseball.",
+      "source_text": "https://archives.lib.state.ma.us/entities/archivalmaterial/5c4baf83-80e8-4742-9a4f-51324b25e288 ; https://archives.lib.state.ma.us/entities/archivalmaterial/9f0246a3-a0a0-4ef0-b24f-fb64aeefb3ed ; https://archives.lib.state.ma.us/entities/archivalmaterial/bc8f29cc-e6bd-46d7-97ed-3df547cf19c7 ; https://archives.lib.state.ma.us/entities/archivalmaterial/b2b73217-e9d9-405d-8036-a423d9d95793 ; https://archives.lib.state.ma.us/entities/archivalmaterial/2f3e8187-6b96-4b5d-8b52-d985661e38cd (primary; full text read)",
+      "status": "verified_in_part",
+      "status_note": "The text of each bill was read. No journal entry on its final outcome was read. That it did not become law is inferred: no act with wrestling in its title was found among the archive's session chapters, and the later statutes read contain no such provision. The state archive refused access when this entry was rechecked on December 23, 2026, so its pages could not be reopened. The entry was compared with copies saved on the first reading.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1933: Langone and Whalen wrestling bills",
+      "short_name": "Langone and Whalen wrestling bills",
+      "year_label": "1933",
+      "year_from": 1933,
+      "year_to": null,
+      "citation": "1933 Senate Bill 91; 1933 Senate Bill 390; 1933 House Bill 663",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Senate 91 (Joseph A. Langone, Jr.): Department of Public Safety licences for wrestling and professional hockey, and a tax of 10 per cent of gross receipts.\n• Senate 390: a substitute that would create a State Boxing and Wrestling Commission and license wrestling, with a 10 per cent tax. All but 1 per cent would go to cities and towns for the needy.\n• House 663: a tax of 5 per cent of gross receipts on wrestling exhibitions.",
+      "source_text": "https://archives.lib.state.ma.us/entities/archivalmaterial/692f50ab-abf8-4817-be6c-464e5638f29e ; https://archives.lib.state.ma.us/entities/archivalmaterial/946a6fa1-3e4b-46fe-9d14-7c76e148403b ; https://archives.lib.state.ma.us/entities/archivalmaterial/56a5585d-35b9-4c73-b1cd-c6f9f5ce0c86 (primary; full text read)",
+      "status": "verified_in_part",
+      "status_note": "The heading of Senate 390 says it was substituted for a House committee report recommending \"reference to the next annual session\" on Senate 91. The text of each bill was read. No journal entry on its final outcome was read. That it did not become law is inferred: no act with wrestling in its title was found among the archive's session chapters, and the later statutes read contain no such provision. The state archive refused access when this entry was rechecked on December 23, 2026, so its pages could not be reopened. The entry was compared with copies saved on the first reading.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1935: Boxing licence law amended",
+      "short_name": "Boxing licence law amended",
+      "year_label": "1935",
+      "year_from": 1935,
+      "year_to": null,
+      "citation": "St. 1935, c. 262",
+      "title_text": "An Act relative to the licensing of boxing and sparring exhibitions",
+      "effective_text": "Approved May 17, 1935, as an emergency law",
+      "provisions": "• Boxing licence: fee of up to $800, set by population or by the seating capacity of the building. Licences ran one year from issue.\n• Sunday: no boxing or sparring match.\n• Wrestling: not mentioned. The rewritten section 32 still covered only a \"boxing or sparring match or exhibition\".",
+      "source_text": "https://archives.lib.state.ma.us/entities/archivalmaterial/2ac34885-75af-47bf-afb1-066daeb96659 (primary; full text read) ; https://archive.org/download/actsresolvespass1935mass/actsresolvespass1935mass_djvu.txt (primary; the same text in the annual volume, read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1935: Wrestling licence and tax bills",
+      "short_name": "Wrestling licence and tax bills",
+      "year_label": "1935",
+      "year_from": 1935,
+      "year_to": null,
+      "citation": "1935 House Bill 137; 1935 House Bill 353; 1935 House Bill 926",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• House 137: a State Sporting Commission would replace the boxing and racing commissions, license wrestling and collect 10 per cent of gross receipts.\n• House 353: the boxing sections would apply to wrestling, with two deputies to enforce them.\n• House 926: a tax of 10 per cent of gross receipts on professional hockey and wrestling.",
+      "source_text": "https://archives.lib.state.ma.us/entities/archivalmaterial/0b3bf90b-328a-4ebe-88df-77ab311f9532 ; https://archives.lib.state.ma.us/entities/archivalmaterial/21afd296-fbcf-4d86-b247-6242d6163404 ; https://archives.lib.state.ma.us/entities/archivalmaterial/ad93192a-b16f-4c34-990a-ee1e9d50b87e (primary; full text read)",
+      "status": "verified_in_part",
+      "status_note": "The text of each bill was read. No journal entry on its final outcome was read. That it did not become law is inferred: no act with wrestling in its title was found among the archive's session chapters, and the later statutes read contain no such provision. The state archive refused access when this entry was rechecked on December 23, 2026, so its pages could not be reopened. The entry was compared with copies saved on the first reading.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1936: Wrestling licence and admissions tax bills",
+      "short_name": "Wrestling licence and admissions tax bills",
+      "year_label": "1936",
+      "year_from": 1936,
+      "year_to": null,
+      "citation": "1936 House Bill 849; 1936 House Bill 850; 1936 House Bill 1137; 1936 House Bill 1812",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• House 849 and 850: the boxing sections would apply to wrestling. House 849 also covered hockey.\n• House 1137: a tax of 10 per cent on admissions to hockey, boxing and wrestling.\n• House 1812: reported by the committee on State Administration on May 19, 1936. The boxing sections would apply to paid wrestling \"so far as apt\".",
+      "source_text": "https://archives.lib.state.ma.us/entities/archivalmaterial/81368630-04bc-4e3f-9a57-550c5830e655 ; https://archives.lib.state.ma.us/entities/archivalmaterial/46d5e3ac-d896-4906-a76b-a359b21fa2a4 ; https://archives.lib.state.ma.us/entities/archivalmaterial/20fc0686-5147-457d-949f-38f1a8f7cef1 ; https://archives.lib.state.ma.us/entities/archivalmaterial/93421c1d-c617-49da-9f39-f1077be5fef5 (primary; full text read)",
+      "status": "verified_in_part",
+      "status_note": "The text of each bill was read. No journal entry on its final outcome was read. That it did not become law is inferred: no act with wrestling in its title was found among the archive's session chapters, and the later statutes read contain no such provision. The state archive refused access when this entry was rechecked on December 23, 2026, so its pages could not be reopened. The entry was compared with copies saved on the first reading.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1937 to 1945: Bills to apply the boxing law to wrestling",
+      "short_name": "Bills to apply the boxing law to wrestling",
+      "year_label": "1937 to 1945",
+      "year_from": 1937,
+      "year_to": 1945,
+      "citation": "1937 House Bill 451; 1937 House Bill 1474; 1939 House Bill 200; 1939 Senate Bill 159; 1939 Senate Bill 243; 1941 Senate Bill 281; 1945 House Bill 660",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Five of the seven bills: a new section 52 of G.L. c. 147 would extend the boxing sections to wrestling and make no other change.\n• 1939 Senate 159: a State Wrestling and Boxing Commission with licences, a referee, two judges and a physician at each show, a limit of three falls, wrestlers at least 18, a 5 per cent gate tax, and no wrestling on Sunday.\n• 1945 House 660: the new section 52, with the commission renamed the State Athletic Commission.",
+      "source_text": "https://archives.lib.state.ma.us/entities/archivalmaterial/75ea91bd-73c2-4aae-980b-650707b35998 ; https://archives.lib.state.ma.us/entities/archivalmaterial/00d51ee4-e8ba-4ac9-84c9-f0db8b6b7375 ; https://archives.lib.state.ma.us/entities/archivalmaterial/a58f80ee-f138-40e6-9f74-9e2e33b25f32 ; https://archives.lib.state.ma.us/entities/archivalmaterial/b08ca487-959a-4cbc-b4ee-94e32d5e6a14 ; https://archives.lib.state.ma.us/entities/archivalmaterial/021c0369-e75e-4429-a2b7-b7658689f3f6 ; https://archives.lib.state.ma.us/entities/archivalmaterial/eae2cca2-dcdf-4363-98df-d76823c09b34 ; https://archives.lib.state.ma.us/entities/archivalmaterial/e2e81bbc-f2a8-4b2a-8be7-f06c1b4e80a2 (primary; full text read)",
+      "status": "verified_in_part",
+      "status_note": "The text of each bill was read. No journal entry on its final outcome was read. That it did not become law is inferred: no act with wrestling in its title was found among the archive's session chapters, and the later statutes read contain no such provision. The state archive refused access when this entry was rechecked on December 23, 2026, so its pages could not be reopened. The entry was compared with copies saved on the first reading.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "case",
+      "heading": "1939: Camp v. Rex Incorporated",
+      "short_name": "Camp v. Rex Incorporated",
+      "year_label": "1939",
+      "year_from": 1939,
+      "year_to": null,
+      "citation": "304 Mass. 484",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://static.case.law/mass/304/cases/0484-01.json (primary; opinion read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "A spectator fell from a loose chair when a crowd surged back from the ring after a wrestling exhibition at the defendant's hall. The jury found for the plaintiff, and the court overruled the hall's exceptions.\nThe opinion shows how a wrestling hall outside Boston was regulated. The commissioner of public safety licensed public halls under G.L. c. 143, and this licence required seats to be fastened. The court held that the commissioner could set that condition and that breach of it could be evidence of negligence. The opinion mentions no wrestling licence or commission."
+    },
+    {
+      "kind": "city",
+      "heading": "1940: Boston Licensing Board entertainment licences",
+      "short_name": "Boston Licensing Board entertainment licences",
+      "year_label": "1940",
+      "year_from": 1940,
+      "year_to": null,
+      "citation": "Licensing Board for the City of Boston, annual report for the year ending November 30, 1940",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Entertainment licences: the board's count for the year includes one for \"Wrestling Bouts\".\n• Holders: the board issued these licences to innholders, clubs and common victuallers. The report does not show who licensed wrestling at the large arenas.",
+      "source_text": "https://archives.lib.state.ma.us/entities/archivalmaterial/cb47f145-55a0-4370-9b16-eed09d5949f6 (primary; entertainment licence table read)",
+      "status": "verified",
+      "status_note": "The state archive refused access when this entry was rechecked on December 23, 2026, so its pages could not be reopened. The entry was compared with copies saved on the first reading.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1948: State wrestling commission bill",
+      "short_name": "State wrestling commission bill",
+      "year_label": "1948",
+      "year_from": 1948,
+      "year_to": null,
+      "citation": "1948 House Bill 1331",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Commission: a state wrestling commission in the Department of Public Safety, made up of the commissioner and two appointees.\n• Power: rules for \"the proper conduct of professional wrestling\", subject to approval by the governor and council.",
+      "source_text": "https://archives.lib.state.ma.us/entities/archivalmaterial/25b33099-6cdc-4405-a9cc-96265b7ee4ca (primary; full text read)",
+      "status": "verified_in_part",
+      "status_note": "The text of each bill was read. No journal entry on its final outcome was read. That it did not become law is inferred: no act with wrestling in its title was found among the archive's session chapters, and the later statutes read contain no such provision. The state archive refused access when this entry was rechecked on December 23, 2026, so its pages could not be reopened. The entry was compared with copies saved on the first reading.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1950 to 1962: Wrestling safety and licence bills",
+      "short_name": "Wrestling safety and licence bills",
+      "year_label": "1950 to 1962",
+      "year_from": 1950,
+      "year_to": 1962,
+      "citation": "1950 House Bill 2000; 1950 House Bill 2001; 1951 Senate Bill 323; 1962 Senate Bill 432",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• 1950 House 2000 and 1962 Senate 432: a physical examination before each bout, a padded ring, and a $25 licence and a bond for promoters, matchmakers and referees.\n• 1950 House 2001: the boxing sections would apply to wrestling.\n• 1951 Senate 323: a State Boxing and Wrestling Commission, licences for wrestlers, a 5 per cent gate tax and no wrestling on Sunday.",
+      "source_text": "https://archives.lib.state.ma.us/entities/archivalmaterial/02a70ae6-9802-4089-b7eb-6898fd38710d ; https://archives.lib.state.ma.us/entities/archivalmaterial/52a0c603-39d0-48e9-9501-f86773e24f57 ; https://archives.lib.state.ma.us/entities/archivalmaterial/055a5934-c6a8-475d-a379-6fdf008dbbb2 ; https://archives.lib.state.ma.us/entities/archivalmaterial/7bc0ed10-cb70-4620-8bcd-b6f5de3095a0 (primary; full text read)",
+      "status": "verified_in_part",
+      "status_note": "The text of each bill was read. No journal entry on its final outcome was read. That it did not become law is inferred: no act with wrestling in its title was found among the archive's session chapters, and the later statutes read contain no such provision. The state archive refused access when this entry was rechecked on December 23, 2026, so its pages could not be reopened. The entry was compared with copies saved on the first reading.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1950 to 1954: Glynn bills to bar women from wrestling",
+      "short_name": "Glynn bills to bar women from wrestling",
+      "year_label": "1950 to 1954",
+      "year_from": 1950,
+      "year_to": 1954,
+      "citation": "1950 House Bill 567; 1951 House Bill 465; 1953 House Bill 1628; 1954 House Bill 2188",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Women: not to be permitted to take part in the sport of wrestling. The 1950 bill also covered roller derbies.\n• Penalty: none stated.\n• Petitioner: William A. Glynn of Boston, each time.",
+      "source_text": "https://archives.lib.state.ma.us/entities/archivalmaterial/5d067187-0d3c-4e28-9304-4dcd3737a076 ; https://archives.lib.state.ma.us/entities/archivalmaterial/9467f78b-e312-4505-a4b1-03a0b9a65c3c ; https://archives.lib.state.ma.us/entities/archivalmaterial/b8fc6043-0b2e-4dbf-aa80-a5c286b173c6 ; https://archives.lib.state.ma.us/entities/archivalmaterial/4ffe8671-38de-4ff3-bf28-2a9b8d5cff5e (primary; full text read)",
+      "status": "verified_in_part",
+      "status_note": "The text of each bill was read. No journal entry on its final outcome was read. That it did not become law is inferred: no act with wrestling in its title was found among the archive's session chapters, and the later statutes read contain no such provision. The state archive refused access when this entry was rechecked on December 23, 2026, so its pages could not be reopened. The entry was compared with copies saved on the first reading.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "case",
+      "heading": "1956: Bowser v. Chalifour",
+      "short_name": "Bowser v. Chalifour",
+      "year_label": "1956",
+      "year_from": 1956,
+      "year_to": null,
+      "citation": "334 Mass. 348",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://static.case.law/mass/334/cases/0348-01.json (primary; opinion read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "Paul Bowser, \"a promoter of wrestling matches and other sports events\", leased a Salem arena and paid half the cost of building changes that a state inspector required before a new licence would issue. The state then took the building for a highway.\nThe trial judge ordered repayment of $3,515 with interest, and the Supreme Judicial Court found no error. The case is about the lease. Its value here is that the licence at issue was a state building licence from the Department of Public Safety."
+    },
+    {
+      "kind": "bill",
+      "heading": "1959 to 1963: Boxing and wrestling commission bills",
+      "short_name": "Boxing and wrestling commission bills",
+      "year_label": "1959 to 1963",
+      "year_from": 1959,
+      "year_to": 1963,
+      "citation": "1959 Senate Bill 333; 1961 House Bill 317; 1962 House Bill 2579; 1962 House Bill 2330; 1963 Senate Bill 490",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• 1959 Senate 333: the boxing sections would apply to wrestling and the commission would be renamed.\n• 1961 House 317 and 1962 House 2579: a boxing and wrestling commission would license wrestling, with no wrestling on Sunday.\n• 1962 House 2330: a State Athletic Commission would license wrestling and make rules for it.\n• 1963 Senate 490: wrestling would go under the boxing commission, which would issue all licences for wrestling exhibitions.",
+      "source_text": "https://archives.lib.state.ma.us/entities/archivalmaterial/edb0805b-8567-46aa-83a2-759f3fbf647d ; https://archives.lib.state.ma.us/entities/archivalmaterial/a5f79a4f-aafd-4426-b5a7-19c5bdecd160 ; https://archives.lib.state.ma.us/entities/archivalmaterial/31471d6d-d2aa-4f2c-87c2-7e97eaf241bb ; https://archives.lib.state.ma.us/entities/archivalmaterial/e1d8dbf7-802d-4a26-a08e-d6120b9cdf40 ; https://archives.lib.state.ma.us/entities/archivalmaterial/d3a5a4c7-c2a6-40f7-9224-f9decddd3c61 (primary; full text read)",
+      "status": "verified_in_part",
+      "status_note": "The text of each bill was read. No journal entry on its final outcome was read. That it did not become law is inferred: no act with wrestling in its title was found among the archive's session chapters, and the later statutes read contain no such provision. The state archive refused access when this entry was rechecked on December 23, 2026, so its pages could not be reopened. The entry was compared with copies saved on the first reading.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1960: Iannello state wrestling commission bill",
+      "short_name": "Iannello state wrestling commission bill",
+      "year_label": "1960",
+      "year_from": 1960,
+      "year_to": null,
+      "citation": "1960 House Bill 2222",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Commission: a three-member state wrestling commission in the Department of Public Safety, with rules on licences, bonds, referees, physicians, falls, apparel and age.\n• Unlicensed shows: up to $500 or a year in jail or both for those taking part or attending, and up to $5,000 or five years or both for sponsors.",
+      "source_text": "https://archives.lib.state.ma.us/entities/archivalmaterial/d65a1c10-00e9-4376-b023-720a02b3f5b4 (primary; full text read)",
+      "status": "verified_in_part",
+      "status_note": "The text of each bill was read. No journal entry on its final outcome was read. That it did not become law is inferred: no act with wrestling in its title was found among the archive's session chapters, and the later statutes read contain no such provision. The state archive refused access when this entry was rechecked on December 23, 2026, so its pages could not be reopened. The entry was compared with copies saved on the first reading.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1962: Common day of rest law excludes wrestling",
+      "short_name": "Common day of rest law excludes wrestling",
+      "year_label": "1962",
+      "year_from": 1962,
+      "year_to": null,
+      "citation": "St. 1962, c. 616; G.L. c. 136, sections 2 to 4",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Sunday licence: a mayor or selectmen could license a paid game, sport, play or entertainment on Sunday, \"except horse racing, dog racing, automobile racing, boxing, wrestling and hunting with firearms\".\n• Effect on wrestling: no Sunday licence could be granted for a wrestling show that charged admission.\n• Attending or taking part in an unlicensed paid Sunday event: a fine of up to $50.\n• Promoting or running one: a fine of up to $2,000.",
+      "source_text": "https://archive.org/download/reportofattorney1964mass/reportofattorney1964mass_djvu.txt (primary; attorney general opinion of August 2, 1963, quoting section 4 in full and the penalties in sections 2 and 3, pp. 66 to 70) ; https://archives.lib.state.ma.us/entities/archivalmaterial/a08a2435-8ff4-4b64-b5dc-80e3ef0e689d (not read; the archive refused access twice)",
+      "status": "verified",
+      "status_note": "Read as quoted in an official opinion of 1963, which says chapter 616 of 1962 added the new chapter 136. The act itself was not opened, so its title and approval date are not given. That the fines reached Sunday wrestling shows is this entry's reading of the general words of sections 2 and 3.",
+      "disagreement": null,
+      "repeal_text": "Section 4 was amended by St. 1968, c. 64 and St. 1969, c. 152. The wrestling exclusion is still printed in G.L. c. 136, section 4.",
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1963: Bill against wrestling by women and midgets",
+      "short_name": "Bill against wrestling by women and midgets",
+      "year_label": "1963",
+      "year_from": 1963,
+      "year_to": null,
+      "citation": "1963 Senate Bill 491",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Ban: \"all wrestling exhibitions between women and midgets be denied\".",
+      "source_text": "https://archives.lib.state.ma.us/entities/archivalmaterial/7f2d4256-ec69-45bc-b4b8-56416b8d9001 (primary; full text read)",
+      "status": "verified_in_part",
+      "status_note": "The text of each bill was read. No journal entry on its final outcome was read. That it did not become law is inferred: no act with wrestling in its title was found among the archive's session chapters, and the later statutes read contain no such provision. The state archive refused access when this entry was rechecked on December 23, 2026, so its pages could not be reopened. The entry was compared with copies saved on the first reading.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "opinion",
+      "heading": "1963: Sunday wrestling cannot be licensed",
+      "short_name": "Sunday wrestling cannot be licensed",
+      "year_label": "1963",
+      "year_from": 1963,
+      "year_to": null,
+      "citation": "Opinion of the Attorney General, August 2, 1963, Public Document 12 (year ending June 30, 1964), pp. 66 to 70",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://archive.org/download/reportofattorney1964mass/reportofattorney1964mass_djvu.txt (primary; full opinion read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "Attorney General Edward W. Brooke answered questions from Frank S. Giles, Commissioner of Public Safety, about the Sunday law of 1962. The opinion says no licence may be issued for Sunday horse racing, dog racing, automobile racing, boxing, wrestling or hunting with firearms where a charge is made to attend or take part. The questions were about dancing, golf driving ranges and motorcycle racing. Wrestling appears only as one of the listed exclusions."
+    },
+    {
+      "kind": "law",
+      "heading": "1969: Sunday licence law keeps wrestling out",
+      "short_name": "Sunday licence law keeps wrestling out",
+      "year_label": "1969",
+      "year_from": 1969,
+      "year_to": null,
+      "citation": "St. 1969, c. 152",
+      "title_text": "An Act authorizing the issuance of licenses to conduct motorcycle racing on Sundays",
+      "effective_text": "Approved April 10, 1969",
+      "provisions": "• Sunday licence: a mayor or selectmen could license a paid game, sport, play or entertainment on Sunday, \"except horse racing, dog racing, boxing, wrestling and hunting with firearms\".\n• Effect on wrestling: no Sunday licence could be granted for a wrestling show that charged admission.\n• Earlier text: this act replaced a paragraph last amended by St. 1968, c. 64. The wrestling exclusion was already in the 1962 law. Automobile racing, excluded in 1962, is no longer in the list.",
+      "source_text": "https://archives.lib.state.ma.us/entities/archivalmaterial/73e6c5bb-4625-4bfa-8798-709c4cc451ef (primary; full text read)",
+      "status": "verified",
+      "status_note": "The text was read on the first reading. The state archive refused access when this entry was rechecked on December 23, 2026, so its pages could not be reopened. The entry was compared with copies saved on the first reading.",
+      "disagreement": null,
+      "repeal_text": "The same exclusion is still printed in G.L. c. 136, section 4.",
+      "body": null
+    },
+    {
+      "kind": "case",
+      "heading": "1969: Silvia v. Woodhouse",
+      "short_name": "Silvia v. Woodhouse",
+      "year_label": "1969",
+      "year_from": 1969,
+      "year_to": null,
+      "citation": "356 Mass. 119",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://static.case.law/mass/356/cases/0119-01.json (primary; opinion read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "A spectator in the front row at Dartmouth was hurt on September 26, 1962 when a wrestler was knocked from the ring onto him.\nThe court upheld the verdict against Raymond J. Woodhouse, who owned the arena and controlled the seating. It ordered judgment for the matchmaker, Santos Wrestling Enterprises, because the wrestlers were independent contractors whom it had no right to control.\nThe opinion records testimony that no wrestler was told who was to win or lose and that wrestlers performed acts of showmanship."
+    },
+    {
+      "kind": "bill",
+      "heading": "1977 to 1980: Department of Public Safety wrestling bills",
+      "short_name": "Department of Public Safety wrestling bills",
+      "year_label": "1977 to 1980",
+      "year_from": 1977,
+      "year_to": 1980,
+      "citation": "1977 House Bill 156; 1978 House Bill 159; 1980 House Bill 166",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Licence: no paid wrestling exhibition without a licence from the state athletic commission, with a fee of up to $800 and a $5,000 bond.\n• People: licences for wrestlers, referees, managers and physicians. Wrestlers to be at least 18. The 1977 and 1978 bills also barred those who had reached 40.\n• Tax: 5 per cent of gross receipts and 5 per cent of television or broadcast rights.\n• Sunday: no wrestling.\n• Department comment, 1978: the bill \"would place administration and regulation of professional wrestling under our Commission together with boxing\". It estimated income of about $30,000 a year.",
+      "source_text": "https://archives.lib.state.ma.us/entities/archivalmaterial/78be8bba-3b7a-4954-bd0a-4bd62e667158 ; https://archives.lib.state.ma.us/entities/archivalmaterial/8b97c734-e536-4a96-b70e-3c84c9a2c81d ; https://archives.lib.state.ma.us/entities/archivalmaterial/81f03a9f-053f-42d4-bbe9-acc2bec17861 (primary; full text read) ; https://archives.lib.state.ma.us/entities/archivalmaterial/75f356ed-9353-4f5e-b1d5-a8ee9184d054 (primary; department comments on the 1978 bill read)",
+      "status": "verified_in_part",
+      "status_note": "The text of each bill was read. No journal entry on its final outcome was read. That it did not become law is inferred: no act with wrestling in its title was found among the archive's session chapters, and the later statutes read contain no such provision. The state archive refused access when this entry was rechecked on December 23, 2026, so its pages could not be reopened. The entry was compared with copies saved on the first reading.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1986 to 1990: State wrestling commission bills",
+      "short_name": "State wrestling commission bills",
+      "year_label": "1986 to 1990",
+      "year_from": 1986,
+      "year_to": 1990,
+      "citation": "1986 House Bill 3277; 1987 House Bill 1758; 1988 House Bill 1023; 1988 House Bill 5759; 1989 House Bill 1087; 1989 House Bill 5425; 1990 House Bill 2189; 1990 House Bill 3410",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Commission: a three-member state wrestling commission in the Department of Public Safety. Barbara E. Gray of Framingham was the petitioner in 1986 and in 1987, and led the petitions of 1988 and 1989.\n• Committee action: State Administration reported that the bill ought to pass on May 26, 1988 (House 5759) and on March 29, 1989 (House 5425).\n• House 5759, definition: professional wrestling is an event whose outcome \"may or may not be predetermined\".\n• House 5759, licences: a $10,000 bond, licences for wrestlers and promoters, a minimum age of 18, a physician at ringside, accident insurance and no wrestling on Sunday.\n• House 5759, tax: 6 per cent of gross receipts and 4 per cent of television or broadcast rights.\n• House 5759, blading: a licensee could not intentionally cut himself or another. Fines ran from $2,500 to $25,000 with suspension or revocation.",
+      "source_text": "https://archives.lib.state.ma.us/entities/archivalmaterial/6758a445-d014-4730-93cf-2d7f09a0b824 ; https://archives.lib.state.ma.us/entities/archivalmaterial/fc6b74f3-2fda-4ce3-a616-042b8d19c368 ; https://archives.lib.state.ma.us/entities/archivalmaterial/089b6dc8-0af5-475c-958a-34e916e687c7 ; https://archives.lib.state.ma.us/entities/archivalmaterial/d6ea4179-770e-40c9-a163-bdb3919b4928 ; https://archives.lib.state.ma.us/entities/archivalmaterial/5fad6bfa-ccf4-4041-92c7-ce4c883779a1 ; https://archives.lib.state.ma.us/entities/archivalmaterial/569fc679-ae0d-44f9-a4b2-8ec054ac90c4 ; https://archives.lib.state.ma.us/entities/archivalmaterial/87f2f5bb-471d-42f9-ada5-751448e525e8 ; https://archives.lib.state.ma.us/entities/archivalmaterial/9b6062c8-682d-4097-85fd-9162d789427f (primary; 1986 House 3277 and 1988 House 5759 read; first part only of the other six)",
+      "status": "verified_in_part",
+      "status_note": "The provisions come from 1986 House 3277 and 1988 House 5759. The committee dates come from the first pages of House 5759 and House 5425. Only the first part of the other six bills was read. No journal entry on the final outcome was read, and no act creating a wrestling commission was found among the archive's session chapters. The state archive refused access when this entry was rechecked on December 23, 2026, so its pages could not be reopened. The entry was compared with copies saved on the first reading.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1989: Sunday boxing allowed",
+      "short_name": "Sunday boxing allowed",
+      "year_label": "1989",
+      "year_from": 1989,
+      "year_to": null,
+      "citation": "St. 1989, c. 520",
+      "title_text": "An Act permitting boxing and sparring matches and exhibitions on Sundays",
+      "effective_text": "Approved November 15, 1989",
+      "provisions": "• Boxing: the sentence of G.L. c. 147, section 32 that barred boxing on Sunday was struck out.\n• Wrestling: not mentioned. The act did not touch the Sunday licence law, G.L. c. 136, section 4, which excludes wrestling.",
+      "source_text": "https://archives.lib.state.ma.us/entities/archivalmaterial/c846fc54-a1bb-4146-89b3-9b8f22d8a8f7 (primary; full text read)",
+      "status": "verified",
+      "status_note": "The state archive refused access when this entry was rechecked on December 23, 2026, so its pages could not be reopened. The entry was compared with copies saved on the first reading.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "2009: Mixed martial arts act",
+      "short_name": "Mixed martial arts act",
+      "year_label": "2009",
+      "year_from": 2009,
+      "year_to": null,
+      "citation": "St. 2009, c. 169",
+      "title_text": "An Act regulating the sport of mixed martial arts",
+      "effective_text": "Approved November 30, 2009",
+      "provisions": "• Commission: G.L. c. 22, section 12 was replaced with one for a state athletic commission of five members.\n• Reach: boxing, kickboxing, mixed martial arts and other unarmed combative sports.\n• Wrestling: \"unarmed combative sport\" \"shall not include professional wrestling\".",
+      "source_text": "https://malegislature.gov/Laws/SessionLaws/Acts/2009/Chapter169 (primary; sections 1 to 3 and 12 to 15 read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "rule",
+      "heading": "2017: Athletic commission rules exclude wrestling",
+      "short_name": "Athletic commission rules exclude wrestling",
+      "year_label": "2017",
+      "year_from": 2017,
+      "year_to": null,
+      "citation": "523 CMR 5.01",
+      "title_text": null,
+      "effective_text": "Amended text effective January 27, 2017",
+      "provisions": "• Definition: \"unarmed combat\" covers boxing, mixed martial arts, karate and similar contests. The rule says it \"shall not include professional wrestling.\"",
+      "source_text": "https://www.law.cornell.edu/regulations/massachusetts/523-CMR-5-01 (primary; section 5.01 read as reprinted by the Legal Information Institute)",
+      "status": "verified",
+      "status_note": "Read in a reprint, not on the state's own page, which refused access. Earlier versions of the rule were not read, so the year the exclusion first appeared is not known.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    }
+  ],
+  "regulators": [
+    {
+      "body": "State Boxing Commission",
+      "years_text": "1920 to 2009",
+      "from_year": 1920,
+      "to_year": 2009,
+      "parent_agency": "Department of Public Safety",
+      "reach": "Boxing and sparring only. It had no power over wrestling in any statute read, and bills from 1924 to 1980 asked to give it that power.",
+      "source_text": "https://archives.lib.state.ma.us/entities/archivalmaterial/9bafd2cd-9c66-4801-841a-2369e793cba4 ; https://archives.lib.state.ma.us/entities/archivalmaterial/18c2e98e-8429-465a-a671-be47b6c64cc2 ; https://malegislature.gov/Laws/SessionLaws/Acts/2009/Chapter169 (primary; read)"
+    },
+    {
+      "body": "State Athletic Commission",
+      "years_text": "2009 to present",
+      "from_year": 2009,
+      "to_year": null,
+      "parent_agency": "Department of Public Safety, as created in 2009",
+      "reach": "Boxing, kickboxing, mixed martial arts and other unarmed combative sports. Professional wrestling is excluded by definition.",
+      "source_text": "https://malegislature.gov/Laws/SessionLaws/Acts/2009/Chapter169 (primary; read)"
+    },
+    {
+      "body": "Mayors, selectmen and local licensing boards",
+      "years_text": "1908 or earlier to present",
+      "from_year": 1908,
+      "to_year": null,
+      "parent_agency": null,
+      "reach": "Local entertainment licences. Wrestling bout licences appear in Attleborough in 1908 and 1914 and in Boston in 1940.",
+      "source_text": "https://archives.lib.state.ma.us/entities/archivalmaterial/f93db19e-3f4d-426b-a312-ac32224f0d74 ; https://archives.lib.state.ma.us/entities/archivalmaterial/cb47f145-55a0-4370-9b16-eed09d5949f6 ; https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter140/Section181 (primary; read)"
+    }
+  ],
+  "sources": [
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/e3d2387a-9357-4cc7-a996-d897febb56dc",
+      "description": "Session law, 1849 chapter 49.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/be3b7727-cbec-4b22-9567-b52f229f6ded",
+      "description": "Session law, 1896 chapter 422.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/b26bbaa5-6988-4bbe-bca3-9822b05f39ea",
+      "description": "1916 House Bill 301 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/9bafd2cd-9c66-4801-841a-2369e793cba4",
+      "description": "Session law, 1920 chapter 619, all sections read.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/0f4bd239-5fe5-48f7-b578-606df3920804",
+      "description": "1924 House Bill 619 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/4caf9681-52a5-4448-b804-8e7f52c14607",
+      "description": "1926 House Bill 951 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://legacyofwrestling.com/Boston29.html",
+      "description": "Boston wrestling results and news for 1929, citing the Boston Globe.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Histories"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/83b3ff11-0c72-4d00-af06-8c9889faf01f",
+      "description": "1930 House Bill 109 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/42d6f9cc-a5ac-44e8-975d-abca1280261a",
+      "description": "1930 House Bill 828 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/56cb7a91-1da5-42f4-b6fc-d22d21ad5254",
+      "description": "Resolve of 1930, chapter 43.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/400e429b-e302-4192-9f10-8c6f3070c3bb",
+      "description": "1931 House Bill 1375, Appendix Q of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/5c4baf83-80e8-4742-9a4f-51324b25e288",
+      "description": "1932 Senate Bill 202 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/9f0246a3-a0a0-4ef0-b24f-fb64aeefb3ed",
+      "description": "1932 House Bill 684 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/bc8f29cc-e6bd-46d7-97ed-3df547cf19c7",
+      "description": "1932 House Bill 685 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/b2b73217-e9d9-405d-8036-a423d9d95793",
+      "description": "1932 House Bill 804 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/2f3e8187-6b96-4b5d-8b52-d985661e38cd",
+      "description": "1932 House Bill 994 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/692f50ab-abf8-4817-be6c-464e5638f29e",
+      "description": "1933 Senate Bill 91 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/946a6fa1-3e4b-46fe-9d14-7c76e148403b",
+      "description": "1933 Senate Bill 390 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/56a5585d-35b9-4c73-b1cd-c6f9f5ce0c86",
+      "description": "1933 House Bill 663 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/2ac34885-75af-47bf-afb1-066daeb96659",
+      "description": "Session law, 1935 chapter 262.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/0b3bf90b-328a-4ebe-88df-77ab311f9532",
+      "description": "1935 House Bill 137 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/21afd296-fbcf-4d86-b247-6242d6163404",
+      "description": "1935 House Bill 353 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/ad93192a-b16f-4c34-990a-ee1e9d50b87e",
+      "description": "1935 House Bill 926 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/81368630-04bc-4e3f-9a57-550c5830e655",
+      "description": "1936 House Bill 849 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/46d5e3ac-d896-4906-a76b-a359b21fa2a4",
+      "description": "1936 House Bill 850 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/20fc0686-5147-457d-949f-38f1a8f7cef1",
+      "description": "1936 House Bill 1137 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/93421c1d-c617-49da-9f39-f1077be5fef5",
+      "description": "1936 House Bill 1812 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/75ea91bd-73c2-4aae-980b-650707b35998",
+      "description": "1937 House Bill 451 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/00d51ee4-e8ba-4ac9-84c9-f0db8b6b7375",
+      "description": "1937 House Bill 1474 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/a58f80ee-f138-40e6-9f74-9e2e33b25f32",
+      "description": "1939 House Bill 200 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/b08ca487-959a-4cbc-b4ee-94e32d5e6a14",
+      "description": "1939 Senate Bill 159 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/021c0369-e75e-4429-a2b7-b7658689f3f6",
+      "description": "1939 Senate Bill 243 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/eae2cca2-dcdf-4363-98df-d76823c09b34",
+      "description": "1941 Senate Bill 281 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/e2e81bbc-f2a8-4b2a-8be7-f06c1b4e80a2",
+      "description": "1945 House Bill 660 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/25b33099-6cdc-4405-a9cc-96265b7ee4ca",
+      "description": "1948 House Bill 1331 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/02a70ae6-9802-4089-b7eb-6898fd38710d",
+      "description": "1950 House Bill 2000 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/52a0c603-39d0-48e9-9501-f86773e24f57",
+      "description": "1950 House Bill 2001 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/055a5934-c6a8-475d-a379-6fdf008dbbb2",
+      "description": "1951 Senate Bill 323 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/7bc0ed10-cb70-4620-8bcd-b6f5de3095a0",
+      "description": "1962 Senate Bill 432 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/5d067187-0d3c-4e28-9304-4dcd3737a076",
+      "description": "1950 House Bill 567 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/9467f78b-e312-4505-a4b1-03a0b9a65c3c",
+      "description": "1951 House Bill 465 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/b8fc6043-0b2e-4dbf-aa80-a5c286b173c6",
+      "description": "1953 House Bill 1628 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/4ffe8671-38de-4ff3-bf28-2a9b8d5cff5e",
+      "description": "1954 House Bill 2188 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/edb0805b-8567-46aa-83a2-759f3fbf647d",
+      "description": "1959 Senate Bill 333 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/a5f79a4f-aafd-4426-b5a7-19c5bdecd160",
+      "description": "1961 House Bill 317 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/31471d6d-d2aa-4f2c-87c2-7e97eaf241bb",
+      "description": "1962 House Bill 2579 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/e1d8dbf7-802d-4a26-a08e-d6120b9cdf40",
+      "description": "1962 House Bill 2330 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/d3a5a4c7-c2a6-40f7-9224-f9decddd3c61",
+      "description": "1963 Senate Bill 490 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/d65a1c10-00e9-4376-b023-720a02b3f5b4",
+      "description": "1960 House Bill 2222 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/7f2d4256-ec69-45bc-b4b8-56416b8d9001",
+      "description": "1963 Senate Bill 491 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/73e6c5bb-4625-4bfa-8798-709c4cc451ef",
+      "description": "Session law, 1969 chapter 152.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/78be8bba-3b7a-4954-bd0a-4bd62e667158",
+      "description": "1977 House Bill 156 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/8b97c734-e536-4a96-b70e-3c84c9a2c81d",
+      "description": "1978 House Bill 159 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/81f03a9f-053f-42d4-bbe9-acc2bec17861",
+      "description": "1980 House Bill 166 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/6758a445-d014-4730-93cf-2d7f09a0b824",
+      "description": "1986 House Bill 3277 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/fc6b74f3-2fda-4ce3-a616-042b8d19c368",
+      "description": "1987 House Bill 1758 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/089b6dc8-0af5-475c-958a-34e916e687c7",
+      "description": "1988 House Bill 1023 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/d6ea4179-770e-40c9-a163-bdb3919b4928",
+      "description": "1988 House Bill 5759 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/5fad6bfa-ccf4-4041-92c7-ce4c883779a1",
+      "description": "1989 House Bill 1087 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/569fc679-ae0d-44f9-a4b2-8ec054ac90c4",
+      "description": "1989 House Bill 5425 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/87f2f5bb-471d-42f9-ada5-751448e525e8",
+      "description": "1990 House Bill 2189 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/9b6062c8-682d-4097-85fd-9162d789427f",
+      "description": "1990 House Bill 3410 of the Massachusetts General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/c846fc54-a1bb-4146-89b3-9b8f22d8a8f7",
+      "description": "Session law, 1989 chapter 520.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://malegislature.gov/Laws/SessionLaws/Acts/2009/Chapter169",
+      "description": "Session law, 2009 chapter 169, as published by the General Court.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://regulations.justia.com/states/massachusetts/523-cmr/title-523-cmr-5-00/section-5-02",
+      "description": "Code of Massachusetts Regulations, title 523, section 5.02. The site refused automated access.",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Rules"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/f93db19e-3f4d-426b-a312-ac32224f0d74",
+      "description": "Attleborough town officers' annual report for 1908.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "City and town records"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/f73a5c0c-9151-440c-a852-7da5cb058d34",
+      "description": "Attleborough town officers' annual report for 1914.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "City and town records"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/cb47f145-55a0-4370-9b16-eed09d5949f6",
+      "description": "Boston Licensing Board annual report for 1940.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "City and town records"
+    },
+    {
+      "ref": "https://static.case.law/mass/304/cases/0484-01.json",
+      "description": "Camp v. Rex Incorporated, 304 Mass. 484.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Court opinions"
+    },
+    {
+      "ref": "https://static.case.law/mass/334/cases/0348-01.json",
+      "description": "Bowser v. Chalifour, 334 Mass. 348.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Court opinions"
+    },
+    {
+      "ref": "https://static.case.law/mass/356/cases/0119-01.json",
+      "description": "Silvia v. Woodhouse, 356 Mass. 119.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Court opinions"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/68ce709c-06f2-406b-a799-fc20f20342c4",
+      "description": "Session law, 1920 chapter 240, Lord's Day sports. Names boxing, not wrestling.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/00eafde6-be38-4960-bf3e-7b404bfcdcf2",
+      "description": "Session law, 1928 chapter 406, Lord's Day sports. Names boxing, not wrestling.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/18c2e98e-8429-465a-a671-be47b6c64cc2",
+      "description": "Session law, 1957 chapter 639, State Boxing Commission membership.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/f419c74d-d16e-4898-af32-758d33d82f2e",
+      "description": "Session law, 1956 chapter 660, boxing gate and television tax.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/91be72fd-3461-4c16-9edb-580580aa869f",
+      "description": "Session law, 1982 chapter 500, boxing gate and television tax.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/1b1ad36d-68c8-47c5-b3c7-88f9818e7155",
+      "description": "1962 Senate Bill 809, common day of rest. Excludes wrestling from Sunday licences.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/75f356ed-9353-4f5e-b1d5-a8ee9184d054",
+      "description": "1978 House Bill 146, Department of Public Safety recommendations with comments on the wrestling bill.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/f418dbd7-088d-4e8f-bf2f-6ad7cc6e0a9d",
+      "description": "1980 House Bill 165, to rename the State Boxing Commission.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Bills"
+    },
+    {
+      "ref": "https://archives.lib.state.ma.us/entities/archivalmaterial/a08a2435-8ff4-4b64-b5dc-80e3ef0e689d",
+      "description": "Session law, 1962 chapter 616, common day of rest law. The archive refused access twice.",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter147/Section32",
+      "description": "General Laws c. 147, section 32, current text.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter136/Section4",
+      "description": "General Laws c. 136, section 4, current text of the Sunday licence law.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXX/Chapter140/Section181",
+      "description": "General Laws c. 140, section 181, current text of the local entertainment licence law. Wrestling is not named.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://malegislature.gov/Laws/GeneralLaws/PartIV/TitleI/Chapter265/Section9",
+      "description": "General Laws c. 265, section 9, current text on prize fighting.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://malegislature.gov/Laws/GeneralLaws/PartIV/TitleI/Chapter265/Section10",
+      "description": "General Laws c. 265, section 10, current text on aiding a prize fight.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://boxrec.com/wiki/index.php/USA:_Massachusetts_Laws",
+      "description": "BoxRec page on Massachusetts boxing laws. The site refused automated access.",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Histories"
+    },
+    {
+      "ref": "https://www.mass.gov/doc/archive-msacminutesseptember32015pdf/download",
+      "description": "State Athletic Commission minutes, September 3, 2015. The site refused automated access.",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Rules"
+    },
+    {
+      "ref": "https://archive.org/download/actsresolvespass184951mass/actsresolvespass184951mass_djvu.txt",
+      "description": "Acts and Resolves of Massachusetts, 1849 to 1851. 1849 chapter 49 read.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/actsresolvespass1896mass/actsresolvespass1896mass_djvu.txt",
+      "description": "Acts and Resolves of Massachusetts, 1896. Chapter 422 read.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/actsresolvespass1920mass/actsresolvespass1920mass_djvu.txt",
+      "description": "Acts and Resolves of Massachusetts, 1920. Chapters 240 and 619 read.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/actsresolvespass1928mass/actsresolvespass1928mass_djvu.txt",
+      "description": "Acts and Resolves of Massachusetts, 1928. Chapter 406 read.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/actsresolvespass1930mass/actsresolvespass1930mass_djvu.txt",
+      "description": "Acts and Resolves of Massachusetts, 1930. Resolves chapter 43 read.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/actsresolvespass1935mass/actsresolvespass1935mass_djvu.txt",
+      "description": "Acts and Resolves of Massachusetts, 1935. Chapter 262 read.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/actsresolvespass1956mass/actsresolvespass1956mass_djvu.txt",
+      "description": "Acts and Resolves of Massachusetts, 1956. Chapter 660 read.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/actsresolvespass1957mass/actsresolvespass1957mass_djvu.txt",
+      "description": "Acts and Resolves of Massachusetts, 1957. Chapter 639 read.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/download/reportofattorney1964mass/reportofattorney1964mass_djvu.txt",
+      "description": "Report of the Attorney General for the year ending June 30, 1964, Public Document 12. Opinion of August 2, 1963, on the Sunday law, pp. 66 to 70.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Attorney general opinions"
+    },
+    {
+      "ref": "https://www.law.cornell.edu/regulations/massachusetts/523-CMR-5-01",
+      "description": "Code of Massachusetts Regulations, title 523, section 5.01, as reprinted by the Legal Information Institute.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Rules"
+    }
+  ],
+  "notes": [
+    {
+      "section": "overview",
+      "heading": null,
+      "body": "No Massachusetts law that placed professional wrestling under a state commission was found. The State Boxing Commission, created in 1920, covered boxing and sparring only, and wrestling was left to local entertainment licences and state building licences. Bills to regulate wrestling were filed again and again from 1916 to 1990. The 2009 act that created the State Athletic Commission excludes professional wrestling by name. The research could not reach newspapers, city licensing files or most legislative journals. The Sunday law of 1962 barred licences for paid wrestling shows on Sunday, and that exclusion is still in the General Laws."
+    },
+    {
+      "section": "regulators",
+      "heading": null,
+      "body": "No state body regulated wrestling as such between 1920 and 1990. The evidence is the 1920 act, which names only boxing and sparring, the 1931 special commission report, which advised against state control, and the 1978 comment by the Department of Public Safety, which asked for wrestling to be placed under its commission."
+    },
+    {
+      "section": "regulators",
+      "heading": null,
+      "body": "A 1980 bill to rename the State Boxing Commission says G.L. c. 22, section 12 was last amended by St. 1963, c. 801. The 2009 act is the first act read that uses the name State Athletic Commission. An earlier change of name is possible and was not ruled out."
+    },
+    {
+      "section": "laws",
+      "heading": null,
+      "body": "The acts of 1849, 1896, 1920, 1935 and 1989 are listed to show that they do not mention wrestling. The 1931 special commission report says wrestling \"has never been under legal ban in Massachusetts\"."
+    },
+    {
+      "section": "laws",
+      "heading": null,
+      "body": "Boxing paid a gate tax of 5 per cent from 1920, extended to television and radio rights by St. 1952, c. 203 and St. 1956, c. 660. St. 1982, c. 500 set it at 4 per cent of the gate and 2 per cent of broadcast rights. None of these acts names wrestling."
+    },
+    {
+      "section": "rules",
+      "heading": null,
+      "body": "No state rules on wrestling holds, falls, billing or women were found for the years to 1990. No body had power to make them."
+    },
+    {
+      "section": "city",
+      "heading": null,
+      "body": "Four web searches were run for city ordinances and city action in Boston, Worcester, Springfield, Holyoke, Lynn and Lowell, plus searches of the state library archive. They found licence records for Attleborough and Boston but no ordinance on wrestling."
+    },
+    {
+      "section": "bills",
+      "heading": null,
+      "body": "Bills on the same plan are grouped in one entry. Each bill number in the citation has its own page in the sources list. A text search of scans of the annual acts for 1915 to 1939, 1941, 1943 and 1945 to 1959 found no act regulating wrestling, which supports the view that the bills of those years failed. Text recognition errors could hide a mention."
+    },
+    {
+      "section": "cases",
+      "heading": null,
+      "body": "No court opinion on a wrestling licence, tax or ban was found. The three cases listed involve injured spectators and a promoter's lease."
+    },
+    {
+      "section": "open_question",
+      "heading": "Sunday wrestling",
+      "body": "The 1962 common day of rest law excluded wrestling from Sunday licences. A text search of the annual acts for 1915 to 1939, 1941, 1943 and 1945 to 1959 found no act that names wrestling, apart from the 1930 study resolve. The acts of 1940, 1942, 1944, 1960 and 1961 were not searched, so an earlier exclusion is possible. The act of 1962 itself still has to be opened: the state archive refused a second request."
+    },
+    {
+      "section": "open_question",
+      "heading": "Local licences",
+      "body": "The current G.L. c. 140, section 181 lets a mayor or selectmen license \"public shows, public amusements and exhibitions of every description, to be held upon weekdays only\". It does not name wrestling, and its history was not traced. How Boston licensed wrestling at the Boston Garden, the Arena and Mechanics Hall is not shown by any source read."
+    },
+    {
+      "section": "open_question",
+      "heading": "Fate of the bills",
+      "body": "The final votes on the wrestling bills, above all House 5759 of 1988 and House 5425 of 1989, were not found. The House and Senate journals should be checked."
+    },
+    {
+      "section": "open_question",
+      "heading": "Attorney general opinions",
+      "body": "One attorney general opinion that names wrestling was found, that of August 2, 1963, on the Sunday law. Only the report for the year ending June 30, 1964 was read, so other opinions may exist."
+    },
+    {
+      "section": "open_question",
+      "heading": "A professional wrestling act",
+      "body": "A search summary of the State Athletic Commission minutes of September 3, 2015 suggests that a commissioner referred to an act on professional wrestling. No such act was found and the minutes could not be opened."
+    },
+    {
+      "section": "sources",
+      "heading": "State library archive",
+      "body": "The state library archive refused automated access on December 23, 2026. Nine of its session laws were reopened in annual volumes on archive.org. The other archive pages, mainly bills, were compared with copies saved on the first reading."
+    }
+  ]
+}

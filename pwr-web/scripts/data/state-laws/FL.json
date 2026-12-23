@@ -1,0 +1,1021 @@
+{
+  "state": "FL",
+  "title": "Florida: laws on pro wrestling, 1895 to 1988",
+  "first_year": 1895,
+  "last_year": 1988,
+  "researched_on": "2026-12-23",
+  "laws": [
+    {
+      "kind": "law",
+      "heading": "1895: Pugilistic exhibition ban",
+      "short_name": "Pugilistic exhibition ban",
+      "year_label": "1895",
+      "year_from": 1895,
+      "year_to": null,
+      "citation": "Laws of Fla. 1895, ch. 4402; later GS 3253-3255, RGS 5084-5086, CGL 7186-7188, F.S. ss. 548.01-548.03",
+      "title_text": "An Act to Prohibit Fighting, Pugilistic Exhibitions, and Kindred Offenses",
+      "effective_text": null,
+      "provisions": "• Offence: voluntarily engaging in a pugilistic exhibition, fight or encounter, with or without gloves, for money or anything of value, or where a bet or an admission fee was taken. Fights between a man and a bull or other animal were also covered.\n• Definition: a voluntary fight or personal encounter \"by blows\" between two or more persons for a prize, bet or admission fee.\n• Penalty: a fine of $2,500 to $5,000, or prison for up to five years.\n• Seconds, stakeholders and advisers were punished as principals.\n• Enforcement: the sheriff or deputies were to enter any place and arrest without a warrant.\n• Wrestling: not named. The Attorney General read the ban as leaving wrestling alone in 1928 and as covering professional wrestling in 1955.",
+      "source_text": "https://archive.org/details/FloridaStatutes1969Volume2 (primary, Florida Statutes 1969, ss. 548.01 to 548.03 and history notes); https://archive.org/details/ReportoftheAttorneyGeneraloftheStateofFlorida1931-1932 (primary, opinion of April 7, 1932 quoting the code sections, pp. 947-948); https://archive.org/details/ReportoftheAttorneyGeneraloftheStateofFlorida1957-1958 (primary, opinion 058-318 quoting the act's title, p. 890)",
+      "status": "verified_in_part",
+      "status_note": "The wording was read in the official code and in Attorney General opinions, with history notes tracing it to ch. 4402. The 1895 session law itself was not read, so its approval date is not given.",
+      "disagreement": null,
+      "repeal_text": "Repealed by ch. 84-246, s. 3, effective October 1, 1984.",
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1920: Pensacola pugilistic contest ban",
+      "short_name": "Pensacola pugilistic contest ban",
+      "year_label": "1920 (code)",
+      "year_from": 1920,
+      "year_to": null,
+      "citation": "Code of Ordinances of the City of Pensacola (1920), sec. 552",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Offence: exhibiting in the city any \"bull or bear fight or pugilistic contest\".\n• Wrestling: not named in the code text searched.",
+      "source_text": "https://archive.org/details/codeofordinances00pens (primary; sec. 552, p. 151)",
+      "status": "verified",
+      "status_note": "Date is that of the code; the date of the original ordinance was not found.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1927: Veterans and Guard boxing exemption",
+      "short_name": "Veterans and Guard boxing exemption",
+      "year_label": "1927",
+      "year_from": 1927,
+      "year_to": null,
+      "citation": "Laws of Fla. 1927, ch. 12213 (No. 408), amending RGS s. 5086",
+      "title_text": "An Act to Amend Section 5086, of the Revised General Statutes of Florida, Entitled \"Meaning of Pugilistic Exhibitions.\"",
+      "effective_text": "On becoming a law; approved June 6, 1927",
+      "provisions": "• Exemption: neither the ban nor \"any law or municipal regulation\" applied to boxing exhibitions held by and under the auspices of the American Legion, companies or detachments of the Florida National Guard, Y.M.C.A., and colleges belonging to a recognized amateur athletic association, whether or not admission was charged.\n• Limit: no prize fight for a national or international title.\n• Wrestling: not named.",
+      "source_text": "https://web.archive.org/web/2020id_/http://edocs.dlis.state.fl.us/fldocs/leg/actsflorida/1927/1927V1Pt2GenLawsPt2.pdf (primary; ch. 12213, p. 1062); https://static.case.law/f2d/367/cases/0293-01.json (primary)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1927: Orlando boxing and wrestling licence tax",
+      "short_name": "Orlando boxing and wrestling licence tax",
+      "year_label": "1927",
+      "year_from": 1927,
+      "year_to": null,
+      "citation": "Code of the City of Orlando (1927), licence schedule, items 51, 52 and 558",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Tax: $35 per contest for an athletic club giving boxing or wrestling contests for profit.\n• Tax: $35 per contest for any other athletic contest for profit.\n• The entry for a wrestling or boxing match refers the reader to athletic exhibitions.",
+      "source_text": "https://archive.org/details/dp-0003793 (primary; licence schedule items 51, 52 and 558)",
+      "status": "verified",
+      "status_note": "The section is marked as from the ordinance of December 29, 1926, as amended by an ordinance adopted February 9, 1927.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1927: Hollywood charter power over wrestling",
+      "short_name": "Hollywood charter power over wrestling",
+      "year_label": "1927",
+      "year_from": 1927,
+      "year_to": null,
+      "citation": "Laws of Fla. 1927, ch. 12877 (No. 1072), art. 3, s. 2, para. 43; ch. 12879 (No. 1074), s. 2 (special acts)",
+      "title_text": null,
+      "effective_text": "Ch. 12877 approved June 1, 1927; ch. 12879 approved June 6, 1927. The charter was subject to a city election",
+      "provisions": "• Power: the Legislature let the City of Hollywood, Broward County, \"regulate, license, and/or suppress\" any \"prize fight, boxing or wrestling exhibitions\".\n• Ch. 12879 rewrote the paragraph days later. It dropped the words prize fight and kept boxing or wrestling exhibition.",
+      "source_text": "https://web.archive.org/web/2020id_/http://edocs.dlis.state.fl.us/fldocs/leg/actsflorida/1927/1927V2Pt2SpecLawsPt2.pdf (primary; ch. 12877, art. 3, s. 2, para. 43, p. 1880, and ch. 12879, pp. 1987-1988)",
+      "status": "verified",
+      "status_note": "These are charter powers. The result of the election was not found. Whether the city passed a wrestling ordinance under them was not found.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "opinion",
+      "heading": "1928: Towns may license wrestling",
+      "short_name": "Towns may license wrestling",
+      "year_label": "1928",
+      "year_from": 1928,
+      "year_to": null,
+      "citation": "Op. Att'y Gen. Fla., April 14, 1928, Biennial Report 1927-1928, p. 444",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://archive.org/details/ReportoftheAttorneyGeneraloftheStateofFlorida1927-1928 (primary; p. 444)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": "The 1955 opinion reached the opposite result for professional wrestling.",
+      "repeal_text": null,
+      "body": "Attorney General Fred H. Davis answered a town that asked about boxing and wrestling. He wrote that there was \"nothing whatever governing the holding of wrestling matches\", so the town could license them. A town could not authorize boxing except as chapter 12213 of 1927 permitted."
+    },
+    {
+      "kind": "city",
+      "heading": "1929: Boca Raton charter power over wrestling",
+      "short_name": "Boca Raton charter power over wrestling",
+      "year_label": "1929",
+      "year_from": 1929,
+      "year_to": null,
+      "citation": "Laws of Fla. 1929, ch. 13922 (No. 358), art. 2, s. 37 (special act)",
+      "title_text": null,
+      "effective_text": "Approved May 24, 1929; adoption was subject to a town election",
+      "provisions": "• Power: the Town of Boca Raton, Palm Beach County, could by ordinance \"regulate, prohibit or suppress\" any \"prize fight, boxing or wrestling exhibitions\".",
+      "source_text": "https://web.archive.org/web/2020id_/http://edocs.dlis.state.fl.us/fldocs/leg/actsflorida/1929/LOF1929V2Pt1%20SpecialActs(Pt1).pdf (primary; ch. 13922, art. 2, s. 37, p. 127)",
+      "status": "verified",
+      "status_note": "This is a charter power. The result of the election was not found. Whether the town passed a wrestling ordinance under it was not found.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1931: Exemption widened to disabled veterans and Circulo Cubano",
+      "short_name": "Exemption widened to disabled veterans and Circulo Cubano",
+      "year_label": "1931",
+      "year_from": 1931,
+      "year_to": null,
+      "citation": "Laws of Fla. 1931, ch. 14831 (No. 193)",
+      "title_text": null,
+      "effective_text": "On becoming a law; approved June 15, 1931",
+      "provisions": "• Added disabled American Veterans and the Circulo Cubano Club to the bodies that could hold boxing exhibitions.\n• Kept the bar on national and international title fights.\n• Wrestling: not named.",
+      "source_text": "https://web.archive.org/web/2020id_/http://edocs.dlis.state.fl.us/fldocs/leg/actsflorida/1931/LOF1931V1Pt1%20GeneralLaws%20(Pt1).pdf (primary; ch. 14831, pp. 678-679)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "opinion",
+      "heading": "1932: Pugilistic exhibition law restated",
+      "short_name": "Pugilistic exhibition law restated",
+      "year_label": "1932",
+      "year_from": 1932,
+      "year_to": null,
+      "citation": "Ops. Att'y Gen. Fla., April 7, May 5 and October 7, 1932, Biennial Report 1931-1932",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://archive.org/details/ReportoftheAttorneyGeneraloftheStateofFlorida1931-1932 (primary; opinions at pp. 947-948, 967 and 1047)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "Attorney General Cary D. Landis quoted the ban and its exemption in three letters. The May 5 letter says the named organizations were exempt from all laws or municipal regulations in holding pugilistic exhibitions. None of the three mentions wrestling. The letters list the exempt bodies as they stood in 1927 and leave out those added in 1931."
+    },
+    {
+      "kind": "opinion",
+      "heading": "1934: Exempt organizations read narrowly",
+      "short_name": "Exempt organizations read narrowly",
+      "year_label": "1934",
+      "year_from": 1934,
+      "year_to": null,
+      "citation": "Op. Att'y Gen. Fla., September 11, 1934, Report 1933-1934, pp. 633-634",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://archive.org/details/ReportoftheAttorneyGeneraloftheStateofFlorida1933-1934 (primary; pp. 633-634)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "The right to hold pugilistic exhibitions belonged only to the bodies named in chapter 14831 of 1931. Individual members could not form a corporation to hold boxing shows, even for charity. Wrestling is not mentioned."
+    },
+    {
+      "kind": "law",
+      "heading": "1935: Exemption widened to foreign war veterans",
+      "short_name": "Exemption widened to foreign war veterans",
+      "year_label": "1935",
+      "year_from": 1935,
+      "year_to": null,
+      "citation": "Laws of Fla. 1935, ch. 17179 (No. 408), Senate Bill 384",
+      "title_text": null,
+      "effective_text": "On becoming a law; approved May 24, 1935",
+      "provisions": "• Added the Veterans of Foreign Wars and Spanish-American War Veterans to the bodies that could hold boxing exhibitions.\n• Kept the bar on national and international title fights.\n• Wrestling: not named.",
+      "source_text": "https://web.archive.org/web/2020id_/http://edocs.dlis.state.fl.us/fldocs/leg/actsflorida/1935/LOF1935V1%20GeneralLaws%20(Pt%202).pdf (primary; ch. 17179, p. 967)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "rule",
+      "heading": "1935: Benjamin Field commission wrestling rules, Tampa",
+      "short_name": "Benjamin Field commission wrestling rules, Tampa",
+      "year_label": "1935",
+      "year_from": 1935,
+      "year_to": null,
+      "citation": null,
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Decisions: two judges and a referee were to decide each wrestling match at Benjamin Field that had no fall before the time limit.\n• Officials: the commission, not the promoter, would hire and fire referees and judges.\n• March 11, 1935: the commission drafted further regulations and suspended Alex Hedlun and Rex Smith indefinitely for a poor showing.\n• Chairman: Col. Homer W. Hesterly, commandant of the 116th Field Artillery, which owned the arena.",
+      "source_text": "https://legacyofwrestling.com/Tampa35.html (secondary; citing the Tampa Tribune of February 19, 1935)",
+      "status": "unverified",
+      "status_note": "One secondary source. This was the commission of a National Guard venue; no ordinance or statute creating it was found.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1937: Riviera charter power over wrestling",
+      "short_name": "Riviera charter power over wrestling",
+      "year_label": "1937",
+      "year_from": 1937,
+      "year_to": null,
+      "citation": "Laws of Fla. 1937, ch. 18838 (No. 1132), House Bill 1464, para. 32 (special act)",
+      "title_text": null,
+      "effective_text": "Approved June 11, 1937; adoption was subject to a town election",
+      "provisions": "• Power: the Town of Riviera, Palm Beach County, could \"regulate, prohibit or suppress\" any \"prize fight, boxing or wrestling exhibitions\".",
+      "source_text": "https://web.archive.org/web/2020id_/http://edocs.dlis.state.fl.us/fldocs/leg/actsflorida/1937/LOF1937V2Pt3%20SpecialActs%20(Pt3).pdf (primary; ch. 18838, para. 32, p. 1461)",
+      "status": "verified",
+      "status_note": "This is a charter power. The result of the election and any ordinance made under it were not found.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1937: Miami Boxing and Wrestling Commission",
+      "short_name": "Miami Boxing and Wrestling Commission",
+      "year_label": "1937 to 1950",
+      "year_from": 1937,
+      "year_to": 1950,
+      "citation": null,
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Licence: wrestling promoter Phil Weinberg was arrested on June 24, 1937 for promoting without a licence, on a warrant obtained by Robert Wetmore, the city's boxing and wrestling director. Weinberg obtained a promoter's licence on June 29.\n• Wetmore is named as chairman of the Miami Boxing and Wrestling Commission in 1937.\n• 1945: Frank Markle, Norman Ganger and Warren Weimer made up the body, then called the city boxing commission, which was to join the National Boxing Association.\n• 1950: a member's resignation from the Miami boxing commission is reported.",
+      "source_text": "https://legacyofwrestling.com/Miami37.html (secondary); https://legacyofwrestling.com/Miami45.html (secondary); https://legacyofwrestling.com/Miami50.html (secondary)",
+      "status": "unverified",
+      "status_note": "One secondary site, partly quoting the Miami Herald. The ordinance was not found.",
+      "disagreement": "The same site says a wrestler was suspended in May 1945 by a State Athletic Commission. No state commission existed in Florida law until 1984, so the body meant was probably a city one.",
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1938: Orlando Boxing and Wrestling Commission ordinance",
+      "short_name": "Orlando Boxing and Wrestling Commission ordinance",
+      "year_label": "by 1938",
+      "year_from": 1938,
+      "year_to": null,
+      "citation": "Orlando ordinance, secs. 4 and 8, quoted in State ex rel. Stewart v. Boyer, 133 Fla. 565, 183 So. 338 (1938)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Commission: three members elected by the City Council for two-year terms.\n• Applications: the commission checked that an applicant was in good faith, of good moral character and had the money to stage the boxing or wrestling exhibition.\n• Cost: the court read the ordinance as putting all expenses of a show on the promoter.",
+      "source_text": "https://static.case.law/fla/133/cases/0565-01.json (primary); https://hallapproved.com/fl/cases/supreme/1938/3397169/ (primary)",
+      "status": "verified_in_part",
+      "status_note": "Sections 4 and 8 were read as quoted by the court. The ordinance's own date and other sections were not found. The rehearing petition said several earlier ordinances existed and that a sole commissioner had once served. The year given is that of the opinion.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "case",
+      "heading": "1938: State ex rel. Stewart v. Boyer",
+      "short_name": "State ex rel. Stewart v. Boyer",
+      "year_label": "1938",
+      "year_from": 1938,
+      "year_to": null,
+      "citation": "133 Fla. 565, 183 So. 338 (Fla. 1938)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://hallapproved.com/fl/cases/supreme/1938/3397169/ (primary; full opinion); https://static.case.law/fla/133/cases/0565-01.json (primary)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "J. C. Stewart, who said he had served as Orlando's sole boxing and wrestling commissioner, sued to make the commission's chairman repay money he had advanced. The Florida Supreme Court affirmed for the chairman. The ordinance in the record called for three members, and nothing showed that Stewart could bind the commission to a debt. Rehearing was denied."
+    },
+    {
+      "kind": "opinion",
+      "heading": "1941: Florida Defense Force not exempt",
+      "short_name": "Florida Defense Force not exempt",
+      "year_label": "1941",
+      "year_from": 1941,
+      "year_to": null,
+      "citation": "Op. Att'y Gen. Fla. 041-635, November 5, 1941, Biennial Report 1941-1942, p. 685",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://archive.org/details/ReportoftheAttorneyGeneraloftheStateofFlorida1941-1942 (primary; p. 685)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "The Florida Defense Force was separate from the National Guard, so it was not authorized to hold pugilistic exhibitions. Wrestling is not mentioned."
+    },
+    {
+      "kind": "law",
+      "heading": "1951: City power over wrestling exhibitions",
+      "short_name": "City power over wrestling exhibitions",
+      "year_label": "1951",
+      "year_from": 1951,
+      "year_to": null,
+      "citation": "Laws of Fla. 1951, ch. 26729 (No. 250), Senate Bill 116",
+      "title_text": "An Act to Amend Section 548.03, Florida Statutes, 1941, Relating to and Defining the Meaning of Pugilistic Exhibits.",
+      "effective_text": "Became a law without the Governor's approval; filed May 28, 1951",
+      "provisions": "• Cities: nothing in the section stopped a municipality from using its police powers \"to regulate boxing and wrestling exhibitions\" held under the auspices of the exempt organizations.\n• Title fights: the bar on national and international title fights was dropped.\n• This is the first wording in the chapter found to name wrestling.",
+      "source_text": "https://web.archive.org/web/2020id_/http://edocs.dlis.state.fl.us/fldocs/leg/actsflorida/1951/LOF1951V1GenCh26480-26741.pdf (primary; ch. 26729, pp. 468-469); https://static.case.law/f2d/367/cases/0293-01.json (primary)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Repealed with the rest of old ch. 548 by ch. 84-246, effective October 1, 1984.",
+      "body": null
+    },
+    {
+      "kind": "opinion",
+      "heading": "1955: Professional wrestling is a pugilistic exhibition",
+      "short_name": "Professional wrestling is a pugilistic exhibition",
+      "year_label": "1955",
+      "year_from": 1955,
+      "year_to": null,
+      "citation": "Op. Att'y Gen. Fla. 055-172, July 26, 1955, Biennial Report 1955-1956, pp. 229-230",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://archive.org/details/ReportoftheAttorneyGeneraloftheStateofFlorida1955-1956 (primary; pp. 229-230)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": "The 1928 opinion said no law governed wrestling matches. The exemption itself speaks of boxing exhibitions, and only the 1951 and 1957 wording names wrestling.",
+      "repeal_text": null,
+      "body": "The Broward County Solicitor asked whether professional wrestling came within chapter 548. The Attorney General answered yes. He cited the 1951 wording on wrestling exhibitions, a dictionary definition, and Ward v. Drennon, a Georgia case, for placing professional wrestling in the same category as prize-fighting. He wrote that in wrestling \"there is an encounter by blows\" that comes within s. 548.03. On this reading professional wrestling was a crime unless held under an exempt organization."
+    },
+    {
+      "kind": "law",
+      "heading": "1957: Physician at wrestling matches",
+      "short_name": "Physician at wrestling matches",
+      "year_label": "1957",
+      "year_from": 1957,
+      "year_to": null,
+      "citation": "Laws of Fla. 1957, ch. 57-154, House Bill 403; F.S. s. 548.04",
+      "title_text": "An Act relating to pugilistic and wrestling exhibitions; amending Chapter 548, Florida Statutes, by adding Section 548.04; providing for a physical examination prior to each match.",
+      "effective_text": "Approved May 21, 1957; the act states no effective date",
+      "provisions": "• Attendance: a licensed physician had to attend any boxing, sparring or wrestling match or exhibition permitted under s. 548.03 and advise the referee or judges.\n• Examination: no boxer or wrestler could enter the ring unless a physician had certified fitness in writing not more than three hours before.\n• Experience: the physician needed at least three years in practice.\n• Fee: paid by the licensee conducting the match.",
+      "source_text": "https://web.archive.org/web/2020id_/http://edocs.dlis.state.fl.us/fldocs/leg/actsflorida/1957/LOF1957V1Pt1Ch01-318.pdf (primary; ch. 57-154, pp. 264-265); https://archive.org/details/FloridaStatutes1979Volume2 (primary, s. 548.04)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Repealed by ch. 84-246, s. 3, effective October 1, 1984.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1957: Junior Chamber of Commerce exemption",
+      "short_name": "Junior Chamber of Commerce exemption",
+      "year_label": "1957",
+      "year_from": 1957,
+      "year_to": null,
+      "citation": "Laws of Fla. 1957, ch. 57-782, House Bill 831",
+      "title_text": null,
+      "effective_text": "On becoming a law; approved June 20, 1957",
+      "provisions": "• Added the Junior Chamber of Commerce to the bodies that could hold boxing exhibitions.\n• Kept the 1951 wording on city power over boxing and wrestling exhibitions.",
+      "source_text": "https://web.archive.org/web/2020id_/http://edocs.dlis.state.fl.us/fldocs/leg/actsflorida/1957/LOF1957V1Pt1Ch318-425and741-839.pdf (primary; ch. 57-782, pp. 1107-1108)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1957: Wrestlers outside workmen's compensation",
+      "short_name": "Wrestlers outside workmen's compensation",
+      "year_label": "1957",
+      "year_from": 1957,
+      "year_to": null,
+      "citation": "Laws of Fla. 1957, ch. 57-155, House Bill 413; F.S. s. 440.02(1)(c)4",
+      "title_text": null,
+      "effective_text": "July 1, 1957",
+      "provisions": "• \"Employment\" under the workmen's compensation law did not include professional athletes, \"such as professional boxers and wrestlers\", nor the referees, trainers and attendants of professional contests.\n• The exclusion of professional boxers and wrestlers was still in the 1979 code.",
+      "source_text": "https://web.archive.org/web/2020id_/http://edocs.dlis.state.fl.us/fldocs/leg/actsflorida/1957/LOF1957V1Pt1Ch01-318.pdf (primary; ch. 57-155, pp. 265-266); https://archive.org/details/FloridaStatutes1979Volume2 (primary, s. 440.02)",
+      "status": "verified",
+      "status_note": "The act re-enacted a whole subsection. Whether the exclusion was new in 1957 or older was not established.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "opinion",
+      "heading": "1958: Armory rentals for boxing and wrestling",
+      "short_name": "Armory rentals for boxing and wrestling",
+      "year_label": "1958",
+      "year_from": 1958,
+      "year_to": null,
+      "citation": "Op. Att'y Gen. Fla. 058-310, November 24, 1958, Biennial Report 1957-1958, pp. 876-877",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://archive.org/details/ReportoftheAttorneyGeneraloftheStateofFlorida1957-1958 (primary; pp. 876-877)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "The State Comptroller asked whether the armory board owed the $100 entertainment licence tax of s. 205.37 when it regularly rented an armory for boxing and wrestling matches. The answer was no, because the board was a state agency. The opinion left open whether the people renting the armory owed the tax."
+    },
+    {
+      "kind": "case",
+      "heading": "1966: Inter-Continental Promotions v. MacDonald",
+      "short_name": "Inter-Continental Promotions v. MacDonald",
+      "year_label": "1966",
+      "year_from": 1966,
+      "year_to": null,
+      "citation": "367 F.2d 293 (5th Cir. 1966)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://static.case.law/f2d/367/cases/0293-01.json (primary)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "A contract dispute over the 1964 Liston-Clay fight in Miami Beach. The court held that a prize fight under the auspices of an exempt organization was within the boxing exhibition exception of s. 548.03. It traced the section from 1895 through 1957 and read the 1951 wording as reassuring cities that they kept their police power over boxing and wrestling exhibitions. The defence pleaded that the City of Miami Beach had licensed or permitted the fight. Wrestling was not at issue."
+    },
+    {
+      "kind": "law",
+      "heading": "1970: Knights of Columbus exemption",
+      "short_name": "Knights of Columbus exemption",
+      "year_label": "1970",
+      "year_from": 1970,
+      "year_to": null,
+      "citation": "Laws of Fla. 1970, ch. 70-293, House Bill 1334",
+      "title_text": null,
+      "effective_text": "October 1, 1970; became a law without the Governor's approval",
+      "provisions": "• Added the Knights of Columbus to the bodies that could hold boxing exhibitions.\n• Kept the wording on city power over boxing and wrestling exhibitions.",
+      "source_text": "https://web.archive.org/web/2020id_/http://edocs.dlis.state.fl.us/fldocs/leg/actsflorida/1970/LOF1970V1Pt1Ch0001-0323.pdf (primary; ch. 70-293, pp. 900-901)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1971: Prizefighting made a third degree felony",
+      "short_name": "Prizefighting made a third degree felony",
+      "year_label": "1971",
+      "year_from": 1971,
+      "year_to": null,
+      "citation": "Laws of Fla. 1971, ch. 71-12, s. 1, and ch. 71-136, s. 536",
+      "title_text": null,
+      "effective_text": "Ch. 71-12 on becoming a law, approved May 3, 1971; ch. 71-136 on January 1, 1972",
+      "provisions": "• Ch. 71-12 took fights between a man and an animal out of s. 548.01.\n• Ch. 71-136 replaced the $2,500 to $5,000 fine or five years with a third degree felony.\n• Wrestling: not named.",
+      "source_text": "https://web.archive.org/web/2020id_/http://edocs.dlis.state.fl.us/fldocs/leg/actsflorida/1971/LOF1971V1Ch001-377.pdf (primary; ch. 71-12, pp. 73-74, and ch. 71-136, s. 536); https://archive.org/details/FloridaStatutes1979Volume2 (primary, s. 548.01)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "case",
+      "heading": "1973: Murdock v. City of Jacksonville",
+      "short_name": "Murdock v. City of Jacksonville",
+      "year_label": "1973",
+      "year_from": 1973,
+      "year_to": null,
+      "citation": "361 F. Supp. 1083 (M.D. Fla. 1973)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://static.case.law/f-supp/361/cases/1083-01.json (primary)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "Promoter James F. Murdock challenged the city's exclusive lease of the Jacksonville coliseum to L & G Promotions for wrestling every Thursday. The lease and a council resolution barred other wrestling promoters from the building during its term. The court held that the exclusive lease did not violate the Sherman Act. In the companion civil rights case it held that promoting wrestling was entertainment and not speech protected by the First Amendment. It ruled for the defendants. L & G or its predecessor had run wrestling there on nearly every Thursday since 1961. The facts recited include no commission or wrestling licence."
+    },
+    {
+      "kind": "law",
+      "heading": "1984: Joe Lang Kershaw Act",
+      "short_name": "Joe Lang Kershaw Act",
+      "year_label": "1984",
+      "year_from": 1984,
+      "year_to": null,
+      "citation": "Laws of Fla. 1984, ch. 84-246, House Bill 171; F.S. s. 14.27 and ch. 548",
+      "title_text": null,
+      "effective_text": "October 1, 1984; approved June 19, 1984",
+      "provisions": "• Commission: created the State Athletic Commission under the Department of Business Regulation, three members named by the Governor.\n• Wrestling: the word does not appear in the act. \"Contest\" and \"exhibition\" are each defined as \"a boxing engagement\", so the licences, tax and rules reached boxing only.\n• Repeal: ended ss. 548.01 to 548.04, including the physician rule for wrestling and the wording on city power over wrestling exhibitions.\n• Boxing licences: up to $500 for a promoter or matchmaker, up to $100 for others.\n• Boxing permits: up to $50, $100 or $250 by seating capacity.\n• Boxing tax: 5 percent of total gross receipts, including broadcast rights, and 5 percent of closed circuit ticket receipts.\n• Sham contests: barred for boxing matches represented to be contests.\n• Age: boxers had to be 18, with an exception for amateurs of 16 or 17.\n• Bond: at least $3,000 from a foreign copromoter.\n• Cities: no permit could issue where a local ordinance prohibited such matches.",
+      "source_text": "https://web.archive.org/web/2020id_/http://edocs.dlis.state.fl.us/fldocs/leg/actsflorida/1984/1984V1Pt2.pdf (primary; ch. 84-246, pp. 1085-1096); https://www.flsenate.gov/Laws/Statutes/1998/Chapter548/All (primary, history notes)",
+      "status": "verified",
+      "status_note": "No statement by the Legislature or the commission on why wrestling was left out was found.",
+      "disagreement": null,
+      "repeal_text": "The act set its own repeal for October 1, 1994, subject to review. The 1998 code history shows ch. 91-429 acting on the chapter, which was still in force in 1998.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1985: Athletic Commission enlarged",
+      "short_name": "Athletic Commission enlarged",
+      "year_label": "1985",
+      "year_from": 1985,
+      "year_to": null,
+      "citation": "Laws of Fla. 1985, ch. 85-21, Senate Bill 141",
+      "title_text": null,
+      "effective_text": "October 1, 1985; approved May 24, 1985",
+      "provisions": "• Commission raised from three members to five, with a quorum of three.\n• Three judges to decide each boxing contest.\n• Limited the tax on the sale or lease of broadcast rights.\n• Wrestling: not named.",
+      "source_text": "https://web.archive.org/web/2020id_/http://edocs.dlis.state.fl.us/fldocs/leg/actsflorida/1985/1985V1Pt1.pdf (primary; ch. 85-21, pp. 84-85)",
+      "status": "verified",
+      "status_note": "The scan of the tax subsection is partly illegible, so the limit is described from the act's title.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1988: Kickboxing added and toughman contests banned",
+      "short_name": "Kickboxing added and toughman contests banned",
+      "year_label": "1988",
+      "year_from": 1988,
+      "year_to": null,
+      "citation": "Laws of Fla. 1988, ch. 88-365, House Bill 1064",
+      "title_text": null,
+      "effective_text": "July 1, 1988, or on becoming a law, whichever was later; approved July 6, 1988",
+      "provisions": "• Scope: contests and exhibitions now meant \"a boxing, kickboxing, or martial arts engagement\". Professional wrestling was not added.\n• Toughman ban: no toughman or badman match, meaning a contest or exhibition where participants compete by using a combination of fighting skills, which may include \"boxing, wrestling, kicking, or martial arts skills\".\n• Penalty: a misdemeanor of the second degree for taking part in or promoting such a match.",
+      "source_text": "https://web.archive.org/web/2020id_/http://edocs.dlis.state.fl.us/fldocs/leg/actsflorida/1988/1988V1Pt2.pdf (primary; ch. 88-365, pp. 1895-1901); https://www.flsenate.gov/Laws/Statutes/1998/Chapter548/All (primary, ss. 548.002 and 548.008)",
+      "status": "verified",
+      "status_note": "The penalty was read in the 1998 code because the scan is illegible there. Whether anyone tried to apply the toughman ban to professional wrestling was not found.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    }
+  ],
+  "regulators": [
+    {
+      "body": "County sheriffs, under the pugilistic exhibition ban",
+      "years_text": "1895 to 1984",
+      "from_year": 1895,
+      "to_year": 1984,
+      "parent_agency": null,
+      "reach": "Statewide. Duty to arrest without a warrant at pugilistic exhibitions. No licensing power. The 1955 Attorney General opinion put professional wrestling within the ban.",
+      "source_text": "https://archive.org/details/FloridaStatutes1969Volume2 (s. 548.02)"
+    },
+    {
+      "body": "Tampa Boxing Commission",
+      "years_text": "By 1927 to 1948 (dates seen)",
+      "from_year": 1927,
+      "to_year": 1948,
+      "parent_agency": null,
+      "reach": "Tampa boxing. The Ring of April 1927 says it brought in matchmaker Jim Downing and put him in charge of the local arena. In June 1943 its chairman held up two boxers' purses. These reports do not mention wrestling, and whether it was the same body as the Tampa Boxing-Wrestling Commission is not known.",
+      "source_text": "https://archive.org/download/the-ring-magazine/1920s/1927/The%20Ring%20Magazine%20%281927-04%29_djvu.txt (secondary)\nhttps://archive.org/download/per_gl9scsg3k-gc_pittsburgh-post-gazette_1943-06-03/google-gL9scSG3K_gC-1943-06-03_djvu.txt (secondary)\nhttps://archive.org/download/the-ring-magazine/The%20Ring%20Record%20Book%20and%20Boxing%20Encyclopedia/1948_The_Ring_ENC_djvu.txt (secondary; 1948 membership list of the National Boxing Association)"
+    },
+    {
+      "body": "Tampa Boxing-Wrestling Commission (Benjamin Field)",
+      "years_text": "1934 to 1935 (dates seen)",
+      "from_year": 1934,
+      "to_year": 1935,
+      "parent_agency": null,
+      "reach": "Tampa. The 1934 name and the 1935 Benjamin Field commission may be the same body; no source read says so.",
+      "source_text": "https://legacyofwrestling.com/TampaTerritory.html (secondary); https://legacyofwrestling.com/Tampa35.html (secondary)"
+    },
+    {
+      "body": "Miami Boxing and Wrestling Commission",
+      "years_text": "1937 to 1950 (dates seen); a Miami boxing commission met by 1930",
+      "from_year": 1937,
+      "to_year": 1950,
+      "parent_agency": "City of Miami",
+      "reach": "City of Miami. A March 1930 column describes the Miami boxing commission meeting at city hall under chairman Louis MacReynolds. Reports of 1945 and 1950 also call it the boxing commission.",
+      "source_text": "https://legacyofwrestling.com/Miami37.html (secondary); https://legacyofwrestling.com/Miami50.html (secondary)\nhttps://legacyofwrestling.com/Miami45.html (secondary)\nhttps://archive.org/download/per_douglas-daily-dispatch_1930-03/per_douglas-daily-dispatch_1930-03-07_djvu.txt (secondary)"
+    },
+    {
+      "body": "Orlando Boxing and Wrestling Commission",
+      "years_text": "By 1938",
+      "from_year": null,
+      "to_year": null,
+      "parent_agency": "City of Orlando",
+      "reach": "City of Orlando. Three members elected by the City Council.",
+      "source_text": "https://hallapproved.com/fl/cases/supreme/1938/3397169/ (primary)"
+    },
+    {
+      "body": "Miami Beach Boxing Commission, later Miami Beach Athletic Commission",
+      "years_text": "Before 1956 to 1961 (dates seen)",
+      "from_year": null,
+      "to_year": null,
+      "parent_agency": "City of Miami Beach",
+      "reach": "City of Miami Beach. Charley Wheeler had sat on it for more than 20 years by August 1956. A new Athletic Commission was named in September 1961 for two years. A 1962 Louisiana opinion shows a boxing manager filing a 1960 contract with the Miami Beach Athletic Commission, so that name was in use before then. Its power over wrestling was not confirmed.",
+      "source_text": "https://legacyofwrestling.com/MiamiTerritory.html (secondary)\nhttps://static.case.law/so2d/136/cases/0771-01.json (primary; Esneault v. Louisiana State Athletic Commission)"
+    },
+    {
+      "body": "State Athletic Commission",
+      "years_text": "1984 on",
+      "from_year": 1984,
+      "to_year": null,
+      "parent_agency": "Department of Business Regulation, later the Department of Business and Professional Regulation",
+      "reach": "Statewide over professional boxing, and kickboxing and martial arts from 1988. No power over professional wrestling was found in its statute.",
+      "source_text": "https://web.archive.org/web/2020id_/http://edocs.dlis.state.fl.us/fldocs/leg/actsflorida/1984/1984V1Pt2.pdf (primary); https://www.flsenate.gov/Laws/Statutes/1998/Chapter548/All (primary)"
+    }
+  ],
+  "sources": [
+    {
+      "ref": "https://web.archive.org/web/2020id_/http://edocs.dlis.state.fl.us/fldocs/leg/actsflorida/1927/1927V1Pt2GenLawsPt2.pdf",
+      "description": "Laws of Florida, 1927 ch. 12213. Archived copy of the state library scan; the live server did not respond.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://web.archive.org/web/2020id_/http://edocs.dlis.state.fl.us/fldocs/leg/actsflorida/1931/LOF1931V1Pt1%20GeneralLaws%20(Pt1).pdf",
+      "description": "Laws of Florida, 1931 ch. 14831. Archived copy of the state library scan; the live server did not respond.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://web.archive.org/web/2020id_/http://edocs.dlis.state.fl.us/fldocs/leg/actsflorida/1935/LOF1935V1%20GeneralLaws%20(Pt%202).pdf",
+      "description": "Laws of Florida, 1935 ch. 17179. Archived copy of the state library scan; the live server did not respond.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://web.archive.org/web/2020id_/http://edocs.dlis.state.fl.us/fldocs/leg/actsflorida/1951/LOF1951V1GenCh26480-26741.pdf",
+      "description": "Laws of Florida, 1951 ch. 26729. Archived copy of the state library scan; the live server did not respond.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://web.archive.org/web/2020id_/http://edocs.dlis.state.fl.us/fldocs/leg/actsflorida/1957/LOF1957V1Pt1Ch01-318.pdf",
+      "description": "Laws of Florida, 1957 chs. 57-154 and 57-155. Archived copy of the state library scan; the live server did not respond.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://web.archive.org/web/2020id_/http://edocs.dlis.state.fl.us/fldocs/leg/actsflorida/1957/LOF1957V1Pt1Ch318-425and741-839.pdf",
+      "description": "Laws of Florida, 1957 ch. 57-782. Archived copy of the state library scan; the live server did not respond.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://web.archive.org/web/2020id_/http://edocs.dlis.state.fl.us/fldocs/leg/actsflorida/1970/LOF1970V1Pt1Ch0001-0323.pdf",
+      "description": "Laws of Florida, 1970 ch. 70-293. Archived copy of the state library scan; the live server did not respond.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://web.archive.org/web/2020id_/http://edocs.dlis.state.fl.us/fldocs/leg/actsflorida/1971/LOF1971V1Ch001-377.pdf",
+      "description": "Laws of Florida, 1971 chs. 71-12 and 71-136. Archived copy of the state library scan; the live server did not respond.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://web.archive.org/web/2020id_/http://edocs.dlis.state.fl.us/fldocs/leg/actsflorida/1984/1984V1Pt2.pdf",
+      "description": "Laws of Florida, 1984 ch. 84-246, read in full. Archived copy of the state library scan; the live server did not respond.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://web.archive.org/web/2020id_/http://edocs.dlis.state.fl.us/fldocs/leg/actsflorida/1985/1985V1Pt1.pdf",
+      "description": "Laws of Florida, 1985 ch. 85-21. Archived copy of the state library scan; the live server did not respond.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://web.archive.org/web/2020id_/http://edocs.dlis.state.fl.us/fldocs/leg/actsflorida/1988/1988V1Pt2.pdf",
+      "description": "Laws of Florida, 1988 ch. 88-365. Archived copy of the state library scan; the live server did not respond.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://web.archive.org/web/2020id_/http://edocs.dlis.state.fl.us/fldocs/leg/actsflorida/1927/1927V2Pt2SpecLawsPt2.pdf",
+      "description": "Laws of Florida, 1927 special acts, chs. 12790 to 13090; Hollywood charter acts read, rest word searched",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://web.archive.org/web/2020id_/http://edocs.dlis.state.fl.us/fldocs/leg/actsflorida/1929/LOF1929V2Pt1%20SpecialActs(Pt1).pdf",
+      "description": "Laws of Florida, 1929 special acts, part 1; ch. 13922, Boca Raton",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://web.archive.org/web/2020id_/http://edocs.dlis.state.fl.us/fldocs/leg/actsflorida/1937/LOF1937V2Pt3%20SpecialActs%20(Pt3).pdf",
+      "description": "Laws of Florida, 1937 special acts, part 3; ch. 18838, Riviera",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://web.archive.org/web/20210216042526/http://edocs.dlis.state.fl.us/fldocs/leg/actsflorida/index.htm",
+      "description": "State library list of Laws of Florida scans. Special-act volumes for 1923 to 1939 listed here were word searched for wrestling and boxing.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://www.flsenate.gov/PublishedContent/Laws/Statutes/Links/IndexSpecialLocalLaws1845-1970.pdf",
+      "description": "Index to Special and Local Laws, 1845-1970. Word search for wrestling and boxing found no entry; prizefighting only under Hollywood.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://www.flsenate.gov/PublishedContent/Laws/Statutes/Links/Index_to_Special_and_Local_Laws__1971-2026_.pdf",
+      "description": "Index to Special and Local Laws, 1971-2026. Word search found no wrestling, boxing or athletic commission entry.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Session laws"
+    },
+    {
+      "ref": "https://archive.org/details/FloridaStatutes1969Volume2",
+      "description": "Florida Statutes 1969, ch. 548 with history notes",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://archive.org/details/FloridaStatutes1963Volume2",
+      "description": "Florida Statutes 1963, chs. 440 and 548",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://archive.org/details/FloridaStatutes1979Volume2",
+      "description": "Florida Statutes 1979, ch. 548 and s. 440.02",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://www.flsenate.gov/Laws/Statutes/1998/Chapter548/All",
+      "description": "Florida Statutes 1998, ch. 548 with history notes",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes"
+    },
+    {
+      "ref": "https://archive.org/details/dp-0003793",
+      "description": "Code of the City of Orlando, 1927",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "City codes"
+    },
+    {
+      "ref": "https://archive.org/details/codeofordinances00pens",
+      "description": "Code of Ordinances of the City of Pensacola, 1920",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "City codes"
+    },
+    {
+      "ref": "https://archive.org/details/ReportoftheAttorneyGeneraloftheStateofFlorida1927-1928",
+      "description": "Attorney General report, 1927-1928",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Attorney General"
+    },
+    {
+      "ref": "https://archive.org/details/ReportoftheAttorneyGeneraloftheStateofFlorida1931-1932",
+      "description": "Attorney General report, 1931-1932",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Attorney General"
+    },
+    {
+      "ref": "https://archive.org/details/ReportoftheAttorneyGeneraloftheStateofFlorida1933-1934",
+      "description": "Attorney General report, 1933-1934",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Attorney General"
+    },
+    {
+      "ref": "https://archive.org/details/ReportoftheAttorneyGeneraloftheStateofFlorida1941-1942",
+      "description": "Attorney General report, 1941-1942",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Attorney General"
+    },
+    {
+      "ref": "https://archive.org/details/ReportoftheAttorneyGeneraloftheStateofFlorida1955-1956",
+      "description": "Attorney General report, 1955-1956",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Attorney General"
+    },
+    {
+      "ref": "https://archive.org/details/ReportoftheAttorneyGeneraloftheStateofFlorida1957-1958",
+      "description": "Attorney General report, 1957-1958",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Attorney General"
+    },
+    {
+      "ref": "https://archive.org/details/Index-1895-1960",
+      "description": "Consolidated index to Attorney General opinions, 1895-1960; one entry for professional wrestling, the 1955 opinion",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Attorney General"
+    },
+    {
+      "ref": "https://archive.org/details/Index-1961-1975",
+      "description": "Index to Attorney General opinions, 1961-1975; word search found no wrestling or boxing entry",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Attorney General"
+    },
+    {
+      "ref": "https://archive.org/details/Index-1975-1981",
+      "description": "Index to Attorney General opinions, 1975-1981; word search found no wrestling or boxing entry",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Attorney General"
+    },
+    {
+      "ref": "https://www.myfloridalegal.com/node/14047",
+      "description": "Attorney General's web copy of the 1955 opinion. The site refused access; the printed report was read instead.",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Attorney General"
+    },
+    {
+      "ref": "https://hallapproved.com/fl/cases/supreme/1938/3397169/",
+      "description": "State ex rel. Stewart v. Boyer",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Cases"
+    },
+    {
+      "ref": "https://static.case.law/fla/133/cases/0565-01.json",
+      "description": "State ex rel. Stewart v. Boyer, second copy",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Cases"
+    },
+    {
+      "ref": "https://static.case.law/f2d/367/cases/0293-01.json",
+      "description": "Inter-Continental Promotions v. MacDonald",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Cases"
+    },
+    {
+      "ref": "https://static.case.law/f-supp/361/cases/1083-01.json",
+      "description": "Murdock v. City of Jacksonville",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Cases"
+    },
+    {
+      "ref": "https://www.flsenate.gov/Session/Bill/1999/2103/Analyses/19992103HGO_HB2103.GO.pdf",
+      "description": "1999 House staff analysis of HB 2103, describing the commission's field as boxing and kickboxing",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Legislative"
+    },
+    {
+      "ref": "https://legacyofwrestling.com/TampaTerritory.html",
+      "description": "Legacy of Wrestling: Tampa territory history; 1934 commission report",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Wrestling history"
+    },
+    {
+      "ref": "https://legacyofwrestling.com/Tampa35.html",
+      "description": "Legacy of Wrestling: Tampa results 1935",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Wrestling history"
+    },
+    {
+      "ref": "https://legacyofwrestling.com/Miami37.html",
+      "description": "Legacy of Wrestling: Miami results 1937",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Wrestling history"
+    },
+    {
+      "ref": "https://legacyofwrestling.com/Miami45.html",
+      "description": "Legacy of Wrestling: Miami results 1945",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Wrestling history"
+    },
+    {
+      "ref": "https://legacyofwrestling.com/Miami50.html",
+      "description": "Legacy of Wrestling: Miami results 1950",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Wrestling history"
+    },
+    {
+      "ref": "https://legacyofwrestling.com/MiamiTerritory.html",
+      "description": "Legacy of Wrestling: Miami territory history; Miami Beach commission",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Wrestling history"
+    },
+    {
+      "ref": "https://archive.org/download/the-ring-magazine/1920s/1927/The%20Ring%20Magazine%20%281927-04%29_djvu.txt",
+      "description": "The Ring, April 1927, column on boxing in Tampa",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Secondary"
+    },
+    {
+      "ref": "https://archive.org/download/the-ring-magazine/The%20Ring%20Record%20Book%20and%20Boxing%20Encyclopedia/1948_The_Ring_ENC_djvu.txt",
+      "description": "Nat Fleischer's Ring Record Book, 1948, membership list of the National Boxing Association",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Secondary"
+    },
+    {
+      "ref": "https://archive.org/download/per_gl9scsg3k-gc_pittsburgh-post-gazette_1943-06-03/google-gL9scSG3K_gC-1943-06-03_djvu.txt",
+      "description": "Pittsburgh Post-Gazette, June 3, 1943, United Press report from Tampa",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Secondary"
+    },
+    {
+      "ref": "https://archive.org/download/per_douglas-daily-dispatch_1930-03/per_douglas-daily-dispatch_1930-03-07_djvu.txt",
+      "description": "Douglas Daily Dispatch, March 7, 1930, column on the Miami boxing commission",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Secondary"
+    },
+    {
+      "ref": "https://static.case.law/so2d/136/cases/0771-01.json",
+      "description": "Esneault v. Louisiana State Athletic Commission, 136 So. 2d 771 (La. App. 1962)",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Cases"
+    }
+  ],
+  "notes": [
+    {
+      "section": "overview",
+      "heading": null,
+      "body": "Florida banned pugilistic exhibitions in 1895 and had no state athletic commission until October 1, 1984. The Attorney General said in 1928 that no law governed wrestling and towns could license it, then said in 1955 that professional wrestling fell within the ban. State law named wrestling in 1951, when cities were confirmed in their power to regulate exhibitions, and in 1957, when a physician was required. The 1984 act that created the State Athletic Commission repealed those sections and covered boxing only. The research could not reach the 1895 session law, most city ordinances or local newspapers."
+    },
+    {
+      "section": "regulators",
+      "heading": "No state commission before 1984",
+      "body": "No state body licensed or supervised wrestling before 1984. The code editions of 1963, 1969 and 1979 contain only the pugilistic exhibition ban, its exemptions and the physician rule in chapter 548, and the State Athletic Commission was first created by chapter 84-246."
+    },
+    {
+      "section": "regulators",
+      "heading": "The commission's field",
+      "body": "A 1999 House staff analysis of HB 2103 describes what the commission governed as boxing and kickboxing. It does not mention professional wrestling."
+    },
+    {
+      "section": "city",
+      "heading": null,
+      "body": "City commissions are recorded for Tampa, Miami, Orlando and Miami Beach. Searches for Tampa, Miami, Miami Beach, Jacksonville, St. Petersburg, West Palm Beach and Pensacola found no ordinance text beyond the Orlando and Pensacola codes, the three charter acts and the Orlando ordinance quoted by the Supreme Court."
+    },
+    {
+      "section": "city",
+      "heading": "Special acts",
+      "body": "Special acts gave Hollywood (1927), Boca Raton (1929) and Riviera (1937) charter power over boxing and wrestling exhibitions. No special act creating a boxing or wrestling commission in Tampa, Miami or Jacksonville was found. The state's index of special laws has no entry for one, and a word search of the scanned special-act volumes for 1923, 1927 and the odd years 1929 to 1939 found none."
+    },
+    {
+      "section": "open_question",
+      "heading": "Special acts not covered",
+      "body": "The word search of special acts used machine-read text and can miss words. One 1927 volume (vol. 3, part 2) had no readable text, no 1925 special-act volume was in the archive's list, and the volumes after 1939 were not searched."
+    },
+    {
+      "section": "bills",
+      "heading": null,
+      "body": "No failed or vetoed bill on wrestling was found. Legislative journals were not searched."
+    },
+    {
+      "section": "open_question",
+      "heading": "Enforcement after 1955",
+      "body": "How the 1955 opinion was enforced is not known. Weekly professional wrestling ran at the Jacksonville coliseum from 1961, so the ban was not stopping it there. Whether promoters worked under the auspices of exempt organizations was not established."
+    },
+    {
+      "section": "open_question",
+      "heading": "City ordinances",
+      "body": "The text and dates of the Tampa, Miami, Miami Beach and Orlando commission ordinances were not found, nor when each body stopped supervising wrestling. Title and full-text searches of the Internet Archive for Tampa and Miami codes and commission rules of the 1930s found only news mentions of the commissions."
+    },
+    {
+      "section": "open_question",
+      "heading": "1895 act",
+      "body": "The 1895 session law (ch. 4402) was not read. Its content here comes from later codes and Attorney General opinions."
+    },
+    {
+      "section": "open_question",
+      "heading": "Workmen's compensation",
+      "body": "The act that first excluded professional wrestlers from workmen's compensation was not identified. The wording was read in chapter 57-155 of 1957."
+    },
+    {
+      "section": "open_question",
+      "heading": "Wrestling and the 1984 act",
+      "body": "No record was found of why the 1984 act left wrestling out, and the State Athletic Commission's administrative rules were not read."
+    }
+  ]
+}

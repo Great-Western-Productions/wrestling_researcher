@@ -1,0 +1,856 @@
+{
+  "state": "MI",
+  "title": "Michigan: laws on pro wrestling, 1869 to 1995",
+  "first_year": 1869,
+  "last_year": 1995,
+  "researched_on": "2026-12-23",
+  "laws": [
+    {
+      "kind": "law",
+      "heading": "1869: Prize-fight ban",
+      "short_name": "Prize-fight ban",
+      "year_label": "1869",
+      "year_from": 1869,
+      "year_to": null,
+      "citation": "Act 46 of 1869; Compiled Laws of 1871, secs. 7720 to 7723",
+      "title_text": "An Act to prohibit, discourage, and punish prize-fighting within the State of Michigan",
+      "effective_text": null,
+      "provisions": "• Offense: being a party to or engaging in a prize fight, \"or any other fight in the nature of a prize-fight\", or aiding one\n• Penalty: one to five years in the State Prison, a fine of $200 to $2,000, or both\n• Aiders: people who train a party, assist, or knowingly carry anyone to or from a fight\n• Spectators and advertisers: up to one year in the county jail or Detroit House of Correction, or a fine of up to $500\n• Agreements and training in Michigan for a fight held elsewhere: the same lesser penalty",
+      "source_text": "https://archive.org/download/publicandlocala09buregoog/publicandlocala09buregoog_djvu.txt (primary; Compiled Laws of 1871, vol. 2, ch. 249, secs. 7720-7723); https://archive.org/download/1970MichiganCompiledLaws/1970%20MCL%20volume%205_djvu.txt (primary; history notes to secs. 750.442-750.445)",
+      "status": "verified",
+      "status_note": "Read in the official 1871 compilation. The scan's text recognition is poor, and the title and quoted words are given with its evident letter errors corrected.",
+      "disagreement": null,
+      "repeal_text": "Superseded by chapter LXVI of the Michigan Penal Code of 1931.",
+      "body": "The act does not name wrestling. No source read shows it applied to a wrestling match."
+    },
+    {
+      "kind": "city",
+      "heading": "1875: Red Jacket village charter on wrestling rings",
+      "short_name": "Red Jacket village charter on wrestling rings",
+      "year_label": "1875",
+      "year_from": 1875,
+      "year_to": null,
+      "citation": "Act 273 of 1875 (local act), sec. 17",
+      "title_text": "An act to incorporate the village of Red Jacket, in Calumet township, Houghton county",
+      "effective_text": "Approved March 19, 1875.",
+      "provisions": "• Place: the village of Red Jacket, Calumet Township, Houghton County\n• Rule: the common council \"shall consider and declare\" cock-pits, dog-pits, wrestling-rings and places of like character to be nuisances\n• Power: the council could abate and remove nuisances and punish those who caused them",
+      "source_text": "https://archive.org/download/publicandlocala15unkngoog/publicandlocala15unkngoog_djvu.txt (primary; Local Acts of 1875, pp. 78-79)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "The legislature passed this charter as a local act. It bound one village and set no statewide rule. No village ordinance made under it was found."
+    },
+    {
+      "kind": "law",
+      "heading": "1919: First Athletic Board of Control act",
+      "short_name": "First Athletic Board of Control act",
+      "year_label": "1919",
+      "year_from": 1919,
+      "year_to": null,
+      "citation": "Act 328 of 1919; Compiled Laws of 1929, secs. 8839 to 8859",
+      "title_text": "An act to create the Michigan State Athletic Board of Control, for the regulation, control and supervision of boxing, or sparring and wrestling exhibitions within this State; to provide for the licensing, taxation and supervision of such exhibitions, and prescribing penalties for the violation of the provisions hereof",
+      "effective_text": null,
+      "provisions": "• Board: a five-member Athletic Board of Control\n• Reach: \"all boxing and sparring matches, all wrestling contests and exhibitions to be conducted, held or given within the State\"\n• Tax: 10 percent of gross receipts from ticket sales, used to pay the board's expenses\n• Boxing limits: 10 rounds of three minutes, with gloves of at least six ounces",
+      "source_text": "https://www.legislature.mi.gov/documents/2003-2004/billanalysis/House/htm/2003-HLA-4335-6.htm (secondary; official House analysis, December 31, 2004, quoting the act); https://archive.org/download/1970MichiganCompiledLaws/1970%20MCL%20volume%205_djvu.txt (primary; sec. 750.447); https://archive.org/download/1970MichiganCompiledLaws/1970%20MCL%20volume%204_djvu.txt (primary; repeal note, p. 5622); https://archive.org/download/128unkngoog/128unkngoog_djvu.txt (primary; 1921 House Journal, House Bill 347, quoting the title); https://www.legislature.mi.gov/documents/2003-2004/billanalysis/House/pdf/2003-HLA-4335-A.pdf (secondary; House analysis, January 21, 2004, repeating the details)",
+      "status": "verified_in_part",
+      "status_note": "The title was read in a bill of 1921 that quotes it, and the citation and the Penal Code exemption in official compilations. The board, its reach and the tax come from one official analysis that quotes the act. The session law was not read, so licences, fees, bonds and penalties are not known here.",
+      "disagreement": null,
+      "repeal_text": "Repealed and superseded by Act 205 of 1939.",
+      "body": "Wrestling is in the title of the 1919 act itself, so the board covered it from the start."
+    },
+    {
+      "kind": "law",
+      "heading": "1921: Athletic Board of Control amendment",
+      "short_name": "Athletic Board of Control amendment",
+      "year_label": "1921",
+      "year_from": 1921,
+      "year_to": null,
+      "citation": "Act 326 of 1921 (House Bill 218)",
+      "title_text": "A bill to amend sections 3, 9 and 15 of Act No. 328 of the Public Acts of 1919",
+      "effective_text": "Given immediate effect by the Senate vote of April 26, 1921.",
+      "provisions": "• Sections amended: 3, 9 and 15 of Act 328 of 1919",
+      "source_text": "https://archive.org/download/journal21reprgoog/journal21reprgoog_djvu.txt (primary; 1921 House Journal, bill history of House Bill 218); https://archive.org/download/journal129senagoog/journal129senagoog_djvu.txt (primary; 1921 Senate Journal, pp. 905, 1121-1122 and 1282-1283)",
+      "status": "verified_in_part",
+      "status_note": "The journals show the bill's passage, approval and act number. The act was not read, so what it changed for wrestling is not known. The title is the opening part of the bill's title.",
+      "disagreement": "The House Journal gives the governor's approval as May 18, 1921. The Senate Journal gives May 19.",
+      "repeal_text": null,
+      "body": "The two houses disagreed over a number in section 3, line 10. The House had 18, the Senate wanted 25, and a conference committee settled on 22. The journals do not say what the number limited. A House committee also recommended that board money left after expenses go to physical training and athletics in the public schools; whether the final act kept that was not confirmed. Source for the recommendation: https://archive.org/download/128unkngoog/128unkngoog_djvu.txt (1921 House Journal)."
+    },
+    {
+      "kind": "law",
+      "heading": "1921 to 1951: Bribery of athletes",
+      "short_name": "Bribery of athletes",
+      "year_label": "1921 to 1951",
+      "year_from": 1921,
+      "year_to": 1951,
+      "citation": "Act 238 of 1921 (House Bill 498); Penal Code sec. 124, MCL 750.124",
+      "title_text": "A bill to prohibit the corrupt influencing of any person engaged in professional baseball, boxing, wrestling or other competitive athletic pursuits",
+      "effective_text": "Amended by Act 160 of 1945, immediate effect May 16, 1945, and Act 91 of 1951, effective September 28, 1951.",
+      "provisions": "• Offense: corruptly giving or offering anything of value to a person in \"amateur or professional baseball, boxing, wrestling or other competitive athletic pursuits\" to influence a contest\n• Athletes: soliciting or accepting such a gift, or agreeing to lose or try to lose, is the same offense\n• Class: felony",
+      "source_text": "https://archive.org/download/1970MichiganCompiledLaws/1970%20MCL%20volume%205_djvu.txt (primary; sec. 750.124, pp. 8461-8462); https://archive.org/download/journal21reprgoog/journal21reprgoog_djvu.txt (primary; 1921 House Journal, p. 968 and history of House Bill 498)",
+      "status": "verified_in_part",
+      "status_note": "The bill title and act number were read in the 1921 House Journal and the full text as it stood in 1970. The 1921 act and the 1945 and 1951 amendments were not read. The 1921 title covers professional sport only; the 1970 text also covers amateurs.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "Nothing read shows a prosecution over a professional wrestling match."
+    },
+    {
+      "kind": "bill",
+      "heading": "1921: House Bill 347, repeal of the athletic board act",
+      "short_name": "House Bill 347, repeal of the athletic board act",
+      "year_label": "1921",
+      "year_from": 1921,
+      "year_to": null,
+      "citation": "House Bill 347, introduced March 15, 1921",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Proposal: repeal Act 328 of 1919, which created the Michigan State Athletic Board of Control",
+      "source_text": "https://archive.org/download/128unkngoog/128unkngoog_djvu.txt (primary; 1921 House Journal, text of introduction); https://archive.org/download/journal21reprgoog/journal21reprgoog_djvu.txt (primary; bill history)",
+      "status": "verified",
+      "status_note": "The history of the bill in the House Journal ends with its referral to the Committee on Education.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1931: Penal Code prize-fight chapter",
+      "short_name": "Penal Code prize-fight chapter",
+      "year_label": "1931",
+      "year_from": 1931,
+      "year_to": null,
+      "citation": "Act 328 of 1931, ch. LXVI, secs. 442 to 447; MCL 750.442 to 750.447",
+      "title_text": "The Michigan Penal Code",
+      "effective_text": null,
+      "provisions": "• Prize fight: taking part, aiding, training a party or carrying people to or from one is a felony\n• Spectators, notices and agreements to fight: misdemeanor\n• Exemption: the chapter does not apply to \"any boxing, sparring or wrestling matches, contests or exhibitions\" held under Act 328 of 1919 and its amendments",
+      "source_text": "https://archive.org/download/1970MichiganCompiledLaws/1970%20MCL%20volume%205_djvu.txt (primary; pp. 8566-8567); https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-750-442 (primary; repeal note)",
+      "status": "verified",
+      "status_note": "Read as printed in the 1970 official compilation, whose history notes list no amendment to these sections.",
+      "disagreement": null,
+      "repeal_text": "Repealed by Act 98 of 2010, immediate effect June 22, 2010.",
+      "body": "Section 447 names wrestling matches among the licensed events outside the prize-fight chapter. The 1970 compilation notes that Act 205 of 1939 had superseded the 1919 act the section refers to. The Penal Code and the 1919 boxing act share the act number 328 but are separate laws."
+    },
+    {
+      "kind": "law",
+      "heading": "1939: Michigan State Athletic Board of Control act",
+      "short_name": "Michigan State Athletic Board of Control act",
+      "year_label": "1939",
+      "year_from": 1939,
+      "year_to": null,
+      "citation": "Act 205 of 1939, p. 383; MCL 431.101 to 431.126",
+      "title_text": "An act to create the Michigan state athletic board of control, for the regulation, control and supervision of boxing, sparring or wrestling exhibitions within this state; to provide for the licensing, taxation, supervision and control of such exhibitions; to prescribe the penalties for the violation of the provisions hereof and to repeal all acts and parts of acts inconsistent with the provisions of this act.",
+      "effective_text": "Immediate effect June 8, 1939.",
+      "provisions": "• Legal status: boxing, sparring and wrestling for prizes or purses, or with an admission fee, allowed under the board's \"sole jurisdiction\"\n• Sunday: no matches or exhibitions on Sunday\n• Licences: promoters, physicians, referees, judges, matchmakers, timekeepers, announcers, professional wrestlers and boxers, managers, trainers, seconds and booking agents\n• Permit: a written permit for each match or exhibition, on top of the promoter's yearly licence\n• Promoters: United States citizens who had lived in Michigan for 24 months\n• Report: tickets sold and gross proceeds within 24 hours of each contest\n• Physical condition: wrestlers certified fit by a licensed physician before taking part, and a physician present at the promoter's expense\n• Sham matches: any licensee taking part in or abetting a \"sham or fake\" wrestling exhibition or contest faced loss of licence and a fine\n• Amateur shows: $50 licence and no tax for Amateur Athletic Union affiliates and approved non-profits; school and federal amateur events exempt\n• Smoking and gambling: both banned, with loss of the promoter's licence\n• Penalty: misdemeanor, fine of $10 to $100, 90 days in jail, or both\n• Unpaid tax: licence forfeited and $500 owed to the state",
+      "source_text": "https://archive.org/download/1970MichiganCompiledLaws/1970%20MCL%20volume%204_djvu.txt (primary; 1970 Compiled Laws, pp. 5615-5622); https://www.legislature.mi.gov/documents/mcl/archive/2022/August/mcl-Act-205-of-1939.pdf (primary; repeal note)",
+      "status": "verified_in_part",
+      "status_note": "Every section was read as printed in the 1970 official compilation. The sections on the board, promoter fees, receipts tax, physicians and sham matches had been amended by then, so their 1939 wording is not confirmed.",
+      "disagreement": null,
+      "repeal_text": "Repealed by Act 299 of 1980, immediate effect October 21, 1980.",
+      "body": "The act repealed Act 328 of 1919. It treats wrestling events as matches, contests or exhibitions and does not require them to be billed as exhibitions. It has no rule on women wrestlers, mixed bouts or a minimum age."
+    },
+    {
+      "kind": "rule",
+      "heading": "1944 to 1979: Club, ticket and licence rules",
+      "short_name": "Club, ticket and licence rules",
+      "year_label": "1944 to 1979",
+      "year_from": 1944,
+      "year_to": 1979,
+      "citation": "R 431.101, R 431.109, R 431.117 and R 431.118; first in the 1944 Administrative Code; 1954 Administrative Code, pp. 5201 to 5211",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Reach: the general rules for club promotions covered boxing and wrestling clubs alike\n• Licence and permit: required before any wrestling exhibition\n• Bond: also had to guarantee contracts and the pay of ring officials; the attorney general found that part void in 1980\n• Tickets: printing order approved by the board first, with a sworn printer's manifest filed 24 hours ahead\n• Free tickets: limited to 2 percent of seating unless the board allowed more, with tax due on the excess\n• Physicians' pay at wrestling shows: at least $5, rising to $15 with net receipts\n• No-smoking notices: at least four in every building used",
+      "source_text": "https://archive.org/download/MichiganAdministrativeCode1979_201811/Michigan%20Administrative%20Code%201979%20Vol%203_djvu.txt (primary; 1979 Administrative Code, pp. 4437-4450)",
+      "status": "verified_in_part",
+      "status_note": "Read in the 1979 code, whose history notes trace each rule to the 1944 and 1954 codes. The two older codes were not read, so the earlier wording is not confirmed.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1945: Licence fee schedule",
+      "short_name": "Licence fee schedule",
+      "year_label": "1945",
+      "year_from": 1945,
+      "year_to": null,
+      "citation": "Act 19 of 1945, p. 16; MCL 431.114",
+      "title_text": null,
+      "effective_text": "Effective September 6, 1945.",
+      "provisions": "• Promoters by population: $25 a year in places under 2,000, rising to $300 in cities of 75,000 to 300,000\n• Promoters in counties of 300,000 or more, by seats: $100 up to 2,500; $250 up to 5,000; $500 up to 10,000; $750 up to 20,000; $1,000 above that\n• Professional wrestlers: $3\n• Referees, booking agents and matchmakers: $25\n• Managers: $15\n• Judges: $10\n• Trainers and seconds: $2\n• Physicians, timekeepers and announcers: $1",
+      "source_text": "https://archive.org/download/1970MichiganCompiledLaws/1970%20MCL%20volume%204_djvu.txt (primary; sec. 431.114, p. 5618)",
+      "status": "verified_in_part",
+      "status_note": "The amendment is recorded in the history note of the 1970 compilation, and the section was read there as amended. The session law itself was not read, so what this act changed is not separated from the older wording.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1952: Fines for sham matches and rule violations",
+      "short_name": "Fines for sham matches and rule violations",
+      "year_label": "1952",
+      "year_from": 1952,
+      "year_to": null,
+      "citation": "Act 39 of 1952, p. 41; MCL 431.121",
+      "title_text": null,
+      "effective_text": "Effective September 18, 1952.",
+      "provisions": "• Offenses: taking part in or abetting a sham or fake match or wrestling exhibition, or breaking the act or the board's rules\n• Power: the commissioner could suspend or revoke the licence and fine the licensee up to $5,000\n• Collection: the attorney general could sue for a fine unpaid after 20 days",
+      "source_text": "https://archive.org/download/1970MichiganCompiledLaws/1970%20MCL%20volume%204_djvu.txt (primary; sec. 431.121, p. 5621)",
+      "status": "verified_in_part",
+      "status_note": "The amendment is recorded in the history note of the 1970 compilation, and the section was read there as amended. The session law itself was not read, so what this act changed is not separated from the older wording.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1952 to 1957: Receipts tax and promoter bond",
+      "short_name": "Receipts tax and promoter bond",
+      "year_label": "1952 to 1957",
+      "year_from": 1952,
+      "year_to": 1957,
+      "citation": "Act 204 of 1952, p. 315; Act 148 of 1954, p. 350; Act 96 of 1957, p. 117; MCL 431.115",
+      "title_text": null,
+      "effective_text": "Immediate effect April 29, 1952; April 23, 1954; and May 24, 1957.",
+      "provisions": "• Ticket tax: 10 percent of gross receipts from ticket sales\n• Other receipts: 5 percent of gross receipts from any other source\n• Not taxed: food, refreshments, programs, and television rights when the broadcast was blacked out in Michigan\n• Bond: $2,000; $5,000 for places seating more than 5,500 and under 20,000; $25,000 above 20,000 seats\n• Use of the tax: state general fund",
+      "source_text": "https://archive.org/download/1970MichiganCompiledLaws/1970%20MCL%20volume%204_djvu.txt (primary; sec. 431.115, p. 5619)",
+      "status": "verified_in_part",
+      "status_note": "The three amendments are recorded in the history note, and the section was read as it stood after all of them. The session laws were not read, so which act set the television exemption and the bond tiers is not known. The act number for 1957 is blurred in the scan and could be 98.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1953: Free permits for charity shows",
+      "short_name": "Free permits for charity shows",
+      "year_label": "1953",
+      "year_from": 1953,
+      "year_to": null,
+      "citation": "Act 65 of 1953; MCL 431.111",
+      "title_text": null,
+      "effective_text": "Immediate effect May 12, 1953.",
+      "provisions": "• Rule: no wrestling match or exhibition without a board licence and permit\n• Charity: the board could waive the fee for matches sponsored by civic or veterans' groups for charity, where the 10 percent ticket tax was paid",
+      "source_text": "https://archive.org/download/1970MichiganCompiledLaws/1970%20MCL%20volume%204_djvu.txt (primary; sec. 431.111, p. 5617)",
+      "status": "verified_in_part",
+      "status_note": "The amendment is recorded in the history note of the 1970 compilation, and the section was read there as amended. The session law itself was not read, so what this act changed is not separated from the older wording.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "rule",
+      "heading": "by 1954 to 1979: Wrestling rules",
+      "short_name": "Wrestling rules",
+      "year_label": "by 1954 to 1979",
+      "year_from": 1954,
+      "year_to": 1979,
+      "citation": "R 431.141 to R 431.147; 1944 Administrative Code Supplement 38, pp. 18 to 21; 1954 Administrative Code, pp. 5214 to 5218",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Sanction: all wrestling exhibitions sanctioned by the board and run by licensed promoters\n• Length and falls: set by promoter and contestant and approved by the board\n• Officials: the board named the referee and all other officials\n• Licence and examination: wrestlers licensed before their first Michigan appearance and examined within one hour of the bout\n• Fouls: strangle holds, scratching, eye gouging, biting, closed-fist punches, kicking, hair pulling, smothering and throwing an opponent out of the ring\n• Illegal holds: a fall lost if not broken by a count of four\n• Outside the ring: no wrestling there; a count of 10 to return or lose the fall\n• Fall: both shoulders pinned for an audible count of three; no flying or rolling falls\n• Spectators and referees: suspension and a held purse for abusing a spectator; no hands on a referee\n• Referee pay: $25 for receipts under $500, up to $100\n• Tag teams: two against two, 60 minutes or two of three team falls, tags made while holding a three-foot rope\n• Battle royals: special permission needed\n• Carnivals, circuses, fairs, theaters, picnics and smokers: wrestling banned unless the board gave special permission",
+      "source_text": "https://archive.org/download/MichiganAdministrativeCode1979_201811/Michigan%20Administrative%20Code%201979%20Vol%203_djvu.txt (primary; 1979 Administrative Code, pp. 4454-4457)",
+      "status": "verified_in_part",
+      "status_note": "Read in the 1979 code. Its history notes say Supplement 38 to the 1944 code and then the 1954 code carried these rules, and that they superseded a wrestling rule on page 88 of the 1944 code. The older texts and the date of Supplement 38 were not found.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "The rules call the events exhibitions and contests and have no rule on women wrestlers or mixed bouts."
+    },
+    {
+      "kind": "law",
+      "heading": "1957: Board membership",
+      "short_name": "Board membership",
+      "year_label": "1957",
+      "year_from": 1957,
+      "year_to": null,
+      "citation": "Act 100 of 1957, p. 120; MCL 431.101 and 431.102",
+      "title_text": null,
+      "effective_text": "Effective September 27, 1957.",
+      "provisions": "• Board: six members named by the governor with senate consent\n• Commissioner: a state athletic commissioner chaired the board and served as its executive officer; the other five were advisory members\n• Region: one member had to live in the Upper Peninsula\n• Term: four years",
+      "source_text": "https://archive.org/download/1970MichiganCompiledLaws/1970%20MCL%20volume%204_djvu.txt (primary; secs. 431.101-431.103, p. 5615)",
+      "status": "verified_in_part",
+      "status_note": "The amendment is recorded in the history note of the 1970 compilation, and the section was read there as amended. The session law itself was not read, so what this act changed is not separated from the older wording.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1963: Medical rules for wrestlers",
+      "short_name": "Medical rules for wrestlers",
+      "year_label": "1963",
+      "year_from": 1963,
+      "year_to": null,
+      "citation": "Act 138 of 1963, p. 190; MCL 431.120 and 431.120a",
+      "title_text": null,
+      "effective_text": "Immediate effect May 10, 1963.",
+      "provisions": "• Examination: a physician examined all wrestlers within two hours before they entered the ring\n• Report: the promoter filed the physician's report within 24 hours after the contest\n• Stoppage: the referee had to end the match when the physician said a wrestler's health or safety required it\n• Loss of consciousness: a wrestler could not compete again until a commission-appointed physician certified fitness, at the wrestler's own cost",
+      "source_text": "https://archive.org/download/1970MichiganCompiledLaws/1970%20MCL%20volume%204_djvu.txt (primary; secs. 431.120-431.120a, pp. 5620-5621)",
+      "status": "verified_in_part",
+      "status_note": "The history notes show the act amended section 120 and added section 120a. Both were read as amended in the 1970 compilation. How section 120 read before 1963 is not known.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1965: Transfer to Licensing and Regulation",
+      "short_name": "Transfer to Licensing and Regulation",
+      "year_label": "1965",
+      "year_from": 1965,
+      "year_to": null,
+      "citation": "Act 380 of 1965, p. 750, sec. 327(p); MCL 16.427",
+      "title_text": "An act to organize the executive and administrative agencies of state government",
+      "effective_text": "Immediate effect July 23, 1965.",
+      "provisions": "• Transfer: the Michigan State Athletic Board of Control moved to the new Department of Licensing and Regulation by a type I transfer",
+      "source_text": "https://archive.org/download/1970MichiganCompiledLaws/1970%20MCL%20volume%201_djvu.txt (primary; sec. 16.427)",
+      "status": "verified",
+      "status_note": "Read in the 1970 official compilation. The title is the opening part of a longer title.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1979: State License Fee Act, wrestling fees",
+      "short_name": "State License Fee Act, wrestling fees",
+      "year_label": "1979",
+      "year_from": 1979,
+      "year_to": null,
+      "citation": "Act 152 of 1979, sec. 49; MCL 338.2249",
+      "title_text": null,
+      "effective_text": "Act effective January 1, 1980.",
+      "provisions": "• Reach, as printed in 2003 and 2004: professional wrestlers, referees, managers, promoters, matchmakers, seconds, timekeepers, announcers and physicians under article 8 of the Occupational Code\n• Fees listed for payment through September 30, 2003: professional wrestler or second $10 a year; judge, physician, announcer or timekeeper $15; manager or matchmaker $50; professional referee $75; professional promoter $250\n• Application fee through September 30, 2003: $15 for licences other than a boxer's\n• Show permit: $50 for each professional boxing or wrestling show\n• October 2003 to September 2007: wrestler $20 a year, application $30",
+      "source_text": "https://www.legislature.mi.gov/documents/2003-2004/publicact/pdf/2003-PA-0087.pdf (primary; sec. 49) ; https://www.legislature.mi.gov/documents/2003-2004/publicact/pdf/2004-PA-0188.pdf (primary; sec. 49) ; https://www.legislature.mi.gov/documents/mcl/pdf/mcl-338-2201.pdf (primary; effective date of the act) ; https://www.legislature.mi.gov/documents/mcl/pdf/MCL-338-2249.pdf (primary; repeal note)",
+      "status": "verified_in_part",
+      "status_note": "Section 49 was read as amended in 2003 and 2004. The 1979 text was not read, so the fees charged for wrestling before 1995, and whether section 49 was in the act from the start, are not confirmed.",
+      "disagreement": null,
+      "repeal_text": "Section 49 was repealed by Act 403 of 2004, effective May 13, 2005.",
+      "body": "The fee schedule still named professional wrestlers in 2004, although Act 217 of 1995 had taken wrestling out of the licensing sections. No source read shows that a wrestler was charged after 1995."
+    },
+    {
+      "kind": "law",
+      "heading": "1980: Occupational Code, article 8",
+      "short_name": "Occupational Code, article 8",
+      "year_label": "1980",
+      "year_from": 1980,
+      "year_to": null,
+      "citation": "Act 299 of 1980, secs. 801 to 814; MCL 339.801 to 339.814",
+      "title_text": "Occupational Code",
+      "effective_text": "Immediate effect October 21, 1980.",
+      "provisions": "• Legal status: boxing, sparring or wrestling for prizes, purses or an admission fee allowed under the direction of the department\n• Licence: each match or exhibition needed a department licence; the fee could be waived for charity shows of civic or veterans' groups\n• People licensed: promoters, physicians, referees, judges, matchmakers, timekeepers, announcers, professional wrestlers, managers and seconds\n• Physician: present at each contest at the promoter's expense, with wrestlers examined within two hours before entering the ring\n• Loss of consciousness: no return without a physician's certificate\n• Sham matches: a licensee could not take part in or abet a sham or fake wrestling match or exhibition\n• Board: no one with a material financial interest in a wrestling promotion could be appointed",
+      "source_text": "https://www.legislature.mi.gov/documents/1991-1992/billintroduced/House/pdf/1991-HIB-4146.pdf (primary; prints the existing sections with proposed changes); https://www.legislature.mi.gov/documents/1995-1996/billintroduced/Senate/pdf/1995-SIB-0295.pdf (primary; prints the existing sections with proposed changes); https://www.legislature.mi.gov/documents/mcl/pdf/MCL-339-801.pdf (primary; repeal note); https://www.legislature.mi.gov/documents/mcl/archive/2022/August/mcl-Act-205-of-1939.pdf (primary; repeal of the 1939 act)",
+      "status": "verified_in_part",
+      "status_note": "The sections were read as existing law printed in bills of 1991 and 1995. Those bills cite no amendment to sections 801, 803, 804 and 813, but sections 805, 806, 810, 811 and 812 had been amended in 1988. The 1980 act itself and its tax sections were not read. Licence fees were set in the State License Fee Act, listed under 1979.",
+      "disagreement": null,
+      "repeal_text": "Wrestling removed by Act 217 of 1995. Article 8 repealed by Act 403 of 2004.",
+      "body": "The act replaced Act 205 of 1939. The Sunday ban in the 1939 act does not appear in section 804 as printed in 1991. An analysis of 1991 House Bill 4146 says section 809 dealt with failure to report matches or exhibitions and with tax defaults, so some tax on events remained."
+    },
+    {
+      "kind": "opinion",
+      "heading": "1980: Opinion 5771 on promoter bonds",
+      "short_name": "Opinion 5771 on promoter bonds",
+      "year_label": "1980",
+      "year_from": 1980,
+      "year_to": null,
+      "citation": "OAG No. 5771 (September 4, 1980)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://web.archive.org/web/2015id_/http://www.ag.state.mi.us/opinion/datafiles/1980s/op05771.htm (primary; archived copy of the attorney general's page)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "Attorney General Frank J. Kelley ruled that the Athletic Board of Control could not require a promoter's bond to guarantee pay owed to contestants and ring officials. Section 15 of Act 205 of 1939 required a $2,000 bond only to secure the tax. The part of rule R 431.117 that went further was void. The opinion covers promoters of boxing, sparring and wrestling."
+    },
+    {
+      "kind": "law",
+      "heading": "1988: Occupational Code amendments",
+      "short_name": "Occupational Code amendments",
+      "year_label": "1988",
+      "year_from": 1988,
+      "year_to": null,
+      "citation": "Act 463 of 1988; MCL 339.805, 339.806, 339.810, 339.811 and 339.812",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Sections amended: 805 (event licences), 806 (personal licences), 810 (round limits and physical certificates), 811 (physicians) and 812 (loss of consciousness)",
+      "source_text": "https://www.legislature.mi.gov/documents/1991-1992/billintroduced/House/pdf/1991-HIB-4146.pdf (primary; title and section 1); https://www.legislature.mi.gov/documents/1995-1996/billintroduced/Senate/pdf/1995-SIB-0295.pdf (primary; title and section 1)",
+      "status": "verified_in_part",
+      "status_note": "The act number and the list of sections were read in two later bills. The act was not read, so what it changed for wrestling is not known. All five sections still named wrestling in 1991.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1991: House Bill 4146, removal of wrestling",
+      "short_name": "House Bill 4146, removal of wrestling",
+      "year_label": "1991",
+      "year_from": 1991,
+      "year_to": null,
+      "citation": "House Bill 4146, introduced February 7, 1991",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Wrestling: deleted from the licensing sections of the Occupational Code\n• Boxing: licences for matches replaced by permits, with new injury and drug-test suspensions\n• Repeal: section 809 on reports and tax defaults",
+      "source_text": "https://www.legislature.mi.gov/documents/1991-1992/billintroduced/House/pdf/1991-HIB-4146.pdf (primary); https://www.legislature.mi.gov/documents/1991-1992/billanalysis/House/pdf/1991-HLA-4146-S.pdf (secondary; House analysis)",
+      "status": "verified",
+      "status_note": "Its text was read. That it did not become law is inferred: the wrestling words it would have struck were still in the code in the 1995 bills.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1992: House Bill 6180, Michigan boxing and wrestling act",
+      "short_name": "House Bill 6180, Michigan boxing and wrestling act",
+      "year_label": "1992",
+      "year_from": 1992,
+      "year_to": null,
+      "citation": "House Bill 6180, introduced September 30, 1992",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Commission: a five-member athletic commission in the Department of Agriculture, with its office in Detroit\n• Wrestling exhibition: defined as a show whose wrestlers \"are not required to use their best efforts to win and for which the winner may have been selected before the performance commences\"\n• Licences: promoters, physicians, referees, timekeepers and professional wrestlers\n• Conduct: no spitting into the crowd, sharp objects, or striking spectators\n• Insurance: at least $25,000 medical and $25,000 death cover\n• Drug tests: on request of the commission or ringside physician",
+      "source_text": "https://www.legislature.mi.gov/documents/1991-1992/billintroduced/House/pdf/1992-HIB-6180.pdf (primary)",
+      "status": "verified",
+      "status_note": "Its text was read. That it did not become law is inferred: it would have repealed article 8 of the Occupational Code, which was still being amended in 1994 and 1995.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "1993: House Bill 4698, Michigan boxing and wrestling act",
+      "short_name": "House Bill 4698, Michigan boxing and wrestling act",
+      "year_label": "1993",
+      "year_from": 1993,
+      "year_to": null,
+      "citation": "House Bill 4698, introduced May 4, 1993",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Commission: a five-member athletic commission in the Department of Agriculture\n• Event fees: $250 sanction fee and 4 percent of gross proceeds\n• Sanctioning bodies: 4 percent of the fee a boxing or wrestling organization charged the promoter\n• Insurance: at least $25,000 medical cover for each wrestler",
+      "source_text": "https://www.legislature.mi.gov/documents/1993-1994/billintroduced/House/pdf/1993-HIB-4698.pdf (primary)",
+      "status": "verified",
+      "status_note": "Its text was read. That it did not become law is inferred from the amendment of article 8 in 1994 and 1995.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "It returned to the plan and title of House Bill 6180 of 1992."
+    },
+    {
+      "kind": "law",
+      "heading": "1995: Wrestling removed from state regulation",
+      "short_name": "Wrestling removed from state regulation",
+      "year_label": "1995",
+      "year_from": 1995,
+      "year_to": null,
+      "citation": "Act 217 of 1995 (Enrolled Senate Bill 295); MCL 339.801 et seq.",
+      "title_text": "An act to amend sections 801, 803, 804, 805, 805a, 806, 810, 811, 812, and 813 of Act No. 299 of the Public Acts of 1980",
+      "effective_text": "Approved November 30, 1995; filed December 1, 1995; ordered to take immediate effect.",
+      "provisions": "• Wrestling: every mention removed from the sections on event licences, personal licences, physicians, loss of consciousness and sham matches\n• Sparring: removed as well\n• Boxing: still licensed, with new standards for judges and referees",
+      "source_text": "https://www.legislature.mi.gov/documents/1995-1996/billenrolled/Senate/pdf/1995-SNB-0295.pdf (primary; pp. 1-4); https://www.legislature.mi.gov/documents/1995-1996/billintroduced/Senate/pdf/1995-SIB-0295.pdf (primary; shows the wrestling words struck); https://www.legislature.mi.gov/documents/1995-1996/billanalysis/Senate/htm/1995-SFA-0295-E.htm (secondary; Senate Fiscal Agency analysis, March 18, 1996)",
+      "status": "verified",
+      "status_note": "The title is the opening part of a longer title.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "The Senate analysis says it had been suggested that professional wrestling had become \"a form of entertainment in which the results are predetermined\". It also says the department evidently had not been enforcing the wrestling statute or rules. The 2004 boxing act that replaced article 8 states that it does not apply to professional or amateur wrestling."
+    },
+    {
+      "kind": "bill",
+      "heading": "1995: House Bill 4381, removal of wrestling",
+      "short_name": "House Bill 4381, removal of wrestling",
+      "year_label": "1995",
+      "year_from": 1995,
+      "year_to": null,
+      "citation": "House Bill 4381, introduced February 9, 1995",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Wrestling and sparring: struck from article 8 of the Occupational Code",
+      "source_text": "https://www.legislature.mi.gov/documents/1995-1996/billintroduced/House/pdf/1995-HIB-4381.pdf (primary)",
+      "status": "verified_in_part",
+      "status_note": "The introduced text was read. Its final fate was not found; the enacted measure was Senate Bill 295.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "It proposed the same sections and changes as Senate Bill 295, which became Act 217 of 1995."
+    }
+  ],
+  "regulators": [
+    {
+      "body": "Athletic Board of Control (Act 328 of 1919)",
+      "years_text": "1919 to 1939",
+      "from_year": 1919,
+      "to_year": 1939,
+      "parent_agency": null,
+      "reach": "All boxing and sparring matches and all wrestling contests and exhibitions in the state. A secondary source calls it the Michigan State Boxing Commission in 1936.",
+      "source_text": "https://www.legislature.mi.gov/documents/2003-2004/billanalysis/House/htm/2003-HLA-4335-6.htm; https://legacyofwrestling.com/ToledoTerritory.html"
+    },
+    {
+      "body": "Michigan State Athletic Board of Control (Act 205 of 1939)",
+      "years_text": "1939 to 1980",
+      "from_year": 1939,
+      "to_year": 1980,
+      "parent_agency": "Department of Licensing and Regulation from 1965",
+      "reach": "Sole jurisdiction over boxing, sparring and wrestling matches and exhibitions; school, college and federal amateur events exempt.",
+      "source_text": "https://archive.org/download/1970MichiganCompiledLaws/1970%20MCL%20volume%204_djvu.txt (pp. 5615-5622); https://archive.org/download/1970MichiganCompiledLaws/1970%20MCL%20volume%201_djvu.txt (sec. 16.427)"
+    },
+    {
+      "body": "Athletic Board of Control and state licensing department (Occupational Code)",
+      "years_text": "1980 to 1995 for wrestling",
+      "from_year": 1980,
+      "to_year": 1995,
+      "parent_agency": "Department of Licensing and Regulation, later Department of Commerce",
+      "reach": "The department licensed wrestling events and people. The board continued for boxing after 1995 and had nine members by then.",
+      "source_text": "https://www.legislature.mi.gov/documents/1991-1992/billanalysis/House/pdf/1991-HLA-4146-S.pdf; https://www.legislature.mi.gov/documents/1995-1996/billanalysis/Senate/htm/1995-SFA-0295-E.htm; https://www.legislature.mi.gov/documents/1995-1996/billenrolled/Senate/pdf/1995-SNB-0295.pdf"
+    }
+  ],
+  "sources": [
+    {
+      "ref": "https://archive.org/download/publicandlocala09buregoog/publicandlocala09buregoog_djvu.txt",
+      "description": "Compiled Laws of Michigan, 1871, vol. 2. Prize-fight act of 1869. The archive's own title for the scan is wrong.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/publicandlocala15unkngoog/publicandlocala15unkngoog_djvu.txt",
+      "description": "Local Acts of Michigan, 1875. Red Jacket village charter.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/journalhouserep24reprgoog/journalhouserep24reprgoog_djvu.txt",
+      "description": "Michigan House Journal, 1899",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/journal16legigoog/journal16legigoog_djvu.txt",
+      "description": "Michigan House Journal, 1915. Vetoed boxing commission bill.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/journal21reprgoog/journal21reprgoog_djvu.txt",
+      "description": "Michigan House Journal, 1921, volume with the bill histories",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/128unkngoog/128unkngoog_djvu.txt",
+      "description": "Michigan House Journal, 1921, volume with bill introductions",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/journal129senagoog/journal129senagoog_djvu.txt",
+      "description": "Michigan Senate Journal, 1921, volume with the bill histories",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/1970MichiganCompiledLaws/1970%20MCL%20volume%201_djvu.txt",
+      "description": "Michigan Compiled Laws 1970, vol. 1. Executive reorganization act of 1965.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/1970MichiganCompiledLaws/1970%20MCL%20volume%204_djvu.txt",
+      "description": "Michigan Compiled Laws 1970, vol. 4. Act 205 of 1939 with history notes; notes checked against page images.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/1970MichiganCompiledLaws/1970%20MCL%20volume%205_djvu.txt",
+      "description": "Michigan Compiled Laws 1970, vol. 5. Penal Code sections on prize fights and bribery of athletes.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/download/MichiganAdministrativeCode1979_201811/Michigan%20Administrative%20Code%201979%20Vol%203_djvu.txt",
+      "description": "Michigan Administrative Code 1979, vol. 3. Athletic Board of Control rules.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.legislature.mi.gov/documents/mcl/archive/2022/August/mcl-Act-205-of-1939.pdf",
+      "description": "Legislature page showing the repeal of Act 205 of 1939",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.legislature.mi.gov/documents/mcl/pdf/MCL-339-801.pdf",
+      "description": "Legislature page showing the repeal of Occupational Code secs. 801 to 814",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-750-442",
+      "description": "Legislature page showing the repeal of the Penal Code prize-fight chapter",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://web.archive.org/web/2015id_/http://www.ag.state.mi.us/opinion/datafiles/1980s/op05771.htm",
+      "description": "Attorney General Opinion 5771, archived copy",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.legislature.mi.gov/documents/1991-1992/billintroduced/House/pdf/1991-HIB-4146.pdf",
+      "description": "House Bill 4146 of 1991",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.legislature.mi.gov/documents/1991-1992/billanalysis/House/pdf/1991-HLA-4146-S.pdf",
+      "description": "House analysis of House Bill 4146",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.legislature.mi.gov/documents/1991-1992/billintroduced/House/pdf/1992-HIB-6180.pdf",
+      "description": "House Bill 6180 of 1992",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.legislature.mi.gov/documents/1993-1994/billintroduced/House/pdf/1993-HIB-4698.pdf",
+      "description": "House Bill 4698 of 1993",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.legislature.mi.gov/documents/1995-1996/billintroduced/House/pdf/1995-HIB-4381.pdf",
+      "description": "House Bill 4381 of 1995",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.legislature.mi.gov/documents/1995-1996/billintroduced/Senate/pdf/1995-SIB-0295.pdf",
+      "description": "Senate Bill 295 of 1995 as introduced",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.legislature.mi.gov/documents/1995-1996/billenrolled/Senate/pdf/1995-SNB-0295.pdf",
+      "description": "Act 217 of 1995, enrolled",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.legislature.mi.gov/documents/1995-1996/billanalysis/Senate/pdf/1995-SFA-0295-S.pdf",
+      "description": "Senate Fiscal Agency summary of Senate Bill 295, September 27, 1995",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.legislature.mi.gov/documents/1995-1996/billanalysis/Senate/htm/1995-SFA-0295-E.htm",
+      "description": "Senate Fiscal Agency analysis of Act 217 of 1995",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.legislature.mi.gov/documents/2003-2004/billanalysis/House/htm/2003-HLA-4335-6.htm",
+      "description": "House analysis of the 2004 boxing act, with a history of the 1919 and 1939 acts",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.legislature.mi.gov/documents/2003-2004/publicact/htm/2004-PA-0403.htm",
+      "description": "Act 403 of 2004, Michigan boxing regulatory act",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://legacyofwrestling.com/ToledoTerritory.html",
+      "description": "Legacy of Wrestling, Toledo page. Michigan suspensions of April 4, 1936.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.michiganpublic.org/sports/2019-05-01/government-headlock-when-the-state-of-michigan-required-pro-wrestlers-to-register-as-athletes",
+      "description": "Michigan Public, May 1, 2019. Short text introducing a radio segment on wrestler registrations; the audio was not heard.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://boxrec.com/wiki/index.php/USA:_Michigan_Laws",
+      "description": "BoxRec page on Michigan boxing laws. The site refused automated access.",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://babel.hathitrust.org/cgi/ls?q1=%22athletic+board+of+control%22+wrestling+michigan&anyall1=phrase&lmt=ft",
+      "description": "HathiTrust full-text search. The site refused automated access.",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://snaccooperative.org/vocab_administrator/resources/7691075",
+      "description": "Catalog entry for State Archives of Michigan records of the board. The site did not answer; only a search extract was seen.",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "Public Acts of Michigan, 1919, Act 328",
+      "description": "Session law of the first board act. No open scan was found.",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.legislature.mi.gov/documents/2003-2004/publicact/pdf/2003-PA-0087.pdf",
+      "description": "Act 87 of 2003, State License Fee Act amendments. Section 49 lists wrestling fees.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.legislature.mi.gov/documents/2003-2004/publicact/pdf/2004-PA-0188.pdf",
+      "description": "Act 188 of 2004, State License Fee Act section 49.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.legislature.mi.gov/documents/mcl/pdf/mcl-338-2201.pdf",
+      "description": "State License Fee Act, section 1, with history note.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.legislature.mi.gov/documents/mcl/pdf/MCL-338-2249.pdf",
+      "description": "State License Fee Act, section 49, repeal note.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://www.legislature.mi.gov/documents/2003-2004/billanalysis/House/pdf/2003-HLA-4335-A.pdf",
+      "description": "House analysis of House Bill 4335, January 21, 2004.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": null
+    },
+    {
+      "ref": "https://archive.org/details/staffreporttomic0pt2unse_no28",
+      "description": "Staff report 28 to the Joint Legislative Committee on Reorganization of State Government, 1951, on the athletic board. Loan only.",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": null
+    }
+  ],
+  "notes": [
+    {
+      "section": "overview",
+      "heading": null,
+      "body": "Michigan put professional wrestling under a state board in 1919 and kept it there for 76 years. Acts of 1919, 1939 and 1980 licensed promoters, wrestlers and shows, and the 1939 act taxed the gate and punished sham matches. Act 217 of 1995 took wrestling out of state regulation. The session laws for 1919, 1980 and the amendments between them were not reached, so those entries rest on official compilations, legislative journals, bills and analyses."
+    },
+    {
+      "section": "regulators",
+      "heading": "Before 1919",
+      "body": "A House analysis says state regulation of boxing dates back to the 1919 act. In 1915 both houses passed Senate Bill 250 for a Michigan Athletic Commission over boxing and sparring, and the governor vetoed it; its title does not name wrestling. No earlier state commission was found, and the only state law found on ring fights before 1919 is the prize-fight ban of 1869. Sources: https://www.legislature.mi.gov/documents/2003-2004/billanalysis/House/htm/2003-HLA-4335-6.htm and https://archive.org/download/journal16legigoog/journal16legigoog_djvu.txt (1915 House Journal, bill history)."
+    },
+    {
+      "section": "regulators",
+      "heading": "Enforcement in 1936",
+      "body": "A secondary history says the state commission suspended four wrestlers on April 4, 1936: Danny McShain for punching a referee in Detroit, Martino Angelo for attacking a referee, Sailor Watkins for spitting on a fan, and Ernie Dugan for 30 days for arguing with a referee in Battle Creek. It names no newspaper source."
+    },
+    {
+      "section": "regulators",
+      "heading": "Surviving records",
+      "body": "Michigan Public reported in 2019 that the state required professional wrestlers to register as athletes for decades and that the Michigan History Center holds the registrations."
+    },
+    {
+      "section": "laws",
+      "heading": "Sunday wrestling",
+      "body": "The 1939 act banned matches on Sunday. The section that replaced it in the Occupational Code has no Sunday ban as printed in a 1991 bill."
+    },
+    {
+      "section": "laws",
+      "heading": "Date of the 2004 repeal",
+      "body": "The official note to the repealed Occupational Code sections gives the repeal by Act 403 of 2004 an effective date of February 20, 2004. The act itself was approved November 19, 2004 and gives February 20, 2005."
+    },
+    {
+      "section": "bills",
+      "heading": "Sunday shows, 1899",
+      "body": "On a House session day in 1899 a member gave notice of a bill to ban wrestling, boxing, baseball, theater and other shows on Sunday. Only the notice was found, not a bill. Source: https://archive.org/download/journalhouserep24reprgoog/journalhouserep24reprgoog_djvu.txt (1899 House Journal, p. 343)."
+    },
+    {
+      "section": "city",
+      "heading": null,
+      "body": "Web searches for wrestling ordinances and commissions in Detroit, Grand Rapids, Flint, Lansing and Kalamazoo found none. The only local measure found is the 1875 Red Jacket village charter. State law also let township and village boards license public shows and other paid exhibitions; that section, MCL 431.201, does not name wrestling."
+    },
+    {
+      "section": "cases",
+      "heading": null,
+      "body": "No Michigan court decision on the regulation of professional wrestling was found. Case names in Michigan Reports volumes 205 to 435 and Michigan Appeals Reports volumes 1 to 90 were checked for wrestling, boxing and athletic parties. Opinions were not searched by their text."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "What did Act 328 of 1919 require of wrestling promoters and wrestlers? The session law and the 1929 compilation were not read; no open copy was found. A 1951 state staff report on the athletic board, number 28 of a reorganization study, is on archive.org for loan only and was not read."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "What did Act 326 of 1921 change, and were there other amendments before 1939? The act itself was not read, and no later one was found. A second search found no open copy of the 1921 public acts."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "What fees and tax applied to wrestling from 1980 to 1995? The State License Fee Act was read only as printed in 2003 and 2004, when it still listed wrestling fees. The amounts before 1995, the tax sections of the Occupational Code and Act 463 of 1988 were not read."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "Did the wrestling rules in the 1979 Administrative Code stay in force until 1995? No later code or rescission notice was found."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "Did the board ever ban or limit women wrestlers? The statutes and rules read are silent, and no order was found."
+    },
+    {
+      "section": "open_question",
+      "heading": null,
+      "body": "Did Detroit or other cities control wrestling before 1919? City codes and council records of that period were not reached."
+    },
+    {
+      "section": "sources",
+      "heading": "Newspapers",
+      "body": "The Library of Congress newspaper search returned nothing useful for Michigan wrestling law. The Central Michigan University newspaper site showed a bot check and was not used."
+    }
+  ]
+}

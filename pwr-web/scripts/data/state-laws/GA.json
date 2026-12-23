@@ -1,0 +1,857 @@
+{
+  "state": "GA",
+  "title": "Georgia: laws on pro wrestling, 1910 to 2005",
+  "first_year": 1910,
+  "last_year": 2005,
+  "researched_on": "2026-12-23",
+  "laws": [
+    {
+      "kind": "city",
+      "heading": "1910: Atlanta ban on prize fight and boxing films",
+      "short_name": "Atlanta ban on prize fight and boxing films",
+      "year_label": "1910",
+      "year_from": 1910,
+      "year_to": null,
+      "citation": "Code of the City of Atlanta of 1910, sec. 1045",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Offence: showing the progress or result of a prize fight or boxing contest by moving pictures, in a theater or any place where people gather, paid or free.\n• Wrestling: not named here or anywhere in the 1910 city code scan searched.",
+      "source_text": "https://archive.org/download/charterordinance00atla/charterordinance00atla_djvu.txt (primary; sec. 1045 and index read)",
+      "status": "verified",
+      "status_note": "Date is that of the code. The date the ordinance was adopted was not found.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1923: Exhibition tax in the general tax act",
+      "short_name": "Exhibition tax in the general tax act",
+      "year_label": "1923",
+      "year_from": 1923,
+      "year_to": null,
+      "citation": "Ga. L. 1923, Ex. Sess., pp. 20, 25 (Code 1926, sec. 993(15))",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Payer: every athletic club, and every association or person giving boxing, sparring or wrestling exhibitions.\n• Admission of 50 cents to $1.00: $50 for each exhibition.\n• Admission of $1.00 to $1.50: $100 for each exhibition.\n• Admission of $1.50 and over: $200 for each exhibition.",
+      "source_text": "https://archive.org/download/georgiacode1926a00unde/georgiacode1926a00unde_djvu.txt (primary; Political Code sec. 993(15) read)",
+      "status": "verified",
+      "status_note": "Read as reprinted in the annotated Georgia Code of 1926, which cites the act. The session law was not read. Whether earlier tax acts reached wrestling was not established.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1924 to 1937: Atlanta Boxing Commission",
+      "short_name": "Atlanta Boxing Commission",
+      "year_label": "1924 to 1937",
+      "year_from": 1924,
+      "year_to": 1937,
+      "citation": null,
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Existence: the city commission was licensing men and setting referee rules by February 1924.\n• Wrestling: added to its field in January 1927, with 5 percent of boxing and wrestling receipts, reported as $2,438 in the first year, by one secondary account.\n• Licences: promoter Henry Weber held one from 1929, by the same account.\n• Discipline: chairman John A. White suspended wrestler Jim Clinstock indefinitely for missing a card in early 1933.\n• Holds: in August 1936 wrestler Dick Raines was campaigning to have his outlawed pile-driver allowed again by the commission.\n• 1937: the city commission revoked its permits from April 10 in protest at the new state commission's cut in the city share of receipts from 5 percent to 1 percent.",
+      "source_text": "https://archive.org/details/per_atlanta-constitution_1924-02-08_56_241 (secondary; column on the commission read)\nhttps://web.archive.org/web/20190728082823/http://www.angelfire.com/bc/robsroom/sassy164.html (secondary; article of December 12, 2007 read)\nhttps://www.wrestlingnewssource.com/news/4718/GEORGIA-WRESTLING-NEWS-NOTES-AND-NOSTALGIA-01312008/ (secondary; 1933 entry read)\nhttps://archive.org/details/per_atlanta-constitution_1936-08-11_69_60 (secondary; Raines story read)\nhttps://archive.org/details/per_atlanta-constitution_1937-04-09_69_301 (secondary; p. 21 story read)",
+      "status": "verified_in_part",
+      "status_note": "The 5 percent levy and John A. White's place as chairman are each supported by two independent sources. The 1927 date for wrestling, the first year total and the Weber licence rest on one 2007 article. The founding ordinance was not found.",
+      "disagreement": "The 2007 article dates the earliest reference to December 1926, but a February 1924 newspaper already names the commission. The article also says Mayor James L. Key disbanded it within a month of a 1932 court ruling, while newspapers show it at work in December 1933, August 1936 and April 1937.",
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1926 to 1948: Savannah Boxing Commission",
+      "short_name": "Savannah Boxing Commission",
+      "year_label": "1926 to 1948",
+      "year_from": 1926,
+      "year_to": 1948,
+      "citation": null,
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• 1926: J. Fleming Bell was its secretary and attended a New York commission meeting.\n• 1948: secretary Leon Collins sought to have boxer Billy Conn barred over a cancelled Savannah bout.\n• Wrestling: not mentioned in either report.",
+      "source_text": "https://archive.org/details/sim_new-york-times_the-new-york-times_1926-07-16_75_25010 (secondary; July 16, 1926, boxing item read)\nhttps://archive.org/details/warren-times-mirror-1948-11-17 (secondary; November 17, 1948, AP item read)",
+      "status": "verified_in_part",
+      "status_note": "The commission's existence is in two independent reports 22 years apart. Whether it governed wrestling, and whether it ran without a break, was not established.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1927: Exhibition tax continued",
+      "short_name": "Exhibition tax continued",
+      "year_label": "1927",
+      "year_from": 1927,
+      "year_to": null,
+      "citation": null,
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Same payers and the same $50, $100 and $200 brackets as in 1923.",
+      "source_text": "https://archive.org/download/1928supplementto00unde/1928supplementto00unde_djvu.txt (primary; sec. 993(178) read)",
+      "status": "verified",
+      "status_note": "Read as reprinted in the 1928 Supplement, which contains the general laws of 1927. No page of the 1927 session laws is cited beside the section, so the citation is left blank.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1929: Exhibition tax payable before the doors open",
+      "short_name": "Exhibition tax payable before the doors open",
+      "year_label": "1929",
+      "year_from": 1929,
+      "year_to": null,
+      "citation": "Ga. L. 1929, p. 58 (Code 1933, sec. 92-607)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Same payers and the same $50, $100 and $200 brackets.\n• Collection: paid to the tax collector of the county before the doors open for the exhibition.",
+      "source_text": "https://archive.org/download/1930supplementto00unse/1930supplementto00unse_djvu.txt (primary; sec. 993(178) read)\nhttps://archive.org/download/codeofgeorgiaof100prep/codeofgeorgiaof100prep_djvu.txt (primary; sec. 92-607 read)",
+      "status": "verified",
+      "status_note": "Read in two code reprints that both cite the 1929 act. The session law was not read.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1933: Atlanta licence fee for wrestlers",
+      "short_name": "Atlanta licence fee for wrestlers",
+      "year_label": "1933",
+      "year_from": 1933,
+      "year_to": null,
+      "citation": null,
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• A council ordinance adopted Friday, December 22, 1933 authorized the Atlanta boxing commission to fix licence fees for wrestlers and officials.\n• Amount: not stated.",
+      "source_text": "https://archive.org/details/per_atlanta-constitution_1933-12-23_66_193 (secondary; council story read)",
+      "status": "unverified",
+      "status_note": "One newspaper report. The ordinance was not read.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1935: Exhibition tax in the general tax act of 1935",
+      "short_name": "Exhibition tax in the general tax act of 1935",
+      "year_label": "1935",
+      "year_from": 1935,
+      "year_to": null,
+      "citation": "Ga. L. 1935, p. 11, sec. 2, par. 8",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Payer: every athletic club, and every association or person giving boxing, sparring or wrestling exhibitions.\n• Admission not over $1.00: $50 for each exhibition. The earlier acts had started this bracket at 50 cents.\n• Admission of $1.00 to $1.50: $100.\n• Admission of $1.50 and over: $200.\n• Collection: paid to the county tax collector before the doors open.",
+      "source_text": "https://static.case.law/ga/190/cases/0311-01.json (primary; full opinion read, which quotes the paragraph)",
+      "status": "verified",
+      "status_note": "Read as quoted by the Supreme Court of Georgia. The session law was not read.",
+      "disagreement": null,
+      "repeal_text": "Paragraph 8 was expressly repealed by section 24 of the 1937 State Athletic Commission act. Warren v. Suttles (1940) held that the 1939 repeal of that act did not revive it.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1937: State Athletic Commission act",
+      "short_name": "State Athletic Commission act",
+      "year_label": "1937",
+      "year_from": 1937,
+      "year_to": null,
+      "citation": "Ga. L. 1937, p. 405 (No. 500)",
+      "title_text": "An act to regulate boxing, sparring, and wrestling exhibitions in Georgia; to create a State Athletic Commission; prescribing its powers and duties; providing for licenses and permits for those conducting matches and exhibitions, the contestants and referees (opening of the caption as quoted in Warren v. Suttles)",
+      "effective_text": null,
+      "provisions": "• Scope: regulated boxing, sparring and wrestling exhibitions and created a State Athletic Commission.\n• Sundays: no boxing, sparring or wrestling match with a prize, purse or admission fee.\n• Control: the commission had sole jurisdiction over all such matches in the state.\n• Licences and permits: for those conducting matches and exhibitions, for contestants and for referees.\n• Limits: on the number of licensed matches and on when and where they could be held.\n• Physicians: physical examination of contestants.\n• Exempt: amateur matches and those held by schools and colleges. Schools were free of the licence rules even when they charged admission, but places that mainly taught boxing or wrestling were not.\n• Gate tax: 10 percent of gross receipts from tickets and passes, paid to the commission within 24 hours after the match with a verified report of tickets sold (section 18).\n• Cities: municipal commissions were authorized to continue.\n• Penalties: provided for violations, and offenses by contestants were named.\n• Conflict: the Governor said the state board would hold priority over city boards.\n• Repealed the $50 to $200 exhibition tax of 1935 (section 24).\n• Passage: the House passed it on March 23, 1937 and the Senate passed an amended version on March 25.",
+      "source_text": "https://static.case.law/ga/190/cases/0311-01.json (primary; full opinion read, which quotes the caption and section 18)\nhttps://archive.org/details/per_atlanta-constitution_1937-03-30_69_291 (secondary; pp. 1 and 11, commission story read)\nhttps://archive.org/details/per_atlanta-constitution_1937-03-24_69_285 (secondary; House vote story read)\nhttps://archive.org/details/per_atlanta-constitution_1937-03-26_69_287 (secondary; Senate vote story read)\nhttps://archive.org/download/surveyofboxingla00duff/surveyofboxingla00duff_djvu.txt (secondary; 1947 thesis reprinting the section on matches, Sundays and schools)",
+      "status": "verified",
+      "status_note": "The caption, section 18 and the effect of section 24 were read in the opinion. The Sunday ban, sole jurisdiction and school exemption were read as reprinted in the thesis. Licence fees, bonds, age limits, penalties and any sham match rule are not in the opinion, and the session law was not read.",
+      "disagreement": null,
+      "repeal_text": "Repealed in its entirety by Ga. L. 1939, p. 241.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1937: County permits for places of amusement",
+      "short_name": "County permits for places of amusement",
+      "year_label": "1937",
+      "year_from": 1937,
+      "year_to": null,
+      "citation": "Ga. L. 1937, p. 624",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Scope: businesses outside the corporate limits of cities of 3,000 or more population, including public dance halls, tourist camps, barbecue stands and other described places of amusement. The Supreme Court read it as covering boxing and wrestling arenas.\n• Power: county commissioners could grant or refuse permission, or grant it for such time and under such regulations \"as they may deem proper for the public good\" (section 2).\n• Remedy: a refused applicant could not compel a permit by mandamus.",
+      "source_text": "https://static.case.law/ga/201/cases/0605-01.json (primary; full opinion read)\nhttps://static.case.law/ga/188/cases/0511-01.json (primary; full opinion read, quoting section 2)",
+      "status": "verified_in_part",
+      "status_note": "Section 2 and the approval date of March 29, 1937 were read in Phillips v. Head. The coverage of wrestling arenas rests on the description in Ward v. Drennon. The text naming arenas was not read.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "rule",
+      "heading": "1937: State Athletic Commission first rules",
+      "short_name": "State Athletic Commission first rules",
+      "year_label": "1937",
+      "year_from": 1937,
+      "year_to": null,
+      "citation": null,
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Sham matches: all evidence of sham or collusion to be reported to the commission at once.\n• Physicians: boxers and wrestlers to be examined by specified physicians before they compete. Trachoma among wrestlers was the reason given.\n• Drinks: none sold in bottles inside the arena. Contents had to be poured into paper cups or containers.\n• City share: municipal commissions limited to 1 percent of receipts.\n• Applications: rules for promoters, wrestlers, boxers and referees, and for licensed ticket printers.",
+      "source_text": "https://archive.org/details/per_atlanta-constitution_1937-04-08_69_300 (secondary; story on the first meeting, April 7, 1937, read)\nhttps://archive.org/details/per_atlanta-constitution_1937-04-10_69_302 (secondary; story on the end of the session read)",
+      "status": "verified_in_part",
+      "status_note": "The 1 percent limit is in more than one report. The other rules rest on one newspaper report, and the examination is described there as called for by the commission's provisions. The rulebook was not found.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1939: Repeal of the State Athletic Commission act",
+      "short_name": "Repeal of the State Athletic Commission act",
+      "year_label": "1939",
+      "year_from": 1939,
+      "year_to": null,
+      "citation": "Ga. L. 1939, p. 241",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Repealed the 1937 act creating the State Athletic Commission in its entirety.\n• Effect on tax: ended the 10 percent state gate tax. The older $50 to $200 exhibition tax did not come back into force.",
+      "source_text": "https://static.case.law/ga/190/cases/0311-01.json (primary; full opinion read)",
+      "status": "verified",
+      "status_note": "Read as described by the Supreme Court of Georgia. The session law and its approval date were not read.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "case",
+      "heading": "1940: Warren v. Suttles",
+      "short_name": "Warren v. Suttles",
+      "year_label": "1940",
+      "year_from": 1940,
+      "year_to": null,
+      "citation": "190 Ga. 311 (No. 13134, May 20, 1940)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://static.case.law/ga/190/cases/0311-01.json (primary; full opinion read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "Promoter L. C. Warren sued to stop the Fulton County tax collector from charging the 1935 exhibition tax, set at $200, on a boxing match scheduled for September 11, 1939. The collector argued that the 1939 repeal of the State Athletic Commission act revived the 1935 tax. The Supreme Court of Georgia disagreed: the 1937 act had replaced the old tax with a different one, so its repeal left neither in force. The refusal of an injunction was reversed. The 1935 paragraph also covered wrestling exhibitions."
+    },
+    {
+      "kind": "city",
+      "heading": "1946: Atlanta wrestling permit ordinance",
+      "short_name": "Atlanta wrestling permit ordinance",
+      "year_label": "1946",
+      "year_from": 1946,
+      "year_to": null,
+      "citation": "City ordinance described in Ward v. Drennon, 201 Ga. 605 (1946)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Permit: needed to promote professional wrestling matches in the city.\n• Granting body: the Municipal Buildings and Athletic Committee of the General Council.\n• Discretion: the court called it the same absolute discretion the legislature had given counties in 1937.\n• Policy alleged: that the committee kept wrestling promotion in the city to one person.",
+      "source_text": "https://static.case.law/ga/201/cases/0605-01.json (primary; full opinion read)\nhttps://cetient.com/case/ward-v-drennon-3406332 (primary; same opinion, statement of facts read)",
+      "status": "verified",
+      "status_note": "The year is that of the decision. The ordinance's text, number and adoption date were not found.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "case",
+      "heading": "1946: Ward v. Drennon",
+      "short_name": "Ward v. Drennon",
+      "year_label": "1946",
+      "year_from": 1946,
+      "year_to": null,
+      "citation": "201 Ga. 605, 40 S.E.2d 549 (Nos. 15604, 15605, October 8, 1946; rehearing denied November 15, 1946)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://static.case.law/ga/201/cases/0605-01.json (primary; full opinion read)\nhttps://cetient.com/case/ward-v-drennon-3406332 (primary; same opinion, statement of facts read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "Fred M. Ward asked for mandamus to make an Atlanta council committee grant him a permit to promote professional wrestling. He claimed the city kept the business to one promoter and denied him equal protection. The Supreme Court of Georgia affirmed the refusal. It put professional wrestling in the same class as prize fighting, a business the law could prohibit, so no one had a right to a permit and the court would not ask whether the committee had acted arbitrarily. It relied on the 1937 act giving counties control over boxing and wrestling arenas."
+    },
+    {
+      "kind": "city",
+      "heading": "1958: Atlanta Athletic Commission and the Nazi gimmick",
+      "short_name": "Atlanta Athletic Commission and the Nazi gimmick",
+      "year_label": "1958",
+      "year_from": 1958,
+      "year_to": null,
+      "citation": null,
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• The commission's secretary, Howard Haire, was asked about two wrestlers who gave Nazi salutes on a televised Atlanta show.\n• He said nothing in the rules for professional wrestling was against the act.\n• He called wrestling entertainment, not a sport.\n• The station and the wrestlers dropped the act after viewers complained.",
+      "source_text": "https://archive.org/details/per_arizona-post_1958-06 (secondary; June 13, 1958 item read)\nhttps://archive.org/details/sim_national-jewish-post-opinion_1958-05-30_13_40 (secondary; May 30, 1958 item read)",
+      "status": "verified_in_part",
+      "status_note": "Two papers report the commission and its secretary's remarks, but both appear to draw on one Atlanta Journal column. The rules themselves were not found.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "city",
+      "heading": "1970 to mid 1970s: Atlanta city athletic commission licences",
+      "short_name": "Atlanta city athletic commission licences",
+      "year_label": "1970 to mid 1970s",
+      "year_from": 1970,
+      "year_to": 1975,
+      "citation": null,
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• 1970: with no state boxing commission, the city could license Muhammad Ali to box. One account says the city athletic commission licensed him. Another says the Board of Aldermen had authority to sanction prize fights.\n• By the mid 1970s: wrestlers and referees needed a licence, with a yearly physical and a $5 fee. Promoters and promotions did not.\n• Earlier: programs from the late 1940s to the 1960s name commission doctors.",
+      "source_text": "https://www.atlantahistorycenter.com/blog/atlanta-and-the-rebirth-of-muhammad-ali/ (secondary; read)\nhttps://www.southerncultures.org/article/the-resurrection-atlanta-racial-politics-and-the-return-of-muhammad-ali (secondary; relevant passage read)\nhttps://web.archive.org/web/20190728082823/http://www.angelfire.com/bc/robsroom/sassy164.html (secondary; article of December 12, 2007 read)",
+      "status": "verified_in_part",
+      "status_note": "City licensing of boxing in 1970 and the lack of a state commission are in two independent accounts. The wrestling licence, physical and fee rest on one secondary account.",
+      "disagreement": "The wrestling article found no record of commission activity in the late 1960s and early 1970s. The Atlanta History Center says the city athletic commission licensed Ali in 1970.",
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1983: Boxing Match Licenses chapter",
+      "short_name": "Boxing Match Licenses chapter",
+      "year_label": "1983",
+      "year_from": 1983,
+      "year_to": null,
+      "citation": "Ga. L. 1983, p. 941 (Code 1981, secs. 31-31-1 to 31-31-6)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Created a new chapter of the health title on boxing match licences.\n• Later text of the chapter, as quoted in 1996, defined a professional boxing match as an event in which boxers compete for a monetary prize, including kick boxing or contact karate.\n• Wrestling: not named in the chapter title or in the parts quoted.",
+      "source_text": "https://archive.org/download/gov.ga.ocga.2024/T31%20(V23)%202019.txt (primary; ch. 31 history note read)\nhttps://law.georgia.gov/opinions/96-21 (primary; full opinion read)",
+      "status": "verified_in_part",
+      "status_note": "The enactment and citation were read in the official code. The 1983 text was not read. That wrestling was outside it is inferred from the quoted definition.",
+      "disagreement": null,
+      "repeal_text": "Repealed by Ga. L. 1998, p. 1052, sec. 1, effective July 1, 1998, and replaced by a Professional Boxing chapter (Code 43-8A-1 and following, Ga. L. 1998, p. 1052, sec. 2).",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1984: State Boxing Commission powers widened",
+      "short_name": "State Boxing Commission powers widened",
+      "year_label": "1984",
+      "year_from": 1984,
+      "year_to": null,
+      "citation": "Ga. L. 1984, p. 1223",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Amended every section of the boxing chapter and added secs. 31-31-4.1 to 31-31-4.3.\n• Followed an attorney general opinion of the same year that the commission could license promoters but not other participants.\n• By 1996 the commission licensed boxers, referees and judges, and shared licensing power with counties and cities.\n• Wrestling: not named in the parts quoted in 1996.",
+      "source_text": "https://archive.org/download/gov.ga.ocga.2024/T31%20(V23)%202019.txt (primary; ch. 31 history note read)\nhttps://archive.org/download/gov.ga.ocga.2024/T43%20Ch1-32%20(V30)%202022.txt (primary; annotation of Op. 84-10 read)\nhttps://law.georgia.gov/opinions/96-21 (primary; full opinion read)",
+      "status": "verified_in_part",
+      "status_note": "The amendment and its citation were read in the official code. Which powers came from the 1984 act and which from later amendments (1986, 1987, 1989 and 1995) was not established.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "opinion",
+      "heading": "1984: Attorney General opinion 84-10",
+      "short_name": "Attorney General opinion 84-10",
+      "year_label": "1984",
+      "year_from": 1984,
+      "year_to": null,
+      "citation": "1984 Op. Att'y Gen. No. 84-10",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://archive.org/download/gov.ga.ocga.2024/T43%20Ch1-32%20(V30)%202022.txt (primary; annotation to ch. 4B read)",
+      "status": "verified_in_part",
+      "status_note": "Only the official code's annotation was read, not the opinion.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "Before the 1984 amendment, the State Boxing Commission could require licences of professional boxing promoters but could not license other participants or set ring, equipment and safety standards by rule. The annotation does not mention wrestling."
+    },
+    {
+      "kind": "opinion",
+      "heading": "1996: Attorney General opinion 96-21",
+      "short_name": "Attorney General opinion 96-21",
+      "year_label": "1996",
+      "year_from": 1996,
+      "year_to": null,
+      "citation": "1996 Op. Att'y Gen. No. 96-21 (November 1, 1996)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://law.georgia.gov/opinions/96-21 (primary; full opinion read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "The State Boxing Commission's power covered boxing, kick boxing and contact karate, and so reached ultimate fighting events that included them. The opinion cites licensing power held concurrently with counties and cities. It does not say that professional wrestling was covered. Its only mention of professional wrestling as a separate activity is in a quoted North Carolina statute."
+    },
+    {
+      "kind": "law",
+      "heading": "2001: Georgia Athletic and Entertainment Commission act",
+      "short_name": "Georgia Athletic and Entertainment Commission act",
+      "year_label": "2001",
+      "year_from": 2001,
+      "year_to": null,
+      "citation": "Ga. L. 2001, p. 752 (HB 538)",
+      "title_text": null,
+      "effective_text": "July 1, 2001",
+      "provisions": "• Renamed the State Boxing Commission the Georgia Athletic and Entertainment Commission from July 1, 2001.\n• Commission: five members appointed by the Governor for four years.\n• Wrestling: secondary accounts say state regulation of wrestling was in the bill, was dropped in the Senate, and that the final act defined wrestling as a staged performance and excluded it.",
+      "source_text": "https://archive.org/download/gov.ga.ocga.2024/T43%20Ch1-32%20(V30)%202022.txt (primary; secs. 43-4B-1 to 43-4B-3 and history notes read, as amended to 2022)\nhttps://web.archive.org/web/20190728082823/http://www.angelfire.com/bc/robsroom/sassy164.html (secondary; article of December 12, 2007 read)\nhttps://www.fcfighter.com/cal010608.htm (secondary; bill number and signing read)",
+      "status": "verified_in_part",
+      "status_note": "The act, the renaming and the date were read in the official code. The exclusion of wrestling and the Senate change rest on one secondary account.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "2004: House Bill 558 on wrestling and martial arts promotions",
+      "short_name": "House Bill 558 on wrestling and martial arts promotions",
+      "year_label": "2004",
+      "year_from": 2004,
+      "year_to": null,
+      "citation": "HB 558, 2003-04 session",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Licence: $1,000 a year for each wrestling or mixed martial arts promotion.\n• Permit: up to $250 for each match, contest or exhibition, plus oversight fees.\n• Outcome: passed the House. The session ended before Senate passage. Talks had cut the wrestling part to a $100 yearly licence and periodic reports, which became law in 2005.",
+      "source_text": "https://web.archive.org/web/20190728082823/http://www.angelfire.com/bc/robsroom/sassy164.html (secondary; article of December 12, 2007 read)",
+      "status": "unverified",
+      "status_note": "One secondary source. The bill was not read.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "2005: State licence for wrestling organizations",
+      "short_name": "State licence for wrestling organizations",
+      "year_label": "2005",
+      "year_from": 2005,
+      "year_to": null,
+      "citation": "Ga. L. 2005, p. 984 (SB 224), adding Code secs. 43-4B-50 to 43-4B-55",
+      "title_text": null,
+      "effective_text": "July 1, 2005, according to the secondary article",
+      "provisions": "• Licence: organizations that govern or authorize wrestling must be licensed by the state commission, or exempted by it.\n• Fee: $100 a year for staged wrestling. No permit fee for each match.\n• Definition: wrestling includes a staged performance by people \"not required to use their best efforts in order to win\" and whose winner may have been chosen beforehand.\n• Reports: notice 15 days before a match, and an affidavit of tickets sold and gross receipts within three business days after it.\n• Exempt: a promoter that is a corporation registered under the Securities Exchange Act of 1934 with total assets of at least $25 million.",
+      "source_text": "https://archive.org/download/gov.ga.ocga.2024/T43%20Ch1-32%20(V30)%202022.txt (primary; secs. 43-4B-1, 43-4B-2 and 43-4B-50 to 43-4B-55 read, as in force in 2022)\nhttps://web.archive.org/web/20190728082823/http://www.angelfire.com/bc/robsroom/sassy164.html (secondary; article of December 12, 2007 read)",
+      "status": "verified",
+      "status_note": "Read in the official code. The history notes show secs. 43-4B-50 to 43-4B-55 unamended since 2005. Secs. 43-4B-1 and 43-4B-2 were also amended in 2011, and what changed was not established. Listed because it is the first state wrestling licence found after 1939.",
+      "disagreement": "The code sets the exemption by total assets of not less than $25 million. The 2007 article describes it as annual revenue above $25 million.",
+      "repeal_text": null,
+      "body": null
+    }
+  ],
+  "regulators": [
+    {
+      "body": "Atlanta Boxing Commission",
+      "years_text": "By 1924 to at least 1937",
+      "from_year": 1924,
+      "to_year": 1937,
+      "parent_agency": "City of Atlanta",
+      "reach": "City of Atlanta. Wrestling from January 1927, by one secondary account. Called the municipal boxing and wrestling commission in 1937. End date not found.",
+      "source_text": "https://archive.org/details/per_atlanta-constitution_1924-02-08_56_241 (secondary)\nhttps://archive.org/details/per_atlanta-constitution_1933-12-23_66_193 (secondary)\nhttps://archive.org/details/per_atlanta-constitution_1937-04-09_69_301 (secondary)\nhttps://web.archive.org/web/20190728082823/http://www.angelfire.com/bc/robsroom/sassy164.html (secondary)"
+    },
+    {
+      "body": "Savannah Boxing Commission",
+      "years_text": "In place in 1926 and 1948",
+      "from_year": 1926,
+      "to_year": 1948,
+      "parent_agency": "City of Savannah",
+      "reach": "Savannah boxing. No power over wrestling was found.",
+      "source_text": "https://archive.org/details/sim_new-york-times_the-new-york-times_1926-07-16_75_25010 (secondary)\nhttps://archive.org/details/warren-times-mirror-1948-11-17 (secondary)"
+    },
+    {
+      "body": "State Athletic Commission",
+      "years_text": "1937 to 1939",
+      "from_year": 1937,
+      "to_year": 1939,
+      "parent_agency": null,
+      "reach": "Statewide, over boxing, sparring and wrestling. Five members named by the Governor, with Ralph McGill as chairman and Wellborn Ellis as secretary. Municipal commissions were allowed to continue. On December 31, 1937 it was reported to have licensed Frank Speer and L. C. Warren to promote heavyweight wrestling in Atlanta on alternate weeks.",
+      "source_text": "https://static.case.law/ga/190/cases/0311-01.json (primary)\nhttps://archive.org/details/per_atlanta-constitution_1937-03-30_69_291 (secondary)\nhttps://archive.org/details/per_atlanta-constitution_1937-04-09_69_301 (secondary)\nhttps://archive.org/details/per_atlanta-constitution_1938-01-01_70_203 (secondary)"
+    },
+    {
+      "body": "County commissioners",
+      "years_text": "From 1937; end not found",
+      "from_year": 1937,
+      "to_year": null,
+      "parent_agency": null,
+      "reach": "Boxing and wrestling arenas outside cities of 3,000 or more population.",
+      "source_text": "https://static.case.law/ga/201/cases/0605-01.json (primary)\nhttps://static.case.law/ga/188/cases/0511-01.json (primary)"
+    },
+    {
+      "body": "Municipal Buildings and Athletic Committee of the General Council",
+      "years_text": "In place in 1946",
+      "from_year": 1946,
+      "to_year": null,
+      "parent_agency": "City of Atlanta",
+      "reach": "Permits to promote professional wrestling in Atlanta. Start and end dates not found.",
+      "source_text": "https://cetient.com/case/ward-v-drennon-3406332 (primary; statement of facts)"
+    },
+    {
+      "body": "Atlanta Athletic Commission",
+      "years_text": "By 1958 to the mid 1970s",
+      "from_year": 1958,
+      "to_year": null,
+      "parent_agency": "City of Atlanta",
+      "reach": "City of Atlanta. Licences for wrestlers and referees in the mid 1970s, by one secondary account. Start and end dates not found.",
+      "source_text": "https://archive.org/details/per_arizona-post_1958-06 (secondary)\nhttps://www.atlantahistorycenter.com/blog/atlanta-and-the-rebirth-of-muhammad-ali/ (secondary)\nhttps://web.archive.org/web/20190728082823/http://www.angelfire.com/bc/robsroom/sassy164.html (secondary)"
+    },
+    {
+      "body": "State Boxing Commission",
+      "years_text": "By 1984 to 2001",
+      "from_year": 1984,
+      "to_year": 2001,
+      "parent_agency": null,
+      "reach": "Statewide, over professional boxing, kick boxing and contact karate. No power over wrestling was found. Its chapter dates from 1983.",
+      "source_text": "https://archive.org/download/gov.ga.ocga.2024/T31%20(V23)%202019.txt (primary)\nhttps://archive.org/download/gov.ga.ocga.2024/T43%20Ch1-32%20(V30)%202022.txt (primary)\nhttps://law.georgia.gov/opinions/96-21 (primary)"
+    },
+    {
+      "body": "Georgia Athletic and Entertainment Commission",
+      "years_text": "From 2001",
+      "from_year": 2001,
+      "to_year": null,
+      "parent_agency": "Secretary of State designates the commission's secretary",
+      "reach": "Statewide. The State Boxing Commission renamed. Wrestling organizations from 2005.",
+      "source_text": "https://archive.org/download/gov.ga.ocga.2024/T43%20Ch1-32%20(V30)%202022.txt (primary)"
+    }
+  ],
+  "sources": [
+    {
+      "ref": "https://static.case.law/ga/190/cases/0311-01.json",
+      "description": "Warren v. Suttles, 190 Ga. 311 (1940), full opinion. Quotes the 1935 tax and the 1937 act.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Court and attorney general opinions"
+    },
+    {
+      "ref": "https://static.case.law/ga/201/cases/0605-01.json",
+      "description": "Ward v. Drennon, 201 Ga. 605 (1946), full opinion.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Court and attorney general opinions"
+    },
+    {
+      "ref": "https://cetient.com/case/ward-v-drennon-3406332",
+      "description": "Ward v. Drennon, second copy with the statement of facts.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Court and attorney general opinions"
+    },
+    {
+      "ref": "https://static.case.law/ga/188/cases/0511-01.json",
+      "description": "Phillips v. Head, 188 Ga. 511 (1939). Quotes section 2 of the 1937 county permit act. Not a wrestling case.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Court and attorney general opinions"
+    },
+    {
+      "ref": "https://law.georgia.gov/opinions/96-21",
+      "description": "Attorney General opinion 96-21 on ultimate fighting.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Court and attorney general opinions"
+    },
+    {
+      "ref": "https://archive.org/download/charterordinance00atla/charterordinance00atla_djvu.txt",
+      "description": "Charter and ordinances of the City of Atlanta, Code of 1910. Searched for boxing, prize fight and wrestling; sec. 1045 read.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes and ordinances"
+    },
+    {
+      "ref": "https://archive.org/download/georgiacode1926a00unde/georgiacode1926a00unde_djvu.txt",
+      "description": "The Georgia Code, 1926. Sec. 993(15) read. Searched for prize fighting.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes and ordinances"
+    },
+    {
+      "ref": "https://archive.org/download/1928supplementto00unde/1928supplementto00unde_djvu.txt",
+      "description": "1928 Supplement to the Georgia Code of 1926. Sec. 993(178) read.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes and ordinances"
+    },
+    {
+      "ref": "https://archive.org/download/1930supplementto00unse/1930supplementto00unse_djvu.txt",
+      "description": "1930 Supplement to the Georgia Code. Sec. 993(178) read.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes and ordinances"
+    },
+    {
+      "ref": "https://archive.org/download/codeofgeorgiaof100prep/codeofgeorgiaof100prep_djvu.txt",
+      "description": "The Code of Georgia of 1933. Sec. 92-607 read. Searched for prize fighting.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes and ordinances"
+    },
+    {
+      "ref": "https://archive.org/download/codeofstateofgeo03prep/codeofstateofgeo03prep_djvu.txt",
+      "description": "Code of the State of Georgia, adopted December 15, 1895, volume with the penal code. Searched for prize fighting, boxing contests and wrestling; none found.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes and ordinances"
+    },
+    {
+      "ref": "https://archive.org/download/codeofstateofgeo02prep/codeofstateofgeo02prep_djvu.txt",
+      "description": "Code of the State of Georgia, adopted August 15, 1910, volume with the penal code. Searched for the same words; none found.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes and ordinances"
+    },
+    {
+      "ref": "https://archive.org/download/gov.ga.ocga.2024/T31%20(V23)%202019.txt",
+      "description": "Official Code of Georgia Annotated, Title 31 (2019). Repealed chapter 31 history note read.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes and ordinances"
+    },
+    {
+      "ref": "https://archive.org/download/gov.ga.ocga.2024/T43%20Ch1-32%20(V30)%202022.txt",
+      "description": "Official Code of Georgia Annotated, Title 43 (2022). Chapters 4B and 8A read in the parts cited.",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Codes and ordinances"
+    },
+    {
+      "ref": "https://web.archive.org/web/20190728082823/http://www.angelfire.com/bc/robsroom/sassy164.html",
+      "description": "Regulating Wrestling in Georgia, article by Rich Tate's GeorgiaWrestlingHistory.com, December 12, 2007, reprinted in Indy News Bytes. Archived copy; the live site could not be reached.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Secondary accounts"
+    },
+    {
+      "ref": "https://www.wrestlingnewssource.com/news/4718/GEORGIA-WRESTLING-NEWS-NOTES-AND-NOSTALGIA-01312008/",
+      "description": "Georgia Wrestling News, Notes, and Nostalgia, January 31, 2008. 1933 entry on the Atlanta commission.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Secondary accounts"
+    },
+    {
+      "ref": "https://www.atlantahistorycenter.com/blog/atlanta-and-the-rebirth-of-muhammad-ali/",
+      "description": "Atlanta History Center on Ali's 1970 licence.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Secondary accounts"
+    },
+    {
+      "ref": "https://www.southerncultures.org/article/the-resurrection-atlanta-racial-politics-and-the-return-of-muhammad-ali",
+      "description": "Southern Cultures article on Ali's return in Atlanta.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Secondary accounts"
+    },
+    {
+      "ref": "https://www.fcfighter.com/cal010608.htm",
+      "description": "Article on HB 538 and mixed martial arts in Georgia, 2001.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Secondary accounts"
+    },
+    {
+      "ref": "https://archive.org/details/per_atlanta-constitution_1924-02-08_56_241",
+      "description": "Atlanta Constitution, February 8, 1924. Column on the Atlanta boxing commission. Read as machine text, like the other newspapers listed.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Secondary accounts"
+    },
+    {
+      "ref": "https://archive.org/details/sim_new-york-times_the-new-york-times_1926-07-16_75_25010",
+      "description": "New York Times, July 16, 1926. Names the Savannah commission's secretary.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Secondary accounts"
+    },
+    {
+      "ref": "https://archive.org/details/per_atlanta-constitution_1933-12-23_66_193",
+      "description": "Atlanta Constitution, December 23, 1933. Council vote on wrestlers' licence fees.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Secondary accounts"
+    },
+    {
+      "ref": "https://archive.org/details/per_atlanta-constitution_1936-08-11_69_60",
+      "description": "Atlanta Constitution, August 11, 1936. Pile-driver ban.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Secondary accounts"
+    },
+    {
+      "ref": "https://archive.org/details/per_atlanta-constitution_1937-03-24_69_285",
+      "description": "Atlanta Constitution, March 24, 1937. House passes the boxing bill.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Secondary accounts"
+    },
+    {
+      "ref": "https://archive.org/details/per_atlanta-constitution_1937-03-26_69_287",
+      "description": "Atlanta Constitution, March 26, 1937. Senate passes it amended.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Secondary accounts"
+    },
+    {
+      "ref": "https://archive.org/details/per_atlanta-constitution_1937-03-30_69_291",
+      "description": "Atlanta Constitution, March 30, 1937, pp. 1 and 11. Members named and powers described.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Secondary accounts"
+    },
+    {
+      "ref": "https://archive.org/details/per_atlanta-constitution_1937-04-08_69_300",
+      "description": "Atlanta Constitution, April 8, 1937. First meeting and first rules.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Secondary accounts"
+    },
+    {
+      "ref": "https://archive.org/details/per_atlanta-constitution_1937-04-09_69_301",
+      "description": "Atlanta Constitution, April 9, 1937, p. 21. City commission suspends its permits.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Secondary accounts"
+    },
+    {
+      "ref": "https://archive.org/details/per_atlanta-constitution_1937-04-10_69_302",
+      "description": "Atlanta Constitution, April 10, 1937. State commission ends its rules session.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Secondary accounts"
+    },
+    {
+      "ref": "https://archive.org/details/warren-times-mirror-1948-11-17",
+      "description": "Warren Times Mirror, November 17, 1948. AP item on the Savannah commission.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Secondary accounts"
+    },
+    {
+      "ref": "https://archive.org/details/sim_national-jewish-post-opinion_1958-05-30_13_40",
+      "description": "National Jewish Post and Opinion, May 30, 1958. Nazi salutes on Atlanta wrestling.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Secondary accounts"
+    },
+    {
+      "ref": "https://archive.org/details/per_arizona-post_1958-06",
+      "description": "Arizona Post, June 13, 1958. Same story, naming the commission's secretary.",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Secondary accounts"
+    },
+    {
+      "ref": "https://dlg.usg.edu/records",
+      "description": "Digital Library of Georgia, holder of the Georgia Legislative Documents session laws. A security check blocks automated readers.",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not read"
+    },
+    {
+      "ref": "https://gahistoricnewspapers.galileo.usg.edu/lccn/sn89053235/1949-11-18/ed-1/seq-6",
+      "description": "Georgia Historic Newspapers. Page views require a browser check.",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not read"
+    },
+    {
+      "ref": "https://babel.hathitrust.org/cgi/ls",
+      "description": "HathiTrust full text search. Refused automated access (403).",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not read"
+    },
+    {
+      "ref": "https://readingroom.law.gsu.edu/gsulr/vol25/iss1/12",
+      "description": "Georgia State University Law Review on the 2008 commission bill. Abstract page only; the article PDF was not read.",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not read"
+    },
+    {
+      "ref": "https://law.justia.com/codes/georgia/2010/title-43/chapter-8a/43-8a-1/",
+      "description": "Professional Boxing chapter of 1998 to 2001. Refused automated access (403).",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not read"
+    },
+    {
+      "ref": "https://archive.org/details/per_atlanta-constitution_1938-01-01_70_203",
+      "description": "Atlanta Constitution, January 1, 1938, story on wrestling promoter licences",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Secondary accounts"
+    },
+    {
+      "ref": "https://archive.org/download/surveyofboxingla00duff/surveyofboxingla00duff_djvu.txt",
+      "description": "William F. Duffy, A Survey of Boxing Laws, 1947 thesis, Georgia section, reprinting part of Act No. 500 of 1937",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Secondary accounts"
+    }
+  ],
+  "notes": [
+    {
+      "section": "overview",
+      "heading": null,
+      "body": "Georgia had a state commission over wrestling only from 1937 to 1939, when the State Athletic Commission act was repealed. Before that the state taxed each wrestling exhibition, and cities, Atlanta above all, ran their own commissions or permits before, during and after the state body. A boxing law of 1983 led to a State Boxing Commission, but no power over wrestling was found until organizations had to be licensed in 2005. The session laws themselves could not be opened, so the acts were read through Supreme Court opinions and code reprints, and city rules on wrestling outside Atlanta were not found."
+    },
+    {
+      "section": "regulators",
+      "heading": null,
+      "body": "No state athletic commission existed from the 1939 repeal until the boxing law of 1983. The repeal is stated in Warren v. Suttles, and two accounts of Ali's 1970 licence say Georgia had no state boxing commission."
+    },
+    {
+      "section": "laws",
+      "heading": null,
+      "body": "No prize fight ban was found. Machine-read text of the codes adopted in 1895 and 1910 and the codes of 1926 and 1933 has no match for prize fighting. The 1926 and 1933 codes do punish affrays, meaning fights in public places. Scanning errors could hide an entry."
+    },
+    {
+      "section": "rules",
+      "heading": null,
+      "body": "The first State Athletic Commission rules are known from newspaper reports of April 1937. No printed rulebook of the state or Atlanta commission was found."
+    },
+    {
+      "section": "city",
+      "heading": null,
+      "body": "Searches were run for ordinances and commissions in Atlanta, Augusta, Columbus, Macon and Savannah. Atlanta and Savannah had commissions. A search result excerpt from the 1936 directory America's Young Men mentions a Macon Athletic Commission, but the entry was not read. Nothing was found for Augusta or Columbus."
+    },
+    {
+      "section": "regulators",
+      "heading": null,
+      "body": "The first members of the State Athletic Commission were Ralph McGill of the Atlanta Constitution, chairman; Dr. J. D. Mahaney of Columbus, vice chairman; Lester F. Elliott of Augusta; L. C. Burns of Savannah; and Bobby Norris of the Macon Telegraph. Wellborn Ellis was secretary."
+    },
+    {
+      "section": "open_question",
+      "heading": "1937 act",
+      "body": "The full text of Ga. L. 1937, p. 405 is needed for licence fees, bonds, age rules, penalties, and any rule on women wrestlers. A 1947 thesis reprints one section, with the Sunday ban and school exemption. Title and full-text searches of the Internet Archive found no copy of the 1937 volume."
+    },
+    {
+      "section": "open_question",
+      "heading": "1939 repeal",
+      "body": "Why the legislature repealed the State Athletic Commission in 1939 was not found. Two March 1939 newspapers were searched without result."
+    },
+    {
+      "section": "open_question",
+      "heading": "Local acts",
+      "body": "No local acts of the legislature creating city athletic commissions in Atlanta, Augusta, Columbus, Macon or Savannah were found. The session laws would settle this."
+    },
+    {
+      "section": "open_question",
+      "heading": "Atlanta ordinances",
+      "body": "The Atlanta ordinances behind the boxing commission of the 1920s, the permit rule at issue in 1946 and the mid 1970s licences were not found, nor the date city control of wrestling ended."
+    },
+    {
+      "section": "open_question",
+      "heading": "Weber injunction, 1932",
+      "body": "The 1932 ruling of Judge Virlyn B. Moore of Fulton County Superior Court on promoter Henry Weber's injunction is known only from a 2007 article. The court record was not found."
+    },
+    {
+      "section": "open_question",
+      "heading": "Exhibition tax before 1923 and after 1939",
+      "body": "Whether the state taxed wrestling exhibitions after 1939, and whether any tax act before 1923 did so, was not established."
+    },
+    {
+      "section": "open_question",
+      "heading": "1983 chapter and county permits",
+      "body": "The text of the 1983 boxing chapter was not read, so its silence on wrestling is inferred. The date the 1937 county permit act stopped applying to wrestling arenas was not found."
+    }
+  ]
+}

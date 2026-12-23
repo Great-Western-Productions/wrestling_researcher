@@ -1,0 +1,866 @@
+{
+  "state": "LA",
+  "title": "Louisiana: laws on pro wrestling, 1890 to 2019",
+  "first_year": 1890,
+  "last_year": 2019,
+  "researched_on": "2026-12-23",
+  "laws": [
+    {
+      "kind": "city",
+      "heading": "1890: New Orleans glove contest ordinance",
+      "short_name": "New Orleans glove contest ordinance",
+      "year_label": "1890",
+      "year_from": 1890,
+      "year_to": null,
+      "citation": "City of New Orleans, ordinance amending Ordinance No. 1194, Council Series",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Permitted: \"exhibitions and glove contests between human beings for the development of muscular strength\" in the rooms of regularly chartered athletic clubs.\n• Conditions: no liquor in the club rooms, police supervision and gloves of at least five ounces.\n• Sunday: no sparring contests in the clubs on Sunday.\n• Fees: $50 for each exhibition, which could be raised to $500, for the city's public charities.\n• Bond: $500 cash, forfeited for any violation.\n• Wrestling: not named in the text read.",
+      "source_text": "https://archive.org/download/flynnsdigestofci00neworich/flynnsdigestofci00neworich_djvu.txt (primary; Flynn's Digest of the City Ordinances, 1896, arts. 106 to 108)\nhttps://cetient.com/case/7196158/state-v-olympic-club (primary; 1894 opinion quoting the ordinance)",
+      "status": "verified",
+      "status_note": "The text is verified. The date and number are in conflict.",
+      "disagreement": "The 1894 opinion says the ordinance was adopted March 5, 1890, and prints its number as 4886 in one place and 4336 in another. The margin of Flynn's Digest carries a December 1890 date in a damaged scan.",
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1890: Prize fight ban",
+      "short_name": "Prize fight ban",
+      "year_label": "1890",
+      "year_from": 1890,
+      "year_to": null,
+      "citation": "Acts 1890, No. 25",
+      "title_text": "Act No. 25 of 1890, defining the crime of prize fighting and to provide for the punishment thereof in and out of the State of Louisiana (as quoted in the 1894 opinion)",
+      "effective_text": "Promulgated June 25, 1890",
+      "provisions": "• Offence: sending or accepting a challenge to \"what is commonly called a prize fight\", fighting, training for one, or acting as backer, umpire, second or surgeon.\n• Reach: agreeing or training in Louisiana to fight outside the state was also an offence.\n• Penalty: up to six months in the parish jail and a fine of up to $500.\n• Exempt: exhibitions and glove contests in the rooms of regularly chartered athletic clubs.\n• Wrestling: not named.",
+      "source_text": "https://hallapproved.com/la/cases/supreme/1895/7279703 (primary; 1895 opinion quoting the act)\nhttps://cetient.com/case/7196158/state-v-olympic-club (primary; 1894 opinion, parts read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "case",
+      "heading": "1894 to 1895: State v. Olympic Club",
+      "short_name": "State v. Olympic Club",
+      "year_label": "1894 to 1895",
+      "year_from": 1894,
+      "year_to": 1895,
+      "citation": "State v. Olympic Club, 46 La. Ann. 935 (1894); second appeal, 47 La. Ann. 1095 (1895)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://cetient.com/case/7196158/state-v-olympic-club (primary; 1894 opinion, parts read)\nhttps://hallapproved.com/la/cases/supreme/1895/7279703 (primary; 1895 opinion and rehearing read)",
+      "status": "verified",
+      "status_note": "The 1894 opinion is long and was read in part.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "The state sued to forfeit the charter of the Olympic Club of New Orleans over its glove fights. The club's charter objects included \"boxing, wrestling, fencing, and exhibitions of athletic sport\". The case was sent back in 1894 for a new trial. In 1895 the court held that contests fought for a purse to a knockout were prize fights with or without gloves, and it enjoined them. It said boxing for display, exercise or instruction was lawful. The ruling did not turn on wrestling."
+    },
+    {
+      "kind": "law",
+      "heading": "1908: Gay-Shattuck Law barroom exhibition ban",
+      "short_name": "Gay-Shattuck Law barroom exhibition ban",
+      "year_label": "1908",
+      "year_from": 1908,
+      "year_to": null,
+      "citation": "Acts 1908, No. 176, § 10",
+      "title_text": null,
+      "effective_text": "From and after December 31, 1908",
+      "provisions": "• Ban: no barroom, saloon, cabaret or similar place could \"permit any sparring, boxing, wrestling or any other exhibition or contest\" on the premises.\n• Penalty: a fine of $50 to $500, up to two years in jail, or both.",
+      "source_text": "https://archive.org/download/constitutionand00wolfgoog/constitutionand00wolfgoog_djvu.txt (primary; Constitution and Statutes of Louisiana, 1920, Gay-Shattuck Act, sec. 10, pages 1117 to 1120)\nhttps://hallapproved.com/la/cases/supreme/1909/7253387/ (primary; 1909 Louisiana Supreme Court opinion summarising sections 10 and 16 of the act)\nhttps://hallapproved.com/la/cases/supreme/1936/3471646 (primary; City of De Ridder v. Mangano, 186 La. 129)",
+      "status": "verified_in_part",
+      "status_note": "The wording and penalty come from the 1920 compilation. That section 10 carried the word wrestling when first passed in 1908 was not checked against the session law.",
+      "disagreement": null,
+      "repeal_text": "City of De Ridder v. Mangano (1936) says the act governed the liquor trade before national prohibition and that parishes and towns made their own rules afterward. No repealing act was read.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1912: Ban on child wrestlers",
+      "short_name": "Ban on child wrestlers",
+      "year_label": "1912",
+      "year_from": 1912,
+      "year_to": null,
+      "citation": "Acts 1912, No. 184",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Age: no one could employ, exhibit or train a child under 16 as a \"wrestler\", gymnast, acrobat or similar performer.\n• Reach: parents, guardians and employers who allowed it were covered.\n• Penalty: a fine of $25 to $250, up to two years in jail, or both. A convicted theatre licence holder lost the licence.\n• Permits: court permits could be granted for some singing, music and theatre work. They did not cover wrestling.",
+      "source_text": "https://archive.org/download/constitutionand00wolfgoog/constitutionand00wolfgoog_djvu.txt (primary; Constitution and Statutes of Louisiana, 1920, pages 1088 to 1089, text of Act 184 of 1912)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Not traced. A 1920 compilation prints it as current.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1920: State Boxing Commission act",
+      "short_name": "State Boxing Commission act",
+      "year_label": "1920",
+      "year_from": 1920,
+      "year_to": null,
+      "citation": "Acts 1920, No. 123",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Commission: created a state boxing commission with \"sole direction, management, control of and jurisdiction over all boxing and sparring matches and exhibitions\".\n• Licence: issued at the commission's discretion to a club, corporation or association, with no more than three in any city, and revocable for cause.\n• Premises: the applicant had to own the building or grounds or lease them for at least one year.\n• Rounds: no more than 20.\n• Bond: the licence holder in the 1927 case said he had given bond as the act required.\n• Wrestling: not named in the parts quoted by the court.",
+      "source_text": "https://static.case.law/la/163/cases/0417-01.json (primary; opinion quoting section 2 and describing the act)",
+      "status": "verified_in_part",
+      "status_note": "The commission, its power over boxing and the licence terms are verified from the opinion. The full act was not read, so it is not shown whether any other section named wrestling.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "case",
+      "heading": "1927: State ex rel. Orleans Athletic Club v. Louisiana State Boxing Commission",
+      "short_name": "State ex rel. Orleans Athletic Club v. Louisiana State Boxing Commission",
+      "year_label": "1927",
+      "year_from": 1927,
+      "year_to": null,
+      "citation": "163 La. 418, 112 So. 31 (1927)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://static.case.law/la/163/cases/0417-01.json (primary; opinion read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "The state boxing commission revoked a New Orleans promoter's licence in 1923 without a hearing. The Louisiana Supreme Court held that a licence under Act 123 of 1920 was a privilege and not a property right, but that revocation for cause required notice and a hearing. The case was about boxing and does not mention wrestling."
+    },
+    {
+      "kind": "law",
+      "heading": "1936: State athletic commission act covering wrestling",
+      "short_name": "State athletic commission act covering wrestling",
+      "year_label": "1936",
+      "year_from": 1936,
+      "year_to": null,
+      "citation": "Acts 1936, No. 279",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Commission: three members with \"full authority, regulations and control over all boxing and wrestling contests or exhibitions\" in the state.\n• Exempt: amateur contests sanctioned by the Southern A.A.U.\n• This is the first act found that put wrestling under a state commission.",
+      "source_text": "https://archive.org/download/surveyofboxingla00duff/surveyofboxingla00duff_djvu.txt (secondary; 1947 thesis quoting a letter from the Louisiana Attorney General's office, signed by J. Clyde Pearce)",
+      "status": "unverified",
+      "status_note": "The only source is the Attorney General's letter as reprinted in the thesis. The session law was not found online.",
+      "disagreement": "The letter as reprinted calls the body a State Athletic Association. Later opinions and wrestling reports call it the State Athletic Commission.",
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1942: Transfer to the Department of Public Safety",
+      "short_name": "Transfer to the Department of Public Safety",
+      "year_label": "1942",
+      "year_from": 1942,
+      "year_to": null,
+      "citation": "Acts 1942, No. 110",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Transfer: the commission's authority over boxing and wrestling moved to the Department of Public Safety.",
+      "source_text": "https://archive.org/download/surveyofboxingla00duff/surveyofboxingla00duff_djvu.txt (secondary; 1947 thesis quoting a letter from the Louisiana Attorney General's office)",
+      "status": "unverified",
+      "status_note": "One secondary source. The session law was not found online.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1950: State Athletic Commission statute",
+      "short_name": "State Athletic Commission statute",
+      "year_label": "1950",
+      "year_from": 1950,
+      "year_to": null,
+      "citation": "Acts 1950, No. 336; La. R.S. 4:61 et seq. (1950)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Commission: the State Athletic Commission had \"full authority, regulation and control over all boxing and wrestling contests or exhibitions in the state\".\n• Quorum: three members, with two needed for a decision, one of them the chairman and one the vice chairman or the secretary.",
+      "source_text": "https://static.case.law/f-supp/168/cases/0149-01.json (primary; 1958 opinion quoting R.S. 4:61 and citing Act 336 of 1950)\nhttps://static.case.law/so2d/136/cases/0771-01.json (primary; 1962 opinion quoting the quorum rule in R.S. 4:61)",
+      "status": "verified_in_part",
+      "status_note": "The commission's authority and quorum rule are verified from opinions. The act was not read, so its licences, fees, taxes and any wrestling rules are unknown. The quorum text is as it stood in 1961 and may be later than 1950.",
+      "disagreement": null,
+      "repeal_text": "The chapter was replaced by Acts 1974, No. 553, the act cited in every later history note.",
+      "body": null
+    },
+    {
+      "kind": "rule",
+      "heading": "By 1955: Rule 26, ban on interracial wrestling",
+      "short_name": "Rule 26, ban on interracial wrestling",
+      "year_label": "By 1955",
+      "year_from": 1955,
+      "year_to": null,
+      "citation": "Rules and Regulations of the State Athletic Commission, Rule 26",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Ban: no \"fistic combat match, boxing, sparring, or wrestling contest or exhibition\" between a white person and a Black person.\n• Same card: white and Black athletes could not \"appear on the same card\".",
+      "source_text": "https://static.case.law/f-supp/168/cases/0149-01.json (primary; opinion quoting the rule)",
+      "status": "verified",
+      "status_note": "The date the rule was adopted was not found. It was in force by July 28, 1955, when the suit attacking it was filed.",
+      "disagreement": null,
+      "repeal_text": "Held unconstitutional and enjoined in Dorsey v. State Athletic Commission in 1958, affirmed in 1959.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1956: Ban on interracial athletic contests",
+      "short_name": "Ban on interracial athletic contests",
+      "year_label": "1956",
+      "year_from": 1956,
+      "year_to": null,
+      "citation": "Acts 1956, No. 579; La. R.S. 4:451 to 4:455",
+      "title_text": null,
+      "effective_text": "October 15, 1956; approved July 16, 1956",
+      "provisions": "• Ban: no one could sponsor, take part in or allow on their premises \"games, sports or contests\" and other social activities with both white and Black participants.\n• Seating: separate seats, toilets and drinking water, marked with signs, at any entertainment or athletic contest open to the public.\n• Penalty: a fine of $100 to $1,000 and 60 days to one year in jail.\n• Exempt: religious gatherings.\n• Wrestling: not named. Its inclusion here is a reading of the general words on sports and contests.",
+      "source_text": "https://static.case.law/f-supp/168/cases/0149-01.json (primary; opinion quoting sections 1 to 5)\nhttps://archive.org/download/micro_IA40385610_1224/micro_IA40385610_1224_djvu.txt (primary; Supreme Court papers in the Dorsey case, appendix printing Act 579 in full)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Held unconstitutional as to athletic contests in 1958 and affirmed in 1959. The seating sections were not ruled on. The date they left the code was not found.",
+      "body": null
+    },
+    {
+      "kind": "case",
+      "heading": "1958 to 1959: Dorsey v. State Athletic Commission",
+      "short_name": "Dorsey v. State Athletic Commission",
+      "year_label": "1958 to 1959",
+      "year_from": 1958,
+      "year_to": 1959,
+      "citation": "Dorsey v. State Athletic Commission, 168 F. Supp. 149 (E.D. La. 1958), affirmed, 359 U.S. 533 (1959)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://static.case.law/f-supp/168/cases/0149-01.json (primary; opinion and judgment read)\nhttps://static.case.law/us/359/cases/0533-01.json (primary; Supreme Court order read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "Joseph Dorsey Jr., a Black prizefighter, sued over Rule 26 and Act 579 of 1956. A three-judge federal court held both unconstitutional insofar as they barred athletic contests between Black and white contestants. The declaration covered athletic contests in general. The injunction barred the commission from using the rule or act to stop Dorsey and others in his position from boxing white fighters or appearing on the same card. The Supreme Court affirmed on May 25, 1959. Rule 26 named wrestling, but no wrestler was a party."
+    },
+    {
+      "kind": "case",
+      "heading": "1962: Esneault v. Louisiana State Athletic Commission",
+      "short_name": "Esneault v. Louisiana State Athletic Commission",
+      "year_label": "1962",
+      "year_from": 1962,
+      "year_to": null,
+      "citation": "136 So. 2d 771 (La. App. 1962)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://static.case.law/so2d/136/cases/0771-01.json (primary; opinion read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "The commission had ruled on which manager to recognise for boxer Ralph Dupas, but the chairman had not voted for the ruling. The trial court refused a preliminary injunction. The appeal court annulled that refusal and sent the case back for the injunction to issue on bond. It read R.S. 4:61 to require the chairman and either the vice chairman or the secretary to agree to any decision. The case concerned boxing. That the same voting rule bound decisions on wrestling is a reading of the statute, not a holding."
+    },
+    {
+      "kind": "city",
+      "heading": "About 1962: Baton Rouge bear wrestling ordinance",
+      "short_name": "Baton Rouge bear wrestling ordinance",
+      "year_label": "About 1962",
+      "year_from": 1962,
+      "year_to": null,
+      "citation": "City ordinance, number not found",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Effect: a bear wrestling match was blocked in Baton Rouge in 1987 because it would have broken a city ordinance.",
+      "source_text": "https://www.oklafan.com/news/view/9891/ (secondary; 2019 article)",
+      "status": "unverified",
+      "status_note": "One secondary source, read through a page summary. The article says the ordinance had been in effect for 25 years in 1987, so the year 1962 is an estimate. The ordinance was not read.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "rule",
+      "heading": "1967: Commission wrestling rules",
+      "short_name": "Commission wrestling rules",
+      "year_label": "1967",
+      "year_from": 1967,
+      "year_to": null,
+      "citation": "Adopted 1967, amended 1974; La. Admin. Code tit. 46, part XI, ch. 5 (§§ 501, 511, 519, 521, 523)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Dates: the code's history notes say these wrestling sections were adopted in 1967 and amended in 1974.\n• Holds (2021 text): no stranglehold, eye gouging, striking with knuckles, hair pulling, kicking, or throwing an opponent over the top rope.\n• Appearance (2021 text): clean skin with no grease and trimmed nails.\n• Costume (2021 text): neat and clean clothing. Masks were allowed if tight on the scalp.\n• Ring (2021 text): mats at least one inch thick covering the whole platform.\n• Bans on the pile driver, power bomb and similar moves appear in the same section, which was amended in April 2019.",
+      "source_text": "https://wwwcfprd.doa.louisiana.gov/boardsandcommissions/RulesAndRegulations/5_April%202021.46v11.pdf (primary; Louisiana Administrative Code, April 2021, chapter 5 and history notes read)",
+      "status": "verified_in_part",
+      "status_note": "The 1967 and 1974 dates are verified from the history notes. The wording is the 2021 code. Only § 519 (appearance) shows no change after 1974. The 1967 rules were not read, so it is not known which other parts are original.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1974: Boxing and Wrestling Commission act",
+      "short_name": "Boxing and Wrestling Commission act",
+      "year_label": "1974",
+      "year_from": 1974,
+      "year_to": null,
+      "citation": "Acts 1974, No. 553, § 1; La. R.S. 4:61 to 4:85",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Commission: the chapter defined the commission as the State Boxing and Wrestling Commission.\n• Rules: the commission could make rules for boxing and wrestling contests or exhibitions, ticket sales, promoters and contestants.\n• Sham matches: anyone who conducted or was party to \"any sham or fake boxing contest or wrestling exhibition\" lost the licence for good (§ 75).\n• Sham contestants: six months' suspension for a first offence and a permanent bar for a second. Spectators got back 60 percent of the ticket price if a main event was stopped as no contest (§ 76).\n• Physician: the commission appointed one to examine each contestant and stay at ringside (§ 70).\n• Age: no one under 16 admitted without a parent or guardian (§ 74).\n• Prices: seat prices published in a local paper two days ahead, with a fine of up to $500 for failing to do so (§ 73).\n• Women: the masculine wording of the chapter also covered women (§ 85).\n• Penalty: a fine of up to $500 for holding or joining a match without complying (§ 82).\n• Gate reports: ticket counts and the tax due within 24 hours, with no more than 300 complimentary tickets (§ 68).",
+      "source_text": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=445199 (primary; enrolled Act 90 of 2007, which prints the deleted earlier text of §§ 63, 64, 70, 73, 75, 76, 82 and 85)\nhttps://www.legis.la.gov/legis/Law.aspx?d=96908 (primary; § 68 with history note)\nhttps://www.legis.la.gov/legis/Law.aspx?d=96954 (primary; § 74 with history note)\nhttps://www.legis.la.gov/legis/Law.aspx?d=96955 (primary; § 75 with history note)\nhttps://www.legis.la.gov/legis/Law.aspx?d=96967 (primary; § 85 with history note)",
+      "status": "verified_in_part",
+      "status_note": "The provisions listed come from sections whose history notes show no change between 1974 and 2007, so the text printed in 2007 is taken as the 1974 text. The 1974 fees, bond and tax rates are not known because §§ 61, 65 and 67 were amended before 1990. The 1974 session law was not read.",
+      "disagreement": "The statute names the State Boxing and Wrestling Commission, but court opinions of 1981 and 1982 call the body the Louisiana State Athletic Commission.",
+      "repeal_text": "Still in force as amended.",
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1977 to 1990: Amendments to the commission act",
+      "short_name": "Amendments to the commission act",
+      "year_label": "1977 to 1990",
+      "year_from": 1977,
+      "year_to": 1990,
+      "citation": "Acts 1977, No. 236; Acts 1978, No. 526; Acts 1979, No. 752; Acts 1980, No. 721; Acts 1981, No. 747; Acts 1982, No. 239; Acts 1985, No. 752; Acts 1988, No. 576; Acts 1990, No. 640",
+      "title_text": null,
+      "effective_text": "1977: July 5, 1977. 1978: July 12, 1978. 1979: July 20, 1979. 1980: July 29, 1980. 1988: September 1, 1988.",
+      "provisions": "• § 61 (commission): amended in 1977, 1980, 1985 and 1988.\n• § 65 (licences, fees and bond): amended in 1981, 1988 and 1990.\n• § 67 (gross receipts tax): amended in 1978, 1979, 1982 and 1988.\n• Before the 2007 act the chapter set a tax of 5 percent of gross receipts, including television, capped at $50,000 for one live show, with minimum taxes of $25 or $100 by size of city.\n• Before the 2007 act licence fees included $500 for a wrestling booking agent, $500 for a promoter and $25 for a wrestler.",
+      "source_text": "https://www.legis.la.gov/legis/Law.aspx?d=96901 (primary; § 61 history note)\nhttps://www.legis.la.gov/legis/Law.aspx?d=96905 (primary; § 65 history note)\nhttps://www.legis.la.gov/legis/Law.aspx?d=96907 (primary; § 67 history note)\nhttps://www.legis.la.gov/legis/ViewDocument.aspx?d=445199 (primary; enrolled Act 90 of 2007 showing the earlier text)",
+      "status": "verified_in_part",
+      "status_note": "The act numbers and sections are verified from the code's history notes. None of these acts was read. The tax and fees are the law just before August 2007, and which act set each figure is unknown. Section 65 was also amended in 1993 and § 67 in 2002.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "law",
+      "heading": "1981: Tough-man contest ban",
+      "short_name": "Tough-man contest ban",
+      "year_label": "1981",
+      "year_from": 1981,
+      "year_to": null,
+      "citation": "Acts 1981, No. 747, § 2; La. R.S. 4:81.1",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Ban: no one may conduct, promote or take part in a tough-man contest.\n• Definition (later text): a boxing match, \"wrestling event\" or mix of the two fought in a manner the commission has not authorised, for money or before a paying crowd.",
+      "source_text": "https://www.legis.la.gov/legis/Law.aspx?d=96963 (primary; current text and history note)",
+      "status": "verified_in_part",
+      "status_note": "The 1981 origin is verified from the history note. The definition was amended in 1995 and 2025, so the 1981 wording is not known.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    },
+    {
+      "kind": "case",
+      "heading": "1981: Lafayette Entertainment Center v. Louisiana State Athletic Commission",
+      "short_name": "Lafayette Entertainment Center v. Louisiana State Athletic Commission",
+      "year_label": "1981",
+      "year_from": 1981,
+      "year_to": null,
+      "citation": "408 So. 2d 56 (La. App. 1981)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://static.case.law/so2d/408/cases/0056-01.json (primary; opinion read)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "A promoter refused 1980 boxing licences challenged the commission's rule that only one promoter's licence could be issued in each city. The court held the challenge was not moot but failed because the promoter had not first asked the commission to rule on the validity of the rule. It allowed the petition to be amended. The opinion speaks of boxing licences and does not say whether the rule was applied to wrestling."
+    },
+    {
+      "kind": "law",
+      "heading": "1992: Bear wrestling ban",
+      "short_name": "Bear wrestling ban",
+      "year_label": "1992",
+      "year_from": 1992,
+      "year_to": null,
+      "citation": "Acts 1992, No. 740, § 1; La. R.S. 14:102.10",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Ban: promoting, joining, working at or charging admission to a match between a person and a bear, and selling, buying or training a bear for one.\n• Penalty: a fine of up to $500, up to six months in jail, or both.",
+      "source_text": "https://www.legis.la.gov/legis/Law.aspx?d=78237 (primary; text and history note)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Still in force.",
+      "body": null
+    },
+    {
+      "kind": "case",
+      "heading": "2002: Bergeron v. State Boxing and Wrestling Commission",
+      "short_name": "Bergeron v. State Boxing and Wrestling Commission",
+      "year_label": "2002",
+      "year_from": 2002,
+      "year_to": null,
+      "citation": "829 So. 2d 620 (La. App. 4 Cir. 2002)",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": null,
+      "source_text": "https://hallapproved.com/la/cases/appeals/2002/1846351/ (primary; opinion read)",
+      "status": "verified",
+      "status_note": "The opinion does not date the match. A 2018 Deadspin article dates it to 1996.",
+      "disagreement": null,
+      "repeal_text": null,
+      "body": "Aldus Gene Bergeron, a novice wrestler, was left quadriplegic by a staged attack after a match whose result was arranged in advance. A jury put 30 percent of the fault on the commission. The court affirmed. It noted that the commission conceded it had not enforced statutes and rules for wrestling matches, including R.S. 4:75 and 4:76 against sham or fake wrestling and its own rule that wrestlers leave the ring once a decision is announced. The case shows that the 1974 ban on fake matches still applied to professional wrestling and was not being enforced."
+    },
+    {
+      "kind": "law",
+      "heading": "2007: Exemption of wrestling from the sham-match rules",
+      "short_name": "Exemption of wrestling from the sham-match rules",
+      "year_label": "2007",
+      "year_from": 2007,
+      "year_to": null,
+      "citation": "Acts 2007, No. 90 (HB 348)",
+      "title_text": null,
+      "effective_text": "August 15, 2007",
+      "provisions": "• Sham matches: participants in a professional wrestling event were exempted from §§ 75 and 76.\n• Definition: a wrestling exhibition became a bout for entertainment where no dangerous blows are intended and \"the result of each bout is predetermined\".\n• Licences: $250 for a wrestling promoter and $25 for a wrestler. The wrestling booking agent licence was dropped.\n• Tax: 5 percent of gross receipts, capped at $50,000 for one live show. The minimum taxes were repealed.\n• Medical: a physician at ringside, plus an ambulance and two attendants paid for by the promoter.\n• Penalty: a fine of up to $1,000, up to six months in jail, or both, for an event held without the commission's sanction, and a five-year licence bar.",
+      "source_text": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=445199 (primary; enrolled act read)\nhttps://www.legis.la.gov/legis/BillInfo.aspx?s=07RS&b=ACT90&sbi=y (primary; bill history)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": "Amended since. Licence fees and small-show exemptions were changed by later acts.",
+      "body": null
+    },
+    {
+      "kind": "bill",
+      "heading": "2019: House Bill 405, deregulation of professional wrestling",
+      "short_name": "House Bill 405, deregulation of professional wrestling",
+      "year_label": "2019",
+      "year_from": 2019,
+      "year_to": null,
+      "citation": "HB 405, 2019 Regular Session",
+      "title_text": null,
+      "effective_text": null,
+      "provisions": "• Proposal: rename the body the State Boxing Commission and remove its authority over professional wrestling.\n• Outcome: failed on final passage in the House.",
+      "source_text": "https://legis.la.gov/legis/BillInfo.aspx?i=236223 (primary; bill status)\nhttps://legis.la.gov/legis/ViewDocument.aspx?d=1126740 (primary; digest of the engrossed bill)",
+      "status": "verified",
+      "status_note": null,
+      "disagreement": null,
+      "repeal_text": null,
+      "body": null
+    }
+  ],
+  "regulators": [
+    {
+      "body": "Louisiana State Boxing Commission",
+      "years_text": "1920 to about 1936",
+      "from_year": 1920,
+      "to_year": null,
+      "parent_agency": null,
+      "reach": "Boxing and sparring. No authority over wrestling was found.",
+      "source_text": "https://static.case.law/la/163/cases/0417-01.json"
+    },
+    {
+      "body": "State Athletic Commission",
+      "years_text": "1936 to 1974",
+      "from_year": 1936,
+      "to_year": 1974,
+      "parent_agency": "Department of Public Safety from 1942 (unverified)",
+      "reach": "All boxing and wrestling contests and exhibitions in the state. Its start in 1936 rests on one secondary source. Its authority over wrestling under the 1950 act is verified.",
+      "source_text": "https://archive.org/download/surveyofboxingla00duff/surveyofboxingla00duff_djvu.txt\nhttps://static.case.law/f-supp/168/cases/0149-01.json"
+    },
+    {
+      "body": "State Boxing and Wrestling Commission",
+      "years_text": "1974 to the present; renamed Louisiana State Athletic Commission in 2025",
+      "from_year": 1974,
+      "to_year": null,
+      "parent_agency": "Department of Commerce, later Department of Economic Development, then Office of the Governor (as named in the rule history notes)",
+      "reach": "All boxing and wrestling contests and exhibitions. Courts in 1981 and 1982 still called it the Louisiana State Athletic Commission.",
+      "source_text": "https://www.legis.la.gov/legis/Law.aspx?d=96901\nhttps://www.legis.la.gov/legis/ViewDocument.aspx?d=445199\nhttps://wwwcfprd.doa.louisiana.gov/boardsandcommissions/RulesAndRegulations/5_April%202021.46v11.pdf\nhttps://legis.la.gov/legis/ViewDocument.aspx?d=1425604"
+    }
+  ],
+  "sources": [
+    {
+      "ref": "https://cetient.com/case/7196158/state-v-olympic-club",
+      "description": "State v. Olympic Club, 46 La. Ann. 935 (1894), parts read",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Court opinions"
+    },
+    {
+      "ref": "https://hallapproved.com/la/cases/supreme/1895/7279703",
+      "description": "State v. Olympic Club, 47 La. Ann. 1095 (1895), with rehearing",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Court opinions"
+    },
+    {
+      "ref": "https://static.case.law/la/163/cases/0417-01.json",
+      "description": "State ex rel. Orleans Athletic Club v. Louisiana State Boxing Commission (1927)",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Court opinions"
+    },
+    {
+      "ref": "https://static.case.law/f-supp/168/cases/0149-01.json",
+      "description": "Dorsey v. State Athletic Commission (1958), with Rule 26 and Act 579 quoted",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Court opinions"
+    },
+    {
+      "ref": "https://static.case.law/us/359/cases/0533-01.json",
+      "description": "State Athletic Commission v. Dorsey (1959), order affirming",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Court opinions"
+    },
+    {
+      "ref": "https://static.case.law/so2d/136/cases/0771-01.json",
+      "description": "Esneault v. Louisiana State Athletic Commission (1962)",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Court opinions"
+    },
+    {
+      "ref": "https://static.case.law/so2d/408/cases/0056-01.json",
+      "description": "Lafayette Entertainment Center v. Louisiana State Athletic Commission (1981)",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Court opinions"
+    },
+    {
+      "ref": "https://static.case.law/so2d/411/cases/1098-01.json",
+      "description": "Super City Boxing Productions v. Louisiana State Athletic Commission (1982), read in part; a boxing date dispute, not entered as a law",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Court opinions"
+    },
+    {
+      "ref": "https://hallapproved.com/la/cases/appeals/2002/1846351/",
+      "description": "Bergeron v. State Boxing and Wrestling Commission (2002)",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Court opinions"
+    },
+    {
+      "ref": "https://hallapproved.com/la/cases/supreme/1909/7253387/",
+      "description": "1909 Louisiana Supreme Court opinion on Act 176 of 1908, read for sections 10 and 16",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Court opinions"
+    },
+    {
+      "ref": "https://hallapproved.com/la/cases/supreme/1936/3471646",
+      "description": "City of De Ridder v. Mangano, 186 La. 129 (1936), searched for the act",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Court opinions"
+    },
+    {
+      "ref": "https://archive.org/download/constitutionand00wolfgoog/constitutionand00wolfgoog_djvu.txt",
+      "description": "Constitution and Statutes of Louisiana, 1920, searched for wrestling and boxing; Acts 176 of 1908 and 184 of 1912 read",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://www.legis.la.gov/legis/Law.aspx?d=96901",
+      "description": "R.S. 4:61, text and history note",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://www.legis.la.gov/legis/Law.aspx?d=96905",
+      "description": "R.S. 4:65, licences, fees and bond",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://www.legis.la.gov/legis/Law.aspx?d=96907",
+      "description": "R.S. 4:67, gross receipts tax",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://www.legis.la.gov/legis/Law.aspx?d=96908",
+      "description": "R.S. 4:68, reports and tickets",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://www.legis.la.gov/legis/Law.aspx?d=96954",
+      "description": "R.S. 4:74, admission of persons under 16",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://www.legis.la.gov/legis/Law.aspx?d=96955",
+      "description": "R.S. 4:75, sham contests",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://www.legis.la.gov/legis/Law.aspx?d=96956",
+      "description": "R.S. 4:76, shamming by contestants",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://www.legis.la.gov/legis/Law.aspx?d=96963",
+      "description": "R.S. 4:81.1, tough-man contests",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://www.legis.la.gov/legis/Law.aspx?d=96965",
+      "description": "R.S. 4:83, wrestling event exemptions",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://www.legis.la.gov/legis/Law.aspx?d=96967",
+      "description": "R.S. 4:85, definitions",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://www.legis.la.gov/legis/Law.aspx?d=78237",
+      "description": "R.S. 14:102.10, bear wrestling",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://wwwcfprd.doa.louisiana.gov/BoardsAndCommissions/StatutoryCitations/5_BOXING%20STATUTES.pdf",
+      "description": "The commission's 2019 print of its statutes, searched",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=445199",
+      "description": "Enrolled Act 90 of 2007, showing deleted earlier text",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=424204",
+      "description": "Original HB 348 of 2007",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=424259",
+      "description": "Digest of original HB 348 of 2007",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://legis.la.gov/legis/BillInfo.aspx?i=236223",
+      "description": "Status page of HB 405 of 2019",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://legis.la.gov/legis/ViewDocument.aspx?d=1126740",
+      "description": "Digest of engrossed HB 405 of 2019",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://legis.la.gov/legis/ViewDocument.aspx?d=1425604",
+      "description": "Enrolled Act 290 of 2025, first page read",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://wwwcfprd.doa.louisiana.gov/boardsandcommissions/RulesAndRegulations/5_April%202021.46v11.pdf",
+      "description": "Louisiana Administrative Code, title 46, part XI, April 2021",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Rules and ordinances"
+    },
+    {
+      "ref": "https://archive.org/download/flynnsdigestofci00neworich/flynnsdigestofci00neworich_djvu.txt",
+      "description": "Flynn's Digest of the City Ordinances of New Orleans, 1896, amusements chapter",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Rules and ordinances"
+    },
+    {
+      "ref": "https://archive.org/download/surveyofboxingla00duff/surveyofboxingla00duff_djvu.txt",
+      "description": "William F. Duffy, A Survey of Boxing Laws, 1947 thesis, Louisiana section",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Secondary"
+    },
+    {
+      "ref": "https://www.legacyofwrestling.com/NewOrleans55.html",
+      "description": "New Orleans wrestling results for 1955, with a commission suspension",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Secondary"
+    },
+    {
+      "ref": "https://www.legacyofwrestling.com/NewOrleans60.html",
+      "description": "New Orleans wrestling results for 1960, with a commission fine and seating notices",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Secondary"
+    },
+    {
+      "ref": "https://www.legacyofwrestling.com/LouisianaTerritory.html",
+      "description": "Louisiana wrestling territory history",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Secondary"
+    },
+    {
+      "ref": "https://deadspin.com/how-louisianas-archaic-commission-rules-will-burden-wre-1824118577",
+      "description": "Deadspin, March 2018, on Louisiana commission rules; read through a page summary",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Secondary"
+    },
+    {
+      "ref": "https://www.oklafan.com/news/view/9891/",
+      "description": "2019 article on bear wrestling in Shreveport and Bossier; read through a page summary",
+      "source_class": "secondary",
+      "read_on": "2026-12-23",
+      "group_label": "Secondary"
+    },
+    {
+      "ref": "https://boxrec.com/wiki/index.php/USA:_Louisiana_Laws",
+      "description": "BoxRec list of Louisiana boxing laws. Refused automated access (403).",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not read"
+    },
+    {
+      "ref": "https://law.justia.com/codes/louisiana/2006/47/96905.html",
+      "description": "2006 Louisiana code. Refused automated access (403).",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not read"
+    },
+    {
+      "ref": "https://babel.hathitrust.org/cgi/ls",
+      "description": "HathiTrust full-text search. Refused automated access (403).",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not read"
+    },
+    {
+      "ref": "https://www.loc.gov/collections/chronicling-america/",
+      "description": "Chronicling America newspaper search. Refused automated access (403).",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not read"
+    },
+    {
+      "ref": "Acts of Louisiana, 1890, 1914, 1920, 1936, 1942, 1950, 1956 and 1974 to 1990",
+      "description": "Session laws. No open scan was found.",
+      "source_class": "not read",
+      "read_on": "2026-12-23",
+      "group_label": "Not read"
+    },
+    {
+      "ref": "https://archive.org/download/micro_IA40385610_1224/micro_IA40385610_1224_djvu.txt",
+      "description": "State Athletic Commission v. Dorsey, 359 U.S. 533, papers filed in the Supreme Court, with Act 579 of 1956 and Rule 26",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Court opinions"
+    },
+    {
+      "ref": "https://www.legis.la.gov/legis/ViewDocument.aspx?d=1486419",
+      "description": "Resume digest of Act 883 of 2026 (HB 1195)",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    },
+    {
+      "ref": "https://www.legis.la.gov/legis/BillInfo.aspx?s=26RS&b=ACT883&sbi=y",
+      "description": "Bill history of Act 883 of 2026, effective August 1, 2026",
+      "source_class": "primary",
+      "read_on": "2026-12-23",
+      "group_label": "Statutes and bills"
+    }
+  ],
+  "notes": [
+    {
+      "section": "overview",
+      "heading": null,
+      "body": "Louisiana regulated boxing through a state commission from 1920. By the Attorney General's account wrestling came under a state athletic commission in 1936, and it has stayed under state control ever since. A 1974 act rebuilt the commission and banned fake wrestling matches, a ban that stood until 2007. The session laws from 1914 to 1990 could not be reached, so most acts are known from court opinions, code history notes and a 2007 act that prints the older text."
+    },
+    {
+      "section": "regulators",
+      "heading": "Commission actions against wrestlers",
+      "body": "Reports on wrestling show the commission acting. It suspended wrestler Jack Steele on December 8, 1955, for conduct detrimental to wrestling. In August 1960 it fined Dick the Bruiser $250 and ordered him to repay a Lafayette promoter $212.50 for a missed show. Both come from one secondary site that compiles wrestling results."
+    },
+    {
+      "section": "regulators",
+      "heading": "Before 1936",
+      "body": "No state commission with authority over wrestling was found before 1936. The 1920 act as quoted by the Supreme Court covered boxing and sparring only."
+    },
+    {
+      "section": "laws",
+      "heading": "Act 63 of 1914",
+      "body": "A 1947 thesis quotes the Attorney General's office as saying that Act 63 of 1914 allowed chartered athletic clubs to hold boxing or sparring of up to 20 rounds with gloves of at least five ounces. The passage does not mention wrestling, so the act is not entered as a law."
+    },
+    {
+      "section": "laws",
+      "heading": "Segregated seating after Dorsey",
+      "body": "The seating part of Act 579 was not struck down in the Dorsey case. A Times-Picayune item of August 18, 1960, quoted by a wrestling history site, shows separate seating for white and Black patrons at wrestling in the New Orleans Municipal Auditorium."
+    },
+    {
+      "section": "laws",
+      "heading": "After 1990",
+      "body": "R.S. 4:83 now frees small wrestling shows from the bond, the gross receipts tax, the physician and other rules when set conditions are met. Its history note lists acts of 1974, 2007, 2018 and 2025. The state still regulates professional wrestling. Act 883 of 2026, effective August 1, 2026, raised the fine for holding or joining a match without complying with the chapter from $500 to $5,000 and allowed cease and desist orders."
+    },
+    {
+      "section": "city",
+      "heading": null,
+      "body": "Searches covered New Orleans, Shreveport and Baton Rouge. No city wrestling commission or licence ordinance for human wrestlers was found. The 1890 New Orleans ordinance dealt with glove contests, and the 1896 city digest does not contain the word wrestling in its searchable text."
+    },
+    {
+      "section": "rules",
+      "heading": null,
+      "body": "The Louisiana Administrative Code dates the first commission rules it carries to 1967. The commission had rules before that, since Rule 26 was in force by 1955. No copy of the earlier rules was found."
+    },
+    {
+      "section": "open_question",
+      "heading": "The 1936 and 1942 acts",
+      "body": "Act 279 of 1936 and Act 110 of 1942 rest on one letter reprinted in a 1947 thesis. The session laws should be read for the licences, fees, taxes, bonds and any sham-match rule applied to wrestling. Title and full-text searches of the Internet Archive found no copy of either volume. A 1948 journal article that also cites Act 279 is by the thesis author, so it is not a second source."
+    },
+    {
+      "section": "open_question",
+      "heading": "The 1950 act",
+      "body": "The text of Act 336 of 1950 was not found. It is not known whether it moved the commission out of the Department of Public Safety, or what it taxed and licensed. A full-text search of the Internet Archive found the act cited only in the Dorsey case."
+    },
+    {
+      "section": "open_question",
+      "heading": "Which act set the tax and fees",
+      "body": "The acts of 1977 to 1990 are known only by number, section and some effective dates. It is not known which set the 5 percent tax, the television tax, the $50,000 cap or the $500 booking agent fee."
+    },
+    {
+      "section": "open_question",
+      "heading": "Wrestling before 1936",
+      "body": "It is not known whether the 1920 commission supervised wrestling in practice before 1936, or whether New Orleans or Shreveport licensed wrestling shows in those years. Newspaper archives were not reachable."
+    },
+    {
+      "section": "open_question",
+      "heading": "Attorney general opinions",
+      "body": "No Louisiana attorney general opinion on wrestling was found in a web search. The opinion volumes and the Attorney General's search tool were not read."
+    },
+    {
+      "section": "sources",
+      "heading": "How the 1974 text was recovered",
+      "body": "The current code is printed with a history note after each section. Where a note shows no act between 1974 and 2007, the older wording printed as deleted text in the 2007 act was taken as the 1974 wording."
+    }
+  ]
+}
