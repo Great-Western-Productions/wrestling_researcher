@@ -1,0 +1,215 @@
+# ProWrestling Researcher: the archive of real wrestling history (books,
+# periodicals, territories, wrestlers, factions, title reigns, ranking lists),
+# in the Dokploy Apps project. Everything for it runs here; nothing runs on the
+# Mac. The Showrunner's Desk reads it to compare proposed GWA names against
+# real ones. Private at pwr.xmag.us: the callers are browsers in the house or
+# on the tailnet, the Desk and Coder agent workspaces.
+#
+#   pwr          the app, http://pwr:3000 and https://pwr.xmag.us
+#   pwr-mcp      the MCP server over HTTP, http://pwr-mcp:8080/mcp and
+#                https://pwr.xmag.us/mcp, bearer PWR_MCP_TOKEN, or
+#                PWR_MCP_READ_TOKEN for the read tools alone
+#   pwr-migrate  applies the repository's committed migrations, then exits;
+#                the app, the MCP server and the indexer wait for it
+#   pwr-lake     the data lake indexer: catalogs each object in the Silo
+#                bucket pw-raw into lake.objects, with a thumbnail in
+#                pw-curated, then sleeps and repeats
+#   pwr-db       Postgres 17, the one copy of the dataset
+#
+# Reads need no login, by the app's design. Writes need a session: every
+# server action and every mutating API handler checks for one (verified at
+# wrestling_researcher 91c6ad4, 2026-11-28). The accounts are rows in
+# auth_user; the app has no sign-up form.
+#
+# A merge to main deploys this file: Dokploy clones the repository, builds the
+# images from pwr-web/, applies any new migration and restarts what changed.
+# The variables are in the service's Dokploy env. frontera/pwr.yml in gwp_infra
+# made the service, its domains and the nightly backup.
+x-source: &source
+  context: ./pwr-web
+
+x-database: &database
+  # No password in the URL: the About page prints DATABASE_URL to anyone who
+  # loads it. postgres.js takes the password from PGPASSWORD when the URL
+  # carries none.
+  DATABASE_URL: postgresql://pwr@pwr-db:5432/wrestling_bibliography
+  PGPASSWORD: ${PWR_POSTGRES_PASSWORD:?set in Dokploy env}
+  TZ: America/Chicago
+
+# Silo as the Silo user pw-lake, which reads and writes pw-raw and pw-curated
+# and nothing else. silo:9000 on dokploy-network. Silo answers only for the
+# region frontera; a request signed for us-east-1, the SDK's default, fails.
+x-lake-s3: &lake-s3
+  PWR_LAKE_S3_ENDPOINT: http://silo:9000
+  PWR_LAKE_S3_REGION: frontera
+  PWR_LAKE_S3_ACCESS_KEY_ID: ${PWR_LAKE_S3_ACCESS_KEY_ID:?set in Dokploy env by pw-lake.yml}
+  PWR_LAKE_S3_SECRET_ACCESS_KEY: ${PWR_LAKE_S3_SECRET_ACCESS_KEY:?set in Dokploy env by pw-lake.yml}
+
+services:
+  pwr:
+    build:
+      <<: *source
+      target: web
+    restart: unless-stopped
+    environment:
+      <<: [*database, *lake-s3]
+      # The review page's thumbnails (/lake/thumb/<id>) and the player's web
+      # copies (/video/<id>/web) are streamed from pw-curated with the keys
+      # above.
+      # Signs the session cookie. Changing it signs everyone out.
+      AUTH_SECRET: ${PWR_AUTH_SECRET:?set in Dokploy env}
+      # The origin sign-in redirects to. Without it the standalone server
+      # sends the browser to https://0.0.0.0:3000/ after the login form
+      # (tested 2026-11-28). Reads over http://pwr:3000 are unaffected.
+      AUTH_URL: https://pwr.xmag.us
+      # Google Books key for cover lookups. Empty leaves covers to Open
+      # Library and the placeholder.
+      GOOGLE_API_TOKEN: ${PWR_GOOGLE_API_TOKEN:-}
+    expose:
+      - 3000
+    depends_on:
+      pwr-migrate:
+        condition: service_completed_successfully
+    # The image has no curl or wget. /health needs no login and answers 200
+    # once the server is up; the page body carries the database probe.
+    healthcheck:
+      test:
+        - CMD
+        - node
+        - -e
+        - fetch('http://127.0.0.1:3000/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))
+      interval: 30s
+      timeout: 5s
+      start_period: 30s
+      retries: 3
+    networks:
+      # Traefik for pwr.xmag.us, and the Desk as http://pwr:3000.
+      - dokploy-network
+      # Coder's agent workspaces reach it as http://pwr:3000. An internal
+      # network, so it adds no route here.
+      - coder-agents
+      - pwr
+
+  # The code-mode MCP server (execute_code, list_api, query_sql_readonly)
+  # over Streamable HTTP. Each execute_code run writes a row to mcp_audit_log.
+  # The read-only token gets the find_* lookups and query_sql_readonly, on the
+  # Postgres login pwr_reader, which can only SELECT.
+  pwr-mcp:
+    build:
+      <<: *source
+      target: tools
+    restart: unless-stopped
+    environment:
+      <<: *database
+      PORT: 8080
+      # Every request to /mcp carries it as a bearer token.
+      PWR_MCP_TOKEN: ${PWR_MCP_TOKEN:?set in Dokploy env}
+      # The read-only token and the password of pwr_reader. Both empty turns
+      # the read token off; with only one set the server refuses to start.
+      PWR_MCP_READ_TOKEN: ${PWR_MCP_READ_TOKEN:-}
+      PWR_READER_PASSWORD: ${PWR_READER_PASSWORD:-}
+    expose:
+      - 8080
+    depends_on:
+      pwr-migrate:
+        condition: service_completed_successfully
+    healthcheck:
+      test:
+        - CMD
+        - node
+        - -e
+        - fetch('http://127.0.0.1:8080/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))
+      interval: 30s
+      timeout: 5s
+      start_period: 30s
+      retries: 3
+    networks:
+      # Traefik for pwr.xmag.us/mcp, and the Desk as http://pwr-mcp:8080/mcp.
+      - dokploy-network
+      # Coder's agent workspaces.
+      - coder-agents
+      - pwr
+
+  # The lake indexer (lake/indexer-service.ts, the image's default command).
+  # Each pass lists pw-raw, downloads each object it has not cataloged to
+  # the container's /tmp one at a time, hashes and probes it (ffprobe,
+  # pdfinfo), writes a thumbnail to pw-curated/thumbs/ and a row to
+  # lake.objects, fetches yt-dlp metadata for a YouTube video that arrived
+  # without its info.json, then writes the machine guesses for new videos.
+  # It serves nothing, so it has no port or healthcheck; its log line per
+  # pass is "listed N, indexed N, failed N".
+  pwr-lake:
+    build:
+      <<: *source
+      target: lake
+    restart: unless-stopped
+    environment:
+      <<: [*database, *lake-s3]
+      PWR_LAKE_RAW_BUCKET: ${PWR_LAKE_RAW_BUCKET:-pw-raw}
+      PWR_LAKE_CURATED_BUCKET: ${PWR_LAKE_CURATED_BUCKET:-pw-curated}
+      # Seconds between passes.
+      PWR_LAKE_INTERVAL_S: ${PWR_LAKE_INTERVAL_S:-900}
+      # New objects per pass; empty for no limit.
+      PWR_LAKE_INDEX_LIMIT: ${PWR_LAKE_INDEX_LIMIT:-}
+      YOUTUBE_TRANSCRIPT_IO_TOKEN: ${YOUTUBE_TRANSCRIPT_IO_TOKEN:-}
+    depends_on:
+      pwr-migrate:
+        condition: service_completed_successfully
+    networks:
+      # Silo as http://silo:9000.
+      - dokploy-network
+      # pwr-db.
+      - pwr
+
+  # Runs at each deploy and exits. drizzle-kit applies every committed
+  # migration newer than the newest row in drizzle.__drizzle_migrations, so
+  # a deploy with no new migration changes nothing. Then it gives pwr_reader
+  # the login behind the read-only MCP token. Called directly, since the
+  # binaries need no pnpm.
+  pwr-migrate:
+    build:
+      <<: *source
+      target: tools
+    restart: "no"
+    command:
+      - sh
+      - -c
+      - node_modules/.bin/drizzle-kit migrate && node_modules/.bin/tsx scripts/set-reader-login.ts
+    environment:
+      <<: *database
+      PWR_READER_PASSWORD: ${PWR_READER_PASSWORD:-}
+    depends_on:
+      pwr-db:
+        condition: service_healthy
+    networks:
+      - pwr
+
+  # Named pwr-db because service names are global across dokploy-network. It
+  # sits on the stack-private network only.
+  pwr-db:
+    image: postgres:17.11-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: wrestling_bibliography
+      POSTGRES_USER: pwr
+      # Applied only when the data directory is empty. Changing it later
+      # means changing the role's password inside the database as well.
+      POSTGRES_PASSWORD: ${PWR_POSTGRES_PASSWORD:?set in Dokploy env}
+    volumes:
+      # Absolute host path on the data drive. A relative one resolves inside
+      # Dokploy's clone directory, which is wiped on every deploy.
+      - ${PWR_DATA_DIR:?set in Dokploy env}/postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U pwr -d wrestling_bibliography"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - pwr
+
+networks:
+  dokploy-network:
+    external: true
+  coder-agents:
+    external: true
+  pwr:

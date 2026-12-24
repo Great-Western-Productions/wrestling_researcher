@@ -60,7 +60,7 @@ async function rowsFrom(name: string, args: Record<string, unknown>) {
 
 beforeAll(async () => {
   const db = getTestDb();
-  // gwp_infra gives the role its password in production.
+  // lib/db/reader-login.ts does this at each deploy.
   await db.execute(sql.raw(`ALTER ROLE pwr_reader LOGIN PASSWORD '${READER_PASSWORD}'`));
   const w = await db.execute<{ id: number }>(sql`
     INSERT INTO wrestlers (primary_ring_name) VALUES ('Zz Reader Test') RETURNING id`);
