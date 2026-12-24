@@ -57,8 +57,8 @@ anything that isn't a single read-only statement.
 
 ## Where it runs
 
-On Frontera, as the `pwr-mcp` service in the Researcher stack (gwp_infra
-`pwr/docker-compose.yml`), from the `tools` target of `pwr-web/Dockerfile`.
+On Frontera, as the `pwr-mcp` service in the Researcher stack
+(`docker-compose.yml` at the repository root), from the `tools` target of `pwr-web/Dockerfile`.
 `mcp/http.ts` serves Streamable HTTP, stateless, at `/mcp`:
 
 | From                                                       | URL                       |
@@ -90,12 +90,11 @@ and views, except the `auth_*` tables and `mcp_audit_log`. Postgres refuses its
 writes, including a DELETE inside a WITH query, which the text check in
 `query_sql_readonly` lets through. The `lake` schema is closed to it.
 
-The role starts without a login or password. To turn the read token on:
-
-1. Give `pwr_reader` LOGIN and a password on `pwr-db` with `ALTER ROLE`.
-2. Set `PWR_READER_PASSWORD` to that password and `PWR_MCP_READ_TOKEN` (32
-   characters or more) on `pwr-mcp`. Startup fails when one is set without the
-   other.
+Each deploy gives the role its login: `pwr-migrate` runs
+`scripts/set-reader-login.ts` after the migrations, with `PWR_READER_PASSWORD`
+from the Dokploy env. `pwr-mcp` signs in with the same value. Its startup fails
+when only one of `PWR_READER_PASSWORD` and `PWR_MCP_READ_TOKEN` (32 characters or
+more) is set.
 
 A migration that adds a table must also grant SELECT on it to `pwr_reader`, or
 the table goes in `WITHHELD` in `tests/integration/mcp/read-token.test.ts`. That
