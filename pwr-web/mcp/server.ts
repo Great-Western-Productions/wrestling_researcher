@@ -3,26 +3,16 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
-import { sql } from "drizzle-orm";
 import type { PostgresJsDatabase } from "drizzle-orm/postgres-js";
 import { z } from "zod";
 import type * as schema from "@/lib/db/schema";
+import { runReadonlySql, textResult } from "@/mcp/readonly-sql";
 import { executeCode } from "@/mcp/sandbox/host";
 
 type Db = PostgresJsDatabase<typeof schema>;
 
 const __filename = fileURLToPath(import.meta.url);
 const API_TYPES_PATH = path.join(path.dirname(__filename), "types", "api.d.ts");
-
-const READONLY_OK = /^\s*(SELECT|WITH)\b/i;
-const FORBIDDEN_TOKENS = /;\s*(?!\s*$)/; // any `;` followed by more SQL (defense in depth)
-
-function textResult(text: string, isError = false) {
-  return {
-    isError,
-    content: [{ type: "text" as const, text }],
-  };
-}
 
 export function createServer(db: Db): McpServer {
   const server = new McpServer({
@@ -85,29 +75,7 @@ export function createServer(db: Db): McpServer {
         sql: z.string(),
       },
     },
-    async ({ sql: rawSql }) => {
-      const trimmed = rawSql.trim();
-      if (!READONLY_OK.test(trimmed)) {
-        return textResult(
-          "query_sql_readonly only accepts statements starting with SELECT or WITH.",
-          true,
-        );
-      }
-      // Strip a single trailing semicolon, then refuse if there are any more.
-      const noTrailing = trimmed.replace(/;\s*$/, "");
-      if (FORBIDDEN_TOKENS.test(noTrailing)) {
-        return textResult(
-          "query_sql_readonly rejects multi-statement payloads (chained `;`).",
-          true,
-        );
-      }
-      try {
-        const rows = await db.execute(sql.raw(noTrailing));
-        return textResult(JSON.stringify(rows, null, 2));
-      } catch (err) {
-        return textResult(`query failed: ${(err as Error).message}`, true);
-      }
-    },
+    async ({ sql: rawSql }) => runReadonlySql(db, rawSql),
   );
 
   return server;
