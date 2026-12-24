@@ -70,7 +70,9 @@ are SQL files in `pwr-web/lib/db/migrations/` with Drizzle's journal in `meta/`.
    `meta/_journal.json` entry by hand. Give the entry a `when` later than the
    newest migration already applied; the migrator skips an older one without
    a word. Check `.claude/worktrees/*` for unmerged migration files before
-   choosing the next number.
+   choosing the next number. A migration that adds a table also grants SELECT
+   on it to `pwr_reader`, or withholds it (`pwr-web/mcp/README.md`, "The
+   read-only token").
 3. Commit the migration and open a PR. After the merge, moving the pinned
    commit in gwp_infra `pwr/docker-compose.yml` and deploying runs
    `pwr-migrate`, which applies it to `pwr-db`. Do not apply a migration by
@@ -103,9 +105,11 @@ dropping them. Their ingest code is not on `main`.
 the `pwr` API, `list_api` returns `mcp/types/api.d.ts`, and
 `query_sql_readonly` runs one SELECT. Each `execute_code` call writes a row to
 `mcp_audit_log`. It runs on Frontera as `pwr-mcp` over Streamable HTTP
-(`mcp/http.ts`), with a bearer token on every request to `/mcp`; `mcp/server.ts`
-is the same server over stdio, for tests. `pwr-web/mcp/README.md` has the
-client registration.
+(`mcp/http.ts`), with a bearer token on every request to `/mcp`:
+`PWR_MCP_TOKEN` opens these tools, and `PWR_MCP_READ_TOKEN` opens the lookup
+tools in `mcp/read-server.ts` on the SELECT-only `pwr_reader` login.
+`mcp/server.ts` is the first server over stdio, for tests.
+`pwr-web/mcp/README.md` has the client registration.
 
 To add a method: implement it in `mcp/api/<namespace>.ts`, register it in
 `mcp/api/index.ts`, add its signature to `mcp/types/api.d.ts`, and test it

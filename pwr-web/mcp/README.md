@@ -15,6 +15,10 @@ crosses an RPC boundary back to the host, which runs it through Drizzle.
 ```
 mcp/
   server.ts                  # MCP entry: registers execute_code, list_api, query_sql_readonly
+  read-server.ts             # the read-only token's tools
+  readonly-sql.ts            # query_sql_readonly, shared by both servers
+  http.ts                    # HTTP entry: reads the tokens from env
+  http-handler.ts            # picks the server from the bearer token
   sandbox/
     host.ts                  # esbuild transpile → worker → RPC dispatch → audit log
     worker.js                # CJS worker: runs user JS with the `pwr` Proxy injected
@@ -30,7 +34,7 @@ mcp/
 
 ## Tools
 
-The MCP server exposes three tools — only the first is for real work.
+With `PWR_MCP_TOKEN` the server has three tools, and `execute_code` is the main one.
 
 ### `execute_code({ code, dryRun?, timeoutMs? })`
 
@@ -62,10 +66,40 @@ On Frontera, as the `pwr-mcp` service in the Researcher stack (gwp_infra
 | containers on Frontera (`dokploy-network`, `coder-agents`) | `http://pwr-mcp:8080/mcp` |
 | the house and the tailnet                                  | `https://pwr.xmag.us/mcp` |
 
-Every request to `/mcp` needs `Authorization: Bearer <PWR_MCP_TOKEN>`; `/health`
-answers without it. The token lives in Dokploy env for the stack.
+Every request to `/mcp` needs a bearer token; `/health` answers without one. The
+token decides which tools the client gets:
 
-`mcp/server.ts` is the same server over stdio, used by the tests.
+| Token                | Tools                                            | Postgres login |
+| -------------------- | ------------------------------------------------ | -------------- |
+| `PWR_MCP_TOKEN`      | `execute_code`, `list_api`, `query_sql_readonly` | the owner      |
+| `PWR_MCP_READ_TOKEN` | the `find_*` lookups, `query_sql_readonly`       | `pwr_reader`   |
+
+Both live in Dokploy env for the stack.
+
+`mcp/server.ts` is the first server over stdio, used by the tests.
+
+## The read-only token
+
+`mcp/read-server.ts` has the tools: `find_wrestlers`, `find_title_reigns`,
+`find_territories`, `find_books`, `find_state_laws` and `query_sql_readonly`.
+The find tools return `{ total, rows }` and take a `limit` (25 by default, 200
+at most).
+
+Migration 0018 creates the `pwr_reader` role with SELECT on the `public` tables
+and views, except the `auth_*` tables and `mcp_audit_log`. Postgres refuses its
+writes, including a DELETE inside a WITH query, which the text check in
+`query_sql_readonly` lets through. The `lake` schema is closed to it.
+
+The role starts without a login or password. To turn the read token on:
+
+1. Give `pwr_reader` LOGIN and a password on `pwr-db` with `ALTER ROLE`.
+2. Set `PWR_READER_PASSWORD` to that password and `PWR_MCP_READ_TOKEN` (32
+   characters or more) on `pwr-mcp`. Startup fails when one is set without the
+   other.
+
+A migration that adds a table must also grant SELECT on it to `pwr_reader`, or
+the table goes in `WITHHELD` in `tests/integration/mcp/read-token.test.ts`. That
+test fails until one is done.
 
 ## Register with Claude Code
 
@@ -77,6 +111,14 @@ claude mcp add --transport http pwr-research https://pwr.xmag.us/mcp \
 Then ask the agent something like _"find duplicate candidates for Ric Flair
 and report without merging"_: it should call `list_api`, then write a short
 Code-Mode script.
+
+For a client that must not change the data, such as a GWA session, use the
+read-only token:
+
+```sh
+claude mcp add --transport http pwr-research-read https://pwr.xmag.us/mcp \
+  --header "Authorization: Bearer $PWR_MCP_READ_TOKEN"
+```
 
 ## Safety
 
