@@ -49,11 +49,36 @@ describe("state laws loaded by migration", () => {
     expect(sunday.length).toBeGreaterThan(0);
   });
 
+  it("dates Portland's commission from its founding in 1917, not its last year", async () => {
+    const detail = await withTx((tx) => getStateLawDetail(tx, "oregon"));
+    const portland = detail?.regulators.filter((r) => r.body.startsWith("Portland Boxing"));
+    expect(portland).toHaveLength(1);
+    expect(portland?.[0]).toMatchObject({ from_year: 1917, to_year: 1987 });
+    const entry = detail?.laws.find((l) => l.heading === "1917: Portland boxing commission");
+    expect(entry).toMatchObject({ kind: "city", status: "verified_in_part" });
+  });
+
+  it.each([
+    ["florida", "Miami Beach Boxing Commission", 1921, 1961],
+    ["florida", "Miami Boxing and Wrestling Commission", 1921, 1950],
+    ["kansas", "Athletic Commission (seven appointed members)", 1976, 1979],
+    ["missouri", "Office of Athletics under", 1974, 1983],
+    ["nebraska", "Department of Health", 1942, 1957],
+    ["ohio", "Cleveland Boxing and Wrestling Commission", 1916, null],
+    ["oklahoma", "Athletic Commission of the City of Tulsa", 1927, null],
+    ["pennsylvania", "State Athletic Commission (Department of State)", 1956, null],
+  ])("dates %s: %s from %i", async (slug, body, from_year, to_year) => {
+    const detail = await withTx((tx) => getStateLawDetail(tx, slug));
+    const found = detail?.regulators.filter((r) => r.body.startsWith(body));
+    expect(found).toHaveLength(1);
+    expect(found?.[0]).toMatchObject({ from_year, to_year });
+  });
+
   it("returns a state with its laws, regulators, sources and notes, and one law by id", async () => {
     const detail = await withTx((tx) => getStateLawDetail(tx, "oregon"));
     expect(detail?.coverage.name).toBe("Oregon");
     expect(detail?.regulators.length).toBe(6);
-    expect(detail?.sources.length).toBe(40);
+    expect(detail?.sources.length).toBe(44);
     expect(detail?.notes.some((n) => n.section === "open_question")).toBe(true);
     const first = detail?.laws[0];
     const law = await withTx((tx) => getLawById(tx, first?.id ?? -1));
