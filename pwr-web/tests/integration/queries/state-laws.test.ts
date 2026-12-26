@@ -49,11 +49,20 @@ describe("state laws loaded by migration", () => {
     expect(sunday.length).toBeGreaterThan(0);
   });
 
+  it("dates Portland's commission from its founding in 1917, not its last year", async () => {
+    const detail = await withTx((tx) => getStateLawDetail(tx, "oregon"));
+    const portland = detail?.regulators.filter((r) => r.body.startsWith("Portland Boxing"));
+    expect(portland).toHaveLength(1);
+    expect(portland?.[0]).toMatchObject({ from_year: 1917, to_year: 1987 });
+    const entry = detail?.laws.find((l) => l.heading === "1917: Portland boxing commission");
+    expect(entry).toMatchObject({ kind: "city", status: "verified_in_part" });
+  });
+
   it("returns a state with its laws, regulators, sources and notes, and one law by id", async () => {
     const detail = await withTx((tx) => getStateLawDetail(tx, "oregon"));
     expect(detail?.coverage.name).toBe("Oregon");
     expect(detail?.regulators.length).toBe(6);
-    expect(detail?.sources.length).toBe(40);
+    expect(detail?.sources.length).toBe(44);
     expect(detail?.notes.some((n) => n.section === "open_question")).toBe(true);
     const first = detail?.laws[0];
     const law = await withTx((tx) => getLawById(tx, first?.id ?? -1));
