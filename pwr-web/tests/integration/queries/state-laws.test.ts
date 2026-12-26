@@ -58,6 +58,22 @@ describe("state laws loaded by migration", () => {
     expect(entry).toMatchObject({ kind: "city", status: "verified_in_part" });
   });
 
+  it.each([
+    ["florida", "Miami Beach Boxing Commission", 1921, 1961],
+    ["florida", "Miami Boxing and Wrestling Commission", 1921, 1950],
+    ["kansas", "Athletic Commission (seven appointed members)", 1976, 1979],
+    ["missouri", "Office of Athletics under", 1974, 1983],
+    ["nebraska", "Department of Health", 1942, 1957],
+    ["ohio", "Cleveland Boxing and Wrestling Commission", 1916, null],
+    ["oklahoma", "Athletic Commission of the City of Tulsa", 1927, null],
+    ["pennsylvania", "State Athletic Commission (Department of State)", 1956, null],
+  ])("dates %s: %s from %i", async (slug, body, from_year, to_year) => {
+    const detail = await withTx((tx) => getStateLawDetail(tx, slug));
+    const found = detail?.regulators.filter((r) => r.body.startsWith(body));
+    expect(found).toHaveLength(1);
+    expect(found?.[0]).toMatchObject({ from_year, to_year });
+  });
+
   it("returns a state with its laws, regulators, sources and notes, and one law by id", async () => {
     const detail = await withTx((tx) => getStateLawDetail(tx, "oregon"));
     expect(detail?.coverage.name).toBe("Oregon");
