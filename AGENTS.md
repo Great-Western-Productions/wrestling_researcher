@@ -30,7 +30,7 @@ manual.
 ## Where it runs
 
 Everything runs on Frontera, in the Dokploy stack defined by
-`pwr/docker-compose.yml` in `Great-Western-Productions/gwp_infra`:
+`docker-compose.yml` at the root of this repository:
 
 | Service | What | Address on the box |
 |---|---|---|
@@ -73,8 +73,7 @@ are SQL files in `pwr-web/lib/db/migrations/` with Drizzle's journal in `meta/`.
    choosing the next number. A migration that adds a table also grants SELECT
    on it to `pwr_reader`, or withholds it (`pwr-web/mcp/README.md`, "The
    read-only token").
-3. Commit the migration and open a PR. After the merge, moving the pinned
-   commit in gwp_infra `pwr/docker-compose.yml` and deploying runs
+3. Commit the migration and open a PR. The merge deploys, and the deploy runs
    `pwr-migrate`, which applies it to `pwr-db`. Do not apply a migration by
    hand from a checkout. `scripts/check-migrations-committed.sh` still refuses
    `db:migrate` while migration files are uncommitted.
@@ -128,8 +127,9 @@ python3 -m pytest bibliography/tests/ tests/
 
 ## Deployment
 
-Frontera builds both images from a commit of this repository pinned in
-`pwr/docker-compose.yml` in `Great-Western-Productions/gwp_infra`, with
-`pwr-web/Dockerfile` (targets `web` and `tools`). A merge here changes nothing
-on Frontera until that pin moves and the stack deploys. `frontera/TOWER.md` in
-gwp_infra, row `pwr/`, documents the service.
+**A merge to `main` deploys.** Dokploy on Frontera watches this repository and,
+when `docker-compose.yml` or anything under `pwr-web/` changes, builds the
+images from `pwr-web/Dockerfile`, applies new migrations and restarts what
+changed. Nothing is run by hand. A new environment variable goes in the
+service's Dokploy env before the merge that needs it.
+`frontera/TOWER.md` in gwp_infra, row `pwr/`, documents the service.

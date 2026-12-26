@@ -8,8 +8,7 @@ This version has breaking changes — APIs, conventions, and file structure may 
 
 **Migrations are applied on Frontera, at deploy, by the `pwr-migrate` service.** It runs
 `drizzle-kit migrate` from the `tools` image against `pwr-db`, the one database, before the app
-starts. A migration reaches it only after it is merged and the commit pinned in gwp_infra
-`pwr/docker-compose.yml` moves. Do not apply one by hand from a checkout: `drizzle.config.ts` has
+starts. Merging a migration to `main` deploys it. Do not apply one by hand from a checkout: `drizzle.config.ts` has
 no default database, and `pwr-db` is reachable only inside the stack. A `PreToolUse` hook
 (`scripts/check-migrations-committed.sh`) still blocks `db:migrate` while anything under
 `lib/db/migrations/` is uncommitted.

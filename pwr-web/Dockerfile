@@ -1,4 +1,4 @@
-# pwr-web images, built on Frontera by gwp_infra pwr/docker-compose.yml with
+# pwr-web images, built on Frontera by ../docker-compose.yml with
 # this folder as the context. Three targets:
 #
 #   web    the Next.js standalone server on 3000
