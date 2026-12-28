@@ -6,7 +6,7 @@ import { sql } from "drizzle-orm";
 import type { PostgresJsDatabase } from "drizzle-orm/postgres-js";
 import { transform } from "esbuild";
 import type * as schema from "@/lib/db/schema";
-import { REGISTRY } from "@/mcp/api";
+import { NAMESPACES, REGISTRY } from "@/mcp/api";
 
 type Db = PostgresJsDatabase<typeof schema>;
 
@@ -56,7 +56,7 @@ type RunResult = {
 async function runOnce(db: Db, jsCode: string, timeoutMs: number): Promise<RunResult> {
   const start = Date.now();
   const rpcCalls: RpcCall[] = [];
-  const worker = new Worker(WORKER_PATH);
+  const worker = new Worker(WORKER_PATH, { workerData: { namespaces: NAMESPACES } });
   let timer: NodeJS.Timeout | undefined;
 
   return await new Promise((resolve, reject) => {
