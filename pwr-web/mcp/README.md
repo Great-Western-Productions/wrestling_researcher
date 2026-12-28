@@ -81,7 +81,7 @@ Both live in Dokploy env for the stack.
 ## The read-only token
 
 `mcp/read-server.ts` has the tools: `find_wrestlers`, `find_title_reigns`,
-`find_territories`, `find_books`, `find_state_laws` and `query_sql_readonly`.
+`find_territories`, `find_books`, `find_state_laws`, `find_tv_ratings` and `query_sql_readonly`.
 The find tools return `{ total, rows }` and take a `limit` (25 by default, 200
 at most).
 

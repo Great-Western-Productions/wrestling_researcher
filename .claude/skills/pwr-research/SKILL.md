@@ -82,6 +82,7 @@ Counts from 2026-11-28.
 | Championships | `titles`, `title_aliases`, `reigns`, `reign_participants` | 2 titles (WWA), 131 reigns |
 | Sources | `research_sources`, `wrestler_book_citations` | 35 sources, 0 citations |
 | State laws on pro wrestling | `state_law_coverage`, `state_laws`, `state_regulators`, `state_law_sources`, `state_law_notes` | 50 states, 1,417 entries (2026-12-23) |
+| Local TV ratings for wrestling | `tv_ratings` | 144 ratings, 1949 to 1963, 35 markets (2026-12-27) |
 | Substack history newsletters | `substack_publications`, `substack_posts`, `substack_post_sources` | 695 posts |
 
 ## What is missing
@@ -183,6 +184,21 @@ load and take no new work.
 - Text fields take plain text, one paragraph or bullet a line, a bullet line
   starting with "• ". No Markdown marks.
 - `laws.setCoverage` records the years covered and the research date.
+
+## TV ratings
+
+`tv_ratings` holds one row per published local rating, linked to `markets`.
+Read and add rows through the `tvRatings` namespace of the MCP server.
+
+- `share` and `sets_in_use` take printed figures. A figure worked out from the
+  rival show goes in `share_calculated` or `sets_in_use_calculated`.
+- `date_basis` says whether the dates are the broadcast, the survey period, a
+  month or the issue date.
+- A rating-service report, or a trade paper chart that reprints one, is
+  `verified` once the row is compared with the page image. A figure from a
+  station advertisement stays `unverified` until the report is seen.
+- Page scans go in the `pw-raw` bucket under `scrape/tv-ratings/<date>/`, and
+  `scan_key` holds the key.
 
 ## Merging
 

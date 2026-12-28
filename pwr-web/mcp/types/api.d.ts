@@ -23,6 +23,52 @@ export type StateLawNoteSection =
   | "open_question"
   | "sources";
 
+/** What date_from and date_to are: the day the show aired, the survey period, a month, or
+ *  the issue date when no survey date is printed. */
+export type TvRatingDateBasis = "broadcast" | "survey" | "month" | "published";
+export type TvRatingStatus = "verified" | "verified_in_part" | "unverified";
+
+export type TvRatingInput = {
+  /** City and two-letter state. The town is added to `markets` when missing. */
+  market: string;
+  state: string;
+  /** The market as printed, when it names more than the city ("Dallas-Fort Worth"). */
+  market_label?: string | null;
+  station: string;
+  program: string;
+  /** ISO dates, YYYY-MM-DD. date_to defaults to date_from. */
+  date_from: string;
+  date_to?: string | null;
+  date_basis: TvRatingDateBasis;
+  day?: "Mon" | "Tue" | "Wed" | "Thu" | "Fri" | "Sat" | "Sun" | null;
+  /** 24-hour local time, HH:MM. */
+  start_time?: string | null;
+  end_time?: string | null;
+  rating: number;
+  /** Printed figures only. */
+  share?: number | null;
+  sets_in_use?: number | null;
+  /** Figures worked out from the rival show's rating and share. */
+  share_calculated?: number | null;
+  sets_in_use_calculated?: number | null;
+  homes?: number | null;
+  rating_service: string;
+  rival_program?: string | null;
+  rival_station?: string | null;
+  rival_rating?: number | null;
+  rival_share?: number | null;
+  source_name: string;
+  source_url?: string | null;
+  source_page?: string | null;
+  /** The page scan's key in the pw-raw bucket. */
+  scan_key?: string | null;
+  status: TvRatingStatus;
+  status_note?: string | null;
+  notes?: string | null;
+};
+
+export type TvRatingRow = TvRatingInput & { id: number; market_id: number };
+
 export type StateLawInput = {
   state: string;
   kind: StateLawKind;
@@ -274,6 +320,23 @@ export interface PwrApi {
       heading?: string | null;
       body: string;
     }): Promise<number>;
+  };
+  /** Published local TV ratings for wrestling shows, one row per rating. */
+  tvRatings: {
+    /** Ratings, oldest first. `market` matches the city or the printed market. */
+    find(filters?: {
+      market?: string;
+      state?: string;
+      station?: string;
+      status?: TvRatingStatus;
+      yearFrom?: number;
+      yearTo?: number;
+      q?: string;
+    }): Promise<TvRatingRow[]>;
+    /** Adds a rating, or replaces the one with the same market, station, date_from, day,
+     *  start_time, program and rating_service. A field left out is stored as null, so send
+     *  the whole row. */
+    upsert(input: TvRatingInput): Promise<{ id: number; created: boolean }>;
   };
   pendingWrestlers: {
     list(opts?: { resolved?: boolean; limit?: number }): Promise<PendingWrestlerRow[]>;

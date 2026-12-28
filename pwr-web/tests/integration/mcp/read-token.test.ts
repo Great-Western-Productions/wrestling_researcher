@@ -103,6 +103,7 @@ describe("tokens", () => {
       "find_state_laws",
       "find_territories",
       "find_title_reigns",
+      "find_tv_ratings",
       "find_wrestlers",
       "query_sql_readonly",
     ]);

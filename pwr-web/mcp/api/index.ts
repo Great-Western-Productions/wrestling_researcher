@@ -22,6 +22,7 @@ import {
   upsertStateLaw,
 } from "@/lib/db-ops/state-laws";
 import { insertTerritory, upsertTerritoryByCagematch } from "@/lib/db-ops/territories";
+import { upsertTvRating } from "@/lib/db-ops/tv-ratings";
 import {
   findDuplicateCandidates,
   findWrestlerByRingName,
@@ -31,6 +32,7 @@ import {
 } from "@/lib/db-ops/wrestlers";
 import { fuzzy, normalizeName } from "@/lib/dedup";
 import { getStateLawDetail, listLaws, listStateCoverage } from "@/lib/queries/state-laws";
+import { listTvRatings } from "@/lib/queries/tv-ratings";
 
 type Db = PostgresJsDatabase<typeof schema>;
 // biome-ignore lint/suspicious/noExplicitAny: the registry below holds methods with unrelated parameter lists; `unknown[]` is checked contravariantly and rejects every one of them
@@ -59,6 +61,7 @@ async function recent(db: Db, table: string, limit = 20): Promise<unknown> {
     "state_regulators",
     "state_law_sources",
     "state_law_notes",
+    "tv_ratings",
   ]);
   if (!allowed.has(table)) throw new Error(`Table not on the audit-recent allowlist: ${table}`);
   const tableSql = sql.raw(`"${table}"`);
@@ -90,6 +93,9 @@ export const REGISTRY: Record<string, Method> = {
   "laws.addRegulator": (db, input) => addStateRegulator(db, input),
   "laws.addSource": (db, input) => addStateLawSource(db, input),
   "laws.addNote": (db, input) => addStateLawNote(db, input),
+
+  "tvRatings.find": (db, filters) => listTvRatings(db, filters ?? {}),
+  "tvRatings.upsert": (db, input) => upsertTvRating(db, input),
 
   "pendingWrestlers.list": (db, opts) => listPendingWrestlers(db, opts ?? {}),
   "pendingWrestlers.resolveTo": (db, pendingId: number, wrestlerId: number) =>

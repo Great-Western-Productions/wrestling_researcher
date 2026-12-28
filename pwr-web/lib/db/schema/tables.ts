@@ -9,11 +9,13 @@ import {
   index,
   integer,
   jsonb,
+  numeric,
   pgEnum,
   pgTable,
   pgView,
   primaryKey,
   text,
+  time,
   timestamp,
   unique,
   uniqueIndex,
@@ -1452,6 +1454,82 @@ export const state_law_notes = pgTable(
     check(
       "state_law_notes_section_check",
       sql`${table.section} IN ('overview', 'regulators', 'laws', 'rules', 'city', 'bills', 'cases', 'open_question', 'sources')`,
+    ),
+  ],
+);
+
+// One published local TV rating for a wrestling show. The dates mean what
+// date_basis says. share and sets_in_use are printed figures; the _calculated
+// columns are worked out from the rival show's rating and share.
+export const tv_ratings = pgTable(
+  "tv_ratings",
+  {
+    id: integer().primaryKey().generatedByDefaultAsIdentity(),
+    market_id: integer().notNull(),
+    market_label: text().notNull(),
+    station: text().notNull(),
+    program: text().notNull(),
+    date_from: date().notNull(),
+    date_to: date().notNull(),
+    date_basis: text().notNull(),
+    day: text(),
+    start_time: time(),
+    end_time: time(),
+    rating: numeric({ precision: 4, scale: 1 }).notNull(),
+    share: numeric({ precision: 4, scale: 1 }),
+    share_calculated: numeric({ precision: 4, scale: 1 }),
+    sets_in_use: numeric({ precision: 4, scale: 1 }),
+    sets_in_use_calculated: numeric({ precision: 4, scale: 1 }),
+    homes: integer(),
+    rating_service: text().notNull(),
+    rival_program: text(),
+    rival_station: text(),
+    rival_rating: numeric({ precision: 4, scale: 1 }),
+    rival_share: numeric({ precision: 4, scale: 1 }),
+    source_name: text().notNull(),
+    source_url: text(),
+    source_page: text(),
+    scan_key: text(),
+    status: text().notNull(),
+    status_note: text(),
+    notes: text(),
+    created_at: timestamp({ withTimezone: true }).default(sql`CURRENT_TIMESTAMP`).notNull(),
+    updated_at: timestamp({ withTimezone: true }),
+  },
+  (table) => [
+    foreignKey({
+      columns: [table.market_id],
+      foreignColumns: [markets.id],
+      name: "tv_ratings_market_fk",
+    }),
+    unique("tv_ratings_key")
+      .on(
+        table.market_id,
+        table.station,
+        table.date_from,
+        table.day,
+        table.start_time,
+        table.program,
+        table.rating_service,
+      )
+      .nullsNotDistinct(),
+    index("idx_tv_ratings_date").using("btree", table.date_from.asc()),
+    check(
+      "tv_ratings_date_basis_check",
+      sql`${table.date_basis} IN ('broadcast', 'survey', 'month', 'published')`,
+    ),
+    check("tv_ratings_date_order_check", sql`${table.date_to} >= ${table.date_from}`),
+    check(
+      "tv_ratings_day_check",
+      sql`${table.day} IS NULL OR ${table.day} IN ('Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun')`,
+    ),
+    check(
+      "tv_ratings_percent_check",
+      sql`${table.rating} BETWEEN 0 AND 100 AND ${table.share} BETWEEN 0 AND 100 AND ${table.share_calculated} BETWEEN 0 AND 100 AND ${table.sets_in_use} BETWEEN 0 AND 100 AND ${table.sets_in_use_calculated} BETWEEN 0 AND 100 AND ${table.rival_rating} BETWEEN 0 AND 100 AND ${table.rival_share} BETWEEN 0 AND 100`,
+    ),
+    check(
+      "tv_ratings_status_check",
+      sql`${table.status} IN ('verified', 'verified_in_part', 'unverified')`,
     ),
   ],
 );

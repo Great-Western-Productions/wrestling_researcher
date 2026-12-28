@@ -6,6 +6,7 @@ import { listBooks } from "@/lib/queries/books";
 import { listReigns } from "@/lib/queries/reigns";
 import { listLaws } from "@/lib/queries/state-laws";
 import { listTerritories } from "@/lib/queries/territories";
+import { listTvRatings } from "@/lib/queries/tv-ratings";
 import { listWrestlers } from "@/lib/queries/wrestlers";
 import { runReadonlySql, textResult } from "@/mcp/readonly-sql";
 
@@ -125,6 +126,33 @@ export function createReadServer(db: Db): McpServer {
     ({ limit, ...filters }) =>
       found(async () => {
         const rows = await listLaws(db, filters);
+        return { total: rows.length, rows: rows.slice(0, limit) };
+      }),
+  );
+
+  server.registerTool(
+    "find_tv_ratings",
+    {
+      title: "Find local TV ratings for wrestling",
+      description:
+        "Search published local TV ratings for pro wrestling shows by market, station, year and " +
+        "show, oldest first. `state` is the two-letter postal code. share_calculated and " +
+        "sets_in_use_calculated are worked out and were not printed. Returns { total, rows }.",
+      inputSchema: {
+        q: z.string().optional(),
+        market: z.string().optional(),
+        state: z.string().length(2).toUpperCase().optional(),
+        station: z.string().optional(),
+        status: z.enum(["verified", "verified_in_part", "unverified"]).optional(),
+        yearFrom,
+        yearTo,
+        limit,
+      },
+      annotations,
+    },
+    ({ limit, ...filters }) =>
+      found(async () => {
+        const rows = await listTvRatings(db, filters);
         return { total: rows.length, rows: rows.slice(0, limit) };
       }),
   );
