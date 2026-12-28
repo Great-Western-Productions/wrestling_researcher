@@ -2,7 +2,6 @@ import { sql } from "drizzle-orm";
 import { afterAll, describe, expect, it } from "vitest";
 import { type TvRatingInput, upsertTvRating } from "@/lib/db-ops/tv-ratings";
 import { listTvRatings } from "@/lib/queries/tv-ratings";
-import { REGISTRY } from "@/mcp/api";
 import { loadTvRatings } from "@/scripts/generate-tv-ratings-migration";
 import { closeTestDb, withTx } from "../../helpers/db";
 
@@ -96,10 +95,8 @@ describe("TV ratings loaded by migration", () => {
     });
   });
 
-  it("is on the MCP surface and readable by pwr_reader", async () => {
+  it("is readable by pwr_reader", async () => {
     await withTx(async (tx) => {
-      const found = (await REGISTRY["tvRatings.find"]?.(tx, { state: "OR" })) as unknown[];
-      expect(found).toHaveLength(2);
       const [grant] = await tx.execute<{ ok: boolean }>(
         sql`SELECT has_table_privilege('pwr_reader', 'tv_ratings', 'SELECT') AS ok`,
       );

@@ -22,7 +22,6 @@ import {
   upsertStateLaw,
 } from "@/lib/db-ops/state-laws";
 import { insertTerritory, upsertTerritoryByCagematch } from "@/lib/db-ops/territories";
-import { upsertTvRating } from "@/lib/db-ops/tv-ratings";
 import {
   findDuplicateCandidates,
   findWrestlerByRingName,
@@ -32,7 +31,7 @@ import {
 } from "@/lib/db-ops/wrestlers";
 import { fuzzy, normalizeName } from "@/lib/dedup";
 import { getStateLawDetail, listLaws, listStateCoverage } from "@/lib/queries/state-laws";
-import { listTvRatings } from "@/lib/queries/tv-ratings";
+import { tvRatings } from "@/mcp/api/tv-ratings";
 
 type Db = PostgresJsDatabase<typeof schema>;
 // biome-ignore lint/suspicious/noExplicitAny: the registry below holds methods with unrelated parameter lists; `unknown[]` is checked contravariantly and rejects every one of them
@@ -94,8 +93,8 @@ export const REGISTRY: Record<string, Method> = {
   "laws.addSource": (db, input) => addStateLawSource(db, input),
   "laws.addNote": (db, input) => addStateLawNote(db, input),
 
-  "tvRatings.find": (db, filters) => listTvRatings(db, filters ?? {}),
-  "tvRatings.upsert": (db, input) => upsertTvRating(db, input),
+  "tvRatings.find": tvRatings.find,
+  "tvRatings.upsert": tvRatings.upsert,
 
   "pendingWrestlers.list": (db, opts) => listPendingWrestlers(db, opts ?? {}),
   "pendingWrestlers.resolveTo": (db, pendingId: number, wrestlerId: number) =>

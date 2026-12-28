@@ -1,5 +1,6 @@
 import { sql } from "drizzle-orm";
 import { afterAll, describe, expect, it, vi } from "vitest";
+import { NAMESPACES } from "@/mcp/api";
 import { executeCode } from "@/mcp/sandbox/host";
 import { closeTestDb, withTx } from "../../helpers/db";
 
@@ -21,6 +22,20 @@ describe("executeCode (Code Mode sandbox)", () => {
       });
       expect(result.returnValue).toBe("bret the hitman hart");
       expect(result.rpcCalls.map((c) => c.method)).toEqual(["dedup.normalizeName"]);
+    });
+  });
+
+  it("offers every registered namespace to the script", async () => {
+    await withTx(async (tx) => {
+      const result = await executeCode(tx, { code: "return Object.keys(pwr);" });
+      expect(result.returnValue).toEqual(NAMESPACES);
+    });
+  });
+
+  it("dispatches a state-law call (laws.states)", async () => {
+    await withTx(async (tx) => {
+      const result = await executeCode(tx, { code: "return (await pwr.laws.states()).length;" });
+      expect(result.returnValue).toBe(50);
     });
   });
 

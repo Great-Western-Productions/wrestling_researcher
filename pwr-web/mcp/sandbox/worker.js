@@ -3,7 +3,7 @@
 // function that receives `{ pwr, console }`. All `pwr.<ns>.<method>(args)` calls
 // are RPC'd back to the host over the parent port — the worker has no DB handle.
 
-const { parentPort } = require("node:worker_threads");
+const { parentPort, workerData } = require("node:worker_threads");
 
 if (!parentPort) {
   throw new Error("worker.js must be spawned via worker_threads");
@@ -31,9 +31,8 @@ function call(method, args) {
   });
 }
 
-const NAMESPACES = ["wrestlers", "books", "territories", "pendingWrestlers", "dedup", "audit"];
 const pwr = {};
-for (const ns of NAMESPACES) {
+for (const ns of workerData.namespaces) {
   pwr[ns] = new Proxy(
     {},
     {
